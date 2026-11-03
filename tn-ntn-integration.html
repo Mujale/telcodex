@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TN-NTN Integration - One Network, Ground and Sky | telcodex.io</title>
+<meta name="description" content="TN-NTN integration in 3GPP: how terrestrial and satellite access work as one system, handover and cell reselection, multi-connectivity, store-and-forward, and the 6G direction of native unified access." />
+<meta name="keywords" content="TN-NTN integration, terrestrial non-terrestrial, satellite handover, multi-connectivity, store-and-forward, 3GPP, 6G unified access" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://telcodex.io/tn-ntn-integration.html" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="favicon.svg" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="telcodex.io" />
+<meta property="og:title" content="TN-NTN Integration - One Network, Ground and Sky" />
+<meta property="og:description" content="TN-NTN integration in 3GPP: how terrestrial and satellite access work as one system, handover and cell reselection, multi-connectivity, store-and-forward, and the 6G direction of native unified access." />
+<meta property="og:url" content="https://telcodex.io/tn-ntn-integration.html" />
+<meta property="og:image" content="https://telcodex.io/images/og-image.svg" />
+<meta property="og:image:type" content="image/svg+xml" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://telcodex.io/images/og-image.svg" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"TN-NTN Integration - One Network, Ground and Sky","description":"TN-NTN integration in 3GPP: how terrestrial and satellite access work as one system, handover and cell reselection, multi-connectivity, store-and-forward, and the 6G direction of native unified access.","author":{"@type":"Organization","name":"telcodex.io"},"publisher":{"@type":"Organization","name":"telcodex.io"},"mainEntityOfPage":"https://telcodex.io/tn-ntn-integration.html","inLanguage":"en"}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1740697015974190" crossorigin="anonymous"></script>
+<!-- STEP 2: Google Funding Choices (CMP) snippet -- paste here -->
+<link rel="stylesheet" href="assets/page.css" />
+</head>
+<body>
+<div class="topbar"><div class="inner"><nav><a href="/">Home</a><a href="articles.html">Articles</a><a href="glossary.html">Glossary</a><a href="about.html">About</a></nav></div></div>
+<header class="site"><div class="inner">
+  <a class="brandlink" href="/"><div class="brand"><span class="logo">6G</span><div><h1>6G Network Evolution</h1><div class="sub">The 6G Standards &amp; Architecture Codex</div></div></div></a>
+</div></header>
+<nav class="topics"><div class="inner">
+  <a href="/" data-key="home">Home</a>
+  <a href="standardization.html" data-key="standardization">Standardization &amp; Timeline</a>
+  <a href="features.html" data-key="features">Features</a>
+  <a href="architecture.html" data-key="architecture">Network Architecture</a>
+  <a href="ran.html" data-key="ran">RAN</a>
+  <a href="core.html" data-key="core">Core</a>
+  <a href="management.html" data-key="management">Network Management</a>
+</div></nav>
+
+<div class="layout">
+  <main>
+    <article class="doc" id="doc">
+<!-- prerendered -->
+<h1>TN-NTN Integration — One Network, Ground and Sky</h1>
+<p>TN-NTN integration is about making terrestrial networks (ground towers) and non-terrestrial networks (satellites) work as <strong>one seamless system</strong> — so a device moves between them without the user noticing. This page explains what "integration" means in 3GPP, how continuity between ground and satellite works today, and where 6G is heading.</p>
+<blockquote><p><strong>Status:</strong> TN-NTN handover is normative from <strong>Release 17</strong>; multi-connectivity between TN and NTN is a <strong>Release 19</strong> work item. Native unified TN-NTN access is a <strong>6G direction</strong>, not yet finalised.</p></blockquote>
+<h2 id="sec-0">What "integration" means in 3GPP</h2>
+<p>The important idea: NTN is <strong>not a separate network</strong>. It extends the same 5G NR air interface to satellites, inside the <strong>same operator network</strong>. The core network (the functions that handle registration, sessions, and data) is essentially unchanged — it doesn't care whether a device is reached by a ground tower or a satellite. All the integration work happens at the <strong>radio and device</strong> level. That is what lets ground and sky behave as a single system.</p>
+<h2 id="sec-1">Moving between ground and satellite</h2>
+<p><strong>Handover while connected.</strong> A device actively using the network can hand over between a terrestrial cell and a satellite cell, in both directions (ground-to-satellite and back). It can even hand over between satellites in different orbits. An honest limitation of the current releases: the device is <strong>not required to be connected to both at once</strong> during the switch, and the zero-interruption "make-before-break" technique (DAPS) is excluded for NTN — so there can be a brief break. A faster, RACH-less handover was added to reduce that gap.</p>
+<p><strong>Reselection while idle.</strong> When the device is idle, it chooses between terrestrial and satellite cells using standard priority and signal-strength rules. The <strong>SIB19</strong> broadcast carries the NTN information it needs — satellite ephemeris, timing, service windows, and neighbour cells.</p>
+<p><strong>Service-link switch.</strong> For moving (non-geostationary) satellites, the network itself switches the device to the next satellite as one passes out of view, keeping the geographic cell stable.</p>
+<h2 id="sec-2">Using both at once: TN-NTN multi-connectivity</h2>
+<p>Early releases did <strong>not</strong> let a device use terrestrial and satellite links simultaneously. <strong>Release 19</strong> introduces <strong>TN-NTN multi-connectivity</strong>, where a device keeps connections to both a ground base station and a satellite base station at the same time — reusing the existing dual- connectivity framework. The benefits:</p>
+<ul><li><strong>Reliability</strong> — if one access type loses coverage, the other carries on.</li><li><strong>Capacity</strong> — both links can be used in parallel.</li><li><strong>Continuity</strong> — a terrestrial anchor provides a stable control link while the satellite adds broad-area coverage.</li></ul>
+<p>The detailed normative text for this is being developed within the Release 19 timeframe.</p>
+<h2 id="sec-3">Store-and-forward for patchy coverage</h2>
+<p>A satellite that is only overhead for a few minutes — and whose link to the ground gateway isn't always available at the same time as its link to the device — can't always provide a live end-to-end path. 3GPP defines <strong>store-and-forward</strong> for this: the device-to-satellite exchange and the satellite-to-ground exchange happen at <strong>different times</strong> rather than concurrently, a bit like how a text message doesn't need both ends online at once. It is defined for delay-tolerant IoT services and, from Release 18, extended toward NR. Inter-satellite links can complete the path when a direct one isn't available.</p>
+<h2 id="sec-4">The 6G direction: native unified access</h2>
+<p>Today's integration adapts 5G NR with per-release additions. The 6G direction is to design for ground and sky <strong>from the start</strong>:</p>
+<ul><li><strong>Regenerative satellites with on-board base stations</strong> (Release 19) turn satellites into real network nodes rather than relays.</li><li><strong>Inter-satellite links</strong> form a space backbone that doesn't depend on a ground gateway always being in view.</li><li>The longer-term goal is a <strong>space-ground integrated network</strong> where whether a base station is on a tower or a satellite is just a deployment detail — with AI-assisted mobility predicting satellite passes and switching seamlessly.</li></ul>
+<p>These 6G aspects are study direction; the unified-access specifications are not yet complete.</p>
+<h2 id="sec-5">Reference points (3GPP)</h2>
+<ul><li><strong>TS 38.300 §16.14</strong> — NTN architecture, handover, and (Rel-19) multi-connectivity.</li><li><strong>TS 38.331</strong> — NTN RRC and SIB19 for cell reselection and mobility.</li><li><strong>TS 22.261</strong> — service requirements, including store-and-forward.</li><li><strong>TS 23.401</strong> — the IoT store-and-forward architecture.</li><li><strong>TR 38.821</strong> — the foundational NR-for-NTN study.</li></ul>
+<h2 id="sec-6">In short</h2>
+<p>TN-NTN integration makes ground and satellite access one system: hand over between them today, use both together from Release 19, and — looking to 6G — treat them as a single unified network designed for seamless coverage everywhere.</p>
+</article>
+    <div class="ad ad-inline"><span class="ad-label">Advertisement</span></div>
+  </main>
+  <aside>
+    <div class="side-card"><h4>On this page</h4><nav class="toc" id="toc"><a href="#sec-0">What "integration" means in 3GPP</a><a href="#sec-1">Moving between ground and satellite</a><a href="#sec-2">Using both at once: TN-NTN multi-connectivity</a><a href="#sec-3">Store-and-forward for patchy coverage</a><a href="#sec-4">The 6G direction: native unified access</a><a href="#sec-5">Reference points (3GPP)</a><a href="#sec-6">In short</a></nav></div>
+    <div class="ad rail"><span class="ad-label">Advertisement</span></div>
+  </aside>
+</div>
+
+<footer class="site"><div class="inner">
+  <span>&copy; <span id="yr"></span> telcodex.io &middot; The 6G Standards &amp; Architecture Codex.</span>
+  <nav class="flinks">
+    <a href="articles.html">Articles</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a>
+    <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>
+    <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+    <button type="button" id="ccSettings">Cookie settings</button>
+    <button type="button" id="ccDoNotSell">Do Not Sell or Share My Info</button>
+  </nav>
+</div></footer>
+
+<div class="cc-banner hidden" id="ccBanner" role="dialog" aria-live="polite" aria-label="Cookie consent"><div class="cc-inner">
+  <div class="cc-text"><strong>We value your privacy</strong>We use strictly necessary cookies to make this site work. With your consent we would also use cookies for analytics and advertising (including Google AdSense). You can accept all, reject all non-essential cookies, or choose per category. See our <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>, <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>.</div>
+  <div class="cc-actions"><button type="button" class="btn btn-outline" id="ccReject">Reject all</button><button type="button" class="btn btn-outline" id="ccCustomize">Customize</button><button type="button" class="btn btn-primary" id="ccAccept">Accept all</button></div>
+</div></div>
+<div class="cc-overlay hidden" id="ccOverlay" role="dialog" aria-modal="true" aria-label="Cookie preferences"><div class="cc-modal">
+  <h2>Cookie preferences</h2><p>Choose which categories of cookies you allow. Strictly necessary cookies are always on. You can change these choices any time via Cookie settings in the footer.</p>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Strictly necessary</h3><span class="locked">Always on</span></div><p>Required for core functionality and to remember your consent choices.</p></div>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Analytics</h3><label class="sw"><input type="checkbox" id="catAnalytics" /><span class="slider"></span></label></div><p>Anonymous, aggregated usage. Loads only if enabled.</p></div>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Advertising</h3><label class="sw"><input type="checkbox" id="catAds" /><span class="slider"></span></label></div><p>Google AdSense and personalised/limited ads. Loads only if enabled.</p></div>
+  <div class="cc-modal-actions"><button type="button" class="btn btn-outline" id="ccModalReject">Reject all</button><button type="button" class="btn btn-primary" id="ccModalSave">Save choices</button></div>
+</div></div>
+
+<script>window.PAGE={md:"articles/tn-ntn-integration.md"};</script>
+<script src="assets/page.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Autonomous Networks in 3GPP | telcodex.io</title>
+<meta name="description" content="Autonomous networks in 3GPP explained: the levels of autonomy (L0-L5), the closed control loop, SON, management data analytics, AI/ML management, intent, and how they build self-running networks." />
+<meta name="keywords" content="autonomous networks, levels of autonomy, closed control loop, SON, MDA, AI/ML management, 3GPP SA5, zero-touch, 6G" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://telcodex.io/autonomous-networks.html" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="favicon.svg" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="telcodex.io" />
+<meta property="og:title" content="Autonomous Networks in 3GPP" />
+<meta property="og:description" content="Autonomous networks in 3GPP explained: the levels of autonomy (L0-L5), the closed control loop, SON, management data analytics, AI/ML management, intent, and how they build self-running networks." />
+<meta property="og:url" content="https://telcodex.io/autonomous-networks.html" />
+<meta property="og:image" content="https://telcodex.io/images/og-image.svg" />
+<meta property="og:image:type" content="image/svg+xml" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://telcodex.io/images/og-image.svg" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Autonomous Networks in 3GPP","description":"Autonomous networks in 3GPP explained: the levels of autonomy (L0-L5), the closed control loop, SON, management data analytics, AI/ML management, intent, and how they build self-running networks.","author":{"@type":"Organization","name":"telcodex.io"},"publisher":{"@type":"Organization","name":"telcodex.io"},"mainEntityOfPage":"https://telcodex.io/autonomous-networks.html","inLanguage":"en"}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1740697015974190" crossorigin="anonymous"></script>
+<!-- STEP 2: Google Funding Choices (CMP) snippet -- paste here -->
+<link rel="stylesheet" href="assets/page.css" />
+</head>
+<body>
+<div class="topbar"><div class="inner"><nav><a href="/">Home</a><a href="articles.html">Articles</a><a href="glossary.html">Glossary</a><a href="about.html">About</a></nav></div></div>
+<header class="site"><div class="inner">
+  <a class="brandlink" href="/"><div class="brand"><span class="logo">6G</span><div><h1>6G Network Evolution</h1><div class="sub">The 6G Standards &amp; Architecture Codex</div></div></div></a>
+</div></header>
+<nav class="topics"><div class="inner">
+  <a href="/" data-key="home">Home</a>
+  <a href="standardization.html" data-key="standardization">Standardization &amp; Timeline</a>
+  <a href="features.html" data-key="features">Features</a>
+  <a href="architecture.html" data-key="architecture">Network Architecture</a>
+  <a href="ran.html" data-key="ran">RAN</a>
+  <a href="core.html" data-key="core">Core</a>
+  <a href="management.html" data-key="management">Network Management</a>
+</div></nav>
+
+<div class="layout">
+  <main>
+    <article class="doc" id="doc">
+<!-- prerendered -->
+<h1>Autonomous Networks in 3GPP</h1>
+<p>Autonomous networks are mobile networks that monitor, analyse, decide, and act with little or no human involvement. This page explains how 3GPP defines network autonomy — the levels, the control loop, the building blocks like SON and analytics — and how it all fits together toward self-running 6G networks.</p>
+<blockquote><p><strong>Status:</strong> Autonomous-network capabilities are <strong>normative in 3GPP (the 28-series)</strong>, built up across Releases 15–20 and led by the management group (SA5). Full autonomy is a direction of travel, not a finished destination.</p></blockquote>
+<h2 id="sec-0">Levels of autonomy</h2>
+<p>3GPP defines a grading scale — <strong>Levels of Autonomous Network</strong> — so a network's degree of self-management can be measured, much like the levels used for self-driving cars:</p>
+<ul><li><strong>L0 — No automation:</strong> humans do everything.</li><li><strong>L1 — Assisted:</strong> the system recommends, humans decide and act.</li><li><strong>L2 — Partial:</strong> the system executes within a narrow, predefined scope.</li><li><strong>L3 — Conditional:</strong> humans set objectives and handle exceptions; the system manages within them.</li><li><strong>L4 — High:</strong> humans set the overall intent; the system handles operations in its domain.</li><li><strong>L5 — Full:</strong> the system runs autonomously across all scenarios, no human needed at run time.</li></ul>
+<p>Levels are applied per domain — the radio side might be at one level while the core is at another.</p>
+<h2 id="sec-1">The control loop at the heart of it</h2>
+<p>Autonomy is built on a <strong>closed control loop</strong> — a repeating cycle of:</p>
+<ol><li><strong>Monitor</strong> — collect events, status, and performance data from the network.</li><li><strong>Analyse</strong> — find the cause of issues, predict problems, and recommend actions.</li><li><strong>Decide</strong> — choose what to do (a human decides in an "open" loop; the system decides in a "closed" loop).</li><li><strong>Execute</strong> — apply the change, then feed the results back into the next cycle.</li></ol>
+<p>3GPP turns the closed loop itself into a managed object, so loops can be created, configured, monitored, and even <strong>cascaded</strong> (one loop's output feeding another).</p>
+<h2 id="sec-2">The building blocks</h2>
+<p>Several specifications combine to make autonomy work:</p>
+<ul><li><strong>Self-Organising Networks (SON)</strong> — the classic automation pillars: <strong>self-configuration</strong> (auto-setup of new equipment), <strong>self-optimisation</strong> (continuous tuning of coverage, mobility, load, energy), and <strong>self-healing</strong> (detecting and recovering from failures).</li><li><strong>Management Data Analytics (MDA)</strong> — the intelligence layer that turns raw data into insight: what happened, why, what will happen next, and what to do about it.</li><li><strong>AI/ML management</strong> — governs the machine-learning models used in management: how they are trained, tested, deployed, run, and retrained, including distributed (federated) learning.</li><li><strong>Intent-driven management</strong> — the outcome-based interface where operators state goals and the system pursues them (see the companion article on intent management).</li><li><strong>Service assurance</strong> — the closed loop focused specifically on keeping communication-service quality at the promised level.</li></ul>
+<h2 id="sec-3">How the pieces relate</h2>
+<p>Think of it as a stack:</p>
+<ul><li><strong>Intent</strong> sits on top — it states the desired outcome.</li><li><strong>Closed control loops</strong> execute autonomously to reach it.</li><li><strong>MDA</strong> provides the analysis that drives decisions, optionally using <strong>AI/ML</strong> (governed by the AI/ML management spec).</li><li><strong>SON functions</strong> are often the hands that carry out the changes.</li><li>Underneath, <strong>performance measurements and KPIs</strong> let the system judge its own success.</li></ul>
+<p>Intent and SON are complementary: intent is the outcome-level ask, SON is one of the function-level mechanisms used to deliver it.</p>
+<h2 id="sec-4">AI as an enabler, not a given</h2>
+<p>3GPP is deliberate that AI/ML is <strong>optional</strong> inside analytics — a management function may use statistics, rules, or machine learning. When it does use ML, a dedicated framework governs the model lifecycle so the automation stays trustworthy and auditable.</p>
+<h2 id="sec-5">Why it matters for 6G</h2>
+<p>6G networks will be larger, denser, and more dynamic than anything before — spanning terrestrial and non-terrestrial access, AI-native functions, and tight service requirements. That is beyond efficient hand-operation, so autonomy (higher levels driven by intent and closed loops) is central to running 6G at all.</p>
+<h2 id="sec-6">Reference points (3GPP)</h2>
+<ul><li><strong>TS 28.100</strong> — levels of autonomous network.</li><li><strong>TS 28.567</strong> — management of closed control loops.</li><li><strong>TS 28.104</strong> — management data analytics (MDA).</li><li><strong>TS 28.105</strong> — AI/ML management.</li><li><strong>TS 28.312</strong> — intent-driven management.</li><li><strong>TS 28.313</strong> — SON for 5G.</li></ul>
+<h2 id="sec-7">In short</h2>
+<p>3GPP defines network autonomy as graded levels (L0–L5), powered by closed control loops and built from SON, analytics, AI/ML management, intent, and assurance — the foundation for networks that increasingly run themselves, which 6G will depend on.</p>
+</article>
+    <div class="ad ad-inline"><span class="ad-label">Advertisement</span></div>
+  </main>
+  <aside>
+    <div class="side-card"><h4>On this page</h4><nav class="toc" id="toc"><a href="#sec-0">Levels of autonomy</a><a href="#sec-1">The control loop at the heart of it</a><a href="#sec-2">The building blocks</a><a href="#sec-3">How the pieces relate</a><a href="#sec-4">AI as an enabler, not a given</a><a href="#sec-5">Why it matters for 6G</a><a href="#sec-6">Reference points (3GPP)</a><a href="#sec-7">In short</a></nav></div>
+    <div class="ad rail"><span class="ad-label">Advertisement</span></div>
+  </aside>
+</div>
+
+<footer class="site"><div class="inner">
+  <span>&copy; <span id="yr"></span> telcodex.io &middot; The 6G Standards &amp; Architecture Codex.</span>
+  <nav class="flinks">
+    <a href="articles.html">Articles</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a>
+    <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>
+    <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+    <button type="button" id="ccSettings">Cookie settings</button>
+    <button type="button" id="ccDoNotSell">Do Not Sell or Share My Info</button>
+  </nav>
+</div></footer>
+
+<div class="cc-banner hidden" id="ccBanner" role="dialog" aria-live="polite" aria-label="Cookie consent"><div class="cc-inner">
+  <div class="cc-text"><strong>We value your privacy</strong>We use strictly necessary cookies to make this site work. With your consent we would also use cookies for analytics and advertising (including Google AdSense). You can accept all, reject all non-essential cookies, or choose per category. See our <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>, <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>.</div>
+  <div class="cc-actions"><button type="button" class="btn btn-outline" id="ccReject">Reject all</button><button type="button" class="btn btn-outline" id="ccCustomize">Customize</button><button type="button" class="btn btn-primary" id="ccAccept">Accept all</button></div>
+</div></div>
+<div class="cc-overlay hidden" id="ccOverlay" role="dialog" aria-modal="true" aria-label="Cookie preferences"><div class="cc-modal">
+  <h2>Cookie preferences</h2><p>Choose which categories of cookies you allow. Strictly necessary cookies are always on. You can change these choices any time via Cookie settings in the footer.</p>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Strictly necessary</h3><span class="locked">Always on</span></div><p>Required for core functionality and to remember your consent choices.</p></div>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Analytics</h3><label class="sw"><input type="checkbox" id="catAnalytics" /><span class="slider"></span></label></div><p>Anonymous, aggregated usage. Loads only if enabled.</p></div>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Advertising</h3><label class="sw"><input type="checkbox" id="catAds" /><span class="slider"></span></label></div><p>Google AdSense and personalised/limited ads. Loads only if enabled.</p></div>
+  <div class="cc-modal-actions"><button type="button" class="btn btn-outline" id="ccModalReject">Reject all</button><button type="button" class="btn btn-primary" id="ccModalSave">Save choices</button></div>
+</div></div>
+
+<script>window.PAGE={md:"articles/autonomous-networks.md"};</script>
+<script src="assets/page.js"></script>
+</body>
+</html>
+

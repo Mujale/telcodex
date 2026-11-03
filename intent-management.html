@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Intent-Driven Management Explained | telcodex.io</title>
+<meta name="description" content="Intent-driven management in 3GPP (TS 28.312): what intent is, how a desired outcome is expressed as targets and translated into network configuration, the intent lifecycle, and typical use cases." />
+<meta name="keywords" content="intent-driven management, intent, TS 28.312, 3GPP SA5, autonomous networks, zero-touch, intent lifecycle" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://telcodex.io/intent-management.html" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="favicon.svg" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="telcodex.io" />
+<meta property="og:title" content="Intent-Driven Management Explained" />
+<meta property="og:description" content="Intent-driven management in 3GPP (TS 28.312): what intent is, how a desired outcome is expressed as targets and translated into network configuration, the intent lifecycle, and typical use cases." />
+<meta property="og:url" content="https://telcodex.io/intent-management.html" />
+<meta property="og:image" content="https://telcodex.io/images/og-image.svg" />
+<meta property="og:image:type" content="image/svg+xml" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://telcodex.io/images/og-image.svg" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Intent-Driven Management Explained","description":"Intent-driven management in 3GPP (TS 28.312): what intent is, how a desired outcome is expressed as targets and translated into network configuration, the intent lifecycle, and typical use cases.","author":{"@type":"Organization","name":"telcodex.io"},"publisher":{"@type":"Organization","name":"telcodex.io"},"mainEntityOfPage":"https://telcodex.io/intent-management.html","inLanguage":"en"}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1740697015974190" crossorigin="anonymous"></script>
+<!-- STEP 2: Google Funding Choices (CMP) snippet -- paste here -->
+<link rel="stylesheet" href="assets/page.css" />
+</head>
+<body>
+<div class="topbar"><div class="inner"><nav><a href="/">Home</a><a href="articles.html">Articles</a><a href="glossary.html">Glossary</a><a href="about.html">About</a></nav></div></div>
+<header class="site"><div class="inner">
+  <a class="brandlink" href="/"><div class="brand"><span class="logo">6G</span><div><h1>6G Network Evolution</h1><div class="sub">The 6G Standards &amp; Architecture Codex</div></div></div></a>
+</div></header>
+<nav class="topics"><div class="inner">
+  <a href="/" data-key="home">Home</a>
+  <a href="standardization.html" data-key="standardization">Standardization &amp; Timeline</a>
+  <a href="features.html" data-key="features">Features</a>
+  <a href="architecture.html" data-key="architecture">Network Architecture</a>
+  <a href="ran.html" data-key="ran">RAN</a>
+  <a href="core.html" data-key="core">Core</a>
+  <a href="management.html" data-key="management">Network Management</a>
+</div></nav>
+
+<div class="layout">
+  <main>
+    <article class="doc" id="doc">
+<!-- prerendered -->
+<h1>Intent-Driven Management Explained</h1>
+<p>Intent-driven management flips how networks are run: instead of telling the network <em>how</em> to do something step by step, you tell it <em>what outcome</em> you want, and it figures out the rest. This page explains what "intent" means in 3GPP, how it turns a goal into real configuration, and where it fits in the move toward self-running networks.</p>
+<blockquote><p><strong>Status:</strong> Intent-driven management is <strong>normative in 3GPP (TS 28.312)</strong>, introduced in Release 17 and expanded steadily through Releases 18–20. It is a key enabler for autonomous and 6G networks.</p></blockquote>
+<h2 id="sec-0">What "intent" means</h2>
+<p>An <strong>intent</strong> is a statement of the desired state of a network or service, given by a consumer (for example, an operator's management system) to a producer (a management function) — <strong>without saying how to achieve it</strong>. The system works out the "how" itself.</p>
+<p>3GPP places intent at the top of a ladder of abstraction:</p>
+<ul><li><strong>Rule</strong> — the most specific: "set this cell's transmit power to X."</li><li><strong>Policy</strong> — conditional: "if coverage drops below a threshold, increase power."</li><li><strong>Intent</strong> — outcome-based: "keep weak-signal coverage in this area under 5%."</li></ul>
+<p>That shift from "how" to "what" is the whole point — the operator states a goal, and the network determines the actions.</p>
+<h2 id="sec-1">How a goal is expressed</h2>
+<p>An intent is structured so a machine can act on it. It contains one or more <strong>expectations</strong>, and each expectation has:</p>
+<ul><li>An <strong>object</strong> — what it applies to (a set of cells, a slice, a geographic area).</li><li>One or more <strong>targets</strong> — the measurable goals, each with a name (e.g. a throughput or coverage metric), a condition (greater than, less than, between), and a value or range.</li><li>A <strong>context</strong> — the scope and conditions (area, time, UE group, frequency).</li></ul>
+<p>So "ensure average uplink throughput above 10 Mbps for this user group in this area" becomes a precise, checkable target the system can pursue.</p>
+<h2 id="sec-2">From intent to configuration</h2>
+<p>A handling function on the producer side does the translation:</p>
+<ol><li>The consumer <strong>creates the intent</strong>.</li><li>The producer <strong>acknowledges</strong> it and can run a <strong>feasibility check</strong> — is this even achievable right now?</li><li>It <strong>translates</strong> the targets into concrete actions — adjusting parameters, invoking self-organising-network functions, allocating resources — possibly breaking a big intent into <strong>sub-intents</strong> for different domains.</li><li>It <strong>executes</strong> those actions.</li><li>It <strong>monitors continuously</strong> against the targets and corrects course if fulfilment slips.</li></ol>
+<h2 id="sec-3">The intent lifecycle</h2>
+<p>An intent moves through clear states so both sides always know where it stands — roughly: <strong>received → evaluating → fulfilling → fulfilled</strong>, and it can become <strong>degraded</strong> (was met, no longer is), <strong>suspended</strong>, or <strong>terminated</strong>. A report is issued at each change, so the consumer can see the fulfilment status, any conflicts with other intents, and achieved values.</p>
+<p>Later releases add richer behaviour: the system can <strong>explore</strong> what outcomes are achievable before committing, <strong>negotiate</strong> achievable target values when the exact ask isn't possible, use a <strong>utility function</strong> to trade off competing goals, and <strong>decompose and trace</strong> an intent into sub-intents.</p>
+<h2 id="sec-4">Handling conflicts</h2>
+<p>Because many intents run at once, the producer detects conflicts — at the intent, expectation, or target level — and resolves them, often by priority, reporting back to the consumer whose intent was pre-empted.</p>
+<h2 id="sec-5">Typical use cases</h2>
+<p>3GPP defines standardised intent use cases, including:</p>
+<ul><li><strong>Coverage assurance</strong> — keep weak-signal ratio under a threshold in an area.</li><li><strong>Capacity/throughput</strong> — assure user throughput for a group or area.</li><li><strong>Radio network and service delivery</strong> — deploy cells or a slice to meet a goal.</li><li><strong>Edge service support</strong>, <strong>energy saving</strong>, <strong>5G core</strong>, and <strong>maintenance</strong> intents.</li></ul>
+<h2 id="sec-6">Why it matters</h2>
+<p>Intent is the vehicle for higher levels of network autonomy: the operator states the goal, and a closed control loop pursues it automatically. It is a cornerstone of the autonomous-network and 6G vision, where networks are too large and dynamic to configure by hand.</p>
+<h2 id="sec-7">Reference points (3GPP)</h2>
+<ul><li><strong>TS 28.312</strong> — intent-driven management services (the primary spec).</li><li><strong>TS 28.100</strong> — levels of autonomous network (how intent enables higher autonomy).</li><li><strong>TS 28.567</strong> — closed control loops (the autonomous execution mechanism).</li><li><strong>TS 28.313 / TS 28.552 / TS 28.554</strong> — SON functions and the KPIs used to check fulfilment.</li></ul>
+<h2 id="sec-8">In short</h2>
+<p>Intent-driven management lets you ask the network for an outcome and trust it to deliver — stating "what" instead of "how" — and it's the foundation 3GPP builds on for autonomous, self-running networks.</p>
+</article>
+    <div class="ad ad-inline"><span class="ad-label">Advertisement</span></div>
+  </main>
+  <aside>
+    <div class="side-card"><h4>On this page</h4><nav class="toc" id="toc"><a href="#sec-0">What "intent" means</a><a href="#sec-1">How a goal is expressed</a><a href="#sec-2">From intent to configuration</a><a href="#sec-3">The intent lifecycle</a><a href="#sec-4">Handling conflicts</a><a href="#sec-5">Typical use cases</a><a href="#sec-6">Why it matters</a><a href="#sec-7">Reference points (3GPP)</a><a href="#sec-8">In short</a></nav></div>
+    <div class="ad rail"><span class="ad-label">Advertisement</span></div>
+  </aside>
+</div>
+
+<footer class="site"><div class="inner">
+  <span>&copy; <span id="yr"></span> telcodex.io &middot; The 6G Standards &amp; Architecture Codex.</span>
+  <nav class="flinks">
+    <a href="articles.html">Articles</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a>
+    <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>
+    <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+    <button type="button" id="ccSettings">Cookie settings</button>
+    <button type="button" id="ccDoNotSell">Do Not Sell or Share My Info</button>
+  </nav>
+</div></footer>
+
+<div class="cc-banner hidden" id="ccBanner" role="dialog" aria-live="polite" aria-label="Cookie consent"><div class="cc-inner">
+  <div class="cc-text"><strong>We value your privacy</strong>We use strictly necessary cookies to make this site work. With your consent we would also use cookies for analytics and advertising (including Google AdSense). You can accept all, reject all non-essential cookies, or choose per category. See our <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>, <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>.</div>
+  <div class="cc-actions"><button type="button" class="btn btn-outline" id="ccReject">Reject all</button><button type="button" class="btn btn-outline" id="ccCustomize">Customize</button><button type="button" class="btn btn-primary" id="ccAccept">Accept all</button></div>
+</div></div>
+<div class="cc-overlay hidden" id="ccOverlay" role="dialog" aria-modal="true" aria-label="Cookie preferences"><div class="cc-modal">
+  <h2>Cookie preferences</h2><p>Choose which categories of cookies you allow. Strictly necessary cookies are always on. You can change these choices any time via Cookie settings in the footer.</p>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Strictly necessary</h3><span class="locked">Always on</span></div><p>Required for core functionality and to remember your consent choices.</p></div>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Analytics</h3><label class="sw"><input type="checkbox" id="catAnalytics" /><span class="slider"></span></label></div><p>Anonymous, aggregated usage. Loads only if enabled.</p></div>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Advertising</h3><label class="sw"><input type="checkbox" id="catAds" /><span class="slider"></span></label></div><p>Google AdSense and personalised/limited ads. Loads only if enabled.</p></div>
+  <div class="cc-modal-actions"><button type="button" class="btn btn-outline" id="ccModalReject">Reject all</button><button type="button" class="btn btn-primary" id="ccModalSave">Save choices</button></div>
+</div></div>
+
+<script>window.PAGE={md:"articles/intent-management.md"};</script>
+<script src="assets/page.js"></script>
+</body>
+</html>
+

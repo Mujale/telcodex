@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Non-Terrestrial Networks (NTN) in 3GPP | telcodex.io</title>
+<meta name="description" content="Non-Terrestrial Networks (NTN) in 3GPP explained: satellite and HAPS access, transparent vs regenerative payloads, LEO/MEO/GEO orbits, delay and Doppler challenges, NR-NTN vs IoT-NTN, and the releases that introduced them." />
+<meta name="keywords" content="NTN, non-terrestrial networks, satellite 5G, NR-NTN, IoT-NTN, LEO, GEO, 3GPP, TR 38.821, direct-to-device" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://telcodex.io/ntn-3gpp.html" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="apple-touch-icon" href="favicon.svg" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="telcodex.io" />
+<meta property="og:title" content="Non-Terrestrial Networks (NTN) in 3GPP" />
+<meta property="og:description" content="Non-Terrestrial Networks (NTN) in 3GPP explained: satellite and HAPS access, transparent vs regenerative payloads, LEO/MEO/GEO orbits, delay and Doppler challenges, NR-NTN vs IoT-NTN, and the releases that introduced them." />
+<meta property="og:url" content="https://telcodex.io/ntn-3gpp.html" />
+<meta property="og:image" content="https://telcodex.io/images/og-image.svg" />
+<meta property="og:image:type" content="image/svg+xml" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="https://telcodex.io/images/og-image.svg" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Non-Terrestrial Networks (NTN) in 3GPP","description":"Non-Terrestrial Networks (NTN) in 3GPP explained: satellite and HAPS access, transparent vs regenerative payloads, LEO/MEO/GEO orbits, delay and Doppler challenges, NR-NTN vs IoT-NTN, and the releases that introduced them.","author":{"@type":"Organization","name":"telcodex.io"},"publisher":{"@type":"Organization","name":"telcodex.io"},"mainEntityOfPage":"https://telcodex.io/ntn-3gpp.html","inLanguage":"en"}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1740697015974190" crossorigin="anonymous"></script>
+<!-- STEP 2: Google Funding Choices (CMP) snippet -- paste here -->
+<link rel="stylesheet" href="assets/page.css" />
+</head>
+<body>
+<div class="topbar"><div class="inner"><nav><a href="/">Home</a><a href="articles.html">Articles</a><a href="glossary.html">Glossary</a><a href="about.html">About</a></nav></div></div>
+<header class="site"><div class="inner">
+  <a class="brandlink" href="/"><div class="brand"><span class="logo">6G</span><div><h1>6G Network Evolution</h1><div class="sub">The 6G Standards &amp; Architecture Codex</div></div></div></a>
+</div></header>
+<nav class="topics"><div class="inner">
+  <a href="/" data-key="home">Home</a>
+  <a href="standardization.html" data-key="standardization">Standardization &amp; Timeline</a>
+  <a href="features.html" data-key="features">Features</a>
+  <a href="architecture.html" data-key="architecture">Network Architecture</a>
+  <a href="ran.html" data-key="ran">RAN</a>
+  <a href="core.html" data-key="core">Core</a>
+  <a href="management.html" data-key="management">Network Management</a>
+</div></nav>
+
+<div class="layout">
+  <main>
+    <article class="doc" id="doc">
+<!-- prerendered -->
+<h1>Non-Terrestrial Networks (NTN) in 3GPP</h1>
+<p>Non-Terrestrial Networks bring satellites and high-altitude platforms into the mobile system, so a phone or IoT device can connect even where there is no ground tower. This page explains what NTN is, how 3GPP structures it, the challenges it solves, and how it has grown across releases.</p>
+<blockquote><p><strong>Status:</strong> NTN became <strong>normative in Release 17</strong> (building on the TR 38.821 study), with enhancements in Release 18 and 19. It is a foundational building block for 6G's goal of everywhere-coverage.</p></blockquote>
+<h2 id="sec-0">What NTN is</h2>
+<p>NTN extends the 5G NR (and IoT) air interface to <strong>spaceborne or airborne platforms</strong> rather than inventing a new radio. Two platform classes are covered:</p>
+<ul><li><strong>Satellites</strong> in low, medium, or geostationary orbit (LEO, MEO, GEO).</li><li><strong>High-Altitude Platform Stations (HAPS)</strong> flying at roughly 8–50 km.</li></ul>
+<p>The key point: an NTN-capable device is a standard NR device (with GNSS) using the same protocols, adapted to cope with the satellite environment. The 5G core network is essentially unaware whether access came via a ground tower or a satellite.</p>
+<h2 id="sec-1">The architecture</h2>
+<p>NTN has three parts joined by two radio links:</p>
+<ul><li><strong>NTN payload</strong> — the radio equipment on the satellite or HAPS.</li><li><strong>Service link</strong> — the radio link between the payload and the user's device.</li><li><strong>Feeder link</strong> — the radio link between the payload and an <strong>NTN gateway</strong> on the ground.</li><li>The <strong>NTN gateway</strong> connects onward to the base station and core network.</li></ul>
+<p>A single gateway can serve several payloads, and a payload can be reached by several gateways.</p>
+<h2 id="sec-2">Transparent vs regenerative payloads</h2>
+<p>A crucial distinction:</p>
+<ul><li><strong>Transparent payload</strong> — a "bent-pipe" relay. The satellite just forwards the radio signal; all the base-station intelligence stays on the ground. This was the primary mode in the early releases.</li><li><strong>Regenerative payload</strong> — the satellite hosts an actual base station (or part of one), terminating the radio protocols on board. This enables <strong>inter-satellite links</strong> between satellites and is the direction of travel toward a true space network.</li></ul>
+<h2 id="sec-3">Orbits</h2>
+<div class="table-wrap"><table><thead><tr><th>Orbit</th><th>Altitude</th><th>Character</th></tr></thead><tbody><tr><td>LEO</td><td>~300–1,500 km</td><td>Fast-moving, low latency, short pass overhead</td></tr><tr><td>MEO</td><td>~7,000–25,000 km</td><td>Intermediate</td></tr><tr><td>GEO</td><td>~35,786 km</td><td>Appears fixed over one spot, high latency</td></tr></tbody></table></div>
+<p>Because satellites (except GEO) move, 3GPP ties a <strong>tracking area to a fixed patch of ground</strong> rather than to a moving beam, and uses stable "mapped" cell identities so the device sees a consistent cell even as satellites pass overhead.</p>
+<h2 id="sec-4">The hard problems NTN solves</h2>
+<ul><li><strong>Long delay.</strong> A GEO round trip can be around half a second — far beyond what terrestrial timers and retransmission (HARQ) assume. 3GPP extended timers and adapted HARQ for NTN.</li><li><strong>Timing advance.</strong> The device uses its <strong>GNSS position plus the satellite's broadcast ephemeris</strong> to work out the propagation delay itself and pre-compensate its uplink timing. A valid GNSS fix is required before it may transmit.</li><li><strong>Doppler shift.</strong> Fast-moving LEO satellites cause large frequency shifts; the device pre-compensates the service-link Doppler, while the network handles the feeder-link side.</li><li><strong>Mobility.</strong> As a satellite moves out of view, the network performs a <strong>service-link switch</strong> to the next satellite, and feeder-link switching as ground coverage changes.</li></ul>
+<h2 id="sec-5">NR-NTN vs IoT-NTN</h2>
+<p>3GPP standardised two tracks:</p>
+<ul><li><strong>NR-NTN</strong> — 5G NR over satellite, for smartphones, broadband, and direct-to-device.</li><li><strong>IoT-NTN</strong> — NB-IoT and eMTC over satellite, for low-power sensors and asset tracking, including store-and-forward for intermittent coverage.</li></ul>
+<h2 id="sec-6">How it grew across releases</h2>
+<ul><li><strong>Rel-15/16 study</strong> — TR 38.821 analysed scenarios and solutions.</li><li><strong>Rel-17</strong> — first normative NTN for both NR and IoT: timing/Doppler compensation, GEO and LEO support, the SIB19 system information for NTN.</li><li><strong>Rel-18</strong> — enhancements: coverage for handheld devices, discontinuous-coverage handling, and store-and-forward extended toward NR.</li><li><strong>Rel-19 onward</strong> — regenerative payloads, inter-satellite links, and TN-NTN multi-connectivity (see the companion article on TN-NTN integration).</li></ul>
+<h2 id="sec-7">Reference points (3GPP)</h2>
+<ul><li><strong>TR 38.821</strong> — the foundational NR-for-NTN study.</li><li><strong>TS 38.300 §16.14</strong> — the NR-NTN architecture and procedures.</li><li><strong>TS 38.331</strong> — NTN RRC and the SIB19 system information.</li><li><strong>TS 38.101-5 / TS 38.521-5</strong> — NTN device RF and conformance.</li><li><strong>TS 36.300</strong> — the IoT-NTN side.</li></ul>
+<h2 id="sec-8">In short</h2>
+<p>NTN lets the mobile network reach beyond ground towers by adapting the same NR air interface to satellites and high platforms — handling delay, Doppler, and mobility — and it is steadily evolving from simple relays toward a genuine space-ground network.</p>
+</article>
+    <div class="ad ad-inline"><span class="ad-label">Advertisement</span></div>
+  </main>
+  <aside>
+    <div class="side-card"><h4>On this page</h4><nav class="toc" id="toc"><a href="#sec-0">What NTN is</a><a href="#sec-1">The architecture</a><a href="#sec-2">Transparent vs regenerative payloads</a><a href="#sec-3">Orbits</a><a href="#sec-4">The hard problems NTN solves</a><a href="#sec-5">NR-NTN vs IoT-NTN</a><a href="#sec-6">How it grew across releases</a><a href="#sec-7">Reference points (3GPP)</a><a href="#sec-8">In short</a></nav></div>
+    <div class="ad rail"><span class="ad-label">Advertisement</span></div>
+  </aside>
+</div>
+
+<footer class="site"><div class="inner">
+  <span>&copy; <span id="yr"></span> telcodex.io &middot; The 6G Standards &amp; Architecture Codex.</span>
+  <nav class="flinks">
+    <a href="articles.html">Articles</a><a href="about.html">About</a><a href="contact.html">Contact</a>
+    <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a>
+    <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>
+    <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>
+    <button type="button" id="ccSettings">Cookie settings</button>
+    <button type="button" id="ccDoNotSell">Do Not Sell or Share My Info</button>
+  </nav>
+</div></footer>
+
+<div class="cc-banner hidden" id="ccBanner" role="dialog" aria-live="polite" aria-label="Cookie consent"><div class="cc-inner">
+  <div class="cc-text"><strong>We value your privacy</strong>We use strictly necessary cookies to make this site work. With your consent we would also use cookies for analytics and advertising (including Google AdSense). You can accept all, reject all non-essential cookies, or choose per category. See our <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>, <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>.</div>
+  <div class="cc-actions"><button type="button" class="btn btn-outline" id="ccReject">Reject all</button><button type="button" class="btn btn-outline" id="ccCustomize">Customize</button><button type="button" class="btn btn-primary" id="ccAccept">Accept all</button></div>
+</div></div>
+<div class="cc-overlay hidden" id="ccOverlay" role="dialog" aria-modal="true" aria-label="Cookie preferences"><div class="cc-modal">
+  <h2>Cookie preferences</h2><p>Choose which categories of cookies you allow. Strictly necessary cookies are always on. You can change these choices any time via Cookie settings in the footer.</p>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Strictly necessary</h3><span class="locked">Always on</span></div><p>Required for core functionality and to remember your consent choices.</p></div>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Analytics</h3><label class="sw"><input type="checkbox" id="catAnalytics" /><span class="slider"></span></label></div><p>Anonymous, aggregated usage. Loads only if enabled.</p></div>
+  <div class="cc-cat"><div class="cc-cat-head"><h3>Advertising</h3><label class="sw"><input type="checkbox" id="catAds" /><span class="slider"></span></label></div><p>Google AdSense and personalised/limited ads. Loads only if enabled.</p></div>
+  <div class="cc-modal-actions"><button type="button" class="btn btn-outline" id="ccModalReject">Reject all</button><button type="button" class="btn btn-primary" id="ccModalSave">Save choices</button></div>
+</div></div>
+
+<script>window.PAGE={md:"articles/ntn-3gpp.md"};</script>
+<script src="assets/page.js"></script>
+</body>
+</html>
+
