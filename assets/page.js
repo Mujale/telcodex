@@ -1,4 +1,4 @@
-/* Shared page engine for Telcodex.io topic pages.
+/* Shared page engine for telcodex.io topic pages.
    Each page sets window.PAGE = { md: "<file>.md", key: "<topicKey>" } before this loads.
    Renders markdown into #doc, builds the TOC, injects Related topics, wires consent. */
 
@@ -192,3 +192,4 @@ document.addEventListener("DOMContentLoaded",()=>{
   renderDoc();
   wireConsent();
 });
+

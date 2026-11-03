@@ -1,0 +1,58 @@
+<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background gradient -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f3f4f6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e5e7eb;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#bgGradient)"/>
+  
+  <!-- Accent bar (top-left) -->
+  <rect x="0" y="0" width="8" height="630" fill="url(#accentGradient)"/>
+  
+  <!-- Logo area (left side) -->
+  <g transform="translate(100, 100)">
+    <!-- Outer circle -->
+    <circle cx="150" cy="150" cy="150" r="120" fill="none" stroke="url(#accentGradient)" stroke-width="3"/>
+    
+    <!-- Tower -->
+    <line x1="150" y1="60" x2="150" y2="220" stroke="url(#accentGradient)" stroke-width="8" stroke-linecap="round"/>
+    
+    <!-- Signal beams -->
+    <line x1="100" y1="95" x2="200" y2="95" stroke="url(#accentGradient)" stroke-width="5" stroke-linecap="round" opacity="0.9"/>
+    <line x1="80" y1="135" x2="220" y2="135" stroke="url(#accentGradient)" stroke-width="5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="60" y1="175" x2="240" y2="175" stroke="url(#accentGradient)" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+    
+    <!-- Accent dot -->
+    <circle cx="150" cy="50" r="5" fill="url(#accentGradient)"/>
+    
+    <!-- 6G indicator -->
+    <circle cx="150" cy="240" r="15" fill="none" stroke="url(#accentGradient)" stroke-width="2"/>
+    <text x="150" y="250" text-anchor="middle" font-size="18" font-weight="bold" fill="url(#accentGradient)" font-family="Arial, sans-serif">6G</text>
+  </g>
+  
+  <!-- Text area (right side) -->
+  <g transform="translate(500, 150)">
+    <!-- Main title -->
+    <text x="0" y="0" font-size="72" font-weight="bold" fill="#1f2937" font-family="Arial, Helvetica, sans-serif">Telcodex.io</text>
+    
+    <!-- Tagline -->
+    <text x="0" y="100" font-size="36" fill="#4b5563" font-family="Arial, Helvetica, sans-serif">The 6G Standards & Architecture Codex</text>
+    
+    <!-- Description -->
+    <text x="0" y="170" font-size="24" fill="#6b7280" font-family="Arial, Helvetica, sans-serif">Explore 6G standardization, network</text>
+    <text x="0" y="205" font-size="24" fill="#6b7280" font-family="Arial, Helvetica, sans-serif">architecture, RAN, core, and management.</text>
+  </g>
+  
+  <!-- Decorative dots (bottom-right) -->
+  <circle cx="1100" cy="550" r="8" fill="url(#accentGradient)" opacity="0.6"/>
+  <circle cx="1040" cy="590" r="8" fill="url(#accentGradient)" opacity="0.4"/>
+  <circle cx="1150" cy="600" r="6" fill="url(#accentGradient)" opacity="0.3"/>
+</svg>

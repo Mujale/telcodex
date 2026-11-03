@@ -1,0 +1,26 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background -->
+  <rect width="64" height="64" fill="#ffffff"/>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="faviconGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Central tower/antenna symbol -->
+  <line x1="32" y1="8" x2="32" y2="50" stroke="url(#faviconGradient)" stroke-width="3" stroke-linecap="round"/>
+  
+  <!-- Signal waves -->
+  <line x1="18" y1="22" x2="46" y2="22" stroke="url(#faviconGradient)" stroke-width="2" stroke-linecap="round" opacity="0.8"/>
+  <line x1="14" y1="32" x2="50" y2="32" stroke="url(#faviconGradient)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <line x1="10" y1="42" x2="54" y2="42" stroke="url(#faviconGradient)" stroke-width="2" stroke-linecap="round" opacity="0.4"/>
+  
+  <!-- Top accent -->
+  <circle cx="32" cy="8" r="2.5" fill="url(#faviconGradient)"/>
+  
+  <!-- Bottom element (G for 6G) -->
+  <circle cx="32" cy="56" r="5" fill="none" stroke="url(#faviconGradient)" stroke-width="1.5"/>
+</svg>

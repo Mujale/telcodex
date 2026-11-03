@@ -16,9 +16,14 @@
   <url><loc>https://telcodex.io/isac-explained.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/ai-native-6g.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/6g-timeline.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://telcodex.io/ntn-3gpp.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://telcodex.io/tn-ntn-integration.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://telcodex.io/intent-management.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://telcodex.io/autonomous-networks.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/about.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://telcodex.io/contact.html</loc><changefreq>yearly</changefreq><priority>0.5</priority></url>
   <url><loc>https://telcodex.io/policy.html?doc=privacy</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://telcodex.io/policy.html?doc=cookie</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
   <url><loc>https://telcodex.io/policy.html?doc=terms</loc><changefreq>yearly</changefreq><priority>0.3</priority></url>
 </urlset>
+

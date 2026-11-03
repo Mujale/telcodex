@@ -41,6 +41,22 @@ ARTICLES = [
      "The 6G timeline in 3GPP: the approved Release 21 schedule, what each freeze milestone means, and why commercial 6G is expected around 2030.",
      "6G timeline, when is 6G coming, Release 21, 3GPP, 6G freeze dates, 6G 2030",
      "The approved Release 21 schedule, what each milestone means, and when commercial 6G arrives."),
+    ("ntn-3gpp", "Non-Terrestrial Networks (NTN) in 3GPP",
+     "Non-Terrestrial Networks (NTN) in 3GPP explained: satellite and HAPS access, transparent vs regenerative payloads, LEO/MEO/GEO orbits, delay and Doppler challenges, NR-NTN vs IoT-NTN, and the releases that introduced them.",
+     "NTN, non-terrestrial networks, satellite 5G, NR-NTN, IoT-NTN, LEO, GEO, 3GPP, TR 38.821, direct-to-device",
+     "Satellites and HAPS brought into the mobile system: architecture, orbits, and the challenges 3GPP solved."),
+    ("tn-ntn-integration", "TN-NTN Integration - One Network, Ground and Sky",
+     "TN-NTN integration in 3GPP: how terrestrial and satellite access work as one system, handover and cell reselection, multi-connectivity, store-and-forward, and the 6G direction of native unified access.",
+     "TN-NTN integration, terrestrial non-terrestrial, satellite handover, multi-connectivity, store-and-forward, 3GPP, 6G unified access",
+     "How ground towers and satellites work as one seamless network - handover today, multi-connectivity in Rel-19."),
+    ("intent-management", "Intent-Driven Management Explained",
+     "Intent-driven management in 3GPP (TS 28.312): what intent is, how a desired outcome is expressed as targets and translated into network configuration, the intent lifecycle, and typical use cases.",
+     "intent-driven management, intent, TS 28.312, 3GPP SA5, autonomous networks, zero-touch, intent lifecycle",
+     "Tell the network the outcome you want, not how - how 3GPP turns intent into network configuration."),
+    ("autonomous-networks", "Autonomous Networks in 3GPP",
+     "Autonomous networks in 3GPP explained: the levels of autonomy (L0-L5), the closed control loop, SON, management data analytics, AI/ML management, intent, and how they build self-running networks.",
+     "autonomous networks, levels of autonomy, closed control loop, SON, MDA, AI/ML management, 3GPP SA5, zero-touch, 6G",
+     "How 3GPP defines network autonomy - levels L0-L5, closed control loops, SON, analytics and intent."),
 ]
 
 CC_BLOCK = """<div class="cc-banner hidden" id="ccBanner" role="dialog" aria-live="polite" aria-label="Cookie consent"><div class="cc-inner">

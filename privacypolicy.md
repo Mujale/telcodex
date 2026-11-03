@@ -2,7 +2,7 @@
 
 Last updated: October 2026
 
-At **6G Network Evolution** (Telcodex.io), accessible from **https://telcodex.io/**, we respect the privacy of our visitors. This Privacy Policy explains what information is collected, how it is used, and the choices you have. We aim to collect as little personal data as possible.
+At **6G Network Evolution** (telcodex.io), accessible from **https://telcodex.io/**, we respect the privacy of our visitors. This Privacy Policy explains what information is collected, how it is used, and the choices you have. We aim to collect as little personal data as possible.
 
 ### 1. Who We Are
 
@@ -45,3 +45,4 @@ We may update this Privacy Policy from time to time. The "last updated" date abo
 For questions about this Privacy Policy, contact us at contact@telcodex.io.
 
 ---
+
