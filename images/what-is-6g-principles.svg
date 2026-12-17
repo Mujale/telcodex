@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Four design principles</title>
+<desc id="d">Four boxes for sustainability, security and resilience, connecting the unconnected and ubiquitous intelligence.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="300" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Four design principles</text>
+<text x="24" y="54" class="s" text-anchor="start">Named in the study next to the usage scenarios</text>
+<rect x="24.0" y="72" width="449.0" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="248" y="108" class="l" text-anchor="middle">Sustainability</text>
+<text x="248" y="124" class="s" text-anchor="middle">Energy and carbon become part of how service is judged.</text>
+<rect x="487.0" y="72" width="449.0" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="712" y="108" class="l" text-anchor="middle">Security and resilience</text>
+<text x="712" y="124" class="s" text-anchor="middle">Protection and continued operation under failure.</text>
+<rect x="24.0" y="162" width="449.0" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="248" y="198" class="l" text-anchor="middle">Connecting the unconnected</text>
+<text x="248" y="214" class="s" text-anchor="middle">Coverage for rural, remote and underserved places.</text>
+<rect x="487.0" y="162" width="449.0" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="712" y="198" class="l" text-anchor="middle">Ubiquitous intelligence</text>
+<text x="712" y="214" class="s" text-anchor="middle">AI available throughout the system and its services.</text>
+</svg>

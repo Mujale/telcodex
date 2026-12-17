@@ -1,0 +1,391 @@
+======== 33.714 18001
+# 3GPP TR 33.714 V20.0.1 (2026-07) - Study on security aspect of support for ambient power-enabled internet of things phase 2
+
+## Feature Index
+
+- Study Scope: Topology 2 Intermediate UE, DO-A Capable AIoT Devices, Public Network AIoT (clause 1)
+- KI#1 Authorization of Intermediate UE (clauses 4.1, 5.21, 5.22, 6.1)
+- KI#2 Authentication for DO-A Capable AIoT Devices (clauses 4.2, 5.9 to 5.15, 6.2)
+- KI#3 Protection of Information During AIoT Service Communication (clauses 4.3, 5.1 to 5.3, 5.11, 5.16, 5.17, 6.3)
+- KI#4 DO-A Capable AIoT Device ID Protection (clauses 4.4, 5.4 to 5.8, 5.15, 5.18 to 5.20, 5.23, 6.4)
+- KI#5 Amplification of Resource Exhaustion via AIoT Paging (clauses 4.5, 5.24, 6.5)
+- Solution to Key Issue Mapping (Table 5.0-1)
+- Conclusions (clause 6)
+
+## Scope (clause 1)
+
+The report identifies threats and security requirements for additional AIoT features:
+- authorization of the intermediate UE for AIoT services in Topology 2 (Topology 2 applies to Device Type 1 and DO-A devices; Type 1 is restricted to isolated private networks)
+- security for DO-A Capable AIoT Devices, including new requirements and mechanisms for DO-A communications
+- security of AIoT systems in public networks, including re-assessment of the TS 33.369 requirements for isolated private networks. If AIoT is defined as a PLMN, device credentials are stored in a UICC. SNPN follows TS 33.369 for credential storage and processing.
+
+New abbreviation: ADM (Ambient IoT Data Management).
+
+## Key Issues
+
+### KI#1: Authorization of intermediate UE (clause 4.1)
+- In Topology 2 (TR 38.848) a UE acts as intermediate node (AIoT reader) between the AIoT device and 5GS.
+- Threat: without authorization, an attacker UE can impersonate an authorised intermediate node, misuse AIoT services, or deny service to AIoT devices.
+- Requirement: the 5GS shall be able to support authorization of an AIoT capable UE as an intermediate node.
+
+### KI#2: Authentication for AIoT devices (clause 4.2)
+- DO-A capable devices can autonomously inform the network of their presence and send data to the AIOTF, so existing DT-device authentication needs enhancement.
+- Threats: an attacker impersonating a device and reporting fake identity (charging issues, device theft by replacement), or impersonating a legitimate network.
+- Requirement: the 5G system shall provide mutual authentication between the DO-A capable AIoT device and the network. Credentials in public networks are stored in a UICC (form factor out of scope). Type 1 is restricted to isolated private networks.
+
+### KI#3: Protection of information during AIoT service communication (clause 4.3)
+- Threats: eavesdropping, manipulation and replay of AIoT service data when confidentiality, integrity and replay protection are absent.
+- Requirement: the 5G system shall support confidentiality, integrity and/or replay protection of information between a DO-A capable device and the network.
+
+### KI#4: DO-A capable AIoT device ID protection (clause 4.4)
+- Type 1 communication is network-initiated, whereas DO-A devices can autonomously send messages, so TS 33.369 privacy mechanisms may not be feasible.
+- Threat: identifying, monitoring and tracking devices by their identifiers.
+- Requirement: support mechanisms to prevent identifying, linking and tracking against DO-A device identifiers.
+
+### KI#5: Amplification of resource exhaustion by exploiting AIoT paging (clause 4.5)
+- One paging message can trigger many devices (via mask/filter or group ID), including unregistered devices that share no security context.
+- Threat: corrupting or spoofing one paging message makes many devices respond with invalid results, wasting PLMN, AF and radio resources.
+- Requirement (may): protect against amplification of resource exhaustion through paging messages. It applies if group paging is in scope, and implementation-specific solutions can be considered.
+
+## Solution Mapping (Table 5.0-1)
+
+- KI#1: solutions 21, 22
+- KI#2: solutions 9, 10, 11, 12, 13, 14, 15, 18
+- KI#3: solutions 1, 2, 3, 11, 16, 17
+- KI#4: solutions 4, 5, 6, 7, 8, 15, 18, 19, 20, 23
+- KI#5: solution 24
+
+## Solutions for KI#3: Information Protection
+
+### Solution #1: Information protec
+--- more headings:
+### Solution #2: Protection during AIoT service communication (clause 5.2)
+### Solution #3: Protecting information for DO-A communication (clause 5.3)
+### Solution #16: DO-A device communication protection (clause 5.16)
+### Solution #17: Protection of device-initiated AIoT NAS procedures (clause 5.17)
+## Solutions for KI#2: Authentication
+### Solution #9: AKA-based authentication (clause 5.9)
+### Solution #10: 5G AKA (clause 5.10)
+### Solution #11: Authentication and security establishment (clause 5.11)
+### Solution #12: AKA for inventory, command and registration (clause 5.12)
+### Solution #13: Efficient authentication (clause 5.13)
+### Solution #14: DO-A device registration procedure (clause 5.14)
+### Solution #15: Authentication during initial registration (clause 5.15)
+## Solutions for KI#4: Identifier Privacy
+### Solution #4: Stored type T-ID (clause 5.4)
+### Solution #5: AICI responding to group paging (clause 5.5)
+### Solution #6: Group paging with Bloom filter (clause 5.6)
+### Solution #7: Bloom filter with filtering information (clause 5.7)
+### Solution #8: SUCI (clause 5.8)
+### Solution #18: DO-A request/registration using UICC services (clause 5.18)
+### Solution #19: ID privacy for DO-A device (clause 5.19)
+### Solution #20: T-ID based privacy protection (clause 5.20)
+### Solution #23: AICI in registration (clause 5.23)
+## Solutions for KI#1: Intermediate UE Authorization
+### Solution #21: Authorization during intermediate UE selection (clause 5.21)
+### Solution #22: Authorization at UE registration (clause 5.22)
+## Solutions for KI#5: Resource Exhaustion
+### Solution #24: Protection against amplification (clause 5.24)
+## Conclusions (clause 6)
+## Change History (Annex A)
+======== 29.506 32291
+# 3GPP TS 29.506 V20.0.0 (2026-06): Usage of the Unified Data Repository services for Ambient IoT Data
+
+**Technical Specification Group**: Core Network and Terminals  
+**Release**: 20  
+**Date**: 2026-06  
+**Stage**: 3
+
+---
+
+## Feature Index
+
+1. [Document Overview](#document-overview)
+2. [References](#references)
+3. [Definitions and Abbreviations](#definitions-and-abbreviations)
+4. [Architecture Overview](#architecture-overview)
+5. [Nudr_DataRepository Service API Resources](#nudr_datarepository-service-api-resources)
+6. [Data Model and Structures](#data-model-and-structures)
+7. [Notifications](#notifications)
+8. [Error Handling and Feature Negotiation](#error-handling-and-feature-negotiation)
+9. [OpenAPI Specification](#openapi-specification)
+
+---
+
+## Document Overview
+
+### Scope
+
+The present document specifies the usage of the Unified Data Repository services for Ambient IoT Data. It provides the resource definition and data model for Ambient IoT data used over the Nudr Service Based Interface. The protocol definition for Nudr Service Based Interface specific to Ambient IoT data is specified herein (Clause 1, TS 29.506).
+
+**Key architectural references:**
+- 5G System stage 2 architecture and procedures: TS 23.501, TS 23.502, TS 23.369
+- Stage 3 protocol definition for common Nudr Service Based Interface: TS 29.504
+- Technical Realization of Service Based Architecture: TS 29.500 and TS 29.501
+
+### Document Structure
+
+| Component | Description |
+| --- | --- |
+| Foreword | Modal verbs specification and normative language definitions |
+| Scope | Specifies usage of Nudr_DataRepository for Ambient IoT data (Clause 1) |
+| References | Normative and non-specific references to 3GPP and IETF specifications (Clause 2) |
+| Definitions and abbreviations | Terms and definitions from TR 21.905 and TS 23.369 (Clause 3) |
+| Overview | Usage context and 5GC NF access patterns (Clause 4) |
+| Main technical content | Nudr_DataRepository Service API specification (Clause 5) |
+| Annexes | Normative OpenAPI specification and informative change history |
+
+---
+
+## References
+
+### Normative References (Clause 2)
+
+| Reference | Title |
+| --- | --- |
+| [1] 3GPP TR 21.905 | Vocabulary for 3GPP Specifications |
+| [2] 3GPP TS 23.501 | System Architecture for the 5G System; Stage 2 |
+| [3] 3GPP TS 23.502 | Procedures for the 5G System; Stage 2 |
+| [4] 3GPP TS 29.500 | 5G System; Technical Realization of Service Based Architecture; Stage 3 |
+| [5] 3GPP TS 29.501 | 5G System; Principles and Guidelines for Services Definition; Stage 3 |
+| [6] OpenAPI | OpenAPI Specification Version 3.0.0 |
+| [7] 3GPP TR 21.900 | Technical Specification Group working methods |
+| [8] 3GPP TS 33.501 | Security architecture and procedures for 5G system |
+| [9] IETF RFC 6749 | The OAuth 2.0 Authorization Framework |
+| [10] 3GPP TS 29.510 | 5G System; Network Function Repository Services; Stage 3 |
+| [11] IETF RFC 9113 | HTTP/2 |
+| [12] IETF RFC 8259 | The JavaScript Object Notation (JSON) Data Interchange Format |
+| [13] IETF RFC 9457 | Problem Details for HTTP APIs |
+| [14] 3GPP TS 23.369 | Architecture support for Ambient power-enabled Internet of Things; Stage 2 |
+| [15] 3GPP TS 29.504 | 5G System; Unified Data Repository Services; Stage 3 |
+| [16] IETF RFC 9110 | HTTP Semantics |
+| [17] IETF RFC 9111 | HTTP Caching |
+| [18] 3GPP TS 29.571 | 5G System; Common Data Types for Service Based Interfaces Stage 3 |
+| [19] 3GPP TS 29.369 | Ambient IoT Data Management Services |
+
+---
+
+## Definitions and Abbreviations
+
+### Clause 3.1 - Definitions
+
+The present document defines terms based on:
+- TR 21.905: Vocabulary for 3GPP Specifications
+- TS 23.369: Architecture support for Ambient power-enabled Internet of Things
+
+**Precedence hierarchy:**
+1. Terms defined in TS 29.506 (highest priority)
+2. Terms defined in TS 23.369
+3. Terms defined in TR 21.905 (lowest priority)
+
+### Clause 3.2 - Abbreviations
+
+Abbreviations are drawn from:
+- TR 21.905: Vocabulary for 3GPP Specifications
+- TS 23.369: Architecture support for Ambient power-enabled Internet of Things
+
+**Precedence hierarchy:**
+1. Abbreviations defined in TS 29.506 (highest priority)
+2. Abbreviations defined in TS 23.369
+3. Abbrev
+--- more headings:
+## Architecture Overview
+### Clause 4 - Overview
+## Nudr_DataRepository Service API Resources
+### Clause 5.1 - Introduction to Nudr_DataRepository Service
+### Clause 5.2 - Resources Definition
+#### Clause 5.2.1 - Overview
+#### Clause 5.2.2 - Resource Structure
+#### Clause 5.2.3 - Resource: AiotDeviceProfileData
+#### Clause 5.2.4 - Resource: AfAuthorizationData
+#### Clause 5.2.5 - Resource: BundledAiotDeviceProfileData
+#### Clause 5.2.6 - Resource: AfAuthorizationDataSubscriptions
+#### Clause 5.2.7 - Resource: Individual AfAuthorizationDataSubscriptions
+#### Clause 5.2.8 - Resource: IndividualTidInformation
+## Data Model and Structures
+### Clause 5.5 - Data Model
+#### Clause 5.5.1 - General
+#### Clause 5.5.2 - Structured Data Types
+#### Clause 5.5.3 - Simple Data Types and Enumerations
+## Notifications
+### Clause 5.3 - Custom Operations without Associated Resources
+### Clause 5.4 - Notifications
+#### Clause 5.4.1 - General
+#### Clause 5.4.2 - Notify Changes of AF Authorization Data
+## Error Handling and Feature Negotiation
+### Clause 5.6 - Error Handling
+### Clause 5.7 - Feature Negotiation
+## OpenAPI Specification
+### Clause A.1 - General
+### Clause A.2 - Nudr_DataRepository API for AIoT Data
+## Change History
+### Annex B (Informative): Change History
+======== 29.538 13363
+# 3GPP TS 29.538 V20.0.0 (2026-06) - Enabling MSGin5G Service; Application Programming Interfaces (API) specification; Stage 3
+
+## Feature Index
+
+- MSGin5G Service Overview and Scope (clauses 1, 4)
+- MSGS_ASRegistration Service: AS Registration and Deregistration (clauses 5.2, 8.1)
+- MSGS_MSGDelivery Service: AS/UE Originating Message Delivery and Delivery Reports (clauses 5.3, 8.2)
+- Message Segmentation and Store-and-Forward Parameters (clause 8.2.5)
+- MSGS_TopiclistEvent Service: Messaging Topic and Topic List Subscription (clauses 5.4, 8.3)
+- MSGG_L3GDelivery Service: Legacy 3GPP Message Gateway Delivery (clauses 6.2, 9.1)
+- MSGG_N3GDelivery Service: Non-3GPP Message Gateway Delivery (clauses 6.3, 9.2)
+- MSGG_BGDelivery Service: Broadcast Message Gateway Delivery (clauses 6.4, 9.3)
+- Common API Conventions: HTTP, URI Structure, Errors, Feature Negotiation (clause 7)
+- Security and Common API Framework (CAPIF) Usage (clauses 10, 11)
+- Usage of Network Capabilities (clause 12)
+- OpenAPI Specifications (Annex A)
+
+## MSGin5G Service Overview and Scope
+
+The specification defines the Stage 3 HTTP/JSON service-based APIs that enable the MSGin5G Service over the MSGin5G-2/3/4/7/8 interfaces (reference points Mm5s, Ml3g, Mn3g, Mbg). The application layer architecture, procedures and information flows are in TS 23.554. Service requirements are in TS 22.262.
+
+MSGin5G targets massive IoT communication (thing-to-thing and person-to-thing) in the 5G System. Supported messaging models:
+- Point-to-Point
+- Application-to-Point and Point-to-Application
+- Group messaging
+- Broadcast messaging
+- Topic messaging (Messaging Topic)
+
+Functional split covered by the APIs:
+- **MSGin5G Server**: server-side sending and receiving of messages to/from Application Servers (AS), Message Gateways and other MSGin5G Servers.
+- **Message Gateway**: interconnects different message delivery mechanisms and preserves message integrity. Three gateway types are defined: Legacy 3GPP Message Gateway (L3G), Non-3GPP Message Gateway (N3G) and Broadcast Message Gateway (BMG).
+
+Related MSGin5G capabilities referenced: configuration, registration, message delivery, aggregation, segmentation and reassembly, and topic messaging.
+
+## MSGS_ASRegistration Service
+
+Offered by the MSGin5G Server over Mm5s. It lets an Application Server register at, and deregister from, a MSGin5G Server (clauses 5.2, 8.1). API name `msgs-asregistration`, OpenAPI file TS29538_MSGS_ASRegistration.yaml (Annex A.2).
+
+### Service Operations
+
+| Operation | Semantics | Initiator |
+|---|---|---|
+| MSGS_ASRegistration_Request | Request/Response | AS |
+| MSGS_ASRegistration_Deregister | Request/Response | AS |
+
+### Registration (MSGS_ASRegistration_Request)
+
+- The AS sends HTTP POST on the "AS Registrations" collection resource with an `ASRegistration` body.
+- Mandatory: `asSvcId` (AS identifier). Optional: `appId`, `targetUri` (where the server delivers messages and reports to the AS), `reqExprTime`, `exGroupList` (MSGin5G groups the AS will control), and `asProf`.
+- `ASProfile` optional attributes: `appName`, `appProviders`, `appScenarios`, `appCategory`, `asStatus`.
+- The server processes the request, verifies AS identity and authorization, stores the registration and creates an individual registration resource.
+- Success returns HTTP 201 Created with a Location header and an `ASRegistrationAck` body. The ack carries `asSvcId`, `result` and optionally `regExprTime`.
+
+### Deregistration (MSGS_ASRegistration_Deregister)
+
+- The AS sends HTTP DELETE on the "AS DeRegistration" resource, identified by `registrationId`.
+- The server verifies identity and authorization, deregisters the AS profile and deletes the resource.
+- It returns 200 OK with an `ASRegistrationAck` or 204 No Content.
+- 307/308 redirects to an alternative MSGin5G Server are allowed (TS 29.122 clause 5.2.10).
+
+## MSGS_MSGDelivery Service
+
+Offered by the MSGin5G Server over Mm5s. It accepts MSGin5G messages and delivery status reports from the AS, from Legacy 3GPP and Non-3GPP Message Gateways (acting for their UEs), from the BMG (reports only) and from other MSGin5G Servers (clauses 5.3, 8.2). API name `msgs-msgdelivery`, OpenAPI file TS
+--- more headings:
+### Service Operations
+### AS Originating Message Delivery
+### UE Originating Message Delivery
+### Delivery Status Reports
+### Data Types and Enumerations
+## Message Segmentation and Store-and-Forward Parameters
+## MSGS_TopiclistEvent Service
+### Service Operations
+### Messaging Topic List Subscription
+### Topic List Notification
+### Messaging Topic Subscription
+## MSGG_L3GDelivery Service
+## MSGG_N3GDelivery Service
+## MSGG_BGDelivery Service
+## Common API Conventions
+## Security and Common API Framework (CAPIF)
+## Usage of Network Capabilities
+## OpenAPI Specifications
+======== 23.542 27325
+# 3GPP TS 23.542 V20.3.0 (2026-09) - Application layer support for Personal IoT Network
+
+## Feature Index
+
+- PIN Application Enablement Architecture (clauses 5, 6)
+- Functional Entities: PIN Client, PEMC, PEGC, PIN Server, Application Client (clause 6.3)
+- Reference Points PIN-1 to PIN-12 and Cardinality Rules (clauses 6.4, 6.5)
+- Identities (clause 7)
+- PIN Profile, Dynamic Profile and PIN Client Profile (clause 8.2)
+- PIN Server Discovery (clause 8.3)
+- PINE Registration, De-registration and Update (clause 8.4)
+- PIN Creation (clause 8.5.2)
+- PIN Deletion (clause 8.5.3)
+- Multiple PEMCs/PEGCs (clause 8.5.4)
+- PIN Profile Recovery (clause 8.5.5)
+- PIN Discovery (clause 8.5.7)
+- PINE Management: Join, Leave, Removal, Discovery, Profile Update (clause 8.5.8)
+- PIN Status Subscription and Notification (clause 8.5.9)
+- PIN Modification and PEMC/PEGC Role Change (clause 8.5.10)
+- PIN Services Management (clause 8.5.11)
+- PIN Heartbeat (clause 8.5.12)
+- PIN Activation and Deactivation (clause 8.5.13)
+- PIN Connectivity Subscription (clause 8.5.14)
+- PIN Enable 5GS Communication (clause 8.6)
+- Service Switch (clause 8.7)
+- Application Server Discovery and Registration (clause 8.8)
+- Service Continuity (clause 8.9)
+- PIN Authorization (clause 8.10, Annex A)
+- PIN Information Exposure: Tethering Group (clause 8.11)
+
+## Scope and Purpose
+
+The specification defines the application enabler layer architecture, procedures and information flows for Personal IoT Networks (PIN) over 3GPP networks (clause 1). It covers PIN management, discovery of elements, capabilities and services. The enabler applies to 5GS. It builds on stage 1 requirements in clause 6.38 of TS 22.261 and stage 2 architecture in clause 5.44 of TS 23.501 (Introduction). Key terms: PIN enabler, PIN management, PIN Profile, Service Switch, Access Control Information (clause 3.1). Abbreviations: PIN, PINAPP, PEMC (PIN Element with Management Capability), PEGC (PIN Element with Gateway Capability), PINE (clause 3.3).
+
+## Architectural Requirements (clause 5)
+
+Requirements are grouped by functional aspect:
+
+- **General (5.2.1.2)**: Support deployment of PIN, support different deployment models with an operator network, and be compatible with the 3GPP system.
+- **PIN management (5.2.2.2)**: Mechanisms to create PIN for UE or PIN elements; delete PIN (triggered by PINEs or PIN server); PIN modification such as PEMC/PEGC relocation; multiple PEMCs/PEGCs; obtain PIN server endpoint address; PIN discovery and PINE join/leave; PINE registration to PIN server; maintain, configure and update PIN profile and PIN client profile.
+- **PIN enable 5GS communication (5.2.3.2)**: Configure routing information in PEGC so PINEs can access the PEGC network; let PIN and PINEs consume 5GS communication; let PEMC/PEGC request 5GS resources for the PIN.
+- **Service switch (5.2.4.2)**: Switch services between PINEs in a PIN for better service experience.
+- **Application server discovery (5.2.5.2)**: Application server discovery for PIN.
+- **Service continuity (5.2.6.2)**: PEGC relocation, and changing communication from via PEGC to via 5GS.
+- **Security (5.2.7.2)**: Protected communication between functional entities, authentication, authorization, mutual authentication, replay protection, integrity protection, user privacy and confidentiality of sensitive information (identity, location).
+- **Subscription service (5.2.8.2)**: Subscribe/notify for PIN modification, management, profile, connectivity, service continuity information and PIN status changes.
+- **PIN application KPIs (5.2.9.2)**: PEGC publishes its supported KPIs or gateway requirements; application clients publish KPIs needed to operate effectively in the PIN.
+
+## Application Enablement Layer Architecture (clause 6)
+
+### General Architecture (6.2.1)
+
+- PIN elements contain a PIN client and/or application clients. A PIN includes at least one PEGC and at least one PEMC. PEGC/PEMC roles of UEs follow clause 5.44 of TS 23.501.
+- The PIN enabler consists of PIN client in PIN elements and PIN server in the data network.
+- PIN server interacts with application servers over PIN-9 using the CAPIF architecture (TS 23.222), and with 3GPP networks 
+--- more headings:
+### User Accessing PIN Services from Outside the PIN (6.2.2)
+### Functional Entities (6.3)
+### Reference Points (6.4)
+### Cardinality Rules (6.5)
+## Identities (clause 7)
+## Common Procedure Principles (clause 8.1)
+## PIN Profile Information Elements (clause 8.2)
+## PIN Server Discovery (clause 8.3)
+## PINE Registration (clause 8.4)
+## PIN Creation (clause 8.5.2)
+## PIN Deletion (clause 8.5.3)
+## Multiple PEMCs and PEGCs (clause 8.5.4)
+## PIN Profile Recovery (clause 8.5.5)
+## Credential Provision (clause 8.5.6)
+## PIN Discovery (clause 8.5.7)
+## PINE Management (clause 8.5.8)
+## PIN Status Subscription (clause 8.5.9)
+## PIN Modification (clause 8.5.10)
+## PIN Services Management (clause 8.5.11)
+## PIN Heartbeat (clause 8.5.12)
+## PIN Activation and Deactivation (clause 8.5.13)
+## PIN Connectivity Subscription (clause 8.5.14)
+## PIN Enable 5GS Communication (clause 8.6)
+## Service Switch (clause 8.7)
+## Application Server Discovery and Registration (clause 8.8)
+## Service Continuity (clause 8.9)
+## PIN Authorization (clause 8.10, Annex A)
+## PIN Information Exposure (clause 8.11)
+## Document Change History (Annex B)

@@ -1,0 +1,154 @@
+======== 23.380 77416
+| 3GPP TS 23.380 V20.0.0 (2026-06) |  |
+| --- | --- |
+| Technical Specification |  |
+| 3rd Generation Partnership Project;<br>Technical Specification Group Core Network and Terminals;<br>IMS Restoration Procedures<br>(Release 20) |  |
+
+## Feature index
+
+- S-CSCF Restoration Procedures
+- Registration Procedures for S-CSCF Restoration
+- UE Terminating Procedures for S-CSCF Restoration
+- UE Originating Procedures for S-CSCF Restoration
+- SIP-AS Originating Procedures for S-CSCF Restoration
+- S-CSCF Data Restoration Information Backup and Update
+- P-CSCF Failure Recovery in EPC
+- HSS-based P-CSCF Restoration for 3GPP Access
+- PCRF-based P-CSCF Restoration
+- P-CSCF Restoration for WLAN
+- P-CSCF Restoration for 5GC
+- EPC/5GC Network Function Failure Detection and Restoration
+- SCC AS Failure Recovery
+- PCRF/PCF Failure Recovery
+- IMS AS Restoration
+
+## S-CSCF Restoration Procedures (clause 4)
+
+### Overview and General Requirements
+
+**Scope (clause 1):**
+- Document specifies procedures for S-CSCF and P-CSCF service interruption scenarios in IMS (clause 4, clause 5)
+- Procedures for speeds up IMS session restoration when EPC/5GC NF failures are detected (clause 7)
+- IMS Restoration Procedures covering service interruption of other network elements are NOT defined in this version
+
+**Definitions (clause 3.1):**
+- Service Interruption: Period of time where one or more network elements do not respond to requests and do not send requests to rest of system
+- S-CSCF Restoration Information: Information required for S-CSCF to handle traffic for registered user; stored in HSS and retrieved if lost
+
+### Registration Procedure for S-CSCF Restoration (clause 4.2)
+
+**General Procedure (clause 4.2.1):**
+- Applies when UE initiates SIP REGISTER and assigned S-CSCF fails (clause 4.2.2)
+- I-CSCF unable to contact S-CSCF shall request S-CSCF capabilities from HSS
+- After S-CSCF re-assignment, I-CSCF forwards REGISTER to new S-CSCF
+
+**S-CSCF Restoration after Failure (clause 4.2.2):**
+- For initial registration, re-registration, or de-registration
+- I-CSCF sends UAR with Authorization Type = REGISTRATION_AND_CAPABILITIES to HSS
+- I-CSCF receives S-CSCF capabilities from HSS
+- I-CSCF forwards REGISTER to newly assigned S-CSCF
+- New S-CSCF proceeds as for initial registration (re-registration) or user-initiated de-registration
+
+**SBI Support for S-CSCF Restoration (clause 4.2.2A):**
+- I-CSCF reselects S-CSCF and forwards REGISTER with "scscf-reselection" indication
+- S-CSCF includes S-CSCF reselection indication towards HSS
+- S-CSCF may include "imsas-reselection" indication towards selected IMS AS
+- HSS allows new S-CSCF to overwrite current S-CSCF when receiving reselection indication
+- IMS AS supports IMS AS Restoration (clause 9) and Subscribe/Notify framework in IMS architecture (TS 23.228 clause AD) must include IMS AS reselection indication when registering in HSS
+
+**S-CSCF Restoration during Registration Process (clause 4.2.3):**
+- HSS sends all registered Private User Identities sharing same Public User Identity in SAA, plus basic user data (clause 4.2.3)
+- HSS may include S-CSCF restoration information for registered Public User Identity (operator policy)
+- S-CSCF compares registered Private User Identities from HSS with locally stored ones
+- If S-CSCF lacks 
+--- more headings:
+### UE Terminating Procedure (clause 4.3)
+### UE Originating Procedure (clause 4.4)
+### SIP-AS Originating Procedure (clause 4.5)
+## P-CSCF Failure Recovery (clauses 5-5.10)
+### General Recovery Framework (clause 5.0)
+### Update PDP Context/Bearer at P-CSCF Failure (clause 5.1)
+### Inform UE about P-CSCF Failure (clause 5.2)
+### UE Keep Alive Mechanism (clause 5.3)
+### HSS-based P-CSCF Restoration for 3GPP Access (clause 5.4)
+### PCRF-based P-CSCF Restoration (clause 5.5)
+### P-CSCF Restoration for WLAN (clause 5.6)
+### Interaction between P-CSCF Restoration and NBIFOM (clause 5.7)
+### P-CSCF Restoration for 5GC (clause 5.8)
+### P-CSCF Restoration in EPC with 5GC Interworking (clause 5.9)
+### P-CSCF Restoration in EPC for Untrusted WLAN with N10 instead of S6b (clause 5.10)
+## Recovery after SCC AS Failure (clause 6)
+### General Procedures (clause 6.1)
+### Enhanced Third Party Registration (clause 6.2.1)
+### Enhanced Service Request (clause 6.2.2)
+## Detection of EPC/5GC NF Failures and IMS Restoration Procedures (clause 7)
+### General (clause 7.1)
+### UE Terminating Procedure (clause 7.2)
+## Recovery after PCRF/PCF Failure (clause 8)
+### General (clause 8.1)
+### PCRF/PCF Bypass Procedures (clause 8.2)
+## Restoration of IMS AS (clause 9)
+### General (clause 9.1)
+### IMS AS Reselection (clause 9.2)
+======== 29.867 12536
+# 3GPP TR 29.867 V20.0.0 (2026-09) - Study on IMS Resiliency
+
+## Feature Index
+
+- Baseline: IMS Restoration Procedures (clause 4)
+- Key Issue #1: Preventing UE SIP Registration Attempts during IMS Failures (clause 5.1)
+- Solution #1: P-CSCF Failure/Recovery Detection in IMS with Back-off Timer (clause 6.1)
+- Solution #2: P-CSCF Failure Notification with PCO/ePCO (clause 6.2)
+- Solution #3: SMF-initiated PDU Session Release (clause 6.3)
+- Solution #4: Access Restriction with UAC Access Category 9 (clause 6.4)
+- Solution #5: SMF Indicates P-CSCF Failure in PDU Session Establishment (clause 6.5)
+- Solution #6: Exceptional Handling with PCO/ePCO (clause 6.6)
+- Solution #7: Enhancement of Solution #3 with MO-based Recovery (clause 6.7)
+- Evaluation of Solutions (clause 7)
+- Conclusions (clause 8)
+
+## Study Scope and Baseline
+
+This technical report studies enhancements for IMS resiliency, meaning how to keep the IMS system stable during failures. The baseline is the IMS Restoration Procedures of TS 23.380. The study has a single key issue, and seven solutions are proposed for it. It was produced by CT4 and approved at CT#113.
+
+## Key Issue #1: Preventing UE SIP Registration Attempts during IMS Failures
+
+### Problem
+
+When IMS fails, many UEs may fail their SIP Registration and retransmit in a mass wave. This can congest IMS nodes and affect voice and data services. The report gives an example of an operator with 40 million voice subscribers using a 40-minute retransmission interval, which causes nearly 1 million SIP REGISTER requests per minute after a network-wide failure.
+
+### Failure Scenarios
+
+- **P-CSCF related failures**: the P-CSCF fails, or the network between PGW/UPF or PCRF/PCF and the P-CSCF fails. The P-CSCF does not answer, so some UEs retry repeatedly and cannot tell an IMS failure from a data connectivity failure.
+- **I/S-CSCF related failures**: the P-CSCF returns a SIP error with Retry-After, which spreads out registrations.
+- **HSS/UDM related failures**: the same Retry-After mitigation applies.
+
+### Assessment of Existing Mechanisms
+
+- **P-CSCF Restoration (TS 23.380)**: when several P-CSCFs fail, the UE keeps retrying until it finds one that is available. Simultaneous address delivery can also cause congestion.
+- **Overload Control (TS 23.228)**: delays but does not stop registrations, and affects new registrations and existing voice services.
+- **UAC (TS 23.501, TS 24.501, TS 38.300)**: it cannot target the affected UEs precisely, it depends on RAN and does not cover VoWi-Fi, roaming-out or MVNO, it can be slow to take effect, and it has limited effect for nationwide failures.
+- **Dynamic extension of registration expiration timers (TR 29.866)**: does not stop UE registration attempts, and fails if all HSS instances are down.
+- **UE usage setting (TS 24.501)**: depends on UE implementation, and periodic SIP registration continues.
+
+### Key Issue Definition
+
+When all available P-CSCFs fail, how to detect the failure and prevent the UE from repeatedly attempting IMS registration.
+
+## Solution #1: P-CSCF Failure/Recovery Detection in IMS with Back-off Timer (clause 6.1)
+
+- **Mechanism**: uses the existing SIP REGISTER timeout (Timer F, TS 24.229 and RFC 5626). After Timer F expires for the last P-CSCF in the UE's list, the UE set
+--- more headings:
+## Solution #2: P-CSCF Failure Notification with PCO/ePCO (clause 6.2)
+### Detection Options (any combination, per operator policy)
+### Notification to the UE
+### Recovery and Deadlock Prevention
+### Evaluation
+## Solution #3: SMF-initiated PDU Session Release (clause 6.3)
+## Solution #4: Access Restriction with UAC Access Category 9 (clause 6.4)
+## Solution #5: SMF Indicates All P-CSCF Failure in PDU Session Establishment (clause 6.5)
+## Solution #6: Exceptional Handling with PCO/ePCO (clause 6.6)
+## Solution #7: Enhancement of Solution #3 with MO-based Recovery (clause 6.7)
+## Evaluation (clause 7)
+## Conclusions (clause 8)
+## Document Change History (Annex A)

@@ -1,0 +1,545 @@
+##### 33.501 (1 files, 56707 bytes)
+
+# 3GPP TS 33.501 V20.3.0 (2026-09) - Security architecture and procedures for 5G system (Release 20)
+
+Scope (clause 1): security features and mechanisms for the 5G System and 5G Core, and the security procedures performed within the 5G System including the 5G Core and 5G New Radio.
+
+## Feature Index
+
+- Security architecture and domains (clause 4)
+- Security requirements per entity: UE, gNB, ng-eNB, AMF, SEAF, UDM/SIDF, AUSF, UDR, NSSAAF, 5G-RG (clause 5)
+- Core network security: SBA, NRF, NEF, SCP, SEPP, IPUPS, signalling monitoring (clause 5.9)
+- Algorithms and algorithm selection (clause 5.11)
+- Primary authentication: 5G AKA and EAP-AKA' (clause 6.1)
+- Home-network control, linking and home-triggered authentication (clauses 6.1.4, 6.1.5)
+- Key hierarchy, derivation and handling (clause 6.2)
+- Security contexts and multiple registrations (clause 6.3)
+- NAS, RRC and UP security mechanisms (clauses 6.4 to 6.6)
+- Algorithm selection and NAS/AS security mode command (clause 6.7)
+- Security handling in state transitions and mobility, key change on the fly (clauses 6.8, 6.9)
+- Dual connectivity, SCPAC, RRC re-establishment, L1/L2 triggered mobility (clauses 6.10, 6.11, 6.17)
+- Subscription identifier privacy, SUCI and SIDF (clause 6.12, Annex C)
+- PDCP COUNT check, Steering of Roaming and UE Parameters Update protection (clauses 6.13 to 6.15)
+- Cellular IoT security (clause 6.16)
+-
+
+##### 33.502 (1 files, 7735 bytes)
+
+# 3GPP TS 33.502 V20.1.0 (2026-06) - Security-related events handling
+
+## Feature Index
+
+- Security Related Events Handling Architecture (clause 4)
+- General, Storage, Configuration, Delivery and Other Requirements (clause 5)
+- Common Information Elements (clause 6.2)
+- Malformed Message Events (clause 6.3)
+- Authorization Failure Events (clause 6.4)
+- Authentication Failure Events (clause 6.5)
+- Massive Number of Incoming Messages Events (clause 6.6)
+- SBA Parameters Configuration Events (clause 6.7)
+- Unexpected Communication Model Flow Events (clause 6.8)
+- Protection of Configuration and Delivery (clause 7)
+
+## Scope (clause 1)
+
+The spec defines general requirements for handling, collecting and transferring security related events occurring at the SBA layer of the 5G system. It also defines the events to be reported (detection and reported elements) and the protection applied to event configuration and delivery.
+
+## Security Related Events Handling Architecture (clause 4)
+
+- SBA and the Service Based Management Architecture expose the network to attacks on NFs, services and APIs. An NF with unexpected behaviour (violation of normal behaviour, abnormal access, unauthorised request) needs security evaluation.
+- The NF obtains event configuration from the Management entity and delivers events through the Event transmitter (Figure 4-1, trust domains).
+- The Event transmitter ma
+
+##### 33.210 (1 files, 15816 bytes)
+
+# 3GPP TS 33.210 V20.0.0 (2026-09) - Network Domain Security (NDS); IP network layer security (Release 20)
+
+## Feature Index
+
+- NDS/IP Security Domains and Security Gateways (clauses 4.3 to 4.5)
+- IPsec Security Services and Security Associations (clauses 5.1, 5.2)
+- ESP Profile: Tunnel Mode, Encryption/Authentication Transforms, IV Construction (clause 5.3)
+- IKEv2 Profile (clause 5.4)
+- Security Policy Granularity (clause 5.5)
+- Za and Zb Interfaces and Key Management Architecture (clause 5.6)
+- TLS Protocol Profiles for TLS 1.2 and TLS 1.3 (clause 6.2)
+- JWE and JWS Profiles (clause 6.3)
+- NAT, Firewalls and BG/SEG Considerations (Annex A)
+- Security Protection for GTP-C (Annex B)
+- Security Protection of IMS Protocols (Annex C)
+- Security Protection of UTRAN/GERAN IP Transport (Annex D)
+
+## Scope and Purpose
+
+- Defines the security architecture for IP-based network domain control planes in NDS/IP-networks (3GPP and fixed broadband networks), covering control signalling on selected interfaces between network elements (clause 1).
+- Also serves as the central repository of cryptographic profiles for security above the IP layer (clause 1). From LTE and especially 5G, signalling protection moves to the application layer, and this document holds those profiles (Introduction).
+- Security services needed: confidentiality, integrity, authentication and anti-replay protection (Introd
+
+##### 33.755 (1 files, 13964 bytes)
+
+# 3GPP TR 33.755 V20.0.1 (2026-07) - Study on best security practice for the Service-Based Architecture (SBA)
+
+## Feature Index
+
+- Study Scope and Method (clauses 1, 4)
+- Token Privilege and Audience Restriction (BSP#1, #29, #41)
+- Token Replay Prevention and Sender-Constrained Tokens (BSP#2, #42)
+- Client Authentication and End-to-End TLS (BSP#3, #37, #39)
+- OAuth 2.0 Flows Not Used in 5G SBA (BSP#4-#6, #8-#18, #22-#24, #38)
+- 307 Redirect Between NRFs (BSP#18, #19)
+- TLS Termination at Intermediaries (BSP#7, #20)
+- JWT Algorithm and Cryptographic Practices (BSP#25, #30-#32, #34-#36)
+- JWT Claim and Header Validation (BSP#26, #28)
+- JWT Typing and Validation Separation (BSP#27, #33)
+- Access Token Leakage at the Resource Server (BSP#40)
+- Conclusions and Recommended Follow-Up (clause 6)
+
+## Study Scope and Method
+
+- The report cross-checks IETF best security practices (RFC 9700 for OAuth 2.0, RFC 8725 for JWT) against existing 5G SBA security requirements and procedures (clause 1).
+- It analyses current SBA security regarding JWT and OAuth 2.0 best practices. It documents whether each practice is valid for SBA and, if so, whether it is applied. It also lists the practices that are not used or not valid.
+- The usual key issue, threat and requirement format is not used. Each best security practice (BSP) is a key issue made of a description, usage in 5G SBA, and an assessment (cl
+
+##### 33.758 (1 files, 7187 bytes)
+
+# 3GPP TR 33.758 V20.0.1 (2026-07) - Study on security for a PLMN hosting a Non-Public Network (NPN) phase 2
+
+## Feature Index
+
+- Study Scope and Architecture with N9 across PLMN and PNI-NPN (clauses 1, 4)
+- Security Assumptions (clause 5)
+- Evaluation of SBA Interface Protection for NFs in the PNI-NPN Domain (clause 6)
+- Key Issue 1: TEID Issue on N9 (clause 7.1)
+- Key Issue 2: Inter-domain Security on N9 (clause 7.2)
+- Solution 1: Extended IPUPS (clause 8.2)
+- Solution 2: Randomizing Each TEID (clause 8.3)
+- Solution 3: TEID Verification with Tokens (clause 8.4)
+- Conclusions (clause 9)
+
+## Scope and Architecture
+
+The study covers security when a PLMN hosts an NPN with dedicated NFs in the PNI-NPN operational domain (clause 1). It has two aims:
+
+- Key issues, potential requirements and solutions where the interface between the PLMN and PNI-NPN domains includes N9.
+- Evaluation of whether the recommendations in TS 33.501 Annex AB apply when more control plane functions (other than AMF, SMF, UDM) are deployed in the PNI-NPN domain.
+
+TR 33.757 studied the N4 and SBA interface scenarios (clause 4). This report adds N9. In Figure 4-1 a dedicated UPF in a PNI-NPN domain is controlled by an SMF in another service area. Customers reach the DN through the UPF in service area A or B depending on location. The architecture is used to show the impact on different domains when a TEID atta
+
+##### 33.116 (1 files, 6843 bytes)
+
+# 3GPP TS 33.116 V20.0.0 (2026-03)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Security Assurance Specification (SCAS) for the MME network product class (Release 20)
+
+---
+
+## Document Overview
+
+TS 33.116 is the Security Assurance Specification (SCAS) for the MME. It holds the objectives, requirements and test cases specific to the MME product class. It refers to the Catalogue of General Security Assurance Requirements (TS 33.117) and gives MME-specific adaptations of those requirements and tests, plus requirements unique to the MME (clause 1). Its structure follows TS 33.117, so any MME-specific adaptation of a generic requirement can be found under the matching clause number (clause 4.1). Generic requirements and tests shared with other product classes are not repeated.
+
+Note: This spec is test-case oriented. Each requirement gives a name, a reference to TS 33.401, threat references to TR 33.926, and a test case with purpose, pre-conditions, execution steps, expected results and expected format of evidence.
+
+## Scope and Definitions (clauses 1 to 3)
+
+- Applies to the MME network product class (clause 1).
+- Key references: TR 33.117 (generic catalogue), TR 33.916 (assurance scheme), TS 33.401 (EPS security architecture), TS 23.401, TS 33.102 (3G security), TR 33.926 (threats and critical assets) (c
+
+##### 33.117 (1 files, 17264 bytes)
+
+# 3GPP TS 33.117 V20.2.0 (2026-09) - Catalogue of general security assurance requirements
+
+## Feature Index
+
+- Catalogue scope and testing ground rules (clauses 1, 4.1)
+- SBA/SBI transport layer protection (4.2.2.2.2)
+- Access token verification failure handling, same PLMN and different PLMNs (4.2.2.2.3)
+- Client credentials assertion validation for indirect communication (4.2.2.2.4)
+- Data and information protection (4.2.3.2)
+- Availability and integrity protection (4.2.3.3)
+- Authentication and authorization (4.2.3.4)
+- Session protection (4.2.3.5)
+- Security event logging (4.2.3.6)
+- Operating system requirements, general and UNIX specific (4.2.4)
+- Web server requirements (4.2.5)
+- Network device requirements, packet filtering, GTP-C and GTP-U filtering (4.2.6)
+- Hardening: technical baseline, operating systems, web servers, network devices, SBA NFs (4.3)
+- Basic vulnerability testing: port scanning, vulnerability scanning, robustness and fuzz testing (4.4)
+
+## Scope and Testing Ground Rules (clauses 1, 4.1, 4.2.1, 4.2.2.1)
+
+- The catalogue holds objectives, requirements and test cases that apply, possibly after adaptation, to several network product classes. Class-specific requirements live in separate SCAS documents.
+- Requirements fall into two groups: those derived from 3GPP specifications (4.2.2) and general requirements forming a common security baseline (4.2.3 onward
+
+##### 33.216 (1 files, 8799 bytes)
+
+# 3GPP TS 33.216 V20.0.0 (2026-03) - Security Assurance Specification (SCAS) for the evolved Node B (eNB) network product class (Release 20)
+
+## Feature Index
+
+- SCAS Scope and Relationship to TS 33.117 (clauses 1, 4.1)
+- Control and User Plane Protection Requirements (clauses 4.2.2.1.1 to 4.2.2.1.4)
+- AS Algorithm Selection and AS Security Mode Command (clauses 4.2.2.1.5, 4.2.2.1.9, 4.2.2.1.11, 4.2.2.1.12)
+- RRC Integrity Check and EIA0 Selection (clauses 4.2.2.1.6, 4.2.2.1.7)
+- Key Refresh at the eNB (clause 4.2.2.1.8)
+- Bidding Down Prevention in X2 Handover (clauses 4.2.2.1.10, 4.2.2.1.15, 4.2.2.1.20)
+- EN-DC UE NR Security Capability Handling (clauses 4.2.2.1.13, 4.2.2.1.14)
+- User Plane Integrity Protection and UP IP Policy (clauses 4.2.2.1.16 to 4.2.2.1.19)
+- Adaptations of TS 33.117 Baseline, Hardening and Vulnerability Testing (clauses 4.2.3 to 4.4)
+
+## Scope and Structure
+
+The specification gives objectives, requirements and test cases specific to the eNB network product class. It adapts the Catalogue of General Security Assurance Requirements (TS 33.117) and adds requirements and test cases unique to the eNB (clause 1). Requirements come from eNB-specific security functional requirements and from threats in TR 33.926. Generic requirements in TS 33.117 are not repeated (clause 4.1).
+
+Each functional requirement (clause 4.2.2.1.x) follows one template: Requirement Name
+
+##### 33.511 (1 files, 7776 bytes)
+
+# 3GPP TS 33.511 V20.1.0 (2026-09) - Security Assurance Specification (SCAS) for the next generation Node B (gNodeB) network product class (Release 20)
+
+## Feature Index
+
+- SCAS Scope and Relationship to TS 33.117 / TS 33.523 (clauses 1, 4.1)
+- Air Interface Integrity, Ciphering and Replay Protection (clauses 4.2.2.1.1, .2, .4 to .9)
+- UP Security Policy Enforcement from SMF (clauses 4.2.2.1.10, 4.2.2.1.11)
+- AS Algorithm Selection and Handover (clauses 4.2.2.1.12, 4.2.2.1.14, 4.2.2.1.15)
+- Key Refresh and Dual Connectivity Key Update (clauses 4.2.2.1.13, 4.2.2.1.18)
+- Inactive to Connected UP Security Activation (clause 4.2.2.1.19)
+- N2/N3/Xn Transport Protection (clauses 4.2.2.1.16, .17, .20, .21)
+- Certificate Expiry and Peer Certificate Checking (clauses 4.2.2.1.22, 4.2.2.1.23)
+- Adaptations of TS 33.117 Baseline, Hardening and Vulnerability Testing (clauses 4.2.3 to 4.4)
+
+## Scope and Structure
+
+The specification contains objectives, requirements and test cases specific to the gNB network product class, adapting the Catalogue of General Security Assurance Requirements (TS 33.117) and adding gNB-unique items (clause 1). Test cases for split gNB product classes are in TS 33.523 (clause 1 NOTE). Requirements derive from gNB security functional requirements (TS 33.501) and from threats in TR 33.926 (clause 4.1).
+
+Each requirement in clause 4.2.2.1 uses the template: Requiremen
+
+##### 33.512 (1 files, 7697 bytes)
+
+# 3GPP TS 33.512 V20.1.0 (2026-06)
+**Technical Specification**
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; 5G Security Assurance Specification (SCAS); Access and Mobility management Function (AMF) (Release 20)
+---
+
+## Document Overview
+TS 33.512 defines security objectives, requirements and test cases specific to the AMF network product class. It refers to the catalogue of general security assurance requirements (TS 33.117) and does two things. It adapts requirements and test cases from that catalogue, and it adds requirements and test cases unique to the AMF (clause 1). AMF-specific requirements come from AMF security functional requirements in other specifications and from AMF threats in TR 33.926 (clause 4.1).
+
+## Scope and Definitions (clauses 1 to 3)
+- Normative references include TS 33.501 (5G security architecture), TS 33.117 (general SCAS catalogue), TS 24.501 (NAS), TS 23.501, TS 38.413 (NGAP), TS 29.509 (AUSF services), TR 33.926 (threats) and TR 33.916 (SECAM).
+- Terms defined: Network Function, Network product, Network product class, Pcap file, Screenshot, Vulnerability. Abbreviations: HTTP2, JSON.
+
+## Structure of Each Test Case (clause 4.2.2)
+Each requirement has a requirement name and reference, a description, a threat reference to TR 33.926, a test case with name, purpose, pre-conditions, execution steps and exp
+
+##### 33.513 (1 files, 7773 bytes)
+
+# 3GPP TS 33.513 V20.2.0 (2026-09) - 5G Security Assurance Specification (SCAS); User Plane Function (UPF)
+
+## Feature Index
+
+- UPF SCAS scope and relationship to TS 33.117 (clauses 1, 4.1, 4.2.2.0)
+- N3 user data confidentiality, integrity and replay protection tests (4.2.2.1 to 4.2.2.3)
+- N9 user data protection within a PLMN (4.2.2.4)
+- N4 signalling data protection (4.2.2.5)
+- TEID uniqueness (4.2.2.6)
+- IPUPS packet handling (4.2.2.7)
+- Protection against malformed GTP-U messages (4.2.2.8)
+- Technical baseline, hardening and vulnerability testing adaptations (4.2.3 to 4.4)
+- Robustness and fuzz testing scope for UPF interfaces (4.4.4)
+
+## Scope and Structure (clauses 1, 4.1, 4.2.1, 4.2.2.0)
+
+- Defines requirements and test cases specific to the UPF network product class. It refers to the catalogue of general security assurance requirements (TS 33.117) and formulates UPF-specific adaptations plus requirements unique to the UPF.
+- Three categories, aligned with TS 33.117: security functional requirements (4.2), hardening adaptations (4.3), and basic vulnerability testing adaptations (4.4).
+- Pre-requisites for testing in TS 33.117 clause 4.1.2 also apply.
+- The general approach in TS 33.117 clause 4.2.2.1 applies to the UPF. The SBA/SBI-related requirements and test cases in TS 33.117 clause 4.2.2.2 are not applicable.
+- Each requirement follows the same layout: requirement 
+
+##### 33.514 (1 files, 11936 bytes)
+
+# 3GPP TS 33.514 V20.2.0 (2026-09) - 5G Security Assurance Specification (SCAS) for the Unified Data Management (UDM) network product class
+
+## Feature Index
+
+- UDM-specific SCAS scope and baseline inheritance from TS 33.117 (clauses 1, 4.1, 4.2.0)
+- SUPI De-concealment from SUCI (clause 4.2.1.1)
+- Rejection of SUCIs with Invalid ECIES Public Key (clause 4.2.1.2)
+- Rejection of Uncompressed Point in Profile B SUCI (clause 4.2.1.3)
+- Synchronization Failure Handling (clause 4.2.2.1)
+- Storing of UE Authentication Status by UDM (clause 4.2.2.2)
+- UP Security Enforcement Configuration for TSC Service (clause 4.2.7.1)
+- UP Security Policy Configuration for 5G LAN Service (clause 4.2.8.1)
+- Hardening Adaptations (clause 4.3)
+- Basic Vulnerability Testing Adaptations and Robustness/Fuzz Scope for Nudm (clause 4.4)
+
+## Scope and Approach
+
+- The document holds requirements and test cases specific to the UDM network product class. It refers to the catalogue of general security assurance requirements (TS 33.117) and adds UDM-specific adaptations plus requirements and test cases unique to UDM (clause 1).
+- UDM-specific requirements come from two sources: UDM security functional requirements in relevant specifications, and requirements derived from UDM threats in TR 33.926 (clause 4.1).
+- The general approach in TS 33.117 clause 4.2.2.1, and all requirements and test cases in TS 33.117 cla
+
+##### 33.515 (1 files, 4585 bytes)
+
+# 3GPP TS 33.515 V20.0.0 (2026-03) - 5G Security Assurance Specification (SCAS) for the Session Management Function (SMF)
+
+## Feature Index
+
+- SMF-Specific SCAS Scope and Approach (clauses 1, 4.1)
+- Priority of UP Security Policy, TC_UP_POLICY_PRECEDENCE_SMF (clause 4.2.2.1.1)
+- UP Security Policy Check, TC_UP_SECURITY_POLICY_SMF (clause 4.2.2.1.3)
+- Charging ID Uniqueness, TC_CHARGING_ID_UNIQUENESS_SMF (clause 4.2.2.1.4)
+- Technical Baseline and Hardening Adaptations (clauses 4.2.3 to 4.2.7, 4.3)
+- Basic Vulnerability Testing Adaptations (clause 4.4)
+
+## Scope and Approach (clauses 1, 4.1)
+
+The spec holds requirements and test cases specific to the SMF network product class. It adapts the Catalogue of General Security Assurance Requirements (TS 33.117) and adds requirements unique to the SMF, derived from SMF threats in TR 33.926. SBA/SBI requirements and test cases in TS 33.117 clauses 4.2.2.1 and 4.2.2.2 apply to the SMF (clause 4.2.2.1.0).
+
+## Security Functional Requirements and Test Cases (clause 4.2.2.1)
+
+### Priority of UP security policy (4.2.2.1.1)
+- Requirement: the UP security policy from UDM takes precedence over a locally configured one (TS 23.501 clause 5.10.3). Threat: non-compliant UP security policy handling (TR 33.926 J.2.2.1).
+- Test TC_UP_POLICY_PRECEDENCE_SMF: UDM and SMF hold different policies and SMF has no Session Management Subscription data. The test
+
+##### 33.517 (1 files, 11918 bytes)
+
+# 3GPP TS 33.517 V20.1.0 (2026-09) - 5G Security Assurance Specification (SCAS) for the Security Edge Protection Proxy (SEPP) network product class
+
+## Feature Index
+
+- SEPP-specific security requirements and test cases, scope and approach (clauses 1, 4.1, 4.2.1, 4.2.2.1)
+- Separation of cryptographic material of peer SEPPs and IPX providers (clause 4.2.2.2)
+- Connection-specific scope of IPX cryptographic material (clause 4.2.2.3)
+- Serving PLMN ID mismatch handling (clause 4.2.2.4)
+- Confidential IE replacement in the original N32-f message (clause 4.2.2.5)
+- Protection policy mismatch handling (clause 4.2.2.6)
+- JWS profile restriction to ES256 (clause 4.2.2.7)
+- No misplacement of encrypted IEs by IPX (clause 4.2.2.8)
+- Correct inter-PLMN routing with telescopic FQDN (clause 4.2.2.9)
+- Custom HTTP header handling with PRINS security (clause 4.2.2.10)
+- HTTPS trust anchoring (clause 4.2.5)
+- Robustness and fuzz testing scope for SEPP interfaces (clause 4.4.4)
+- Technical baseline, hardening and vulnerability testing adaptations (clauses 4.2.3, 4.2.4, 4.2.6, 4.3, 4.4.1 to 4.4.3)
+
+## Scope and Approach (clauses 1, 4.1, 4.2.1, 4.2.2.1)
+
+- The document gives objectives, requirements and test cases specific to the SEPP network product class. It builds on the Catalogue of General Security Assurance Requirements (TS 33.117) with SEPP-specific adaptations and requirements unique to 
+
+##### 33.518 (1 files, 10377 bytes)
+
+# 3GPP TS 33.518 V20.0.0 (2026-03) - 5G Security Assurance Specification (SCAS) for the Network Repository Function (NRF)
+
+## Feature Index
+
+- NRF SCAS Scope and Approach (clauses 1, 4.1, 4.2.1, 4.2.2.1)
+- NF Discovery Authorization Based on Expected NF Profile (clause 4.2.2.2.1)
+- Client Credentials Assertion Validation Failure Handling (clause 4.2.2.3.1)
+- NF Access Token Request Verification (clause 4.2.2.4.1)
+- Technical Baseline, Hardening and Basic Vulnerability Testing Adaptations (clauses 4.2.3 to 4.4)
+- Robustness and Fuzz Testing Scope for Nnrf (clause 4.4.4)
+
+## NRF SCAS Scope and Approach
+
+The specification contains objectives, requirements and test cases specific to the NRF network product class (clause 1). It refers to the catalogue of general security assurance requirements in TS 33.117 and defines NRF-specific adaptations plus requirements and test cases unique to the NRF.
+
+- NRF-specific requirements come from two sources: NRF-specific security functional requirements in relevant specifications, and threats specific to the NRF in TR 33.926 (clause 4.1).
+- Security requirements are split into two groups (clause 4.2.1): functional requirements derived from TS 33.501 (clause 4.2.2) and general baseline requirements (clause 4.2.3).
+- Assumption (clause 4.2.2.1): an NRF conforms to all mandatory security-related provisions pertaining to an NRF in TS 33.501 and in sp
+
+##### 33.519 (1 files, 4884 bytes)
+
+# 3GPP TS 33.519 (Release 20)
+**Technical Specification**
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Security Assurance Specification (SCAS) for the Network Exposure Function (NEF) network product class
+---
+## Document Overview
+TS 33.519 contains security requirements and test cases specific to the Network Exposure Function (NEF) network product class. It builds on the generic catalogue of security assurance requirements in TS 33.117, specifying NEF-specific adaptations and requirements and test cases unique to the NEF. The change history in Annex A shows a Rel-20 version (20.0.0, SA#111, adding TLS to robustness and fuzz testing; a later entry corrects TC_CP_AUTHOR_AF_NEF).
+
+## Scope and Applicability (clause 1)
+The document applies to the NEF network product class. Generic requirements and test cases common to other product classes stay in TS 33.117 and are not repeated (clauses 1 and 4.1).
+
+## Key Definitions and Abbreviations (clause 3)
+- Terms follow TR 21.905; a term defined here takes precedence. Symbols are void.
+- CAPIF: Common API Framework for 3GPP northbound APIs.
+- NEF: Network Exposure Function.
+
+## Features and Functional Capabilities
+
+### 1. Basis of NEF-specific requirements (clause 4.1, 4.2.0)
+- NEF requirements come from NEF-specific security functional requirements and from NEF-specific threats described in
+
+##### 33.523 (1 files, 10686 bytes)
+
+# 3GPP TS 33.523 V20.0.0 (2026-03) - 5G Security Assurance Specification (SCAS); split gNB product classes
+
+## Feature Index
+
+- Split gNB SCAS scope and inheritance from TS 33.511 and TS 33.117 (clause 1)
+- gNB-CU Security Requirements (clause 4)
+- gNB-CU-CP Security Requirements, including SMF Policy-Based UP Protection Tests (clause 5)
+- gNB-CU-UP Security Requirements, including UE-CU-UP User Data Protection Tests (clause 6)
+- gNB-DU Security Requirements over F1 (clause 7)
+- Hardening, Vulnerability Testing and Robustness/Fuzz Scope per Product Class (clauses 4.3-7.4)
+
+## Scope and Approach (clauses 1-3)
+
+- A gNB can be split into gNB-CU and gNB-DU(s), and the gNB-CU can be split further into gNB-CU-CP and gNB-CU-UP(s) (TS 38.401). The document covers objectives, requirements and test cases for these split product classes.
+- Test cases are based on the gNB SCAS (TS 33.511). The main differences are added cases for the F1 signalling and user plane connection and the E1 signalling connection, plus revised cases for the split functionality.
+- The document also refers to TS 33.117 and adapts it where needed.
+- Terms and abbreviations gNB-CU, gNB-CU-CP, gNB-CU-UP and gNB-DU are as defined in TS 38.401 (clause 3.3). No symbols are defined.
+- Each product class section (4, 5, 6, 7) states that its requirements derive from product-specific security functional requirements and from 
+
+##### 33.226 (1 files, 6232 bytes)
+
+# 3GPP TS 33.226 V20.2.0 (2026-09)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; IMS-specific security requirements and test cases (Security Assurance Specification, SCAS) for IMS network product classes (Release 20)
+
+---
+
+## Document Overview
+
+This specification defines objectives, requirements and test cases specific to IMS network product classes. It builds on the catalogue of general security assurance requirements (TS 33.117) and adapts it for IMS. It also adds requirements and test cases unique to IMS. Requirements come from TS 33.203, TS 33.328 and TS 24.229, and from the IMS threats in TR 33.926 (clauses 1 and 4.1).
+
+## Scope (clause 1)
+
+Objectives, requirements and test cases for IMS network product classes. These are specific adaptations of the general SCAS catalogue, plus IMS-only items.
+
+## Structure of Security Requirements (clauses 4.1 and 4.2.1)
+
+Two groups of security functional requirements:
+- Requirements derived from TS 33.203 and TS 33.328, detailed per network function in clause 4.2.2.
+- General requirements not covered there, forming the common security baseline in clause 4.2.3 (all deferring to TS 33.117).
+
+Each IMS requirement is documented with: requirement name, requirement reference, requirement description, threat reference, and a test case. The test case has a name, purpo
+
+##### 33.546 (1 files, 4723 bytes)
+
+# 3GPP TS 33.546 V20.0.0 (2026-06) - Security Assurance Specification (SCAS) for NR Femto
+
+## Feature Index
+
+- NR Femto SCAS Scope and Approach (clauses 1, 4.1, 4.2.1, 4.2.2.0)
+- NR Femto Device Authentication Failure (clause 4.2.2.1)
+- Hosting Party Mutual Authentication (clause 4.2.2.2)
+- Technical Baseline, Network Device, Hardening and Vulnerability Testing Adaptations (clauses 4.2.3 to 4.4)
+
+## NR Femto SCAS Scope and Approach
+
+- The document contains requirements and test cases specific to the NR Femto network product class. It refers to the Catalogue of General Security Assurance Requirements (TS 33.117) and formulates specific adaptations and unique requirements (clause 1).
+- Requirements come from NR Femto-specific security functional requirements and from threats specific to NR Femto in TR 33.926 (clause 4.1). Generic requirements common to other product classes are in TS 33.117 and are not repeated.
+- The general approach in TS 33.117 clause 4.2.2.1 applies (clause 4.2.2.0).
+- Related specifications referenced: TS 33.545 (security aspects of NR Femto), TS 33.320 (HNB/HeNB security), TS 33.511 (gNodeB SCAS) (clause 2).
+- Technical baseline, network device and hardening adaptations point to TS 33.511 rather than TS 33.117 (clauses 4.2.3 to 4.3).
+
+## NR Femto Device Authentication Failure
+
+Requirement "NR Femto device authentication failure" (clause 4.2.2.1). References
+
+##### 33.547 (1 files, 4867 bytes)
+
+# 3GPP TS 33.547 V20.0.1 (2026-06)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects
+Security assurance specification (SCAS) for NR femto Security Gateway (SeGW) (Release 20)
+
+---
+
+## Document Overview
+
+TS 33.547 contains security requirements and test cases specific to the NR Femto Security Gateway (SeGW) network product class. It does not repeat the generic requirements in the Catalogue of General Security Assurance Requirements (TS 33.117). Instead it adapts those requirements and adds requirements and test cases unique to the SeGW (clause 1, clause 4.1).
+
+Requirements come from two sources: SeGW-specific security functional requirements, and requirements derived from threats specific to the NR Femto SeGW described in TR 33.926 (clause 4.1).
+
+## Scope and Applicability (clause 1)
+
+- Applies to the NR Femto SeGW network product class.
+- Refers to TS 33.117 for generic requirements and formulates SeGW-specific adaptations and additions.
+
+## Key References (clause 2)
+
+- TS 33.117: Catalogue of general security assurance requirements
+- TR 33.926: SCAS threats and critical assets in 3GPP network product classes
+- TS 33.545: Security aspects of NR Femto
+- TS 33.320: Security of Home Node B (HNB) / Home evolved Node B (HeNB)
+
+## Definitions and Abbreviations (clause 3)
+
+- SeGW: Security Gateway (clause 3.3). 
+
+##### 33.916 (1 files, 16730 bytes)
+
+# 3GPP TR 33.916 V20.0.0 (2026-06) - Security Assurance Methodology (SECAM) for 3GPP network products
+
+## Feature Index
+
+- SECAM Scheme Overview and Scope (clauses 1, 4.0, 4.1, 4.2)
+- Accreditation Model and Roles (clauses 4.3, 4.6, Annex B)
+- Evaluation Output and Operator Acceptance (clauses 4.4, 4.5, 4.7)
+- Single Assurance Level and Security Baseline (clauses 4.8, 4.9)
+- SCAS Writing Process (clause 5.1)
+- SCAS Structure: NPCD, SPD, Security Requirements (clause 5.2.1)
+- Security Problem Definition: Threats and Security Objectives (clauses 5.2.2)
+- Security Requirements: Functional, Hardening, BVT (clause 5.2.3.1)
+- Reuse of Existing 3GPP TS Requirements (clause 5.2.3.2)
+- SECAM Requirements Catalogue and Requirement Template (clause 5.2.3.3)
+- Test Case Guidelines and Template (clause 5.2.3.4)
+- SCAS Improvement (clause 5.3)
+- Vendor Process and Test Laboratory Accreditation, Monitoring, Disputes (clause 6)
+- SCAS Instantiation (clauses 7.1, 7.2.2)
+- Security Compliance Testing (clause 7.2.3)
+- Basic Vulnerability Testing (clause 7.2.4)
+- Self-declaration, Partial Compliance, Re-evaluation (clauses 7.3 to 7.6)
+
+## SECAM Scheme Overview and Scope
+
+SECAM is a process for measuring the security features of 3GPP network products (clause 3.1). It makes network product security measurable and comparable against a common standardised baseline so operators can determine the achiev
+
+##### 33.926 (1 files, 21083 bytes)
+
+# 3GPP TR 33.926 V20.2.0 (2026-09) - Security Assurance Specification (SCAS) threats and critical assets in 3GPP network product classes
+
+## Feature Index
+
+- Generic Network Product (GNP) class model (clause 4)
+- Generic critical assets (clause 5.2)
+- Generic threat catalogue, STRIDE-based (clause 5.3)
+- Generic assets and threats for SBA network functions (clause 6)
+- Per-class annexes for EPC/RAN: MME (A), PGW (B), eNB (C)
+- Per-class annexes for 5G RAN: gNB (D), gNB-CU (R), gNB-CU-CP (S), gNB-CU-UP (T), gNB-DU (U), NR Femto (Z), NR Femto SeGW (AA)
+- Per-class annexes for 5GC: UDM (E), AUSF (F), SEPP (G), NRF (H), NEF (I), SMF (J), AMF (K), UPF (L), N3IWF (M), NWDAF (N), NSSAAF (P), SCP (Q), AAnF (W), PCF (X), SMSF (Y)
+- IMS network product classes (Annex O)
+- Management Function MnF (Annex V)
+- CAPIF Core Function (Annex AB)
+
+## Purpose and Scope (clauses 1, 3)
+
+The report captures network product class descriptions, threats and critical assets identified while developing 3GPP security assurance specifications. The main body holds aspects common to more than one class. Each annex holds the aspects of one class. Related requirements and test cases are in the class-specific SCAS (e.g. TS 33.116 MME, 33.250 PGW, 33.216 eNB, 33.511 gNB, 33.514 UDM, 33.516 AUSF, 33.517 SEPP, 33.518 NRF, 33.519 NEF, 33.512 AMF, 33.513 UPF, 33.520 N3IWF, 33.521 NWDAF, 33.522 SCP, 33.523 split gNB, 
+
+##### 33.730 (1 files, 10103 bytes)
+
+# 3GPP TR 33.730 V20.0.0 (2026-09)
+
+**Technical Report**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Study on Security Assurance Specification (SCAS) for container-based products (Release 20)
+
+---
+
+## Document Overview
+
+TR 33.730 studies how the GNP threats and assets in TR 33.926, the GVNP threats and assets in TR 33.927, and the general SCAS test cases in TS 33.117 apply to generic 3GPP container-based network products (GCNPs). It identifies critical assets and threats for GCNPs, the applicability of existing SCAS test cases, and new or modified test cases. The study focuses on GCNPs where the container orchestration platform (for example Kubernetes) and container runtime are inside the evaluated product boundary (clause 1).
+
+Note: large parameter/reference tables summarised from captions, headers and sample rows. This applies to the TS 33.117 applicability table in clause 6.1.0.
+
+## GCNP Model and Assumptions (clause 4)
+
+### Minimal GCNP and packaging classes (clause 4.0)
+- A GCNP is a minimal container product: container image(s) with the NF implementation, an image registry reference with metadata, basic configuration parameters, and minimal deployment descriptors.
+- Vendor offerings may be packaged at increasing sophistication: Templated Package Product (Helm charts, Kustomize overlays), Enhanced Container Product (CRDs,

@@ -3,136 +3,114 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>6G Standards Explained — Timeline, Features &amp; Architecture | telcodex.io</title>
-<meta name="description" content="Your guide to 6G in 3GPP: the Release 20/21 timeline, the features under study, the network architecture, RAN, core and network management — explained clearly and kept current." />
-<meta name="keywords" content="6G, 6G standards, 3GPP, Release 20, Release 21, 6G architecture, 6G features, sub-THz, AI-native, ISAC, RAN, core, 5G Advanced" />
-<meta name="author" content="telcodex.io — The 6G Standards & Architecture Codex" />
+<title>6G Standards Explained: Timeline, Features &amp; Architecture | telcodex.io</title>
+<meta name="description" content="A structured guide to 6G in 3GPP: foundations, system architecture, radio, core, management and specialised features, with a learning path, search and a spec-number lookup." />
+<meta name="keywords" content="6G, 6G standards, 3GPP, Release 20, Release 21, 6G architecture, 6G features, ISAC, ambient IoT, NTN, RAN, core, 5G Advanced" />
+<meta name="author" content="telcodex.io" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://telcodex.io/" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="favicon.svg" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="telcodex.io" />
-<meta property="og:title" content="6G Standards Explained — Timeline, Features & Architecture" />
-<meta property="og:description" content="Track 6G as it happens in 3GPP: the timeline, features, architecture, RAN, core and management — explained clearly." />
+<meta property="og:title" content="6G Standards Explained: Timeline, Features & Architecture" />
+<meta property="og:description" content="A structured, plain-language guide to 6G in 3GPP with a learning path, search and spec lookup." />
 <meta property="og:url" content="https://telcodex.io/" />
 <meta property="og:image" content="https://telcodex.io/images/og-image.svg" />
 <meta property="og:image:type" content="image/svg+xml" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="6G Standards Explained — Timeline, Features & Architecture" />
+<meta name="twitter:title" content="6G Standards Explained: Timeline, Features & Architecture" />
 <meta name="twitter:description" content="Your clear guide to 6G in 3GPP." />
 <meta name="twitter:image" content="https://telcodex.io/images/og-image.svg" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"telcodex.io — The 6G Standards & Architecture Codex","url":"https://telcodex.io/","description":"A guide to 6G standardization in 3GPP: timeline, features, architecture, RAN, core and network management.","inLanguage":"en"}
+{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"telcodex.io","alternateName":"telcodex.io - The 6G Standards & Architecture Codex","url":"https://telcodex.io/","description":"A guide to 6G standardization in 3GPP: foundations, architecture, radio, core, management and specialised features.","inLanguage":"en","potentialAction":{"@type":"SearchAction","target":"https://telcodex.io/search.html?q={search_term_string}","query-input":"required name=search_term_string"}},{"@type":"Organization","name":"telcodex.io","url":"https://telcodex.io/","logo":"https://telcodex.io/favicon.svg"}]}
 </script>
-<!-- STEP 1: AdSense verification tag — paste here when approved -->
-<!-- STEP 2: Google Funding Choices (CMP) snippet — paste here -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1740697015974190" crossorigin="anonymous"></script>
+<!-- STEP 2: Google Funding Choices (CMP) snippet -- paste here -->
 <link rel="stylesheet" href="assets/page.css" />
 <style>
   .hero{background:var(--surface);border-bottom:1px solid var(--line);}
   .hero .inner{max-width:var(--shell);margin:0 auto;padding:clamp(30px,5vw,60px) var(--pad);}
-  .hero h2{font-size:clamp(24px,3.6vw,38px);font-weight:800;letter-spacing:-.4px;line-height:1.18;max-width:22ch;color:var(--ink);}
-  .hero h2 .accent{background:linear-gradient(100deg,var(--brand),var(--brand-3));-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .hero h1{font-size:clamp(24px,3.6vw,38px);font-weight:800;letter-spacing:-.4px;line-height:1.18;max-width:22ch;color:var(--ink);}
+  .hero h1 .accent{background:linear-gradient(100deg,var(--brand),var(--brand-3));-webkit-background-clip:text;background-clip:text;color:transparent;}
   .hero p.tag{margin-top:14px;font-size:clamp(15px,1.5vw,17px);color:var(--ink-soft);max-width:66ch;line-height:1.6;}
+  .hero .cta{margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;}
+  .hero .cta .btn{text-decoration:none;display:inline-block;}
   .hero .meta{margin-top:20px;display:flex;gap:8px;flex-wrap:wrap;}
   .hero .pill{font-size:12.5px;padding:6px 13px;border-radius:999px;background:var(--accent-bg);border:1px solid var(--line);color:var(--ink-soft);}
   .hero .pill strong{color:var(--ink);}
+  .hero .searchbox{margin-top:22px;max-width:560px;}
   .grid-wrap{max-width:var(--shell);margin:0 auto;padding:clamp(24px,4vw,44px) var(--pad);background:var(--bg);}
-  .grid-wrap h3.sec{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--ink-faint);margin-bottom:16px;}
+  .grid-wrap h3.sec{font-size:13px;text-transform:uppercase;letter-spacing:1px;color:var(--ink-faint);margin-bottom:10px;}
+  .grid-wrap p.lead{color:var(--ink-soft);font-size:15px;margin-bottom:14px;max-width:70ch;}
   .cardgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px;}
   .tcard{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;text-decoration:none;transition:border-color .15s,transform .15s;display:block;}
   .tcard:hover{border-color:var(--brand);transform:translateY(-3px);text-decoration:none;}
   .tcard .k{font-size:11px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--brand);}
   .tcard h4{font-size:18px;font-weight:700;margin:7px 0 6px;color:var(--ink);}
+  .tcard h4 a{color:var(--ink);text-decoration:none;}
   .tcard p{font-size:14px;color:var(--ink-soft);line-height:1.55;margin:0;}
+  .tcard ul{margin:10px 0 0;padding-left:18px;font-size:13.5px;}
+  .tcard li{margin:3px 0;}
+  .stage-strip{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 0;}
+  .stage-pill{display:inline-flex;align-items:center;gap:8px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 8px;color:var(--ink);font-weight:700;font-size:14px;text-decoration:none;}
+  .stage-pill span{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand-3));color:#fff;font-size:13px;}
+  .stage-pill:hover{border-color:var(--brand);text-decoration:none;}
+  .grid-wrap .fig{max-width:900px;margin:0 0 14px;}
+  .grid-wrap .fig img{width:100%;height:auto;border:1px solid var(--line);border-radius:12px;background:#0a0e1a;}
 </style>
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1740697015974190" crossorigin="anonymous"></script>
 </head>
 <body>
-<div class="topbar"><div class="inner"><nav><a href="/">Home</a><a href="articles.html">Articles</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav></div></div>
-<header class="site"><div class="inner">
-  <a class="brandlink" href="/"><div class="brand"><div class="logo"><svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="hdrLogo" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" style="stop-color:#fff;stop-opacity:1" /><stop offset="100%" style="stop-color:#f0f4ff;stop-opacity:1" /></linearGradient></defs><line x1="100" y1="50" x2="100" y2="140" stroke="url(#hdrLogo)" stroke-width="6" stroke-linecap="round"/><line x1="70" y1="70" x2="130" y2="70" stroke="url(#hdrLogo)" stroke-width="4" stroke-linecap="round" opacity="0.8"/><line x1="65" y1="90" x2="135" y2="90" stroke="url(#hdrLogo)" stroke-width="4" stroke-linecap="round" opacity="0.6"/><line x1="60" y1="110" x2="140" y2="110" stroke="url(#hdrLogo)" stroke-width="4" stroke-linecap="round" opacity="0.4"/><circle cx="100" cy="40" r="4" fill="url(#hdrLogo)"/></svg></div><div><h1>6G Network Evolution</h1><div class="sub">The 6G Standards &amp; Architecture Codex</div></div></div></a>
-</div></header>
-<nav class="topics"><div class="inner">
-  <a href="/" data-key="home">Home</a>
-  <a href="standardization.html" data-key="standardization">Standardization &amp; Timeline</a>
-  <a href="features.html" data-key="features">Features</a>
-  <a href="architecture.html" data-key="architecture">Network Architecture</a>
-  <a href="ran.html" data-key="ran">RAN</a>
-  <a href="core.html" data-key="core">Core</a>
-  <a href="management.html" data-key="management">Network Management</a>
-</div></nav>
+<a class="skip-link" href="#home-main">Skip to content</a>
+<!--SITE:TOPNAV-->
+<div class="topbar"><div class="inner"><nav aria-label="Utility"><a href="/">Home</a><a href="start-here.html">Start here</a><a href="topics.html">Browse topics</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><form class="tsearch" role="search" action="search.html" method="get"><label class="sr-only" for="siteSearch">Search the site</label><input id="siteSearch" type="search" name="q" placeholder="Search topics, terms, specs" autocomplete="off" aria-autocomplete="list" aria-controls="siteSugg" aria-expanded="false" /><div class="sugg" id="siteSugg" role="listbox" aria-label="Search suggestions" hidden></div></form></div></div>
+<header class="site"><div class="inner"><a class="brandlink" href="/"><div class="brand"><div class="logo"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="hdrLogo" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#fff"/><g fill="none" stroke="url(#hdrLogo)" stroke-width="3.6" stroke-linecap="round"><path d="M23.6 16A13 13 0 0 0 23.6 36"/><path d="M40.4 16A13 13 0 0 1 40.4 36"/><path d="M18.5 10A21 21 0 0 0 18.5 42" opacity=".65"/><path d="M45.5 10A21 21 0 0 1 45.5 42" opacity=".65"/></g><circle cx="32" cy="26" r="5" fill="url(#hdrLogo)"/><path d="M32 31L24.5 54H39.5Z" fill="url(#hdrLogo)"/><path d="M28 46H36" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></div><div><span class="bname">telcodex.io</span><div class="sub">The 6G Standards &amp; Architecture Codex</div></div></div></a></div></header>
+<nav class="topics" aria-label="Main"><div class="inner"><div class="nav-d"><a href="start-here.html" data-group="start">Start here</a><a href="foundations.html" data-group="foundations">Foundations</a><a href="architecture.html" data-group="architecture">Architecture</a><a href="ran.html" data-group="ran">RAN</a><a href="core.html" data-group="core">Core</a><a href="ai-and-analytics.html" data-group="ai">AI &amp; Analytics</a><a href="management.html" data-group="management">Management</a><a href="security.html" data-group="security">Security</a><details class="dd"><summary class="">Specialised</summary><ul><li><a href="topics.html#grp-ntn" class="dd-first">All specialised topics</a></li><li><a href="ntn-3gpp.html" data-group="ntn">Satellite &amp; NTN</a></li><li><a href="isac.html" data-group="sensing">Sensing &amp; Positioning</a></li><li><a href="ambient-iot.html" data-group="iot">IoT &amp; Ambient IoT</a></li><li><a href="ims-voice-messaging.html" data-group="voice">IMS, Voice &amp; Messaging</a></li><li><a href="verticals.html" data-group="verticals">Verticals &amp; Public Safety</a></li><li><a href="media-and-xr.html" data-group="media">Media, XR &amp; Codecs</a></li></ul></details><details class="dd"><summary class="">More</summary><ul><li><a href="topics.html#grp-energy" class="dd-first">Energy and charging</a></li><li><a href="energy-and-sustainability.html" data-group="energy">Energy &amp; Sustainability</a></li><li><a href="charging-architecture.html" data-group="charging">Charging</a></li></ul></details><details class="dd"><summary class="">Reference</summary><ul><li><a href="topics.html">Browse by topic</a></li><li><a href="a-z-index.html">A-Z index</a></li><li><a href="spec-lookup.html">Spec lookup</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="whats-new.html">What&#x27;s new</a></li><li><a href="site-map.html">Site map</a></li></ul></details></div><details class="nav-m"><summary>Browse by topic</summary><div class="nav-m-body"><div class="nm-stage"><h2>A. Basics</h2><ul><li><a href="start-here.html" data-group="start">Start here</a></li><li><a href="foundations.html" data-group="foundations">6G Foundations</a></li></ul></div><div class="nm-stage"><h2>B. System</h2><ul><li><a href="architecture.html" data-group="architecture">System Architecture</a></li><li><a href="ran.html" data-group="ran">Radio Access Network</a></li><li><a href="core.html" data-group="core">Core Network &amp; Exposure</a></li></ul></div><div class="nm-stage"><h2>C. Intelligence and operations</h2><ul><li><a href="ai-and-analytics.html" data-group="ai">AI &amp; Analytics</a></li><li><a href="management.html" data-group="management">Management &amp; Automation</a></li><li><a href="energy-and-sustainability.html" data-group="energy">Energy &amp; Sustainability</a></li><li><a href="security.html" data-group="security">Security &amp; Privacy</a></li><li><a href="charging-architecture.html" data-group="charging">Charging</a></li></ul></div><div class="nm-stage"><h2>D. Specialised features</h2><ul><li><a href="ntn-3gpp.html" data-group="ntn">Satellite &amp; NTN</a></li><li><a href="isac.html" data-group="sensing">Sensing &amp; Positioning</a></li><li><a href="ambient-iot.html" data-group="iot">IoT &amp; Ambient IoT</a></li><li><a href="ims-voice-messaging.html" data-group="voice">IMS, Voice &amp; Messaging</a></li><li><a href="verticals.html" data-group="verticals">Verticals &amp; Public Safety</a></li><li><a href="media-and-xr.html" data-group="media">Media, XR &amp; Codecs</a></li></ul></div><div class="nm-stage"><h2>E. Reference</h2><ul><li><a href="topics.html" data-group="reference">Reference</a></li></ul></div><div class="nm-stage"><h2>Tools</h2><ul><li><a href="topics.html">Browse by topic</a></li><li><a href="a-z-index.html">A-Z index</a></li><li><a href="spec-lookup.html">Spec lookup</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="whats-new.html">What&#x27;s new</a></li><li><a href="site-map.html">Site map</a></li></ul></div></div></details></div></nav>
+<!--/SITE:TOPNAV-->
 
 <section class="hero"><div class="inner">
-  <h2>Understand <span class="accent">6G</span> as it is being built in 3GPP.</h2>
-  <p class="tag">6G is moving from research into real specifications right now. telcodex.io brings the essentials together in one place — the agreed timeline, the features under study, and the network architecture taking shape — drawn from public 3GPP material and written in plain language.</p>
+  <h1>Understand <span class="accent">6G</span> as it is being built in 3GPP.</h1>
+  <p class="tag">telcodex.io brings public 3GPP material together in one place: what 6G studies target, the 5G system it starts from, and the features around it. Pages are paraphrased in plain language, arranged in a learning path, and say honestly what is a study and what is specified.</p>
+  <div class="cta"><a class="btn btn-primary" href="start-here.html">Start the learning path</a><a class="btn btn-outline" href="topics.html">Browse all topics</a></div>
+  <form class="searchbox" role="search" action="search.html" method="get"><label for="q">Search the site</label><input id="q" name="q" type="search" placeholder="Search a topic, term or spec number" autocomplete="off" /><button class="btn btn-primary" type="submit">Search</button></form>
   <div class="meta">
-    <span class="pill"><strong>Rel-20</strong> · study phase</span>
-    <span class="pill"><strong>Rel-21</strong> · first 6G specs</span>
-    <span class="pill">Functional freeze <strong>Dec 2028</strong></span>
-    <span class="pill">Updated as the standards evolve</span>
+    <span class="pill"><strong>Source:</strong> public 3GPP material</span>
+    <span class="pill"><strong>Release 20</strong> studies and baseline</span>
+    <span class="pill">Status flagged on every page</span>
   </div>
 </div></section>
 
-<div class="grid-wrap">
-  <h3 class="sec">Explore the topics</h3>
-  <div class="cardgrid">
-    <a class="tcard" href="standardization.html"><div class="k">Timeline</div><h4>Standardization &amp; Timeline</h4><p>Release 20 vs 21, the approved freeze dates, and what gets specified when.</p></a>
-    <a class="tcard" href="features.html"><div class="k">Features</div><h4>6G Features</h4><p>Sub-THz, AI-native radio, ISAC, ambient IoT, digital twins and more — explained.</p></a>
-    <a class="tcard" href="architecture.html"><div class="k">Architecture</div><h4>Network Architecture</h4><p>How the RAN and core evolve for 6G, function by function, with diagrams.</p></a>
-    <a class="tcard" href="ran.html"><div class="k">Radio</div><h4>6G RAN</h4><p>Spectrum, the new air interface, massive MIMO, AI-native radio and RIS.</p></a>
-    <a class="tcard" href="core.html"><div class="k">Core</div><h4>6G Core</h4><p>The next-generation core and how it builds on the service-based architecture.</p></a>
-    <a class="tcard" href="management.html"><div class="k">Operations</div><h4>Network Management</h4><p>Intent-driven, AI-assisted, closed-loop operation and the network digital twin.</p></a>
-    <a class="tcard" href="isac.html"><div class="k">Spotlight</div><h4>ISAC deep-dive</h4><p>Integrated Sensing and Communication, with a downloadable technical analysis.</p></a>
-    <a class="tcard" href="glossary.html"><div class="k">Reference</div><h4>Glossary</h4><p>Plain-language definitions of the 6G and 3GPP terms used across the site.</p></a>
-  </div>
-
-  <h3 class="sec" style="margin-top:34px;">Articles &amp; explainers</h3>
-  <div class="cardgrid">
-    <a class="tcard" href="sub-thz-6g.html"><div class="k">Article</div><h4>What is sub-THz spectrum?</h4><p>Why 3GPP studies 100–300 GHz, the physics challenges, and how it differs from FR3.</p></a>
-    <a class="tcard" href="5g-core-vs-6g-core.html"><div class="k">Article</div><h4>5G Core vs 6G Core</h4><p>How the service-based 5G Core compares with the 6G core direction under study.</p></a>
-    <a class="tcard" href="ambient-iot.html"><div class="k">Article</div><h4>Ambient IoT explained</h4><p>Battery-free devices that harvest energy and talk by backscatter.</p></a>
-    <a class="tcard" href="isac-explained.html"><div class="k">Article</div><h4>ISAC explained</h4><p>How a 6G network senses the physical world using the same radios that carry data.</p></a>
-    <a class="tcard" href="ai-native-6g.html"><div class="k">Article</div><h4>AI-native 6G</h4><p>What "AI-native" really means, and how it differs from the AI already in 5G.</p></a>
-    <a class="tcard" href="6g-timeline.html"><div class="k">Article</div><h4>When is 6G coming?</h4><p>The approved Release 21 schedule and when commercial 6G arrives.</p></a>
-    <a class="tcard" href="ntn-3gpp.html"><div class="k">Article</div><h4>Non-Terrestrial Networks (NTN)</h4><p>Satellites and HAPS in the mobile system: architecture, orbits, and challenges.</p></a>
-    <a class="tcard" href="tn-ntn-integration.html"><div class="k">Article</div><h4>TN-NTN integration</h4><p>How ground towers and satellites work as one seamless network.</p></a>
-    <a class="tcard" href="intent-management.html"><div class="k">Article</div><h4>Intent-driven management</h4><p>Tell the network the outcome you want, not how — and let it deliver.</p></a>
-    <a class="tcard" href="autonomous-networks.html"><div class="k">Article</div><h4>Autonomous networks</h4><p>Levels of autonomy, closed control loops, SON, analytics and intent.</p></a>
-  </div>
-  <p style="margin-top:16px;font-size:14px;"><a href="articles.html">Browse all articles →</a></p>
-
-  <div class="ad ad-inline" style="margin-top:28px;"><span class="ad-label">Advertisement</span></div>
+<div class="grid-wrap" id="home-main">
+<!--HOME-GRID-->
+<h3 class="sec">Your learning path</h3><p class="lead">Read in order or jump in: five stages take you from the basics to the specialised features.</p><figure class="fig"><img src="images/learning-path-map.svg" alt="Five-stage learning path: basics, system, intelligence and operations, specialised features, reference" loading="lazy" decoding="async"></figure><div class="stage-strip"><a class="stage-pill" href="start-here.html"><span>A</span>Basics</a><a class="stage-pill" href="architecture.html"><span>B</span>System</a><a class="stage-pill" href="ai-and-analytics.html"><span>C</span>Intelligence and operations</a><a class="stage-pill" href="ntn-3gpp.html"><span>D</span>Specialised features</a><a class="stage-pill" href="topics.html"><span>E</span>Reference</a></div>
+<h3 class="sec" style="margin-top:34px;">Browse by topic</h3><div class="cardgrid"><div class="tcard"><div class="k">6G Foundations</div><h4><a href="foundations.html">6G Foundations</a></h4><p>What 6G is, the targets and scenarios under study, the release timeline and the baseline service requirements.</p><ul><li><a href="what-is-6g.html">What is 6G?</a></li><li><a href="3gpp-releases-and-specs.html">3GPP releases and specifications</a></li><li><a href="6g-timeline.html">6G timeline</a></li></ul></div><div class="tcard"><div class="k">System Architecture</div><h4><a href="architecture.html">System Architecture</a></h4><p>The 5G system that 6G starts from, its procedures, the 4G baseline and what 6G is expected to need.</p><ul><li><a href="5g-system-architecture.html">5G system architecture</a></li><li><a href="5g-procedures.html">5G procedures</a></li><li><a href="5g-core-vs-6g-core.html">5G core vs 6G core</a></li></ul></div><div class="tcard"><div class="k">Radio Access Network</div><h4><a href="ran.html">Radio Access Network</a></h4><p>Spectrum, UE and base-station radio, resource management, mobility, feature families and conformance testing.</p><ul><li><a href="spectrum-bands-and-coexistence.html">Spectrum bands and coexistence</a></li><li><a href="nr-ue-rf.html">NR UE radio requirements</a></li><li><a href="nr-base-station-rf.html">NR base station radio requirements</a></li></ul></div><div class="tcard"><div class="k">Core Network &amp; Exposure</div><h4><a href="core.html">Core Network &amp; Exposure</a></h4><p>Network function service APIs, policy, slicing, edge computing, exposure and multicast.</p><ul><li><a href="nf-service-apis.html">NF service APIs</a></li><li><a href="policy-control-and-ursp.html">Policy control and URSP</a></li><li><a href="network-slicing.html">Network slicing</a></li></ul></div><div class="tcard"><div class="k">AI &amp; Analytics</div><h4><a href="ai-and-analytics.html">AI &amp; Analytics</a></h4><p>AI-native networks, analytics, AI/ML enablement and lifecycle in the radio, core and operations.</p><ul><li><a href="ai-native-6g.html">AI-native 6G</a></li><li><a href="nwdaf-network-analytics.html">NWDAF and network analytics</a></li><li><a href="aiml-enablement-layer.html">AI/ML enablement layer</a></li></ul></div><div class="tcard"><div class="k">Management &amp; Automation</div><h4><a href="management.html">Management &amp; Automation</a></h4><p>Intent, autonomy, closed loops, digital twins, management models, provisioning and performance data.</p><ul><li><a href="intent-management.html">Intent-driven management</a></li><li><a href="autonomous-networks.html">Autonomous networks</a></li><li><a href="closed-loops-sons-and-analytics.html">Closed loops, SON and analytics</a></li></ul></div><div class="tcard"><div class="k">Energy &amp; Sustainability</div><h4><a href="energy-and-sustainability.html">Energy &amp; Sustainability</a></h4><p>Energy as a service criterion and the tools used to save energy in the network.</p><ul><li><a href="energy-saving-architecture.html">Energy saving architecture</a></li></ul></div><div class="tcard"><div class="k">Security &amp; Privacy</div><h4><a href="security.html">Security &amp; Privacy</a></h4><p>5G security, assurance, stronger algorithms, post-quantum study and security for new services.</p><ul><li><a href="5g-security-architecture.html">5G security architecture</a></li><li><a href="security-assurance-scas.html">Security assurance and SCAS</a></li><li><a href="crypto-256bit-algorithms.html">256-bit algorithms</a></li></ul></div><div class="tcard"><div class="k">Charging</div><h4><a href="charging-architecture.html">Charging</a></h4><p>Charging architecture and converged charging for 5G, IMS, APIs and new services.</p><ul><li><a href="5g-converged-charging.html">5G converged charging</a></li><li><a href="ims-and-api-charging.html">IMS and API charging</a></li><li><a href="charging-for-new-services.html">Charging for new services</a></li></ul></div><div class="tcard"><div class="k">Satellite &amp; NTN</div><h4><a href="ntn-3gpp.html">Satellite &amp; NTN</a></h4><p>Satellite and other non-terrestrial access and how it joins the terrestrial network.</p><ul><li><a href="tn-ntn-integration.html">TN-NTN integration</a></li><li><a href="ntn-radio-requirements.html">NTN radio requirements</a></li><li><a href="gnss-resilient-ntn.html">GNSS-resilient NTN operation</a></li></ul></div><div class="tcard"><div class="k">Sensing &amp; Positioning</div><h4><a href="isac.html">Sensing &amp; Positioning</a></h4><p>Integrated sensing and communication, and how the network locates devices.</p><ul><li><a href="isac-explained.html">ISAC explained</a></li><li><a href="isac-service-requirements.html">ISAC service requirements</a></li><li><a href="isac-architecture.html">ISAC architecture</a></li></ul></div><div class="tcard"><div class="k">IoT &amp; Ambient IoT</div><h4><a href="ambient-iot.html">IoT &amp; Ambient IoT</a></h4><p>Battery-free devices, small data and cellular IoT.</p><ul><li><a href="aiot-architecture.html">AIoT architecture</a></li><li><a href="aiot-radio-study.html">AIoT radio study</a></li><li><a href="aiot-security-and-data.html">AIoT security and data</a></li></ul></div><div class="tcard"><div class="k">IMS, Voice &amp; Messaging</div><h4><a href="ims-voice-messaging.html">IMS, Voice &amp; Messaging</a></h4><p>IMS, voice over the packet network and messaging services.</p><ul><li><a href="ims-architecture-and-security.html">IMS architecture and security</a></li><li><a href="ims-restoration.html">IMS restoration</a></li><li><a href="mmtel-and-media-handling.html">MMTel and media handling</a></li></ul></div><div class="tcard"><div class="k">Verticals &amp; Public Safety</div><h4><a href="verticals.html">Verticals &amp; Public Safety</a></h4><p>Mission-critical services, vehicles, proximity services, drones and service enabler layers.</p><ul><li><a href="mission-critical-services.html">Mission-critical services</a></li><li><a href="v2x-services.html">V2X services</a></li><li><a href="prose-and-relays.html">Proximity services and relays</a></li></ul></div><div class="tcard"><div class="k">Media, XR &amp; Codecs</div><h4><a href="media-and-xr.html">Media, XR &amp; Codecs</a></h4><p>Streaming, real-time communication, extended reality and avatars.</p><ul><li><a href="5g-media-streaming.html">5G media streaming</a></li><li><a href="real-time-communication.html">Real-time communication</a></li><li><a href="xr-and-immersive-media.html">XR and immersive media</a></li></ul></div></div>
+<h3 class="sec" style="margin-top:34px;">Latest additions</h3><div class="cardgrid"><a class="tcard" href="xr-and-immersive-media.html"><div class="k">Media, XR &amp; Codecs</div><h4>XR and immersive media</h4><p>XR traffic, the XR application enabler study, video coding tool scenarios and the immersive communication requirement...</p></a><a class="tcard" href="what-is-6g.html"><div class="k">6G Foundations</div><h4>What is 6G?</h4><p>A plain overview of 6G in 3GPP: the six usage scenarios, four design principles and the 6G radio naming, with honest...</p></a><a class="tcard" href="satellite-voice-security-charging.html"><div class="k">Satellite &amp; NTN</div><h4>Voice, security and charging over satellite</h4><p>Studies for narrowband satellite devices: IMS voice over geostationary access, an ultra-low bit rate codec and NAS...</p></a><a class="tcard" href="verticals.html"><div class="k">Verticals &amp; Public Safety</div><h4>Verticals and public safety</h4><p>How vertical services stack on the 3GPP system: common enablers, mission-critical services, vehicles, proximity, drones...</p></a><a class="tcard" href="v2x-services.html"><div class="k">Verticals &amp; Public Safety</div><h4>V2X services</h4><p>Vehicle communication over direct and network paths: the 5G architecture for V2X, quality handling and the V2X...</p></a><a class="tcard" href="ue-conformance-testing.html"><div class="k">Radio Access Network</div><h4>UE conformance testing</h4><p>How NR UE conformance works: the common test environment, RF test specifications, applicability, test-point derivation...</p></a></div>
+<h3 class="sec" style="margin-top:34px;">Reference tools</h3><div class="cardgrid"><a class="tcard" href="topics.html"><div class="k">Reference</div><h4>Browse by topic</h4><p>Every page, grouped.</p></a><a class="tcard" href="a-z-index.html"><div class="k">Reference</div><h4>A-Z index</h4><p>Terms and spec numbers.</p></a><a class="tcard" href="spec-lookup.html"><div class="k">Reference</div><h4>Spec lookup</h4><p>Spec number to page.</p></a><a class="tcard" href="glossary.html"><div class="k">Reference</div><h4>Glossary</h4><p>Acronyms in plain words.</p></a><a class="tcard" href="whats-new.html"><div class="k">Reference</div><h4>What&#x27;s new</h4><p>Recent additions.</p></a><a class="tcard" href="site-map.html"><div class="k">Reference</div><h4>Site map</h4><p>Everything in one list.</p></a></div>
+<!--/HOME-GRID-->
+  <div class="ad ad-inline" style="margin-top:28px;" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
 </div>
 
-<footer class="site"><div class="inner">
-  <span>© <span id="yr"></span> telcodex.io · The 6G Standards &amp; Architecture Codex.</span>
-  <nav class="flinks">
-    <a href="articles.html">Articles</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="contact.html">Contact</a>
-    <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a>
-    <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>
-    <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>
-    <button type="button" id="ccSettings">Cookie settings</button>
-    <button type="button" id="ccDoNotSell">Do Not Sell or Share My Info</button>
-  </nav>
-</div></footer>
+<!--SITE:FOOTER-->
+<footer class="site"><div class="inner"><div class="fcol"><span>&copy; <span id="yr"></span> telcodex.io &middot; The 6G Standards &amp; Architecture Codex.</span><span class="fnote">3GPP is a trademark of its organizational partners. telcodex.io is independent and not endorsed by 3GPP.</span></div><nav class="flinks" aria-label="Footer"><a href="start-here.html">Start here</a><a href="topics.html">Topics</a><a href="a-z-index.html">A-Z</a><a href="spec-lookup.html">Spec lookup</a><a href="glossary.html">Glossary</a><a href="whats-new.html">What&#x27;s new</a><a href="about.html">About</a><a href="editorial-policy.html">Editorial policy</a><a href="contact.html">Contact</a><a href="policy.html?doc=privacy">Privacy Policy</a><a href="policy.html?doc=cookie">Cookie Policy</a><a href="policy.html?doc=terms">Terms &amp; Conditions</a><a href="site-map.html">Site map</a><button type="button" id="ccSettings">Cookie settings</button><button type="button" id="ccDoNotSell">Do Not Sell or Share My Info</button></nav></div></footer>
+<!--/SITE:FOOTER-->
 
+<!--SITE:CC-->
 <div class="cc-banner hidden" id="ccBanner" role="dialog" aria-live="polite" aria-label="Cookie consent"><div class="cc-inner">
   <div class="cc-text"><strong>We value your privacy</strong>We use strictly necessary cookies to make this site work. With your consent we would also use cookies for analytics and advertising (including Google AdSense). You can accept all, reject all non-essential cookies, or choose per category. See our <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>, <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>.</div>
   <div class="cc-actions"><button type="button" class="btn btn-outline" id="ccReject">Reject all</button><button type="button" class="btn btn-outline" id="ccCustomize">Customize</button><button type="button" class="btn btn-primary" id="ccAccept">Accept all</button></div>
 </div></div>
 <div class="cc-overlay hidden" id="ccOverlay" role="dialog" aria-modal="true" aria-label="Cookie preferences"><div class="cc-modal">
-  <h2>Cookie preferences</h2><p>Choose which categories of cookies you allow. Strictly necessary cookies are always on. You can change these choices any time via “Cookie settings” in the footer.</p>
+  <h2>Cookie preferences</h2><p>Choose which categories of cookies you allow. Strictly necessary cookies are always on. You can change these choices any time via Cookie settings in the footer.</p>
   <div class="cc-cat"><div class="cc-cat-head"><h3>Strictly necessary</h3><span class="locked">Always on</span></div><p>Required for core functionality and to remember your consent choices.</p></div>
   <div class="cc-cat"><div class="cc-cat-head"><h3>Analytics</h3><label class="sw"><input type="checkbox" id="catAnalytics" /><span class="slider"></span></label></div><p>Anonymous, aggregated usage. Loads only if enabled.</p></div>
   <div class="cc-cat"><div class="cc-cat-head"><h3>Advertising</h3><label class="sw"><input type="checkbox" id="catAds" /><span class="slider"></span></label></div><p>Google AdSense and personalised/limited ads. Loads only if enabled.</p></div>
   <div class="cc-modal-actions"><button type="button" class="btn btn-outline" id="ccModalReject">Reject all</button><button type="button" class="btn btn-primary" id="ccModalSave">Save choices</button></div>
 </div></div>
+<!--/SITE:CC-->
 
-<script>window.PAGE={key:"home"};</script>
+<script>window.PAGE={key:"home",slug:"index",group:"",kind:"home"};</script>
 <script src="assets/page.js"></script>
 </body>
 </html>
-

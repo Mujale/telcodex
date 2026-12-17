@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 388" width="960" height="388" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">A layered reading of the system</title>
+<desc id="d">Five stacked layers: applications and exposure, control functions, user plane, access and management and data.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="388" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">A layered reading of the system</text>
+<text x="24" y="54" class="s" text-anchor="start">Conceptual layers; names are roles, not interfaces</text>
+<rect x="60" y="72" width="840" height="52" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="480" y="96" class="l" text-anchor="middle">Applications and exposure</text>
+<text x="480" y="112" class="s" text-anchor="middle">Third parties reach network capabilities</text>
+<rect x="60" y="132" width="840" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="156" class="l" text-anchor="middle">Control functions</text>
+<text x="480" y="172" class="s" text-anchor="middle">Access, session, policy and subscription roles</text>
+<rect x="60" y="192" width="840" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="216" class="l" text-anchor="middle">User plane</text>
+<text x="480" y="232" class="s" text-anchor="middle">Forwarding and anchoring of data</text>
+<rect x="60" y="252" width="840" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="276" class="l" text-anchor="middle">Access</text>
+<text x="480" y="292" class="s" text-anchor="middle">3GPP radio, non-3GPP, wireline, satellite</text>
+<rect x="60" y="312" width="840" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="336" class="l" text-anchor="middle">Management and data</text>
+<text x="480" y="352" class="s" text-anchor="middle">Operations, analytics and energy information</text>
+</svg>

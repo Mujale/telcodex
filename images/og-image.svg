@@ -1,4 +1,6 @@
-<svg viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+<svg role="img" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <title>telcodex.io social sharing image</title>
+  <desc>Social preview card for telcodex.io, the 6G Standards and Architecture Codex.</desc>
   <!-- Background gradient -->
   <defs>
     <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -20,7 +22,7 @@
   <!-- Logo area (left side) -->
   <g transform="translate(100, 100)">
     <!-- Outer circle -->
-    <circle cx="150" cy="150" cy="150" r="120" fill="none" stroke="url(#accentGradient)" stroke-width="3"/>
+    <circle cx="150" cy="150" r="120" fill="none" stroke="url(#accentGradient)" stroke-width="3"/>
     
     <!-- Tower -->
     <line x1="150" y1="60" x2="150" y2="220" stroke="url(#accentGradient)" stroke-width="8" stroke-linecap="round"/>
@@ -41,10 +43,10 @@
   <!-- Text area (right side) -->
   <g transform="translate(500, 150)">
     <!-- Main title -->
-    <text x="0" y="0" font-size="72" font-weight="bold" fill="#1f2937" font-family="Arial, Helvetica, sans-serif">Telcodex.io</text>
+    <text x="0" y="0" font-size="72" font-weight="bold" fill="#1f2937" font-family="Arial, Helvetica, sans-serif">telcodex.io</text>
     
     <!-- Tagline -->
-    <text x="0" y="100" font-size="36" fill="#4b5563" font-family="Arial, Helvetica, sans-serif">The 6G Standards & Architecture Codex</text>
+    <text x="0" y="100" font-size="36" fill="#4b5563" font-family="Arial, Helvetica, sans-serif">The 6G Standards &amp; Architecture Codex</text>
     
     <!-- Description -->
     <text x="0" y="170" font-size="24" fill="#6b7280" font-family="Arial, Helvetica, sans-serif">Explore 6G standardization, network</text>

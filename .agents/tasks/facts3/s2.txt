@@ -1,0 +1,278 @@
+ between sensing services and between sensing and communication.
+- Allow UEs without 5G coverage to use unlicensed spectrum for sensing, subject to local regulation.
+- Allow V2X UEs not served by RAN to sense using ITS and unlicensed spectrum.
+
+## Sensing Configuration and Authorization
+
+Clause 5.2.2 requirements:
+- Configure, authorize or revoke authorization of sensing transmitters and receivers. NOTE 1 gives possible bases: location, time, duration, accuracy, geographical area, and communication to transfer sensing data. NOTE 2 adds selection of multiple transmitters and receivers.
+- Provide a mechanism for an MNO to configure V2X UEs for sensing when not served by RAN.
+- Ensure that, based on location, licensed spectrum is used for sensing only in network coverage and under operator control. NOTE 3 exempts public safety and V2X networks with dedicated spectrum.
+
+## Sensing Network Exposure
+
+Clause 5.2.3 requirements:
+- Securely report sensing results to a trusted third party when requested conditions are met (e.g. object distance from a restricted area border, or entry into it).
+- Let a trusted third party request sensing with parameters (refresh rate, period, sensing KPIs, location) and receive results.
+- Provide results with contextual information.
+- Optionally expose combined results from joint 3GPP and non-3GPP processing, subject to consent.
+- Optionally expose sensing service availability and estimated quality for an area and time.
+- Optionally let a trusted third party provide sensing assistance information.
+
+## Sensing Security and Privacy Requirements
+
+Clause 5.2.4 requirements:
+- Encryption, integrity protection and privacy for 3GPP sensing data, non-3GPP sensing data and sensing results.
+- Protect identifiable information derivable from sensing data against eavesdropping.
+- Limit exposure of results to authorized trusted third parties.
+- Support appropriate sensing KPIs both where consent can and cannot be obtained.
+- Optionally link sensing results to a UE's 3GPP subscriber identity, only with user consent and per regulation.
+
+## Sensing Charging
+
+Clause 5.2.5: the system shall support charging for the sensing service, for example based on sensing KPIs and duration.
+
+## Sensing Performance KPIs and Service Categories
+
+Clause 6.1 defines the KPIs:
+- Accuracy of position estimate (horizontal and vertical).
+- Accuracy of velocity estimate.
+- Confidence level.
+- Sensing resolution (range and velocity).
+- Missed detection probability and false alarm probability, which apply only to binary results.
+- Max sensing service latency.
+- Refreshing rate.
+
+These apply to 3GPP sensing data and sensing results. Clause 6.2 requires the 5G system to meet Table 6.2-1, which defines seven service categories in three groups:
+- **Object detection and tracking** (categories 1 to 4). Confidence is 95%, or 99% for public safety in category 4. Horizontal position accuracy tightens from 10 m (category 1) to 0.5 m (category 4). Latency ranges from 100 ms to 5000 ms. Scenarios include human, animal, UAV, AGV and vehicle detection indoors and outdoors.
+- **Environment monitoring** (category 5), e.g. rainfall and flooding. Accuracy is 10 m horizontal and 0.2 m vertical, with 60000 ms latency.
+- **Motion monitoring** (categories 6 and 7). Category 6 covers human motion and activity. Category 7 covers hand gestures, with 0.2 m accuracy and 5 to 50 ms latency.
+
+The table notes give typical target sizes (UAV, human, vehicle), a safe distance to power lines, and example accuracy KPIs for human motion monitoring such as respiration rate. They also state that category 7 is more demanding and typically needs more radio resources.
+
+## 6G Wireless Sensing Functional Requirements
+
+Clause 7.1: all 5G requirements in clause 5.2 apply analogously to 6G. References to 5G wireless sensing apply to 6G, and NR signals read as 6GR signals.
+
+Clause 7.2.1 adds, subject to operator policy and regulation:
+- Support sensing with a given sensing target density for a target object requested by an authorized third party.
+- Energy-efficient sensing operations with minimal impact on the service.
+- Sensing services over 6G RAN sharing among mobile operators.
+- A sensing service that predicts characteristics of sensing targets (e.g. shape and size of a detected vehicle).
+
+## Document Change History
+
+Annex A: The document began as an SA1 skeleton in May 2023. SA#102 approved it as v19.0.0 in December 2023, and CR 0001 corrected the KPI table in v19.1.0. In September 2026 SA#113 created v20.0.0, identical to v19.1.0. It then produced v21.0.0 through CRs 0006 (6G ISAC aspects in clauses 1 to 3) and 0024 (6G ISAC functional requirements).
+
+======== 23.700-14 13383
+# 3GPP TR 23.700-14 V20.0.0 (2026-03) - Study on Integrated Sensing and Communication; Stage 2 (Release 20)
+
+## Feature Index
+
+- Study scope and architectural assumptions/requirements (clauses 1, 4)
+- Key Issues KI#1 to KI#6 (clause 5)
+- Sensing architecture and Sensing Function split (Solutions #1, #3 to #7, #19, #27, #34; clauses 6.1, 6.3 to 6.7, 6.19, 6.27, 6.34)
+- Sensing service authorization and revocation (Solutions #2, #8 to #12, #33, #36 to #38; clauses 6.2, 6.8 to 6.12, 6.36 to 6.38)
+- Sensing Function and Sensing Entity discovery and (re-)selection (Solutions #13 to #17; clauses 6.13 to 6.17)
+- Sensing data and associated information collection and transport (Solutions #18, #21 to #26; clauses 6.18, 6.21 to 6.26)
+- Sensing result exposure (Solutions #28 to #33; clauses 6.28 to 6.33)
+- Configuration of parameters for Sensing Entities (Solutions #20, #34, #35, #39; clauses 6.20, 6.34, 6.35, 6.39)
+- Interim agreements and conclusions (clauses 7, 8)
+
+## Scope and Architectural Assumptions (clauses 1, 3, 4)
+
+The report studies function enhancements, end-to-end service operations and procedures for Integrated Sensing and Communication (ISAC), based on TS 22.137 requirements. Scope is restricted to gNB-based sensing, aligned with the Rel-20 RAN ISAC study (clause 1). It covers system architecture, service authorization and revocation, discovery and selection of sensing entities/functions, sensing data collection and result exposure, and configuration parameter provisioning. Privacy/security is coordinated with SA WG3, and charging/OAM with SA WG5.
+
+Key terms (clause 3.1):
+- **Sensing Service Consumer**: entity that may consume (and request) the Sensing Result.
+- **Sensing Entity**: a Sensing Transmitter and/or Sensing Receiver. In this release only the gNB.
+- **Sensing Function**: logical function supporting the Sensing Service, which cannot itself be a Sensing Entity.
+- **Sensing Service**: capability to collect and provide information about objects and/or environment characteristics using radio signals.
+- **gNB-based Sensing**: gNB acting as Sensing Entity, with no assumption on where the result is generated.
+
+Assumptions (clause 4.1): only 3GPP access, aerial object (e.g. drone) detection and tracking use case, Sensing Functions and Entities within the same PLMN.
+
+Requirements (clause 4.2): exposure of sensing results to consumers; core network agnostic to RAT; one-time, periodic or event-triggered reporting; caching/storage/retrieval of sensing data where needed; differentiation of sensing data in 5GC for charging; privacy and confidentiality support; TS 23.501 architecture as starting point.
+
+## Key Issues (clause 5)
+
+- **KI#1 System Architecture** (5.1): new and/or existing core network functions and interactions to support sensing end to end.
+- **KI#2 Authorization and Revocation** (5.2): who authorizes sensing service requests and revokes ongoing services, the criteria, where authorization information is stored and updated, plus authorization of Sensing Entities and its granularity.
+- **KI#3 Discovery and (Re-)Selection** (5.3): which entity discovers/selects Sensing Entities and Sensing Functions, using what criteria and procedures.
+- **KI#4 Sensing Data Collection and Transport** (5.4): how sensing data and associated information are collected for result generation, which Sensing Function generates the result.
+- **KI#5 Sensing Result Exposure** (5.5): what result types (with/without contextual information) are exposed and how (one-time, periodic, event).
+- **KI#6 Configuration of Parameters** (5.6): which parameters are exchanged between Sensing Entities and the core network, aligned with RAN WGs.
+
+Table 6.0-1 maps each of the 39 solutions to the key issues it addresses (clause 6.0).
+
+## Sensing Architecture and Sensing Function Split
+
+- **Direct interface (Solution #1, 6.1)**: the Sensing Function selects Sensing Entities, triggers a direct connection and interface (e.g. via Namf_Communication_N1N2Transfer), and uses it for sensing operation and data retrieval. The interface must carry large data without affecting other services, meet QoS, be reusable across Sensing Functions, allow control/configuration and provide security. Protocols (e.g. NRPPa/LPP-like) are left to RAN/CT coordination.
+- **General framework (Solution #3, 6.3)**: AF requests sensing via NEF, NEF authorizes and selects the Sensing Function (Nsf_SensingServiceExposure_Subscribe/Notify), the Sensing Function selects Sensing Entities, configures them, receives sensing data and returns results. The Sensing Function may split into Sensing Control Function (SCF) and Sensing Processing Function (SPF) (6.3.2.2).
+- **Localized SeMF (Solution #4, 6.4)**: Sensing Management Function per sensing coverage handles entity registration, discovery, configuration, data collection, processing and storage; NEF handles provisioning and exposure; NRF holds the SeMF profile.
+- **AMF-inclusive framework (Solution #5, 6.5)**: AMF discovers/selects sensing entities and forwards requests; Sensing Function authorizes, selects AMFs and processes data; N1/N2 may be enhanced.
+- **Per sensing service area (Solution #6, 6.6)**: Sensing NF per service area, with a Gateway sensing NF for authorization and capability registration, and distributed sensing NFs coordinating operation.
+- **SSMF (Solution #7, 6.7)**: Sensing Service Management Function (SCF plus reused DCCF) uses AMF/NGAP (Namf_SensingCfg_Request, SensingDataReport, Namf_SensingDataTrans
+--- more headings:
+## Authorization and Revocation (KI#2)
+## Discovery and (Re-)Selection (KI#3)
+## Sensing Data Collection and Transport (KI#4)
+## Sensing Result Exposure (KI#5)
+## Configuration Parameters (KI#6)
+## Interim Agreements and Conclusions (clauses 7, 8)
+======== 23.700-15 8495
+# 3GPP TR 23.700-15 V20.1.0 (2026-07)
+
+**Technical Report**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Study on Use of sensing results for Vertical Applications (Release 20)
+
+---
+
+## Document Overview
+
+This study looks at how sensing results from the 3GPP core network can be used by vertical application enablement services. It builds on SEAL (TS 23.434), the UAS enabler (TS 23.255), V2X (TS 23.286) and SEAL spatial maps (TS 23.437). It also builds on the Integrated Sensing and Communication study (TR 23.700-14) and the service requirements in TS 22.137. It defines four key issues, architectural requirements, 18 solutions, an overall evaluation and conclusions with recommendations for normative work. The report is informative.
+
+## Scope (clause 1)
+
+Identify potential enhancements to application enablement services by using sensing results, and propose architectural requirements, key issues and solutions, with recommendations for normative work. The study takes the existing SEAL architecture of TS 23.434 into account.
+
+## Key Issues (clause 4)
+
+- KI#1: application enablement architecture enhancements to support utilization and exposure of sensing results (4.1). Open issues cover mapping vertical sensing requirements, the sufficiency of SEAL subscribe/notify exposure, processing sensing results into enhanced results, resolving conflicting requests, whether a new enabler is needed, and common functions across services.
+- KI#2: enhance UAV services with sensing results (4.2). This covers trajectory tracking for UAVs without UE modules, Detect And Avoid (DAA) beyond PC5, and No Drone Zone avoidance.
+- KI#3: use of sensing results for spatial maps (4.3). This covers object presence, associating sensing results with spatial map objects, localization and movement, and supporting the SM server in creating maps.
+- KI#4: sensing results for HD maps in V2X (4.4). This covers vehicles lacking UE or GNSS modules, and environment information such as pedestrians and animals.
+
+## Architectural Requirements (clause 5)
+
+- Sensing result management service (5.2): map VAL sensing requirements to SF/NEF requests, resolve conflicts between applications or under resource limits, and interact with other SEAL servers (ADAE, LMS) and 5GS.
+- UAS (5.3): trajectory tracking, DAA and No Drone Zone avoidance using sensing results.
+- Spatial map (5.4): use sensing results as input to create and update spatial maps.
+- V2X (5.5): create and update HD maps from device-centric sensing results.
+
+## Solutions (clause 6)
+
+Table 6.1-1 maps solutions to key issues: Sol #1, 2, 3, 12 and 13 to KI#1; Sol #4, 5, 6, 7, 14, 15, 16 and 18 to KI#2; Sol #8, 9, 10 and 17 to KI#3; Sol #11 to KI#4.
+
+### Common sensing enabler architecture (KI#1)
+
+- Solution #1 (6.2): introduces a logical SEAL Sensing Enabler server. It exposes CN sensing results with value-added services: associating a sensed (aerial) object with a consumer-managed object, and tracking its trajectory. New reference points are SEN-S (an instance of CAPIF-2) towards VAE/UAE/VAL servers, and SEAL-X4 (to the SEAL location management server) and SEAL-X5 (to the ADAE server). Client-side functions are out of Rel-20 scope.
+- Solution #2 (6.3): sensing exposure based on a consumer subscription. The server checks authorization, requests sensing results from a 5GC NF (for example NEF), checks the accuracy and QoS requirements, selects other sensing suppliers if needed, generates enhanced results and exposes them. It adds an authorization check and enhanced result generation.
+- Solution #3 (6.4): exposure of value-added sensing results, with the Sensing Enabler interacting with ADAES for sensing accuracy statistics and prediction (6.4.1.1), optionally using A-ADRF history.
+- Solution #12 (6.13): sensing-based event trigger monitoring with continuous monitoring, subscribe and unsubscribe towards the CN, and notifications when the VAL server's conditions are met.
+- Solution #13 (6.14): processing of sensing requests from multiple consumers by merging, splitting or grouping them, and reuse of cached sensing results. No information flows are introduced.
+
+### UAV services (KI#2)
+
+- Solution #4 (6.5): UAV detection through the UAE and the sensing enabler, combined with LMS tracking. Detected trajectories are compared with the normal flight trajectory to find unauthorized UAVs.
+- Solution #5 (6.6): sensing-based tracking of dynamic UAVs. The UAE server derives a dynamic sensing area around a host UAV and obtains information from NEF/SF. It notifies the host UAV and application server, reusing TS 23.255 clause 7.8 procedures.
+- Solution #6 (6.7): sensing-based DAA, with DAA application policy configuration (6.7.2.1) and DAA event reporting (6.7.2.2), based on TS 23.255 clause 7.7.
+- Solution #7 (6.8): sensing coverage information exposure. It has check sensing coverage subscription request, response and notify flows (Tables 6.8.1.2.1-1 to 6.8.1.2.3-1), and aggregation of coverage including third-party sensing.
+- Solution #14 (6.15): correlates a UAV's network location with sensed objects (minimum distance matching) so tracking continues when network location is unavailable.
+- Solution #15 (6.16): presence detection of UAVs in a No Drone Zone, with subscription request, response and notification flows.
+- Solution #16 (6.17): converged trajectory tracking that correlates sensed objects with UAV locations from LMS, sensing and GMLC. Sensing request and r
+--- more headings:
+### Spatial maps (KI#3)
+### V2X HD map (KI#4)
+## Deployment and Business Relationships (clauses 7 and 8)
+## Overall Evaluation (clause 9)
+## Conclusions (clause 10)
+## Change History (Annex A)
+======== 33.777 11067
+# 3GPP TR 33.777 V20.0.0 (2026-09) - Study on security and privacy aspects of integrated sensing and communication (Release 20)
+
+## Feature Index
+
+- Study Scope: security and privacy of gNB-based sensing for aerial objects (clauses 1, 4)
+- KI#1: Security of sensing service authorization and sensing result exposure (clause 5.1)
+- KI#2: Security protection for sensing service operations (clause 5.2)
+- KI#3: Privacy for sensing (clause 5.3)
+- KI#4: Active attacks in sensing (clause 5.4)
+- KI#5: Unauthorized passive sensing (clause 5.5)
+- Solutions to KI#1: sensing service authorization (clauses 6.1.1 to 6.1.7)
+- Solutions to KI#2: sensing entity to Sensing Function protection (clauses 6.2.1 to 6.2.5)
+- Solutions to KI#3: privacy by data minimization and avoidance (clauses 6.3.1, 6.3.2)
+- Conclusions per key issue (clause 7)
+
+## Study Scope and Assumptions
+
+- The report studies threats, requirements and solutions for Integrated Sensing and Communication (ISAC), building on the architecture in TR 23.700-14 (clause 1).
+- Focus is gNB-based sensing of aerial objects (e.g. drones), for public safety or on request of a management entity (UAV management, USS, UTM), without needing to identify the object (clause 1).
+- Two areas are covered: security of service operations and procedures, and privacy for sensing data collection, processing and exposure (clause 1).
+- Assumptions: TR 23.700-14 architecture; TS 33.501 5GS security is the baseline (clause 4).
+
+## Key Issues
+
+### KI#1: Sensing Service Authorization and Result Exposure (5.1)
+
+- Covers invocation, revocation and result exposure between the network and the sensing service consumer (related to KI#2 and KI#5 of TR 23.700-14).
+- Threats: unauthorized access to sensing service; tampering, injection, sniffing or replay on the consumer-to-NEF/SF connection.
+- Potential requirements: mutual authentication between consumer and NEF/SF; integrity, confidentiality and replay protection; authorization of sensing service requests.
+
+### KI#2: Security of Sensing Service Operations (5.2)
+
+- Covers NEF discovery/selection of SF, SF selection of sensing entity, and revocation triggered by the SF.
+- Threats: abuse of operations if not authorized; tampering, injection, replay or sniffing of control messages and sensing data between sensing entity and SF.
+- Potential requirements: authorization for sensing service operations; integrity, confidentiality and replay protection for the sensing entity to SF connection.
+
+### KI#3: Privacy for Sensing (5.3)
+
+- Sensing can collect and expose data about objects without their awareness; leaks could violate privacy.
+- Potential requirement: a mechanism to mitigate privacy threats. A note says this can be met by mechanisms outside 3GPP scope.
+
+### KI#4: Active Attacks in Sensing (5.4)
+
+- An attacker can generate radio signals (e.g. UAV micro-Doppler mimicry, noise, delayed/Doppler-shifted echo replay per reference [14]) to fake or hide aerial objects.
+- Threat: masked or simulated objects, hurting reliability, with consequences for air traffic control applications.
+- Potential requirement: the sensing system shall mitigate active attacks.
+
+### KI#5: Unauthorized Passive Sensing (5.5)
+
+- A non-collocated attacker receiver can passively exploit the operator's sensing signals without being detected, possibly from a better vantage point.
+- Scope is sensing signals only; communication signals are out of scope. Feasibility is not studied.
+- Potential requirement: unauthorized passive sensing should be mitigated.
+
+## Solutions to KI#1: Sensing Service Authorization (6.1)
+
+Table 6.0-1 maps solutions #1.1 to #1.7 to KI#1, #2.1 to #2.5 to KI#2, and #3.1, #3.2 to KI#3. No solutions exist for KI#4 and KI#5.
+
+### Solution #1.1: AF Request Authorization (6.1.1)
+
+- Assumes an external AF as consumer.
+- Mutual certificate-based TLS authentication between NEF and AF (TS 33.310 clause 6.1.3a profile; TLS profile per TS 33.210 clause 6.2).
+- The AF sends AF ID, OAuth 2.0 token and sensing parameters. The NEF validates the token and the AF subscription profile. The SF then checks parameters against operator policies (restricted zones/time) and resource availability.
+- Impacts: NEF does access authorization; SF does service authorization. Internal AF is not addressed.
+
+### Solution #1.2: NRF-Based Token Authorization (6.1.2)
+
+- Reuses the SBA framework; the NRF is the authorization check point.
+- The NEF discovers the SF via NRF and requests a token. The NRF checks whether the AF may access the SF, which sensing services are allowed, and optionally the sensing location. The token claims carry AF ID, allowed services and optional allowed location.
+- The SF verifies the token and performs sensing. Criteria follow the static authorization conclusions in TR 23.700-14.
+
+### Solution #1.3: Two-Level Authorization (6.1.3)
+
+- Level 1 is service access at the NEF, reusing OAuth 2.0 from TS 33.501 clause 12.
+- Level 2 is local-policy authorization at the Sensing Function using Sensing Profiles (allowed area, type, duration).
+- No new security mechanism. External AF only.
+
+### Solution #1.4: Consumer Connection Security (6.1.4)
+
+- External AF reaches the network only through the NEF; TS 33.501 clause 12 is reused.
+- Internal AF may access the SF directly; TS 33.501 clauses 13.1.0, 13.3.2.1 and 13.4 are reused for mutual authentication, authorization and protection.
+- OAuth token scope reuses clause 13.4.
+
+### Solution #1.5: OAuth-Based Authorization (6.1.5)
+
+- Bas
+--- more headings:
+### Solution #1.6: Authorization at the Sensing Function (6.1.6)
+### Solution #1.7: Authorization and Result Exposure Security (6.1.7)
+## Solutions to KI#2: Sensing Entity to Sensing Function Security (6.2)
+### Solution #2.1: NDS/IP Protection (6.2.1)
+### Solution #2.2: IPsec and DTLS (6.2.2)
+### Solution #2.3: Non-SBI Security (6.2.3)
+### Solution #2.4: Authentication and Authorization of Operations and Reporting (6.2.4)
+### Solution #2.5: Transport-Dependent Protection (6.2.5)
+## Solutions to KI#3: Privacy (6.3)
+## Conclusions (7)

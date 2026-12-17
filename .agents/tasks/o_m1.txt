@@ -1,0 +1,286 @@
+##### 28.533 (1 files, 18077 bytes)
+
+# 3GPP TS 28.533 V20.1.0 (2026-09) - Management and orchestration; Architecture framework
+
+## Feature Index
+
+- Management Services (MnS) as the building block of SBMA (clause 4.1)
+- MnS component types A, B, C and MnS producer profile / versioning (clauses 4.2, 4.3)
+- Management capability exposure governance (clause 4.4)
+- Management Function (MnF) concept (clause 4.5)
+- Management data analytics capability (clause 4.6)
+- MnS discovery (clause 4.7)
+- Multi-tenancy support (clause 4.8)
+- Access control: authentication and authorization services (clause 4.9, Annex D)
+- Producer/consumer model and interaction paradigms (clause 5.1)
+- Interaction with external orchestration and management systems / NFV-MANO (clause 5.2)
+- Deployment based on ZSM framework (clause 5.3)
+- Interaction with NWDAF (clause 5.4)
+- Multi-player interoperability and MnS exposure scenarios (clauses 5.5, 5.6)
+- Illustrative architecture reference model and management functions (Annex A.11, A.12)
+- Deployment examples (Annex A.1 to A.10)
+- Management capability and solution set overview (Annexes E, F)
+
+## Scope and Basis
+
+The specification defines the network management and orchestration architecture, the Service Based Management Architecture (SBMA), for 3GPP networks including network slicing (clause 1). Use cases and requirements are in TS 28.530. SBMA applies to 5G. Management of the 3GPP network is provided by management services that cover configuration, performance and fault supervision (Introduction)
+
+##### 28.312 (1 files, 27920 bytes)
+
+# 3GPP TS 28.312 V20.1.0 (2026-09) - Management and orchestration; Intent driven management services for mobile networks (Release 20)
+
+Note: large attribute-definition tables (clauses 6.2.1.4 and 6.2.2.2) and the YAML examples in Annex D (D.2 to D.14) are summarised from captions, headers and sample rows. Annex A (PlantUML source) only restates the procedures in clause 6.3.
+
+## Feature Index
+
+- Intent concept, intent types by user role and intent expectations (clause 4.1)
+- Intent driven MnS and intent translation (clauses 4.2.1 to 4.2.3)
+- Intent decomposition and traceability (clauses 4.2.4, 5.3.13)
+- Intent driven closed-loop and relation to rules and policies (clauses 4.3, 4.4)
+- Intent content model: expectation, targets, objects, context (clause 4.5)
+- Intent negotiation functionalities (clause 4.6, 5.3.9)
+- Intent handling state management (clause 4.7)
+- Scenario use cases and requirements (clause 5.1)
+- Generic intent lifecycle requirements (clause 5.2)
+- Intent handling capability query (clause 5.3.1)
+- Intent report (clause 5.3.2)
+- Intent fulfilment feasibility check (clause 5.3.3)
+- Intent-related conflicts (clause 5.3.4)
+- Intent exploration (clause 5.3.5)
+- Intent degradation based on expectation preference (clause 5.3.6)
+- Enablers for intent fulfilment, invariant guidance, AI/ML and CCL information (clause 5.3.7)
+- Intent utility function (clause 5.3.8, Annex H)
+- Negotiation on fulfilment of intents (clause 5.3.9)
+- Intent interpretation assistance informatio
+
+##### 28.881 (1 files, 21121 bytes)
+
+# 3GPP TR 28.881 V20.0.0 (2026-03) - Study on intent driven management service for mobile network phase 4 (Release 20)
+
+## Feature Index
+
+- Radio Service Intent Enhancements: reliability, civic area, assurance duration (clause 4.1)
+- Radio Network Intent Enhancements: RAN feature context, transient overload (clauses 4.2, 4.10)
+- Intent Decomposition Assistance and Reporting (clause 4.3)
+- Intent Traceability (clause 4.4)
+- Invariant Guidance in Intent Contexts (clause 4.5)
+- Intent Interpretation Assistance Information (clause 4.6)
+- Enhanced Intent Exploration (clause 4.7)
+- Intent Guarantee Requirements (clause 4.8)
+- Intent Handling Capability Configuration, Registration and Discovery (clause 4.9)
+- Enhanced Intent Feasibility Check with Recommendations (clause 4.11)
+- Overview of Intent Driven Management Functionalities (clause 4.12)
+- Intent Lifecycle Management State Transitions (clause 4.13)
+- Intent Expectation Satisfied Information (clause 4.14)
+- Interaction with AI/ML Management and Closed Control Loops (clause 4.15)
+- Natural Language Intent Translation (clause 4.16)
+- Core Network Service Intent Enhancements (clause 4.17)
+- Interaction with Network Digital Twin (clause 4.18)
+- Service Protection Intent (clause 4.19, no solution)
+- Intent Handling Function at ManagedElement (clause 4.20, no solution)
+
+## Scope (clause 1)
+
+Technical Report studying enhancements to intent driven management services (IDMS) for 5G Advanced: new targets and contexts for existing scenar
+
+##### 28.567 (1 files, 15067 bytes)
+
+# 3GPP TS 28.567 V20.1.0 (2026-09) - Management and orchestration; Management aspects of closed control loops (Release 20)
+
+Note: UML source annexes (A, B) and the OpenAPI references were not transcribed; the clause 6 attribute tables are summarised by purpose rather than field by field.
+
+## Feature Index
+
+- Closed Control Loop (CCL) concepts, steps and characteristic information (clause 4)
+- Dynamic control and composition of CCLs - DynCCL (clause 5.1)
+- CCL performance monitoring and consumer feedback - CCLPERF (clause 5.2)
+- CCL usage scenarios - CCLUSE (clause 5.3)
+- CCL conflict management and coordination - CONF (clause 5.4)
+- CCL decision escalation - ESC (clause 5.5)
+- CCL information model (clause 6)
+- Procedures (clause 7)
+- CCL performance metrics (clause 8)
+- Stage 3 solution set (clause 9)
+- Relations to other automation capabilities (Annex C)
+
+## Scope
+
+The specification covers concepts, use cases, requirements, information models and procedures for use, control, conflict management and coordination of closed control loops in network management (clause 1).
+
+## CCL Concepts and Overview (clause 4)
+
+- **Definition (3.1)**: A CCL is a management function that monitors and controls a set of managed entities and operates without intervention from a human operator or other management entity, other than possibly initial configuration.
+- **Functional steps (4.2)**: Monitoring/data collection, Analysis, Decision and Execution. Steps may be combined into a single manageme
+
+##### 28.104 (1 files, 20755 bytes)
+
+# 3GPP TS 28.104 V20.1.0 (2026-09) - Management and orchestration; Management Data Analytics (MDA)
+
+Note: large parameter/reference tables (enabling data and some analytics output tables) summarised from captions, headers and sample rows.
+
+## Feature Index
+
+- MDA Functionality and Service Framework (clause 5)
+- MDA in the Management Loop (clause 6)
+- Coverage Related Analytics (clauses 7.2.1, 8.4.1)
+- SLS Analysis (clauses 7.2.2, 8.4.2)
+- MDA Assisted Fault Management (clauses 7.2.3, 8.4.3)
+- MDA Assisted Energy Saving (clauses 7.2.4, 8.4.4)
+- MDA Assisted Mobility Management (clauses 7.2.5, 8.4.5)
+- MDA Assisted Critical Maintenance Management (clauses 7.2.6, 8.4.6)
+- Resource Related Analytics (clauses 7.2.7, 8.4.7)
+- Prediction and Statistics of Management Data (clauses 7.2.8, 8.4.8)
+- Correlation Analytics of Management Data (clauses 7.2.9, 8.4.10)
+- Traffic Steering (ATSSS) Analytics (clauses 7.2.10, 8.4.9)
+- Interference Analytics (clauses 7.2.11, 8.4.11)
+- MDA MnS: Request and Control (clauses 7.3.1, 9.3.2)
+- MDA MnS: Obtaining MDA Output (clauses 7.3.2, 9.3.3)
+- Filtering of Analytics Recommendations (clauses 7.3.3, 9.3.2)
+- Common Analytics Output Elements and Data Types (clauses 8.3, 8.5, 8.6)
+- MDA Information Model (clause 9)
+- MDA MnS Service Components (clause 10)
+- MDA Request and Reporting Workflow (clause 11)
+- RESTful HTTP Solution Set and OpenAPI (clause 12, Annex A)
+
+## MDA Functionality and Service Framework
+
+MDA is a foundational capability for managemen
+
+##### 28.313 (1 files, 18215 bytes)
+
+# 3GPP TS 28.313 V20.1.0 (2026-06) - Management and orchestration; Self-Organizing Networks (SON) for 5G networks
+
+Note: large measurement/parameter tables summarised from captions, headers and sample rows.
+
+## Feature Index
+
+- SON Deployment Models: Centralized, Distributed and Hybrid (clause 4.1)
+- Self-establishment of a New RAN NE (clauses 4.2, 6.1.2.2-6.1.2.3, 6.4.2.2, 8.3.2)
+- Distributed RACH Optimization (clauses 6.1.1.1, 6.4.1.1, 7.1.1, 8.2.1)
+- Distributed Mobility Robustness Optimization, MRO (clauses 6.1.1.2, 6.4.1.2, 7.1.2, 8.2.2)
+- ANR Management in NG-RAN (clauses 5.1.1, 6.1.1.3, 6.4.1.3, 7.1.4)
+- Distributed PCI Configuration and Re-configuration (clauses 6.1.1.4, 6.4.1.4, 7.1.3, 8.2.3)
+- Distributed Load Balancing Optimization, D-LBO (clauses 6.1.1.5, 6.4.1.5, 7.1.5, 8.2.4)
+- MRO for Conditional Handover, CHO (clauses 6.1.1.6, 6.4.1.6, 7.1.6)
+- MRO for DAPS Handover (clauses 6.1.1.7, 6.4.1.7, 7.1.7)
+- LTM and Conditional LTM Management (clauses 6.1.1.8, 6.4.1.8-6.4.1.9, 7.1.8)
+- Centralized PCI Configuration (clauses 6.1.2.1, 6.4.2.1, 7.2.1, 8.3.1)
+- RRM Resources Optimization for Network Slice Instances (clauses 6.1.2.4, 6.4.2.3, 7.2.2, 8.3.3)
+- Centralized Capacity and Coverage Optimization, CCO (clauses 6.1.2.5, 6.4.2.4, 7.2.3, 8.3.4)
+- Centralized Load Balancing Optimization, C-LBO (clauses 6.1.2.2, 6.4.2.5, 7.2.4)
+
+## Scope and Concept
+
+The spec defines concepts, use cases, requirements and procedures for SON functions in 5GS (clause 1). The SON algorith
+
+##### 28.886 (1 files, 7524 bytes)
+
+# 3GPP TR 28.886 V20.0.0 (2026-03) - Study on Management Data Analytics (MDA) phase 4 (Release 20)
+
+## Feature Index
+
+- MDA Scope Clarification for Closed Loop Control Management (clause 5.2.1)
+- Supported Domain Information in MDAFunction (clause 5.2.2)
+- Enhanced Mobility Performance Analysis for NSA Deployments (clause 5.3.1)
+- MDA Assisted Failure Resolution (clause 5.3.2)
+- Radio Resource Optimization Based on Per SSB Usage (clause 5.3.3)
+- RET and Transmission Power Analytics (clause 5.3.4)
+- Interference Cell Grouping Analytics (clause 5.3.5)
+- Consumer Indication of Preference Requirements (clause 5.3.6)
+- Conclusions and Recommendations (clause 6)
+
+## Scope and Background (clauses 1, 4)
+
+The study covers use cases, potential requirements and solutions for improvements to interoperability, improvements to the MDA framework, and new and enhanced analytics capabilities. MDA (defined in TS 28.104) processes and analyses network and service event and status data to provide analytics output, and can also recommend actions. Abbreviations introduced: CPA (Conditional PSCell Addition), CPC (Conditional PSCell Change), NSA, SN (Secondary Node).
+
+Improvements to interoperability (5.1, 6.1): no content was identified.
+
+## Improvements to the MDA Framework (clause 5.2)
+
+### Integration of Analytics with an Operator's Management System (5.2.1)
+- A network operator integrating MDAS into its automated management system needs to know which facilities MDAS provides and its mandatory o
+
+##### 28.896 (1 files, 6757 bytes)
+
+# 3GPP TR 28.896 V20.0.0 (2026-06) - Study on management enhancements related to NR MIMO
+
+## Feature Index
+
+- NR MIMO, SSB Beam, CD-SSB/NCD-SSB and CSI-RS Background (clause 4)
+- SSB Beam Modification for 3-D Coverage Optimization (clause 5.1.1)
+- SSB Beam Modification Along with User Distribution (clause 5.1.2)
+- Power Management for SSB Beam Optimization (clause 5.1.3)
+- Configuring the Number of SSB Beams (clause 5.1.4)
+- Activation/De-activation of SSB Beams (clause 5.1.5)
+- Enabling of NCD-SSB Configuration (clause 5.2.1)
+- Differentiated Configuration of CD-SSB and NCD-SSB (clause 5.2.2)
+- Conditionally Enabling NCD-SSB Configuration (clause 5.2.3)
+- CSI-RS Beam Type Configuration (clause 5.3.1)
+- CSI-RS Performance Measurements (clause 5.3.2)
+- Conclusions and Recommendations (clause 6)
+
+Note: the front matter (cover, contents, foreword boilerplate) was not read in full; all clauses from clause 1 onward were read.
+
+## Scope (clause 1)
+
+The study describes use cases, potential requirements and potential solutions for management enhancements related to NR MIMO, and gives conclusions and recommendations on next steps. The Introduction is marked FFS. Abbreviations: CD-SSB, NCD-SSB, CSI-RS, PBCH, SS, SSB.
+
+## Concepts and Background (clause 4)
+
+- NR MIMO (4.1): capacity gains come from beamforming and spatial multiplexing; the antenna array's horizontal and vertical aperture determine beam span, coverage area and cell shape.
+- SSB beam (4.2): SSB combines PSS, SSS and PBCH 
+
+##### 28.561 (1 files, 18924 bytes)
+
+# 3GPP TS 28.561 V20.2.0 (2026-09) - Management and orchestration; Management aspects of network digital twins (Release 20)
+
+## Feature Index
+
+- Network Digital Twin (NDT) concept and NDT MnS (clauses 3.1, 4.1, 4.2)
+- Relation of NDTs to network automation functions (clause 4.3)
+- NDT function and NDT job life-cycle management, NDTJob state model (clause 4.4)
+- Control and LCM of NDT jobs, synchronization with network (clause 5.1)
+- NDT support for network automation (clause 5.2)
+- NDT support for verification (clause 5.3)
+- NDT support for data generation (clause 5.4)
+- Advanced NDT capabilities: collaboration, external data, reporting methods, discovery (clause 5.5)
+- NDT management operations mapped to generic provisioning MnS (clause 6.1)
+- NDT information model: NDTFunction, NDTJob, NDTReport and data types (clause 6.2)
+- Attribute definitions (clause 6.3)
+- NDT management procedures (clause 6.4) and common notifications (clause 6.5)
+- RESTful HTTP-based solution set (clause 7.1)
+- NDT function in RAN, cross and CN domains (Annex B)
+
+## Scope
+
+The spec defines terms and concepts of Network Digital Twin, plus use cases, requirements and solutions for NDTs within the 3GPP management system. It applies to the service based management architecture (clause 1).
+
+Note: large attribute tables (clause 6.3.1) are summarised from the rows read; PlantUML source (Annex A) and the change history (Annex C) are summarised only briefly.
+
+## NDT Concept and NDT Management Service (clauses
+
+##### 28.883 (1 files, 7481 bytes)
+
+# 3GPP TR 28.883 V20.0.0 (2026-03)
+
+**Technical Report**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Management and orchestration; Study on management aspects of Network Digital Twins Phase 2 (Release 20)
+
+---
+
+## Document Overview
+
+This study covers use cases, potential requirements and potential solutions that enhance the Network Digital Twin (NDT) management defined in TS 28.561. The areas are interaction with network and automation functions, collaboration of multiple NDTs, data collection to support NDTs, and other new use cases. Conclusions and recommendations for normative work are in clause 6. The report is informative only.
+
+## Scope and Background (clauses 1 and 4)
+
+- An NDT is a replica of a mobile network, used to learn how the real network would behave in given scenarios without changing it. It must model network behaviour well enough that its results approximate the real network.
+- NDT management capabilities from TS 28.561 apply: control and life cycle management of NDTs, support for network automation, verification, data generation, and advanced NDT capabilities.
+- Related specs: TS 28.312 (intent driven management), TS 28.532 (generic management services), TS 38.300 (NR/NG-RAN).
+
+## Use Cases, Requirements and Solutions (clause 5)
+
+### UC#1: NDT support for intent pre-evaluation (5.1)
+
+- The NDT Function (NDTF) supports the Intent Handling Function (IHF) in intent feasibility check and intent exploration, pe

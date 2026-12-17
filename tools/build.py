@@ -39,12 +39,37 @@ def esc(s):
 
 def inline(s):
     s = esc(s)
-    s = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", r'<img alt="\1" src="\2" />', s)
+    s = re.sub(r'!\[([^\]]*)\]\(([^)\s]+)(?:\s+"[^"]*")?\)',
+               r'<img alt="\1" src="\2" loading="lazy" decoding="async" />', s)
     s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', s)
     s = re.sub(r"`([^`]+)`", r"<code>\1</code>", s)
     s = re.sub(r"\*\*([^*]+)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"\*([^*]+)\*", r"<em>\1</em>", s)
     return s
+
+
+FIG_RE = re.compile(r'^\s*!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)\s*$')
+USED_GLOSS_IDS = set()
+
+
+def attr_esc(s):
+    return esc(s).replace('"', "&quot;")
+
+
+def slug_id(t):
+    return re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")
+
+
+def li_html(item):
+    """List item; items starting with **Term** get id="g-<slug>" (first use only) for glossary anchors."""
+    id_attr = ""
+    m = re.match(r"^\*\*([^*]+)\*\*", item)
+    if m:
+        gid = "g-" + slug_id(m.group(1))
+        if gid != "g-" and gid not in USED_GLOSS_IDS:
+            USED_GLOSS_IDS.add(gid)
+            id_attr = f' id="{gid}"'
+    return f"<li{id_attr}>" + inline(item) + "</li>"
 
 
 def render_table(rows):
@@ -110,7 +135,7 @@ def md_to_html(md):
                        and not re.match(r"^\s*\d+\.\s+", lines[i])):
                     item += " " + lines[i].strip()
                     i += 1
-                buf.append("<li>" + inline(item) + "</li>")
+                buf.append(li_html(item))
             out.append("<ul>" + "".join(buf) + "</ul>")
             continue
         if re.match(r"^\s*\d+\.\s+", line):
@@ -125,6 +150,13 @@ def md_to_html(md):
                     i += 1
                 buf.append("<li>" + inline(item) + "</li>")
             out.append("<ol>" + "".join(buf) + "</ol>")
+            continue
+        fg = FIG_RE.match(line)
+        if fg:
+            cap = f"<figcaption>{esc(fg.group(3))}</figcaption>" if fg.group(3) else ""
+            out.append(f'<figure class="fig"><img alt="{attr_esc(fg.group(1))}" src="{esc(fg.group(2))}" '
+                       f'loading="lazy" decoding="async" />{cap}</figure>')
+            i += 1
             continue
         buf = [line]
         i += 1
@@ -176,13 +208,14 @@ def parse_page_config(html_text):
     if not m:
         return None
     cfg = m.group(1)
-    md = re.search(r'md\s*:\s*"([^"]+)"', cfg)
-    key = re.search(r'key\s*:\s*"([^"]+)"', cfg)
+    md = re.search(r'"?\bmd"?\s*:\s*"([^"]+)"', cfg)
+    key = re.search(r'"?\bkey"?\s*:\s*"([^"]+)"', cfg)
     return (md.group(1) if md else None, key.group(1) if key else None)
 
 
 DOC_RE = re.compile(r'(<article class="doc" id="doc">)(.*?)(</article>)', re.S)
 TOC_RE = re.compile(r'(<nav class="toc" id="toc">)(.*?)(</nav>)', re.S)
+TOC_M_RE = re.compile(r'(<nav class="toc" id="toc-m">)(.*?)(</nav>)', re.S)
 
 
 def process(path):
@@ -200,6 +233,7 @@ def process(path):
     with open(md_path, "r", encoding="utf-8") as f:
         md = f.read()
 
+    USED_GLOSS_IDS.clear()
     doc_html = md_to_html(md)
     doc_html, toc_html = build_toc(doc_html)
     if key and key in TOPIC_BY_KEY:
@@ -211,11 +245,13 @@ def process(path):
         return False, "no #doc block"
     text = DOC_RE.sub(lambda m: m.group(1) + "\n<!-- prerendered -->\n" + doc_html + "\n" + m.group(3), text, count=1)
 
-    # pre-fill TOC too
+    # pre-fill TOC too (desktop sidebar and the collapsible mobile copy)
     if TOC_RE.search(text):
         text = TOC_RE.sub(lambda m: m.group(1) + toc_html + m.group(3), text, count=1)
+    if TOC_M_RE.search(text):
+        text = TOC_M_RE.sub(lambda m: m.group(1) + toc_html + m.group(3), text, count=1)
 
-    with open(path, "w", encoding="utf-8") as f:
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
         f.write(text)
     return True, f"rendered {md_file}" + (f" (+related)" if key in TOPIC_BY_KEY else "")
 

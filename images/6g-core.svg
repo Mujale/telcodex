@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="Arial, Helvetica, sans-serif">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" font-family="Arial, Helvetica, sans-serif">
+  <title>6G core network overview</title>
+  <desc>Original diagram of the 6G core network functions and their service-based connections.</desc>
   <defs>
     <linearGradient id="busc" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/>

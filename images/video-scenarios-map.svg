@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Scenarios in the video study</title>
+<desc id="d">Stereoscopic 3D, photography, multi-bit-rate delivery, pose correction, alpha, depth and segmentation.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="300" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Scenarios in the video study</text>
+<text x="24" y="54" class="s" text-anchor="start">TR 26.966</text>
+<rect x="24.0" y="72" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="133" y="112" class="l" text-anchor="middle">Stereoscopic 3D</text>
+<text x="133" y="128" class="s" text-anchor="middle">Streaming and low delay.</text>
+<rect x="255.5" y="72" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="364" y="112" class="l" text-anchor="middle">High quality photography</text>
+<text x="364" y="128" class="s" text-anchor="middle">Still images.</text>
+<rect x="487.0" y="72" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="596" y="112" class="l" text-anchor="middle">Multi-bit-rate delivery</text>
+<text x="596" y="128" class="s" text-anchor="middle">Efficiency.</text>
+<rect x="718.5" y="72" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="827" y="112" class="l" text-anchor="middle">Pose correction</text>
+<text x="827" y="128" class="s" text-anchor="middle">Optimisation.</text>
+<rect x="24.0" y="170" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="133" y="210" class="l" text-anchor="middle">Alpha</text>
+<text x="133" y="226" class="s" text-anchor="middle">Changeable background.</text>
+<rect x="255.5" y="170" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="364" y="210" class="l" text-anchor="middle">Depth</text>
+<text x="364" y="226" class="s" text-anchor="middle">Refocusable video.</text>
+<rect x="487.0" y="170" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="596" y="210" class="l" text-anchor="middle">Segmentation</text>
+<text x="596" y="226" class="s" text-anchor="middle">Semantic maps.</text>
+</svg>

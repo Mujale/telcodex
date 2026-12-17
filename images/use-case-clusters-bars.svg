@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 382" width="960" height="382" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Use cases per cluster</title>
+<desc id="d">A bar chart of use case counts: AI 62, industry 30, sensing 27, ubiquitous connectivity 21, immersive 19, other 5, massive 3.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="382" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Use cases per cluster</text>
+<text x="24" y="54" class="s" text-anchor="start">Counts as stated in the layout of the use case study</text>
+<text x="280" y="100" class="l" text-anchor="end">AI</text>
+<rect x="290" y="84" width="540" height="22" rx="5" fill="url(#gr)"/>
+<text x="838" y="100" class="s" text-anchor="start">62 use cases</text>
+<text x="280" y="134" class="l" text-anchor="end">Industry and verticals</text>
+<rect x="290" y="118" width="261" height="22" rx="5" fill="url(#gr)"/>
+<text x="559" y="134" class="s" text-anchor="start">30 use cases</text>
+<text x="280" y="168" class="l" text-anchor="end">Integrated sensing</text>
+<rect x="290" y="152" width="235" height="22" rx="5" fill="url(#gr)"/>
+<text x="533" y="168" class="s" text-anchor="start">27 use cases</text>
+<text x="280" y="202" class="l" text-anchor="end">Ubiquitous connectivity</text>
+<rect x="290" y="186" width="183" height="22" rx="5" fill="url(#gr)"/>
+<text x="481" y="202" class="s" text-anchor="start">21 use cases</text>
+<text x="280" y="236" class="l" text-anchor="end">Immersive communication</text>
+<rect x="290" y="220" width="165" height="22" rx="5" fill="url(#gr)"/>
+<text x="463" y="236" class="s" text-anchor="start">19 use cases</text>
+<text x="280" y="270" class="l" text-anchor="end">Other use cases</text>
+<rect x="290" y="254" width="44" height="22" rx="5" fill="url(#gr)"/>
+<text x="342" y="270" class="s" text-anchor="start">5 use cases</text>
+<text x="280" y="304" class="l" text-anchor="end">Massive communication</text>
+<rect x="290" y="288" width="26" height="22" rx="5" fill="url(#gr)"/>
+<text x="324" y="304" class="s" text-anchor="start">3 use cases</text>
+<text x="480" y="370" class="s" text-anchor="middle">Bar length is relative to the largest cluster.</text>
+</svg>

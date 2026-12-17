@@ -1,0 +1,739 @@
+======== 22.179 33957
+# 3GPP TS 22.179 V21.0.0 (2026-09) - Mission Critical Push To Talk (MCPTT); Stage 1
+
+Note: Many requirements originally in this TS (group management, affiliation, broadcast, regrouping, emergency alert, location, security, recording, user profile, etc.) are marked "Void" because they were moved to TS 22.280 (MCCoRe); Annex A1 maps old to new numbers. Only clauses with live text are described below.
+
+## Feature Index
+
+- MCPTT Service Overview and Scope (clauses 1, 4.1, 4.2)
+- Group Affiliation, Call and Transmission Model (clause 4.3)
+- Request Handling and Queuing Concepts (clause 4.4)
+- MCPTT User, MCPTT UE and User Profile Model (clause 4.5)
+- MCPTT Priority Model (clause 4.6, 6.8)
+- MCPTT Identifiers and Aliases (clause 4.7)
+- Receiving from Multiple MCPTT Calls (clause 5.5)
+- Private Calls with Floor Control (clause 5.6)
+- Private Calls without Floor Control (on-network) (clause 6.7)
+- Private Call Call-Back Request (clause 6.7.6)
+- Emergency and Imminent Peril Priority Concepts (clauses 5.7, 6.8.7)
+- MCPTT Emergency Private Call (clauses 5.7.2.3, 6.8.7.2)
+- Interaction between Group and Private Calls (clauses 5.15, 6.14)
+- Group Call Commencement Modes and Acknowledgement (clause 6.2.1)
+- Floor Control (clause 6.2.3)
+- Override (clause 6.2.3.3)
+- Transmit Time Limit (clause 6.2.3.5)
+- Audio Cut-in Groups (clause 6.2.3.6)
+- Multi-talker Control Groups (clause 6.2.3.7)
+- Call Termination and Hang Time (clauses 6.2.4, 6.4.9)
+- Group Regrouping and User Regrouping Concepts (clause 6.6)
+- Audio Performance KPIs: Access Time, Mouth-to-Ear Latency, Late Call Entry (clause 6.15)
+- Audio / Voice Quality (clauses 5.14, 6.15.5)
+- Ambient Listening (clause 6.16.2)
+- Remotely Initiated MCPTT Call (clause 6.16.3)
+- Interaction with Telephony Services (clause 6.17)
+- Interworking with Non-3GPP PTT Systems: P25, TETRA, Legacy LMR (clause 6.18.3)
+- Interworking with GSM-R (clause 6.18.4)
+- Ad hoc Group Calls: Forwarding and First-to-Answer (clause 6.20)
+- Off-Network MCPTT Operation (clause 7)
+- Scalability Guide (Annex C)
+
+## MCPTT Service Overview and Scope
+
+Clause 1 defines the scope: service requirements for the MCPTT Service, which builds on Group Communication System Enablers and Proximity Services (ProSe), with additional MCPTT-specific requirements. It serves publ
+--- more headings:
+## Group Affiliation, Call and Transmission Model
+## Request Handling and Queuing Concepts
+## MCPTT User, MCPTT UE and User Profile Model
+## MCPTT Priority Model
+## MCPTT Identifiers and Aliases
+## Receiving from Multiple MCPTT Calls
+## Private Calls with Floor Control
+## Private Calls without Floor Control (on-network)
+## Private Call Call-Back Request
+## Emergency and Imminent Peril Priority Concepts
+## MCPTT Emergency Private Call
+## Interaction between Group and Private Calls
+## Group Call Commencement Modes and Acknowledgement
+## Floor Control
+## Override
+## Transmit Time Limit
+## Audio Cut-in Groups
+## Multi-talker Control Groups
+## Call Termination and Hang Time
+## Group Regrouping and User Regrouping Concepts
+## Audio Performance KPIs: Access Time, Mouth-to-Ear Latency, Late Call Entry
+## Audio / Voice Quality
+## Ambient Listening
+## Remotely Initiated MCPTT Call
+## Interaction with Telephony Services
+## Interworking with Non-3GPP PTT Systems: P25, TETRA, Legacy LMR
+## Interworking with GSM-R
+## Ad hoc Group Calls: Forwarding and First-to-Answer
+## Off-Network MCPTT Operation
+## Scalability Guide
+## Definitions
+## Document Change History
+======== 22.280 43645
+# 3GPP TS 22.280 V21.0.0 (2026-09) - Mission Critical Services Common Requirements (MCCoRe); Stage 1
+
+Note: Annexes A to C (applicability tables) and Annex F (change history) are large tables, summarised from captions, headers and sample rows.
+
+## Feature Index
+
+- Scope and MCCoRe rationale (clauses 1, 4)
+- Group communications: general, status, configuration, affiliation, hierarchy (5.1, 6.1, 6.4)
+- Charging (5.1.8, 5.5.2)
+- Emergency Alert triggered by Location (5.1.9)
+- Broadcast Groups (5.2, 6.5, 7.5)
+- Late communication entry (5.3)
+- Receiving from multiple communications (5.4)
+- Priority, Emergency and Imminent Peril (5.6, 6.8, 7.6, 7.7)
+- MCX Service User ID, UE management, User Profile (5.7 to 5.9, 6.9, 6.10)
+- Functional alias (5.9a)
+- Multiple devices (5.10, 6.11)
+- Location (5.11, 6.12, 7.8)
+- Security (5.12, 6.13, 7.9)
+- Media quality, relay and gateway (5.13 to 5.15, 6.18)
+- Mission Critical Organization control and partner system configuration sharing (5.16)
+- Administration (5.17, 6.1, 6.3)
+- Open interfaces (5.18)
+- Media forwarding and receipt notification (5.19, 5.20)
+- Remote initiation/termination, call hold and resume (5.21)
+- Queuing and notification (6.2, 6.19)
+- Dynamic regrouping and dynamic group participation (6.6)
+- Private Communication (5.5, 6.7)
+- Discreet and ambient listening (6.15.1, 6.15.2)
+- Recording and audit (6.15.4, 7.14)
+- Ad hoc Group Communication and Ad hoc Group Emergency Alert (6.15.5, 6.15.6, 7.16)
+- Telephony interaction and interworking (6.16, 6.17)
+- Off-network operation (clause 7)
+- Inter-MCX Service interworking (clause 8)
+- Air ground air communication (clause 9, Annex D)
+- IOPS mode (clause 10)
+- Applicability annexes and variables (Annexes A, B, C, E)
+
+## Scope and Rationale
+
+TS 22.280 gathers stage 1 requirements common to two or more mission critical services: MCPTT (TS 22.179), MCVideo (TS 22.281) and MCData (TS 22.282) (clause 1). The services build on Group Communication System Enablers and Proximity Services and can serve public safety, maritime, utilities and railways. The requirements do not apply to GSM or UMTS.
+
+- Rationale (4.1): requirements common to MCPTT and later services were moved from TS 22.179 into this spec. Moved requirements are voided in TS 22.179.
+- Creation process (4.2): each r
+--- more headings:
+## Group Communications: General, Status, Configuration, Affiliation
+## Charging
+## Emergency Alert Triggered by Location (5.1.9)
+## Broadcast Groups
+## Late Communication Entry (5.3)
+## Receiving from Multiple Communications (5.4)
+## Priority, Emergency and Imminent Peril
+## MCX Service User ID, UE Management and User Profile
+## Functional Alias (5.9a)
+## Multiple Devices (5.10, 6.11)
+## Location
+## Security
+## Media Quality, Relay and Gateway
+## Control and Management by Mission Critical Organizations (5.16)
+## Administration (5.17, 6.1, 6.3)
+## Open Interfaces (5.18)
+## Media Forwarding and Receipt Notification
+## Remote Initiation, Remote Termination, Call Hold and Resume (5.21)
+## Queuing and Notification
+## Dynamic Regrouping and Dynamic Group Participation (6.6)
+## Private Communication (5.5, 6.7)
+## Discreet and Ambient Listening (6.15.1, 6.15.2)
+## Recording and Audit (6.15.4, 7.14)
+## Ad hoc Group Communication and Ad hoc Group Emergency Alert
+## Telephony Interaction and Interworking
+## Off-Network Operation (Clause 7)
+## Inter-MCX Service Interworking (Clause 8)
+## Air Ground Air Communication (Clause 9, Annex D)
+## IOPS Mode (Clause 10)
+## Applicability Annexes and Variables
+======== 23.280 175250
+# 3GPP TS 23.280 V20.5.1 (2026-10) - Common functional architecture to support mission critical services; Stage 2
+
+## Feature Index
+
+- Scope and Applicability (clause 1)
+- Introduction and Key Definitions (clauses 3, 4)
+- Assumptions: Service Continuity and Trust Domain (clause 5.1)
+- Architectural Requirements: Profiles, Affiliation, Bearer Management, Migration, Interconnection, Priorities, Recording, MC Gateway UE, ACM (clause 5.2)
+- Business Relationships (clause 6)
+- Functional Model, Entities and Reference Points (clause 7)
+- Identities and Their Relationships (clause 8)
+- Deployment Models for On-network, Off-network and Roaming (clause 9)
+- MC Service Configuration: UE, User Profile, Group, Functional Alias (clause 10.1)
+- Group Management and Regrouping (clause 10.2)
+- Pre-established Session (clause 10.3)
+- Use of UE-to-Network Relay (clause 10.5)
+- User Authentication, Authorization and Migration Authorization (clause 10.6)
+- Use of MBMS Transmission, FEC and ROHC (clause 10.7)
+- Affiliation and De-affiliation (clause 10.8)
+- Location Management (clause 10.9)
+- Emergency Alert: On-network, Off-network, Ad hoc Group (clause 10.10)
+- MC Service Resource Management (clause 10.11)
+- Priority Management (clause 10.12)
+- Functional Alias Management (clause 10.13)
+- Generic Procedures for Interconnection (clause 10.14)
+- Preconfigured Regrouping (clause 10.15)
+- Generic Procedures for Migration (clause 10.16)
+- Sharing Administrative Configuration between Interconnected MC Systems (ACM) (clause 10.17)
+- Recording and Replay (clause 10.18)
+- Disabling and Re-enabling of MC Service UE (clause 10.19)
+- MC Service UE ID Retrieval (clause 10.20)
+- MC Gateway UE (clause 11)
+- Configuration Data for MC Services (Annex A)
+- Service Continuity (Annex B), Application Priority (Annex C), MC Gateway UE Selection (Annex D), MC Gateway UE Routing Capabilities (Annex E)
+
+## Scope and Applicability (clause 1)
+
+The document specifies the common functional architecture, procedures and information flows needed to support mission critical (MC) services, including the common services core. Service requirements come from TS 22.179, 22.280, 22.281 and 22.282. It applies primarily to MC services over E-UTRAN with EPC (TS 23.401). Dispatch and administrative functions can also run
+--- more headings:
+## Introduction (clause 4)
+## Key Definitions (clause 3.1)
+## Assumptions (clause 5.1)
+### Service Continuity (clause 5.1.1)
+### Trust Domain (clause 5.1.2)
+## Architectural Requirements (clause 5.2)
+### General Requirements (clause 5.2.1)
+### PLMN Change (clause 5.2.2)
+### UE-to-Network Relay MC Service (clause 5.2.3)
+### MC Service User Profile Requirements (clause 5.2.4)
+### Recording Admin and Replay Service User Profile Requirements (clause 5.2.4a)
+### Group Affiliation and De-affiliation (clause 5.2.5)
+### GCS AS Requirements (clause 5.2.6)
+### Bearer Management (clause 5.2.7)
+### External Applications (clause 5.2.8)
+### Migration (clause 5.2.9)
+### Interconnection (clause 5.2.10)
+### Use of Priorities (clause 5.2.11)
+### Recording and Replay (clause 5.2.12)
+### MC Gateway UE (clause 5.2.13)
+### Sharing Administrative Configuration (clause 5.2.14)
+## Business Relationships (clause 6)
+## Functional Model (clause 7)
+### Planes and Principles (clauses 7.1 and 7.2)
+### On-network Functional Model (clause 7.3.1)
+### Off-network Functional Model (clause 7.3.2)
+## Functional Entities (clause 7.4)
+### Common Services Core (clause 7.4.2.2)
+### MC Service Entities (clause 7.4.2.3)
+### Recording and Replay Entities (clause 7.4.2.4)
+### Administrative Configuration Management (clause 7.4.2.5)
+### MC Service UE Management (clause 7.4.2.6)
+### Signalling Control Plane Entities (clause 7.4.3)
+## Reference Points (clause 7.5)
+### Application Plane Reference Points (clause 7.5.2)
+### Signalling Control Plane Reference Points (clause 7.5.3)
+## Identities (clause 8)
+### Application Plane Identities (clause 8.1)
+### SIP Signalling Control Plane Identities (clause 8.2)
+### Relationships between Identities (clause 8.3)
+======== 23.379 29606
+# 3GPP TS 23.379 V20.4.0 (2026-09) - Functional architecture and information flows to support Mission Critical Push To Talk (MCPTT); Stage 2 (Release 20)
+
+Note: Large configuration tables (Annex A) are summarised from captions, headers and sample rows. The change history (Annex C) was skimmed only; it is not feature content.
+
+## Feature Index
+
+- MCPTT service scope, architectural requirements and bearer management (clauses 1, 4, 5)
+- Functional model, entities and reference points MCPTT-1 to MCPTT-10, IWF-1 (clause 7)
+- Service configuration, authentication, affiliation and functional alias activation (clauses 10.1 to 10.3a)
+- MCPTT group selection, including remote change by an authorized user (clause 10.4)
+- Pre-established sessions (clause 10.5)
+- On-network group call: pre-arranged and chat models, late entry, rejoin, leave (clause 10.6.2.3)
+- Group calls across multiple MCPTT systems, regroup and group merging (clause 10.6.2.4)
+- Broadcast group calls (clause 10.6.2.5)
+- Emergency and imminent peril group calls and emergency alert (clause 10.6.2.6)
+- Location of current talker (clause 10.6.2.7)
+- Preconfigured and user regroup procedures (clauses 10.6.2.9 to 10.6.2.11)
+- Off-network group call (clause 10.6.3)
+- Private call: on-network, multi-system, emergency, off-network (clause 10.7)
+- Private call callback request (clause 10.7.4)
+- Private call forwarding (clause 10.7.5)
+- Private call transfer (clause 10.7.6)
+- Floor control: on-network, multi-server, audio cut-in, multi-talker, unicast media stop/resume (clause 10.9.1)
+- Floor control: off-network (clause 10.9.2)
+- MBMS transmission, call connect/disconnect over MBMS, bearer switching, application paging (clause 10.10)
+- Media plane with partner MCPTT systems (clause 10.12)
+- Location information (clause 10.13)
+- Ambient listening call (clause 10.14)
+- First-to-answer call (clause 10.15)
+- Remotely initiated MCPTT call (clause 10.16)
+- Support for multiple devices (clause 10.17)
+- Ad hoc group call: single and multiple MC systems (clause 10.19)
+- Configuration data: UE, user profile, group, service (Annex A)
+- Local UE settings (Annex B)
+
+## Scope, Introduction and Architectural Requirements (clauses 1, 4, 5, 6)
+
+- The TS specifies the functional architecture, procedures and information flows for th
+--- more headings:
+## Functional Model, Entities and Reference Points (clause 7)
+## Service Configuration, Authentication, Affiliation and Functional Aliases (clauses 10.1 to 10.3a, 10.17, 10.18)
+## Group Selection (clause 10.4)
+## Pre-established Session (clause 10.5)
+## On-Network Group Call (clause 10.6.2)
+## Off-Network Group Call (clause 10.6.3)
+## Private Call (clause 10.7)
+## Private Call Callback (clause 10.7.4)
+## Private Call Forwarding (clause 10.7.5)
+## Private Call Transfer (clause 10.7.6)
+## Floor Control, On-Network (clause 10.9.1)
+## Floor Control, Off-Network (clause 10.9.2)
+## MBMS Transmission and Resource Management (clauses 10.10, 10.11, 10.12)
+## Location Information (clause 10.13)
+## Ambient Listening Call (clause 10.14)
+## First-to-Answer Call (clause 10.15)
+## Remotely Initiated MCPTT Call (clause 10.16)
+## Ad Hoc Group Call (clause 10.19)
+## Configuration Data (Annex A)
+## Local UE Settings (Annex B)
+======== 23.281 26081
+# 3GPP TS 23.281 V20.5.1 (2026-10) - Functional architecture and information flows to support Mission Critical Video (MCVideo); Stage 2 (Release 20)
+
+Note: Information-element tables and the Annex A configuration tables are summarised from captions, headers and sample rows. Annex B (change history) is not summarised as a feature.
+
+## Feature Index
+
+- Scope and service overview (clauses 1, 4)
+- Architectural requirements: media routing, affiliation, device inventory and discovery, bearer management (clause 5)
+- MCVideo functional model, entities and reference points MCVideo-1 to MCVideo-10 (clause 6)
+- On-network group call: pre-arranged, chat, broadcast (clause 7.1.2)
+- Emergency and imminent peril group calls, emergency alert (clauses 7.1.2.5 to 7.1.2.7)
+- Group call handling with preconfigured regroup (clause 7.1.2.8)
+- Off-network group communications (clause 7.1.3)
+- Private call, on-network and off-network (clause 7.2)
+- Video pull (clause 7.3)
+- Video push, including remotely initiated push (clause 7.4)
+- Capability information sharing (clause 7.5)
+- Ambient viewing call (clause 7.6)
+- Transmission control, on-network and off-network (clause 7.7)
+- Service configuration, affiliation, functional alias (clauses 7.8, 7.9, 7.9a)
+- MBMS transmission (clause 7.10)
+- Authentication, multiple devices, location, resource management (clauses 7.12 to 7.15)
+- MCVideo client query (clause 7.16)
+- MCVideo adaptation during communication (clause 7.17)
+- ProSe capabilities for off-network operation (clause 7.18)
+- Ad hoc group call (clause 7.19)
+- Configuration data (Annex A)
+
+## Scope and Introduction (clauses 1, 4)
+
+The specification defines the functional model, procedures and information flows for the mission critical video service. It covers MCVideo group streaming and private streaming, in on-network and off-network modes. It is based on the common functional architecture for mission critical services (TS 23.280) and primarily on E-UTRAN access and EPC (clause 1). The service targets public safety and also commercial users such as utilities and railways. MCVideo supports group calls where each user can obtain arbitrated permission to stream video, and private calls between two users (clause 4).
+
+## Architectural Requirements (clause 5)
+
+### Media Routing (clause 5
+--- more headings:
+### Group Affiliation, Device Inventory and Discovery (clauses 5.2 to 5.4)
+### Bearer Management (clause 5.5)
+## Functional Model (clause 6)
+### Functional Entities (clause 6.2)
+### Reference Points (clause 6.3)
+## On-Network Group Call (clause 7.1.2)
+### Information Flows (clause 7.1.2.2)
+### Group Call Models (clause 7.1.2.3)
+### Broadcast Group Call (clause 7.1.2.4)
+### Emergency and Imminent Peril (clause 7.1.2.5)
+### Preconfigured Regroup Handling (clause 7.1.2.8)
+## Off-Network Group Communications (clause 7.1.3)
+## Private Call (clause 7.2)
+### On-Network (clause 7.2.2)
+### Off-Network (clause 7.2.3)
+## Video Pull (clause 7.3)
+## Video Push (clause 7.4)
+## Capability Information Sharing (clause 7.5)
+## Ambient Viewing Call (clause 7.6)
+## Transmission Control (clause 7.7)
+### On-Network (clause 7.7.1)
+### Off-Network (clause 7.7.2)
+## Service Configuration, Affiliation and Functional Alias (clauses 7.8, 7.9, 7.9a)
+## MBMS Transmission (clause 7.10)
+## Authentication, Multiple Devices, Location, Resources (clauses 7.12 to 7.15)
+## MCVideo Client Query (clause 7.16)
+## MCVideo Adaptation (clause 7.17)
+## ProSe Use for Off-Network (clause 7.18)
+## Ad Hoc Group Call (clause 7.19)
+### Concept (clause 7.19.1)
+### Information Flows (clause 7.19.2)
+### Procedures in a Single System (clause 7.19.3.1)
+### Procedures Across Multiple MC Systems (clause 7.19.3.2)
+## Configuration Data (Annex A)
+======== 23.282 27675
+# 3GPP TS 23.282 V20.3.1 (2026-10) - Functional architecture and information flows to support Mission Critical Data (MCData); Stage 2 (Release 20)
+
+Note: Information flow tables and Annex A configuration tables are summarised from captions, headers, parameter names and sample rows. Clause numbers refer to clauses actually read.
+
+## Feature Index
+
+- MCData service suite scope: SDS, file distribution, data streaming, IP connectivity (clauses 1, 4)
+- Transmission control, lossless communication and congestion handling (5.1)
+- Reception control, deferred delivery and auto-receive (5.2)
+- Short Data Service capability (5.3, 7.4)
+- File distribution capability (5.4, 7.5)
+- Data streaming capability (5.5, 6.7)
+- MCData group affiliation and de-affiliation (5.6, 7.2)
+- Conversation management (5.7, 7.8)
+- Bearer management and QoS (5.8)
+- Disposition and delivery notification (5.9, 5.14)
+- MCData message store (5.10, 6.4.3.3, 7.13)
+- IP connectivity (5.11, 6.8, 7.14)
+- MBMS delivery: MB2, xMB, MBMS user services (5.12, 5.13, 7.3)
+- Functional model, entities and reference points (6)
+- Emergency and imminent peril SDS/FD communications (7.4.2, 7.5.2)
+- Transmission and reception control procedures (7.6)
+- Communication release (7.7)
+- Enhanced status (7.9)
+- Emergency alert, authentication, resource management, location (7.10 to 7.12, 7.15)
+- Off-network MCData using ProSe (7.4.3, 7.5.3, 7.16)
+- Ad hoc group data communication (7.17)
+- MCData configuration data (Annex A)
+- Transmission control arbitration (Annex B)
+- Message storage area example and MSRP recording model (Annexes D, E)
+
+## Scope and Service Suite
+
+- MCData is a suite of services built on the common MC architecture of TS 23.280, with sub-services short data service (SDS), file distribution (FD), data streaming (DS) and IP connectivity (clause 1).
+- Data streaming procedures are explicitly not covered (clause 1 note). The DS functional model is informational only (6.7.1).
+- MCData features: conversation management, transmission and reception control, communication release, enhanced status (clause 1).
+- Applies primarily to E-UTRAN access based on EPC (TS 23.401). Some application functions may run over non-3GPP access with no extra functionality specified (clause 1, 4).
+- The architecture reuses IMS (TS 2
+--- more headings:
+## Transmission and Reception Control (5.1, 5.2, 6.3, 7.6)
+## Short Data Service (SDS)
+### Capability (5.3, 7.4.1)
+### On-network procedures (7.4.2)
+### Emergency and imminent peril SDS (7.4.2.2 to 7.4.2.12)
+### Off-network SDS (7.4.3)
+## File Distribution (FD)
+### Capability (5.4, 6.6)
+### On-network procedures (7.5.2)
+### Off-network FD (7.5.3)
+## Data Streaming (5.5, 6.7)
+## Conversation Management (5.7, 7.8)
+## Enhanced Status (7.9)
+## Group Affiliation and De-affiliation (5.6, 7.2)
+## Bearer Management and QoS (5.8)
+## Disposition and Delivery Notification (5.9, 5.14)
+## MCData Message Store (5.10, 6.4.3.3 to 6.4.3.6, 7.13)
+## IP Connectivity (5.11, 6.8, 7.14)
+## MBMS Delivery (5.8.4, 5.12, 5.13, 7.3)
+## Communication Release (7.7)
+## Emergency Alert, Authentication, Resources, Location (7.10 to 7.12, 7.15)
+## Functional Model, Entities and Reference Points (6)
+## Ad Hoc Group Data Communication (7.17)
+## Configuration Data (Annex A)
+## Informative Annexes
+======== 23.283 27443
+# 3GPP TS 23.283 V20.1.0 (2026-01) - Mission Critical Communication Interworking with Land Mobile Radio Systems; Stage 2
+
+## Feature Index
+
+- IWF Interworking Architecture and Reference Points IWF1 to IWF4 (clauses 4, 7, 8)
+- Key Management and Packet Format Requirements for LMR E2EE (clause 5)
+- Group Affiliation and De-affiliation (clause 10.1)
+- Group Management: Regrouping and Group Configuration Sharing (clause 10.2)
+- Group Calls: Pre-arranged, Late Entry, Release (clauses 10.3.1 to 10.3.3)
+- Broadcast Group Calls (clause 10.3.4)
+- Chat Group Calls (clause 10.3.5)
+- Exiting a Group Call on De-affiliation (clause 10.3.6)
+- Pre-configured Group and User Regroup (clauses 10.3.7, 10.3.8)
+- Private Calls (clause 10.4)
+- Floor Control (clause 10.5)
+- Emergency, Imminent Peril and Emergency Alerts (clause 10.6)
+- Codec Reconciliation and Transcoding (clause 10.7)
+- MCData Short Data Service Interworking (clause 10.8)
+- IWF as Security Gateway (clause 10.9)
+- Simultaneous Interworked Calls (clause 10.10)
+- Location (clause 10.11)
+- LMR Security Transport and Key Management Messages (clause 10.12)
+- Analogue FM / TIA-603-D and Legacy LMR Interworking with Talker ID Update (clause 10.13)
+- IWF Functional Alias Management (clause 10.14)
+- First-to-Answer Call (clause 10.15)
+- Enhanced Status (clause 10.16)
+- Ad Hoc Group Call and Ad Hoc Group Emergency Alert (clause 10.17)
+
+Note: information-flow tables are summarised from their captions and element lists; the change history (Annex B) is not summarised.
+
+## Scope and Architecture (clauses 1, 4, 7, 8, 9)
+
+The specification defines interworking between MC systems and LMR systems that meet the MCPTT requirements (TS 22.179), MCCoRe requirements (TS 22.280) and the MCData requirements for SDS only (TS 22.282). The Interworking Function (IWF) is referenced, but its internal structure is out of scope. What is in scope is the reference points between the IWF and the MC systems, and the interactions across them (clause 1).
+
+- The IWF, together with its LMR system, appears as a peer interconnected MC system. This is an approach for defining interactions and does not mandate a deployment model (clause 4).
+- The IWF supports most of the functionality of peer MCPTT and MCData systems, plus protocol translation and identity map
+--- more headings:
+## Key Management and Packet Format (clause 5)
+## Affiliation (clause 10.1)
+## Group Management (clause 10.2)
+## Group Calls (clauses 10.3.1 to 10.3.3)
+## Broadcast Group Calls (clause 10.3.4)
+## Chat Group Calls (clause 10.3.5)
+## Exiting a Group Call on De-affiliation (clause 10.3.6)
+## Pre-configured Group and User Regroup (clauses 10.3.7, 10.3.8)
+## Private Calls (clause 10.4)
+## Floor Control (clause 10.5)
+## Emergency and Imminent Peril (clause 10.6)
+## Codec and Transcoding (clause 10.7)
+## MCData Short Data Service Interworking (clause 10.8)
+## IWF as a Security Gateway (clause 10.9)
+## Simultaneous Interworked Calls (clause 10.10)
+## Location (clause 10.11)
+## LMR Security Transport (clause 10.12)
+## Analogue FM and Legacy LMR Interworking (clause 10.13)
+## IWF Functional Alias Management (clause 10.14)
+## First-to-Answer Call (clause 10.15)
+## Enhanced Status (clause 10.16)
+## Ad Hoc Group Call (clause 10.17)
+## Informative Annex A: LMR Standards for Interworking
+======== 23.289 28051
+# 3GPP TS 23.289 V20.3.0 (2026-09) - Mission Critical services over 5G System; Stage 2 (Release 20)
+
+## Feature Index
+
+- MC System Resource Requirements over 5GS (clause 4)
+- Multiple Access and Session Connectivity (clauses 4.1, 4.2)
+- QoS for MCPTT, MCVideo and MCData (clause 4.3)
+- Network Slicing for MC Services (clause 4.4)
+- Public and Non-Public Network Use, Migration (clauses 4.5, 4.6)
+- Architecture for MC Services using 5G MBS (clause 4.7)
+- 5G ProSe UE-to-Network and UE-to-UE Relay (clauses 4.8, 4.10, 7.6)
+- EPS Interworking (clauses 4.9, 7.4)
+- L4S Congestion Information Exposure (clauses 4.11, 7.7)
+- MC Services over NTN (clauses 4.12, 6.4.3)
+- Functional Model and Reference Points (clause 5)
+- Deployment Scenarios and Business Relationships (clause 6)
+- MC Service Resource Management (clause 7.2)
+- MC Service over 5G MBS: Information Flows and Procedures (clause 7.3)
+- Location Management Enhancements (clause 7.5)
+- 5MBS Support for MC Clients on Non-3GPP Devices (clause 7.8)
+- Reporting the Quality of MC Service Client Connection (clause 7.9)
+- Configuration Data (Annex A)
+- Service Continuity between On-Network and UE-to-Network Relay (Annex B)
+
+## Scope and Purpose
+
+The TS specifies the use of the 5G System (5GS) for mission critical (MC) services: MCPTT (TS 23.379), MCVideo (TS 23.281) and MCData (TS 23.282), including the common services core. It covers the common functional architecture, procedures and information flows (clause 1). It applies mainly to 3GPP access (NR, E-UTRA) and non-3GPP access (WLAN, satellite, wireline) based on the 5GC. The architecture can serve public safety and commercial use such as utilities and railways. Only procedures that differ from EPS are captured (clause 7.1); other MC procedures stay as in TS 23.280, 23.379, 23.281, 23.282, 23.283 and 23.180.
+
+Note: Information-flow tables are summarised by their key information elements; figures are not available in the text.
+
+## MC System Resource Requirements (Clause 4)
+
+### Multiple Access (4.1)
+
+- 5GS integrates 3GPP and non-3GPP (wireline and wireless) access at the same time, so MC UEs work under stationary and non-stationary conditions.
+- MC services shall be available over both 3GPP and non-3GPP access. Each access type shall be authorised by the 5GC.
+- Simultane
+--- more headings:
+### Session Connectivity (4.2)
+### QoS Characteristics (4.3)
+### Network Slicing (4.4)
+### Public and Non-Public Networks (4.5)
+### Migration (4.6)
+### Architectural Aspects of MC Services using MBS (4.7)
+### 5G ProSe UE-to-Network Relay (4.8)
+### EPS Interworking (4.9)
+### 5G ProSe UE-to-UE Relay (4.10)
+### L4S Congestion Exposure (4.11)
+### MC Services over NTN (4.12)
+## MC System Functional Model (Clause 5)
+## Architectural Application and Deployment (Clause 6)
+## MC Procedures for 5GS (Clause 7)
+### MC Service Resource Management (7.2)
+### Information Flows for 5G MBS (7.3.2)
+### Procedures for Usage of 5G MBS (7.3.3)
+### Multicast Reception in RRC_INACTIVE (7.3.4)
+### EPS Interworking Procedures (7.4)
+### Location Management Enhancements (7.5)
+### MC Service over 5G ProSe (7.6)
+### MCVideo with ECN Marking for L4S (7.7)
+### 5MBS for MC Clients on Non-3GPP Devices (7.8)
+### Reporting the Quality of MC Service Client Connection (7.9)
+## Annexes
+======== 24.483 25352
+# 3GPP TS 24.483 V20.1.0 - Mission Critical Services (MCS) Management Object (MO)
+
+**Document Number:** 3GPP TS 24.483  
+**Version:** V20.1.0  
+**Release Date:** 2026-09  
+**Release:** Release 20  
+**Title:** Mission Critical Services (MCS) Management Object (MO)  
+**Technical Specification Group:** Core Network and Terminals  
+
+---
+
+## Feature Index
+
+1. [Scope and References](#scope-and-references)
+2. [Definitions, Abbreviations, and Symbols](#definitions-abbreviations-and-symbols)
+3. [MCPTT UE Configuration Management Object](#mcptt-ue-configuration-management-object)
+4. [MCPTT User Profile Management Object](#mcptt-user-profile-management-object)
+5. [MCS Group Configuration Management Object](#mcs-group-configuration-management-object)
+6. [MCPTT Service Configuration Management Object](#mcptt-service-configuration-management-object)
+7. [MCS UE Initial Configuration Management Object](#mcs-ue-initial-configuration-management-object)
+8. [MCData Configuration Management Objects](#mcdata-configuration-management-objects)
+9. [MCVideo Configuration Management Objects](#mcvideo-configuration-management-objects)
+10. [Management Object Design and Representation](#management-object-design-and-representation)
+
+---
+
+## Scope and References
+
+### Clause 1: Scope
+
+This Technical Specification defines a set of Mission Critical Services (MCS) Management Objects (MOs) used for configuring User Equipment (UE) for the operation of MCS. The MOs are compatible with OMA Device Management protocol specifications, version 1.2 and upwards, and use the OMA DM Device Description Framework.
+
+**Key Characteristics:**
+- MCS are services requiring preferential handling compared to normal telecommunication services, in support of organizations like police or fire brigades
+- Applicable to public safety applications and general commercial applications (e.g., utility companies, railways)
+- Supports on-line, off-line, or combined configuration approaches
+- Applicable to both on-network and off-network operations
+
+**Management Objects Defined (Clause 1.0):**
+- MCPTT UE configuration MO (Clause 4)
+- MCPTT user profile MO (Clause 5)
+- MCS group configuration MO (Clause 6)
+- MCPTT service configuration MO (Clause 7)
+- MCS UE initial configuration MO (Clause 8)
+- MCData UE configuration MO (Clause 
+--- more headings:
+### Clause 2: Normative References
+## Definitions, Abbreviations, and Symbols
+### Clause 3.1: Definitions
+### Clause 3.2: Abbreviations
+### Clause 3.3: Symbols
+## Management Object Design and Representation
+### Clause 3.4: Management Object Design and Representation Guidelines
+## MCPTT UE Configuration Management Object
+### Clause 4: MCPTT UE Configuration MO
+#### Clause 4.1: General
+#### Clause 4.2: MCPTT UE Configuration MO Parameters
+## MCPTT User Profile Management Object
+### Clause 5: MCPTT User Profile MO
+#### Clause 5.1: General
+#### Clause 5.2: MCPTT User Profile MO Parameters
+## MCS Group Configuration Management Object
+### Clause 6: MCS Group Configuration MO
+## MCPTT Service Configuration Management Object
+### Clause 7: MCPTT Service Configuration MO
+## MCS UE Initial Configuration Management Object
+### Clause 8: MCS UE Initial Configuration MO
+## MCData Configuration Management Objects
+### Clause 9: MCData UE Configuration MO
+### Clause 10: MCData User Profile MO
+### Clause 11: MCData Service Configuration MO
+## MCVideo Configuration Management Objects
+### Clause 12: MCVideo UE Configuration MO
+### Clause 13: MCVideo User Profile MO
+### Clause 14: MCVideo Service Configuration MO
+## Document Control and Copyright
+======== 23.700-39 9860
+# 3GPP TR 23.700-39 V20.1.0 (2026-09) - Study on logging and recording of mission critical services, Phase 2 (Release 20)
+
+## Feature Index
+
+- Study scope and impacted specifications (clause 1)
+- Recording scenarios 1 to 5 (clause 4)
+- Key issues KI#1 to KI#19 (clause 5)
+- Recording target configuration: central Recording configuration data (Solutions #2, #7, #20; clauses 6.2, 6.7, 6.20)
+- Recording of session-based traffic: MCVideo pull/push, MSRP, private calls, pre-established sessions (Solutions #1, #3, #4, #15, #21; clauses 6.1, 6.3, 6.4, 6.15, 6.21)
+- Logging and recording of HTTP and SIP signalling (Solutions #5, #11; clauses 6.5, 6.11)
+- Recording of groups: group members, ad hoc groups, temporary groups (Solutions #8, #9, #10, #14; clauses 6.8 to 6.10, 6.14)
+- Off-network recording and upload (Solutions #6, #12, #13; clauses 6.6, 6.12, 6.13)
+- End-to-end encrypted communication recording (Solutions #16, #19; clauses 6.16, 6.19)
+- Migration and interconnection recording (Solutions #17, #18; clauses 6.17, 6.18)
+- Overall evaluation, conclusions and stage 1 requirement lists (clauses 7, 8, Annex A)
+
+## Scope (clause 1)
+
+The report studies solutions for logging and recording of mission critical services and the enhancements needed in TS 23.280 (MC common architecture), TS 23.379 (MCPTT), TS 23.281 (MCVideo) and TS 23.282 (MCData). User requirements come from TS 22.280. MC services over 5GS (TS 23.289) have no additional recording impact, and recording versus LMR interworking or IOPS mode is out of scope.
+
+## Scenarios (clause 4)
+
+- **Scenario 1 (4.1.1)**: recording SIP session-based communications. Partly solved in Rel-19 using SIP session recording (SIPREC); focus is re-checking all listed procedures (group, private, pre-established, simultaneous sessions, video pull/push, MCData SDS and file distribution over media plane) plus new issues such as simultaneous sessions.
+- **Scenario 2 (4.1.2)**: non-session-based MCData traffic (SDS over signalling control plane, file distribution over HTTP, enhanced status).
+- **Scenario 3 (4.1.3)**: non-communication user activities (service configuration, group management, affiliation, authentication, location, emergency alert, MBMS signalling). It is concluded that all MC service configuration and group management pro
+--- more headings:
+## Key Issues (clause 5)
+## Recording Target Configuration
+## Session-Based Recording
+## HTTP and SIP Signalling Logging
+## Group Recording
+## Off-Network Recording
+## Encrypted Communication
+## Migration and Interconnection
+## Evaluation, Conclusions and Annexes (clauses 7, 8, Annexes A to C)
+======== 33.180 33205
+# 3GPP TS 33.180 V20.1.0 (2026-09) - Security of the Mission Critical (MC) service
+
+Note: XML schema listings (D.3.5), XML examples and the change history table (Annex M) were summarised from captions and sample content only; they were not transcribed.
+
+## Feature Index
+
+- MC security architecture: signalling plane, application plane, media security (clause 4)
+- User authentication with OpenID Connect and the MCX profile (clauses 5.1.2, Annex B, Annex C)
+- MCX user service authorisation with access tokens (clause 5.1.3)
+- Inter-domain authorisation and token exchange (clause 5.1.4, B.7, C.2)
+- MC user migration authentication and authorisation (clause 5.1.5)
+- Common key distribution with MIKEY-SAKKE (clauses 5.2.2 to 5.2.6)
+- Multiple security domains and KMS Redirect Responses (clauses 5.2.7, 5.2.8, D.4)
+- Key Management Server, certificates and key sets (clause 5.3, Annex D)
+- CSK upload, key download, SPK, PCK, GMK and MBMS key management (clauses 5.4 to 5.9)
+- UE key storage and persistence (clause 5.11)
+- MC gateway UE authentication (clause 5.12)
+- HTTP, SIP and network domain security (clause 6)
+- MCPTT and MCVideo private and group communication security (clause 7)
+- Media key derivation and SRTP protection profile (clauses 7.4, 7.5)
+- MCData key management, payload protection and message store security (clause 8)
+- Signalling protection: XML encryption and signature, SRTCP, MuSiK (clause 9)
+- Message origin authentication with Elements for Authenticating Requests (clause 9.6, Annex J)
+- Logging, replay and discreet monitoring (clause 10)
+- Interconnection, interworking and migration security (clause 11)
+- MC over IOPS security requirements (clause 12)
+- Security requirements (Annex A)
+- MIKEY message formats (Annex E)
+- Key derivation, UID hashing and key identifiers (Annexes F, G)
+- Legacy MKFC and MSCCK support (Annex H)
+- Signalling Proxies, CS Proxy and IS Proxy (Annex I)
+- Non-3GPP security and LMR E2EE (Annex K)
+- MC Security Gateway (SeGy) (Annex L)
+
+## Scope and Definitions (clauses 1, 3)
+
+The specification defines the security architecture, procedures and information flows for mission critical services (MCX): MCPTT, MCVideo and MCData. It covers on-network and off-network use, roaming, migration, interconnection, interworking and multiple se
+--- more headings:
+## MC Security Architecture (clause 4)
+## User Authentication and Authorisation (clause 5.1, Annexes B and C)
+### Overall framework (5.1.1, 5.1.2)
+### MCX user service authorisation (5.1.3)
+### Inter-domain authorisation (5.1.4, B.7, B.8, C.2)
+### Migration authorisation (5.1.5)
+### OpenID Connect profile for MCX (Annex B)
+## Common Key Distribution Mechanisms (clauses 5.2.2 to 5.2.6)
+## Multiple Security Domains and KMS Redirect (clauses 5.2.7, 5.2.8, D.4)
+## Key Management Server and Provisioning (clause 5.3, Annex D)
+## Key Management Procedures (clauses 5.4 to 5.9)
+## Key Storage and Persistence (clause 5.11)
+## MC Gateway Authentication (clause 5.12)
+## Supporting Security Mechanisms (clause 6)
+## MCPTT and MCVideo Security (clause 7)
+### Private communications (7.2)
+### Group communications (7.3)
+### Media key derivation and protection (7.4, 7.5)
+## MCData Security (clause 8)
+## Signalling Protection (clause 9)
+### Key distribution (9.1, 9.2)
+### XML protection (9.3)
+### SRTCP protection (9.4)
+### MCData signalling protection (9.5)
+## Message Origin Authentication and Authorisation (clause 9.6, Annex J)
+## Logging, Replay and Discreet Monitoring (clause 10)
+## Interconnection, Interworking and Migration (clause 11)
+## MC over IOPS (clause 12)
+## Security Requirements (Annex A)
+## MIKEY Message Formats (Annex E)
+## Key Derivation, UID and Key Identifiers (Annexes F, G)
+## Legacy MKFC and MSCCK (Annex H)
+## Signalling Proxies (Annex I)
+## Non-3GPP Security and LMR E2EE (Annex K)
+## MC Security Gateway (Annex L)

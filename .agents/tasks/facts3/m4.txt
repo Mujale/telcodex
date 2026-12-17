@@ -1,0 +1,103 @@
+======== 23.700-39 9860
+# 3GPP TR 23.700-39 V20.1.0 (2026-09) - Study on logging and recording of mission critical services, Phase 2 (Release 20)
+
+## Feature Index
+
+- Study scope and impacted specifications (clause 1)
+- Recording scenarios 1 to 5 (clause 4)
+- Key issues KI#1 to KI#19 (clause 5)
+- Recording target configuration: central Recording configuration data (Solutions #2, #7, #20; clauses 6.2, 6.7, 6.20)
+- Recording of session-based traffic: MCVideo pull/push, MSRP, private calls, pre-established sessions (Solutions #1, #3, #4, #15, #21; clauses 6.1, 6.3, 6.4, 6.15, 6.21)
+- Logging and recording of HTTP and SIP signalling (Solutions #5, #11; clauses 6.5, 6.11)
+- Recording of groups: group members, ad hoc groups, temporary groups (Solutions #8, #9, #10, #14; clauses 6.8 to 6.10, 6.14)
+- Off-network recording and upload (Solutions #6, #12, #13; clauses 6.6, 6.12, 6.13)
+- End-to-end encrypted communication recording (Solutions #16, #19; clauses 6.16, 6.19)
+- Migration and interconnection recording (Solutions #17, #18; clauses 6.17, 6.18)
+- Overall evaluation, conclusions and stage 1 requirement lists (clauses 7, 8, Annex A)
+
+## Scope (clause 1)
+
+The report studies solutions for logging and recording of mission critical services and the enhancements needed in TS 23.280 (MC common architecture), TS 23.379 (MCPTT), TS 23.281 (MCVideo) and TS 23.282 (MCData). User requirements come from TS 22.280. MC services over 5GS (TS 23.289) have no additional recording impact, and recording versus LMR interworking or IOPS mode is out of scope.
+
+## Scenarios (clause 4)
+
+- **Scenario 1 (4.1.1)**: recording SIP session-based communications. Partly solved in Rel-19 using SIP session recording (SIPREC); focus is re-checking all listed procedures (group, private, pre-established, simultaneous sessions, video pull/push, MCData SDS and file distribution over media plane) plus new issues such as simultaneous se
+--- more headings:
+## Key Issues (clause 5)
+## Recording Target Configuration
+## Session-Based Recording
+## HTTP and SIP Signalling Logging
+## Group Recording
+## Off-Network Recording
+## Encrypted Communication
+## Migration and Interconnection
+## Evaluation, Conclusions and Annexes (clauses 7, 8, Annexes A to C)
+======== 33.180 33205
+# 3GPP TS 33.180 V20.1.0 (2026-09) - Security of the Mission Critical (MC) service
+
+Note: XML schema listings (D.3.5), XML examples and the change history table (Annex M) were summarised from captions and sample content only; they were not transcribed.
+
+## Feature Index
+
+- MC security architecture: signalling plane, application plane, media security (clause 4)
+- User authentication with OpenID Connect and the MCX profile (clauses 5.1.2, Annex B, Annex C)
+- MCX user service authorisation with access tokens (clause 5.1.3)
+- Inter-domain authorisation and token exchange (clause 5.1.4, B.7, C.2)
+- MC user migration authentication and authorisation (clause 5.1.5)
+- Common key distribution with MIKEY-SAKKE (clauses 5.2.2 to 5.2.6)
+- Multiple security domains and KMS Redirect Responses (clauses 5.2.7, 5.2.8, D.4)
+- Key Management Server, certificates and key sets (clause 5.3, Annex D)
+- CSK upload, key download, SPK, PCK, GMK and MBMS key management (clauses 5.4 to 5.9)
+- UE key storage and persistence (clause 5.11)
+- MC gateway UE authentication (clause 5.12)
+- HTTP, SIP and network domain security (clause 6)
+- MCPTT and MCVideo private and group communication security (clause 7)
+- Media key derivation and SRTP protection profile (clauses 7.4, 7.5)
+- MCData key management, payload protection and message store security (clause 8)
+- Signalling protection: XML encryption and signature, SRTCP, MuSiK (clause 9)
+- Message origin authentication with Elements for Authenticating Requests (clause 9.6, Annex J)
+- Logging, replay and discreet monitoring (clause 10)
+- Interconnection, interworking and migration security (clause 11)
+- MC over IOPS security requirements (clause 12)
+- Security requirements (Annex A)
+- MIKEY message formats (Annex E)
+- Key derivation, UID hashing and key identifiers (Annexes F, G)
+- Legacy MKFC and MSCCK support (Annex H)
+- Signalling Proxies, CS Proxy and 
+--- more headings:
+## Scope and Definitions (clauses 1, 3)
+## MC Security Architecture (clause 4)
+## User Authentication and Authorisation (clause 5.1, Annexes B and C)
+### Overall framework (5.1.1, 5.1.2)
+### MCX user service authorisation (5.1.3)
+### Inter-domain authorisation (5.1.4, B.7, B.8, C.2)
+### Migration authorisation (5.1.5)
+### OpenID Connect profile for MCX (Annex B)
+## Common Key Distribution Mechanisms (clauses 5.2.2 to 5.2.6)
+## Multiple Security Domains and KMS Redirect (clauses 5.2.7, 5.2.8, D.4)
+## Key Management Server and Provisioning (clause 5.3, Annex D)
+## Key Management Procedures (clauses 5.4 to 5.9)
+## Key Storage and Persistence (clause 5.11)
+## MC Gateway Authentication (clause 5.12)
+## Supporting Security Mechanisms (clause 6)
+## MCPTT and MCVideo Security (clause 7)
+### Private communications (7.2)
+### Group communications (7.3)
+### Media key derivation and protection (7.4, 7.5)
+## MCData Security (clause 8)
+## Signalling Protection (clause 9)
+### Key distribution (9.1, 9.2)
+### XML protection (9.3)
+### SRTCP protection (9.4)
+### MCData signalling protection (9.5)
+## Message Origin Authentication and Authorisation (clause 9.6, Annex J)
+## Logging, Replay and Discreet Monitoring (clause 10)
+## Interconnection, Interworking and Migration (clause 11)
+## MC over IOPS (clause 12)
+## Security Requirements (Annex A)
+## MIKEY Message Formats (Annex E)
+## Key Derivation, UID and Key Identifiers (Annexes F, G)
+## Legacy MKFC and MSCCK (Annex H)
+## Signalling Proxies (Annex I)
+## Non-3GPP Security and LMR E2EE (Annex K)
+## MC Security Gateway (Annex L)

@@ -1,0 +1,138 @@
+diagrams: 254 written, 0 failed
+telcodex.io site generator
+
+  pages written : 109 (+404.html)
+  chain length  : 94
+  search index  : 107 entries
+  sitemap urls  : 110
+  warnings      : 0   errors: 0
+
+Done. Next: python tools/build.py
+Pre-rendering markdown into pages...
+
+  OK 3gpp-releases-and-specs.html: rendered content/3gpp-releases-and-specs.md
+  -- 404.html: no md (static page)
+  OK 5g-converged-charging.html: rendered content/5g-converged-charging.md
+  OK 5g-core-vs-6g-core.html: rendered content/5g-core-vs-6g-core.md
+  OK 5g-media-streaming.html: rendered content/5g-media-streaming.md
+  OK 5g-procedures.html: rendered content/5g-procedures.md
+  OK 5g-security-architecture.html: rendered content/5g-security-architecture.md
+  OK 5g-system-architecture.html: rendered content/5g-system-architecture.md
+  OK 6g-ai-agents-and-services.html: rendered content/6g-ai-agents-and-services.md
+  OK 6g-architecture-requirements.html: rendered content/6g-architecture-requirements.md
+  OK 6g-deployment-scenarios.html: rendered content/6g-deployment-scenarios.md
+  OK 6g-kpis-and-targets.html: rendered content/6g-kpis-and-targets.md
+  OK 6g-migration-and-interworking.html: rendered content/6g-migration-and-interworking.md
+  OK 6g-timeline.html: rendered content/6g-timeline.md
+  OK 6g-usage-scenarios.html: rendered content/6g-usage-scenarios.md
+  -- a-z-index.html: no md (static page)
+  OK about.html: rendered content/about.md
+  OK ai-and-analytics.html: rendered content/ai-and-analytics.md
+  OK ai-ml-management.html: rendered content/ai-ml-management.md
+  OK ai-native-6g.html: rendered content/ai-native-6g.md
+  OK aiml-enablement-layer.html: rendered content/aiml-enablement-layer.md
+  OK aiot-architecture.html: rendered content/aiot-architecture.md
+  OK aiot-radio-study.html: rendered content/aiot-radio-study.md
+  OK aiot-security-and-data.html: rendered content/aiot-security-and-data.md
+  OK ambient-iot.html: rendered content/ambient-iot.md
+  OK architecture.html: rendered content/architecture.md
+  -- articles.html: no md (static page)
+  OK autonomous-networks.html: rendered content/autonomous-networks.md
+  OK avatars-and-codecs.html: rendered content/avatars-and-codecs.md
+  OK capif-and-exposure.html: rendered content/capif-and-exposure.md
+  OK charging-architecture.html: rendered content/charging-architecture.md
+  OK charging-for-new-services.html: rendered content/charging-for-new-services.md
+  OK closed-loops-sons-and-analytics.html: rendered content/closed-loops-sons-and-analytics.md
+  -- contact.html: no md (static page)
+  OK core.html: rendered content/core.md
+  OK crypto-256bit-algorithms.html: rendered content/crypto-256bit-algorithms.md
+  OK edge-computing.html: rendered content/edge-computing.md
+  OK editorial-policy.html: rendered content/editorial-policy.md
+  OK energy-and-sustainability.html: rendered content/energy-and-sustainability.md
+  OK energy-saving-architecture.html: rendered content/energy-saving-architecture.md
+  OK epc-4g-baseline.html: rendered content/epc-4g-baseline.md
+  OK features.html: rendered content/features.md
+  OK foundations.html: rendered content/foundations.md
+  OK glossary.html: rendered glossary.md
+  OK gnss-resilient-ntn.html: rendered content/gnss-resilient-ntn.md
+  -- google04eda253032fa913.html: no window.PAGE
+  OK iab-and-repeaters.html: rendered content/iab-and-repeaters.md
+  OK ims-and-api-charging.html: rendered content/ims-and-api-charging.md
+  OK ims-architecture-and-security.html: rendered content/ims-architecture-and-security.md
+  OK ims-restoration.html: rendered content/ims-restoration.md
+  OK ims-voice-messaging.html: rendered content/ims-voice-messaging.md
+  -- index.html: no md (static page)
+  OK intent-management.html: rendered content/intent-management.md
+  OK isac-architecture.html: rendered content/isac-architecture.md
+  OK isac-explained.html: rendered content/isac-explained.md
+  OK isac-security-privacy-charging.html: rendered content/isac-security-privacy-charging.md
+  OK isac-service-requirements.html: rendered content/isac-service-requirements.md
+  OK isac.html: rendered content/isac.md
+  OK lte-radio-baseline.html: rendered content/lte-radio-baseline.md
+  OK ltm-and-mobility.html: rendered content/ltm-and-mobility.md
+  OK management.html: rendered content/management.md
+  OK media-and-xr.html: rendered content/media-and-xr.md
+  OK mission-critical-services.html: rendered content/mission-critical-services.md
+  OK mmtel-and-media-handling.html: rendered content/mmtel-and-media-handling.md
+  OK multicast-broadcast-services.html: rendered content/multicast-broadcast-services.md
+  OK network-digital-twin.html: rendered content/network-digital-twin.md
+  OK network-resource-models.html: rendered content/network-resource-models.md
+  OK network-slicing.html: rendered content/network-slicing.md
+  OK nf-service-apis.html: rendered content/nf-service-apis.md
+  OK nr-base-station-rf.html: rendered content/nr-base-station-rf.md
+  OK nr-radio-feature-families.html: rendered content/nr-radio-feature-families.md
+  OK nr-rrm.html: rendered content/nr-rrm.md
+  OK nr-ue-rf.html: rendered content/nr-ue-rf.md
+  OK ntn-3gpp.html: rendered content/ntn-3gpp.md
+  OK ntn-radio-requirements.html: rendered content/ntn-radio-requirements.md
+  OK nwdaf-network-analytics.html: rendered content/nwdaf-network-analytics.md
+  OK performance-fault-and-trace.html: rendered content/performance-fault-and-trace.md
+  OK policy-control-and-ursp.html: rendered content/policy-control-and-ursp.md
+  -- policy.html: no md (static page)
+  OK positioning-and-location.html: rendered content/positioning-and-location.md
+  OK pqc-and-6g-security.html: rendered content/pqc-and-6g-security.md
+  OK prose-and-relays.html: rendered content/prose-and-relays.md
+  OK provisioning-slices-onboarding.html: rendered content/provisioning-slices-onboarding.md
+  OK ran.html: rendered content/ran.md
+  OK real-time-communication.html: rendered content/real-time-communication.md
+  OK restoration-and-resilience.html: rendered content/restoration-and-resilience.md
+  OK satellite-service-scenarios.html: rendered content/satellite-service-scenarios.md
+  OK satellite-voice-security-charging.html: rendered content/satellite-voice-security-charging.md
+  OK sbma-management-architecture.html: rendered content/sbma-management-architecture.md
+  OK seal-and-application-enablement.html: rendered content/seal-and-application-enablement.md
+  -- search.html: no md (static page)
+  OK security-assurance-scas.html: rendered content/security-assurance-scas.md
+  OK security-for-new-services.html: rendered content/security-for-new-services.md
+  OK security.html: rendered content/security.md
+  OK service-requirements-baseline.html: rendered content/service-requirements-baseline.md
+  -- site-map.html: no md (static page)
+  OK small-data-and-personal-iot.html: rendered content/small-data-and-personal-iot.md
+  OK sms-and-messaging.html: rendered content/sms-and-messaging.md
+  -- spec-lookup.html: no md (static page)
+  OK spectrum-bands-and-coexistence.html: rendered content/spectrum-bands-and-coexistence.md
+  OK standardization.html: rendered content/standardization.md
+  OK start-here.html: rendered content/start-here.md
+  -- sub-thz-6g.html: no window.PAGE
+  OK tn-ntn-integration.html: rendered content/tn-ntn-integration.md
+  -- topics.html: no md (static page)
+  OK uas-and-drones.html: rendered content/uas-and-drones.md
+  OK ue-conformance-testing.html: rendered content/ue-conformance-testing.md
+  OK v2x-services.html: rendered content/v2x-services.md
+  OK verticals.html: rendered content/verticals.md
+  OK what-is-6g.html: rendered content/what-is-6g.md
+  -- whats-new.html: no md (static page)
+  OK xr-and-immersive-media.html: rendered content/xr-and-immersive-media.md
+
+Done. Re-run after editing any .md file.
+check_links: 112 html files, 0 problem(s) (strict)
+
+== diagrams.py 
+
+== site.py 
+
+== build.py 
+
+== check_links.py --strict
+-- skip check_originality.py (not present)
+
+All steps finished.

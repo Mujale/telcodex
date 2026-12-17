@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Ten roles to know first</title>
+<desc id="d">Ten boxes naming network function roles: AMF, SMF, UPF, PCF, UDM, AUSF, NRF, NSSF, NEF and NWDAF.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="300" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Ten roles to know first</text>
+<text x="24" y="54" class="s" text-anchor="start">Role names used throughout the architecture</text>
+<rect x="24.0" y="72" width="171.2" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="110" y="100" class="l" text-anchor="middle">AMF</text>
+<text x="110" y="116" class="s" text-anchor="middle">Registration, mobility,</text>
+<text x="110" y="130" class="s" text-anchor="middle">reachability</text>
+<rect x="209.2" y="72" width="171.2" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="295" y="108" class="l" text-anchor="middle">SMF</text>
+<text x="295" y="124" class="s" text-anchor="middle">PDU session management</text>
+<rect x="394.4" y="72" width="171.2" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="100" class="l" text-anchor="middle">UPF</text>
+<text x="480" y="116" class="s" text-anchor="middle">Packet forwarding and</text>
+<text x="480" y="130" class="s" text-anchor="middle">anchoring</text>
+<rect x="579.5999999999999" y="72" width="171.2" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="665" y="108" class="l" text-anchor="middle">PCF</text>
+<text x="665" y="124" class="s" text-anchor="middle">Policy rules</text>
+<rect x="764.8" y="72" width="171.2" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="850" y="108" class="l" text-anchor="middle">UDM</text>
+<text x="850" y="124" class="s" text-anchor="middle">Subscription data</text>
+<rect x="24.0" y="162" width="171.2" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="110" y="198" class="l" text-anchor="middle">AUSF</text>
+<text x="110" y="214" class="s" text-anchor="middle">Authentication server</text>
+<rect x="209.2" y="162" width="171.2" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="295" y="198" class="l" text-anchor="middle">NRF</text>
+<text x="295" y="214" class="s" text-anchor="middle">Registry of NF instances</text>
+<rect x="394.4" y="162" width="171.2" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="198" class="l" text-anchor="middle">NSSF</text>
+<text x="480" y="214" class="s" text-anchor="middle">Network slice selection</text>
+<rect x="579.5999999999999" y="162" width="171.2" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="665" y="198" class="l" text-anchor="middle">NEF</text>
+<text x="665" y="214" class="s" text-anchor="middle">Exposure to third parties</text>
+<rect x="764.8" y="162" width="171.2" height="76" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="850" y="198" class="l" text-anchor="middle">NWDAF</text>
+<text x="850" y="214" class="s" text-anchor="middle">Network data analytics</text>
+</svg>

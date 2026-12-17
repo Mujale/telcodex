@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 324" width="960" height="324" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Containment and naming</title>
+<desc id="d">A stack showing a network, a managed element, a function and a cell nested one inside the other.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="324" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Containment and naming</text>
+<text x="24" y="54" class="s" text-anchor="start">Objects sit in a tree</text>
+<rect x="60" y="72" width="840" height="46" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="92" class="l" text-anchor="middle">Subnetwork</text>
+<text x="480" y="108" class="s" text-anchor="middle">Top of the tree</text>
+<rect x="60" y="126" width="840" height="46" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="146" class="l" text-anchor="middle">Managed element</text>
+<text x="480" y="162" class="s" text-anchor="middle">A node or function</text>
+<rect x="60" y="180" width="840" height="46" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="480" y="200" class="l" text-anchor="middle">Function</text>
+<text x="480" y="216" class="s" text-anchor="middle">Radio or core function</text>
+<rect x="60" y="234" width="840" height="46" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="254" class="l" text-anchor="middle">Cell or session object</text>
+<text x="480" y="270" class="s" text-anchor="middle">Leaf with attributes</text>
+<text x="480" y="312" class="s" text-anchor="middle">Each object has a unique name made from its path.</text>
+</svg>

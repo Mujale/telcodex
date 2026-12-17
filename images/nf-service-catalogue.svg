@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 306" width="960" height="306" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">A catalogue of stage 3 services</title>
+<desc id="d">Eight tiles for equipment identity, radio capability, application keys, roaming steering, number portability, data storage, spending limits and energy information services.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="306" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">A catalogue of stage 3 services</text>
+<text x="24" y="54" class="s" text-anchor="start">Small services around the main procedures</text>
+<rect x="24.0" y="72" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="133" y="112" class="l" text-anchor="middle">N5g-eir</text>
+<text x="133" y="128" class="s" text-anchor="middle">Equipment identity check.</text>
+<rect x="255.5" y="72" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="364" y="112" class="l" text-anchor="middle">Nucmf</text>
+<text x="364" y="128" class="s" text-anchor="middle">Radio capability dictionary.</text>
+<rect x="487.0" y="72" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="596" y="112" class="l" text-anchor="middle">Naanf</text>
+<text x="596" y="128" class="s" text-anchor="middle">Application key anchor.</text>
+<rect x="718.5" y="72" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="827" y="112" class="l" text-anchor="middle">Nsoraf</text>
+<text x="827" y="128" class="s" text-anchor="middle">Steering of roaming.</text>
+<rect x="24.0" y="170" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="133" y="210" class="l" text-anchor="middle">Nmnpf</text>
+<text x="133" y="226" class="s" text-anchor="middle">Number portability status.</text>
+<rect x="255.5" y="170" width="217.5" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="364" y="210" class="l" text-anchor="middle">Nudsf</text>
+<text x="364" y="226" class="s" text-anchor="middle">Unstructured data and timers.</text>
+<rect x="487.0" y="170" width="217.5" height="84" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="596" y="210" class="l" text-anchor="middle">Nchf spending limit</text>
+<text x="596" y="226" class="s" text-anchor="middle">Policy counter status.</text>
+<rect x="718.5" y="170" width="217.5" height="84" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="827" y="210" class="l" text-anchor="middle">Neif</text>
+<text x="827" y="226" class="s" text-anchor="middle">Energy event exposure.</text>
+<text x="480" y="294" class="s" text-anchor="middle">Prefix N plus the producer function name tells you who offers the service.</text>
+</svg>

@@ -1,0 +1,6740 @@
+[
+ {
+  "spec": "23.038",
+  "type": "TS",
+  "title": "Alphabets and language-specific information",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 30674,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SMS Data Coding Scheme",
+   "CBS Data Coding Scheme",
+   "Character Packing for SMS, CBS, and USSD",
+   "GSM 7 bit Default Alphabet",
+   "National Language Support with Single Shift and Locking Shift Mechanis"
+  ],
+  "thin_source": false,
+  "page": "sms-and-messaging",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "23.038_features.md"
+  ]
+ },
+ {
+  "spec": "23.380",
+  "type": "TS",
+  "title": "IMS Restoration Procedures - |  |",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 77416,
+  "six_g_mentions": 0,
+  "key_features": [
+   "S-CSCF Restoration Procedures",
+   "P-CSCF Failure Recovery",
+   "Recovery after SCC AS Failure",
+   "Detection of EPC/5GC NF Failures and IMS Restoration Procedures",
+   "Recovery after PCRF/PCF Failure"
+  ],
+  "thin_source": false,
+  "page": "ims-restoration",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "23.380_features.md"
+  ]
+ },
+ {
+  "spec": "23.527",
+  "type": "TS",
+  "title": "5G System - Restoration Procedures - |  |",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 31682,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Restoration Procedures for N4 Interface (PFCP-based interfaces between",
+   "Restoration Procedures for User Plane (N3 and N9 interfaces)",
+   "Restoration Procedures for Service-Based Interfaces",
+   "Restoration Procedures for Public Warning System (PWS)",
+   "Restoration Procedures for Multicast-Broadcast Services (MBS)"
+  ],
+  "thin_source": false,
+  "page": "restoration-and-resilience",
+  "group": "architecture",
+  "batch": 1,
+  "source_files": [
+   "23.527_features.md"
+  ]
+ },
+ {
+  "spec": "23.540",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 39969,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Terms and Abbreviations",
+   "SBI-based SMS Architecture",
+   "Mobile Terminated SMS Procedures",
+   "Mobile Originated SMS Procedures",
+   "SBI-based SMS Services"
+  ],
+  "thin_source": true,
+  "page": "sms-and-messaging",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "23.540_features.md"
+  ]
+ },
+ {
+  "spec": "23.632",
+  "type": "TS",
+  "title": "User data interworking, coexistence and migration; Stage 2",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 34283,
+  "six_g_mentions": 0,
+  "key_features": [
+   "System Architecture for Direct UDM-HSS Interworking",
+   "Reference Points and Service-Based Interfaces",
+   "Subscription Identifiers and Discovery",
+   "Authentication and Vector Generation",
+   "5GC-EPC Mobility Scenarios"
+  ],
+  "thin_source": false,
+  "page": "epc-4g-baseline",
+  "group": "architecture",
+  "batch": 1,
+  "source_files": [
+   "23.632_features.md"
+  ]
+ },
+ {
+  "spec": "24.247",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 38400,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Immediate Messaging Protocol using SIP",
+   "Session-Mode Messaging Protocol using SIP",
+   "Session-Mode Messaging Conferences Protocol using SIP",
+   "SDP for Session-Mode Messaging",
+   "MSRP for Session-Mode Messaging"
+  ],
+  "thin_source": true,
+  "page": "sms-and-messaging",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "24.247_features.md"
+  ]
+ },
+ {
+  "spec": "24.283",
+  "type": "TS",
+  "title": "Mission Critical Location Management (MCLoc) - Protocol specification - |  |",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 214767,
+  "six_g_mentions": 0,
+  "key_features": [
+   "3.1 Terms",
+   "3.2 Symbols",
+   "3.3 Abbreviations",
+   "4.1 Overview",
+   "4.2 LMS Registration"
+  ],
+  "thin_source": false,
+  "page": "positioning-and-location",
+  "group": "sensing",
+  "batch": 3,
+  "source_files": [
+   "24.283_features.md"
+  ]
+ },
+ {
+  "spec": "24.368",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 58646,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NAS Configuration Management Object Overview",
+   "NAS Signalling Priority Configuration",
+   "IMSI Attach Configuration",
+   "Periodic PLMN Search Configuration",
+   "Network Mode of Operation (NMO) I Behaviour"
+  ],
+  "thin_source": true,
+  "page": "policy-control-and-ursp",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "24.368_features.md"
+  ]
+ },
+ {
+  "spec": "24.390",
+  "type": "TS",
+  "title": "USSD using IP Multimedia (IM) Core Network (CN) subsystem IMS",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 33036,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Service Overview and Scope",
+   "Terminology and Abbreviations",
+   "User Equipment Initiated USSD (Mobile Initiated)",
+   "Network Initiated USSD",
+   "SDP Offer/Answer Procedures"
+  ],
+  "thin_source": false,
+  "page": "sms-and-messaging",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "24.390_features.md"
+  ]
+ },
+ {
+  "spec": "24.483",
+  "type": "TS",
+  "title": "Mission Critical Services (MCS) Management Object (MO)",
+  "version": "20.1.0",
+  "date": null,
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 25352,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Management Object Design and Representation",
+   "MCPTT UE Configuration Management Object",
+   "MCPTT User Profile Management Object",
+   "MCS Group Configuration Management Object",
+   "MCPTT Service Configuration Management Object"
+  ],
+  "thin_source": false,
+  "page": "mission-critical-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "24.483_features.md"
+  ]
+ },
+ {
+  "spec": "24.526",
+  "type": "TS",
+  "title": "User Equipment (UE) policies for 5G System (5GS)",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 208851,
+  "six_g_mentions": 0,
+  "key_features": [
+   "1 Scope",
+   "2 References",
+   "3.1 Definitions",
+   "3.2 Abbreviations",
+   "4.1 Overview"
+  ],
+  "thin_source": false,
+  "page": "policy-control-and-ursp",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "24.526_features.md"
+  ]
+ },
+ {
+  "spec": "24.555",
+  "type": "TS",
+  "title": "Proximity Services (ProSe) in 5G System UE Policies",
+  "version": "20.1.0",
+  "date": null,
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 25408,
+  "six_g_mentions": 0,
+  "key_features": [
+   "5G ProSe Policy Overview",
+   "UE Policy Encoding Framework",
+   "5G ProSe Direct Discovery Policies",
+   "5G ProSe Direct Communications Policies",
+   "5G ProSe UE-to-Network Relay Policies"
+  ],
+  "thin_source": false,
+  "page": "prose-and-relays",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "24.555_features.md"
+  ]
+ },
+ {
+  "spec": "24.572",
+  "type": "TS",
+  "title": "User Plane Location Services (LCS) Protocols And Procedures - Stage 3",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 81174,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Core Definitions and Abbreviations",
+   "General Architecture and Overview",
+   "Protocol Overview - LCS-UPP and UPP-CM",
+   "Co-existence with Other User Plane Location Solutions",
+   "LCS-UP Positioning Management"
+  ],
+  "thin_source": false,
+  "page": "positioning-and-location",
+  "group": "sensing",
+  "batch": 3,
+  "source_files": [
+   "24.572_features.md"
+  ]
+ },
+ {
+  "spec": "29.061",
+  "type": "TS",
+  "title": "Interworking between the PLMN supporting packet based services and Packet Data Networks (PDN)",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 13587,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Interworking Classifications and Access Reference Configuration",
+   "Subscription Checking, IP Spoofing Prevention and Message Screening",
+   "Interworking with PSDN X.75/X.25",
+   "Interworking with PDN (IP): Transparent and Non-Transparent Access",
+   "IPv6 Address Autoconfiguration and Prefix Delegation"
+  ],
+  "thin_source": false,
+  "page": "epc-4g-baseline",
+  "group": "architecture",
+  "batch": 1,
+  "source_files": [
+   "29.061_features.md"
+  ]
+ },
+ {
+  "spec": "29.165",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 55518,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Foreword",
+   "1 Scope",
+   "2 References",
+   "3 Definitions, Symbols and Abbreviations",
+   "4 Overview"
+  ],
+  "thin_source": true,
+  "page": "ims-architecture-and-security",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "29.165_features.md"
+  ]
+ },
+ {
+  "spec": "29.228",
+  "type": "TS",
+  "title": "IP Multimedia (IM) Subsystem Cx and Dx interfaces; Signalling flows and message contents",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 17211,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Cx/Dx Interface Architecture and Functional Classification",
+   "User Registration Status Query, UAR/UAA",
+   "S-CSCF Registration/Deregistration Notification, SAR/SAA",
+   "Network Initiated De-registration by the HSS, RTR/RTA",
+   "User Location Query, LIR/LIA"
+  ],
+  "thin_source": false,
+  "page": "ims-architecture-and-security",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "29.228_features.md"
+  ]
+ },
+ {
+  "spec": "29.255",
+  "type": "TS",
+  "title": "Uncrewed Aerial System Service Supplier (USS) Services - Stage 3",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 36751,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Document Overview",
+   "Naf_Authentication Service",
+   "Service Architecture and Network Functions",
+   "Service Operations",
+   "API Definitions and HTTP Usage"
+  ],
+  "thin_source": false,
+  "page": "uas-and-drones",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "29.255_features.md"
+  ]
+ },
+ {
+  "spec": "29.303",
+  "type": "TS",
+  "title": "Domain Name System Procedures - Features and Details",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 43939,
+  "six_g_mentions": 0,
+  "key_features": [
+   "1. Document Information and References",
+   "2. Definitions and Abbreviations (Clause 3)",
+   "3. General DNS Based Node Selection Description",
+   "4. DNS Based Node Selection Procedures",
+   "5. Advanced Selection Procedures"
+  ],
+  "thin_source": false,
+  "page": "epc-4g-baseline",
+  "group": "architecture",
+  "batch": 1,
+  "source_files": [
+   "29.303_features.md"
+  ]
+ },
+ {
+  "spec": "29.309",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 34799,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Reference Architecture and Overview",
+   "GBA BSF Services (Nbsp_GBA Service)",
+   "Service Operations (BootstrapInfo, PushInfo)",
+   "API Definitions and HTTP Usage",
+   "API Resources and Custom Operations"
+  ],
+  "thin_source": true,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.309_features.md"
+  ]
+ },
+ {
+  "spec": "29.328",
+  "type": "TS",
+  "title": "IP Multimedia (IM) Subsystem Sh interface; Signalling flows and message contents",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 13754,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Sh/Ph Interface Architecture and Entity Requirements",
+   "Sh-Pull: Data Read",
+   "Sh-Update: Data Update",
+   "Sh-Subs-Notif: Subscription to Notifications",
+   "Sh-Notif: Notifications"
+  ],
+  "thin_source": false,
+  "page": "ims-architecture-and-security",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "29.328_features.md"
+  ]
+ },
+ {
+  "spec": "29.336",
+  "type": "TS",
+  "title": "HSS Diameter Interfaces for Packet Data Networks and Applications",
+  "version": "20.0.0",
+  "date": null,
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 17661,
+  "six_g_mentions": 0,
+  "key_features": [
+   "General Description",
+   "S6m/S6n Interface Procedures",
+   "Protocol Specification",
+   "Commands and AVPs",
+   "Result and Error Codes"
+  ],
+  "thin_source": false,
+  "page": "epc-4g-baseline",
+  "group": "architecture",
+  "batch": 1,
+  "source_files": [
+   "29.336_features.md"
+  ]
+ },
+ {
+  "spec": "29.506",
+  "type": "TS",
+  "title": "Usage of the Unified Data Repository services for Ambient IoT Data",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 32291,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Architecture Overview",
+   "Nudr_DataRepository Service API Resources",
+   "Data Model and Structures",
+   "Notifications",
+   "Error Handling and Feature Negotiation"
+  ],
+  "thin_source": false,
+  "page": "ambient-iot",
+  "group": "iot",
+  "batch": 3,
+  "source_files": [
+   "29.506_features.md"
+  ]
+ },
+ {
+  "spec": "29.511",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 22531,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Document Information",
+   "Overview",
+   "Services Offered by the 5G-EIR NF",
+   "API Definitions",
+   "N5g-eir_EquipmentIdentityCheck Service API"
+  ],
+  "thin_source": true,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.511_features.md"
+  ]
+ },
+ {
+  "spec": "29.524",
+  "type": "TS",
+  "title": "5G System; Cause codes mapping between 5GC interfaces; Stage 3",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 8581,
+  "six_g_mentions": 0,
+  "key_features": [
+   "AMF Mapping of 5GC HTTP Responses to 5GMM Cause Codes",
+   "SMF Mapping of 5GC HTTP Responses to 5GSM Cause Codes"
+  ],
+  "thin_source": false,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.524_features.md"
+  ]
+ },
+ {
+  "spec": "29.535",
+  "type": "TS",
+  "title": "AKMA Anchor Services for 5G System",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 38367,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Service Overview and Architecture",
+   "AKMA Anchor Function (AAnF)",
+   "Service Operations",
+   "API Definitions",
+   "Data Model and Types"
+  ],
+  "thin_source": false,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.535_features.md"
+  ]
+ },
+ {
+  "spec": "29.538",
+  "type": "TS",
+  "title": "Enabling MSGin5G Service; Application Programming Interfaces (API) specification; Stage 3",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 13363,
+  "six_g_mentions": 0,
+  "key_features": [
+   "MSGin5G Service Overview and Scope",
+   "MSGS_ASRegistration Service: AS Registration and Deregistration",
+   "MSGS_MSGDelivery Service: AS/UE Originating Message Delivery and Deliv",
+   "Message Segmentation and Store-and-Forward Parameters",
+   "MSGS_TopiclistEvent Service: Messaging Topic and Topic List Subscripti"
+  ],
+  "thin_source": false,
+  "page": "small-data-and-personal-iot",
+  "group": "iot",
+  "batch": 3,
+  "source_files": [
+   "29.538_features.md"
+  ]
+ },
+ {
+  "spec": "29.541",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 27515,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Overview",
+   "Services Offered by the NEF for NIDD and SMS",
+   "API Definitions",
+   "Annex A (normative): OpenAPI Specification",
+   "Notes on Source Quality"
+  ],
+  "thin_source": true,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.541_features.md"
+  ]
+ },
+ {
+  "spec": "29.542",
+  "type": "TS",
+  "title": "5G System; Session Management Services for Non-IP Data Delivery (NIDD); Stage 3",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 9044,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Nsmf_NIDD Service Overview and Reference Model",
+   "Delivery Service Operation for NEF-Anchored MT Data",
+   "Nsmf_NIDD API: URI Structure and HTTP Usage",
+   "Individual PDU Session Resource and \"deliver\" Custom Operation",
+   "Data Model: DeliverReqData, DeliverAddInfo, DeliverError"
+  ],
+  "thin_source": false,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.542_features.md"
+  ]
+ },
+ {
+  "spec": "29.544",
+  "type": "TS",
+  "title": "5G System Secured Packet Application Function (SP-AF) Services",
+  "version": "20.0.0",
+  "date": null,
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 15003,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Overview",
+   "SP-AF Services",
+   "Nspaf_SecuredPacket Service API",
+   "Annex A: OpenAPI Specification",
+   "Annex B: Change History (Informative)"
+  ],
+  "thin_source": false,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.544_features.md"
+  ]
+ },
+ {
+  "spec": "29.550",
+  "type": "TS",
+  "title": "Steering of Roaming Application Function Services",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 28752,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Architecture Overview",
+   "SOR-AF Services",
+   "Nsoraf_SteeringOfRoaming Service API",
+   "Data Model Structures",
+   "Error Handling and Feature Negotiation"
+  ],
+  "thin_source": false,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.550_features.md"
+  ]
+ },
+ {
+  "spec": "29.551",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 47727,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Packet Flow Description Management Service",
+   "Nnef_PFDmanagement API",
+   "Annexes (OpenAPI specification, Change history)"
+  ],
+  "thin_source": true,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.551_features.md"
+  ]
+ },
+ {
+  "spec": "29.553",
+  "type": "TS",
+  "title": "5G System; 5G ProSe Anchor Services; Stage 3",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 5395,
+  "six_g_mentions": 0,
+  "key_features": [
+   "ProSe Anchor Function (PAnF) Overview",
+   "Npanf_ProseKey Service: Register and Retrieve",
+   "Npanf_ResolveRemoteUserId Service",
+   "HTTP/2 and JSON Usage, URI Structure",
+   "Data Models"
+  ],
+  "thin_source": false,
+  "page": "prose-and-relays",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "29.553_features.md"
+  ]
+ },
+ {
+  "spec": "29.555",
+  "type": "TS",
+  "title": "5G Direct Discovery Name Management Services",
+  "version": "20.0.0",
+  "date": null,
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 23460,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Service Architecture",
+   "N5g-ddnmf_Discovery Service API",
+   "Service Operations",
+   "Resource Definitions",
+   "Data Types"
+  ],
+  "thin_source": false,
+  "page": "prose-and-relays",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "29.555_features.md"
+  ]
+ },
+ {
+  "spec": "29.559",
+  "type": "TS",
+  "title": "5G System; 5G ProSe Key Management Services; Stage 3",
+  "version": "20.0.0",
+  "date": null,
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 7231,
+  "six_g_mentions": 0,
+  "key_features": [
+   "5G PKMF Overview",
+   "Npkmf_PKMFKeyRequest Service: ProseKey operation",
+   "Npkmf_ResolveRemoteUserId Service: Retrieve operation",
+   "Npkmf_Discovery Service: AnnounceAuthorize, MonitorKey, DiscoveryKey o",
+   "Common HTTP, Error Handling, Security and Redirection Behaviour"
+  ],
+  "thin_source": false,
+  "page": "prose-and-relays",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "29.559_features.md"
+  ]
+ },
+ {
+  "spec": "29.566",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 36552,
+  "six_g_mentions": 0,
+  "key_features": [
+   "1 Scope",
+   "2 References",
+   "3 Definitions, symbols and abbreviations",
+   "4 Overview",
+   "5 Services offered by the EIF"
+  ],
+  "thin_source": true,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.566_features.md"
+  ]
+ },
+ {
+  "spec": "29.577",
+  "type": "TS",
+  "title": "5G System; IP-SM-GW and SMS Router Services; Stage 3",
+  "version": null,
+  "date": null,
+  "release": null,
+  "tsg": "CT",
+  "files": 1,
+  "chars": 7672,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Reference Model for IP-SM-GW and SMS Router",
+   "Nipsmgw_SMService Service",
+   "Nrouter_SMService Service",
+   "RoutingInfo Service Operation",
+   "MtForwardSm Service Operation"
+  ],
+  "thin_source": false,
+  "page": "sms-and-messaging",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "29.577_features.md"
+  ]
+ },
+ {
+  "spec": "29.578",
+  "type": "TS",
+  "title": "5G System; Mobile Number Portability Services; Stage 3",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 6904,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Nmnpf_NPStatus Service",
+   "Nmnpf_NPStatus API",
+   "OpenAPI Specification (Annex A)",
+   "Withdrawn API Versions (Annex B)"
+  ],
+  "thin_source": false,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.578_features.md"
+  ]
+ },
+ {
+  "spec": "29.579",
+  "type": "TS",
+  "title": "5G System; Interworking MSC For Short Message Services; Stage 3",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 8720,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SMS-IWMSC Niwmsc Service Based Interface Overview",
+   "Niwmsc_SMService Service",
+   "MoForwardSm: SBI-based Mobile Originated Short Message Transfer",
+   "sendsms Custom Operation on the MoSmInfo Resource",
+   "HTTP Usage, Content Types and Multipart SMS Payload Transport"
+  ],
+  "thin_source": false,
+  "page": "sms-and-messaging",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "29.579_features.md"
+  ]
+ },
+ {
+  "spec": "29.586",
+  "type": "TS",
+  "title": "SideLink Positioning Key Management Services",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 7314,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Overview",
+   "Services Offered by SLPKMF",
+   "API Definitions",
+   "Data Model",
+   "Error Handling"
+  ],
+  "thin_source": false,
+  "page": "positioning-and-location",
+  "group": "sensing",
+  "batch": 3,
+  "source_files": [
+   "29.586_features.md"
+  ]
+ },
+ {
+  "spec": "29.594",
+  "type": "TS",
+  "title": "5G System; Spending Limit Control Service; Stage 3",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 13253,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Nchf_SpendingLimitControl Service Overview",
+   "Nchf_SpendingLimitControl_Subscribe: Initial Spending Limit Retrieval",
+   "Nchf_SpendingLimitControl_Subscribe: Intermediate Spending Limit Repor",
+   "Nchf_SpendingLimitControl_Unsubscribe",
+   "Nchf_SpendingLimitControl_Notify: Spending Limit Report"
+  ],
+  "thin_source": false,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.594_features.md"
+  ]
+ },
+ {
+  "spec": "29.598",
+  "type": "TS",
+  "title": "5G System; Unstructured Data Storage Services; Stage 3 (Nudsf)",
+  "version": null,
+  "date": null,
+  "release": null,
+  "tsg": "CT",
+  "files": 1,
+  "chars": 15140,
+  "six_g_mentions": 0,
+  "key_features": [
+   "UDSF Overview and Unstructured Data Storage",
+   "Nudsf_DataRepository Service: Query, Create, Update, Delete, Notify, S",
+   "Nudsf_Timer Service: Start, Update, Stop, Search, Notify",
+   "Nudsf_DataRepository API: HTTP usage, multipart encoding, resources, d",
+   "Nudsf_Timer API: HTTP usage, resources, data model"
+  ],
+  "thin_source": false,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.598_features.md"
+  ]
+ },
+ {
+  "spec": "29.673",
+  "type": "TS",
+  "title": "5G System; UE radio Capability Management Services; Stage 3",
+  "version": "20.0.0",
+  "date": null,
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 7110,
+  "six_g_mentions": 0,
+  "key_features": [
+   "UCMF Overview and Services",
+   "Resolve: Retrieve UE Radio Capability by ID or Dictionary Entry",
+   "Assign: Obtain a PLMN-assigned UE Radio Capability ID",
+   "Subscribe, Unsubscribe and Notify of Dictionary Entry Events",
+   "Nucmf_UECapabilityManagement API: Resources and Methods"
+  ],
+  "thin_source": false,
+  "page": "nf-service-apis",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "29.673_features.md"
+  ]
+ },
+ {
+  "spec": "29.867",
+  "type": "TR",
+  "title": "Study on IMS Resiliency",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "CT",
+  "files": 1,
+  "chars": 12536,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Baseline: IMS Restoration Procedures",
+   "Key Issue #1: Preventing UE SIP Registration Attempts during IMS Failu",
+   "Solution #1: P-CSCF Failure/Recovery Detection in IMS with Back-off Ti",
+   "Solution #2: P-CSCF Failure Notification with PCO/ePCO",
+   "Solution #3: SMF-initiated PDU Session Release"
+  ],
+  "thin_source": false,
+  "page": "ims-restoration",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "29.867_features.md"
+  ]
+ },
+ {
+  "spec": "36.101",
+  "type": "TS",
+  "title": "E-UTRA User Equipment RF Characteristics and Performance Requirements",
+  "version": null,
+  "date": null,
+  "release": null,
+  "tsg": "RAN",
+  "files": 4,
+  "chars": 78987,
+  "six_g_mentions": 0,
+  "key_features": [
+   "General RF Requirements",
+   "Operating Bands and Channel Arrangement",
+   "RF Specifications",
+   "Performance Requirements",
+   "Document Information"
+  ],
+  "thin_source": false,
+  "page": "lte-radio-baseline",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "36.101_36101-k10_cover_features.md",
+   "36.101_36101-k10_s00-07_features.md",
+   "36.101_36101-k10_s08-XX_features.md",
+   "36.101_36101-k10_sAnnexes_features.md"
+  ]
+ },
+ {
+  "spec": "36.102",
+  "type": "TS",
+  "title": "E-UTRA; User Equipment (UE) radio transmission and reception for satellite access",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 10970,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Satellite Operating Bands",
+   "Channel Bandwidth for Cat-M1, NB1/NB2 and BOG",
+   "Channel Arrangement, Raster and EARFCN",
+   "Transmit Power: Power Classes, MPR, A-MPR, Configured Power",
+   "Output Power Dynamics"
+  ],
+  "thin_source": false,
+  "page": "ntn-radio-requirements",
+  "group": "ntn",
+  "batch": 3,
+  "source_files": [
+   "36.102_features.md"
+  ]
+ },
+ {
+  "spec": "36.108",
+  "type": "TS",
+  "title": "Satellite Access Node Radio Transmission and Reception",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 42564,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SAN Types and Classes",
+   "Operating Bands and Channel Arrangement",
+   "Conducted Transmitter Characteristics",
+   "Conducted Receiver Characteristics",
+   "Conducted Performance Requirements"
+  ],
+  "thin_source": false,
+  "page": "ntn-radio-requirements",
+  "group": "ntn",
+  "batch": 3,
+  "source_files": [
+   "36.108_features.md"
+  ]
+ },
+ {
+  "spec": "36.307",
+  "type": "TS",
+  "title": "E-UTRA; Requirements on User Equipments (UEs) supporting a release-independent frequency band",
+  "version": null,
+  "date": null,
+  "release": null,
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 6345,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Release Independent Feature Mechanism",
+   "Additional E-UTRA Operating Bands",
+   "Additional E-UTRA CA Configurations",
+   "Operating Bands and CA Configurations for Specific Features",
+   "Other Release Independent Features"
+  ],
+  "thin_source": false,
+  "page": "lte-radio-baseline",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "36.307_features.md"
+  ]
+ },
+ {
+  "spec": "36.764",
+  "type": "TR",
+  "title": "LTE IoT NTN operating bands",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 11576,
+  "six_g_mentions": 0,
+  "key_features": [
+   "IoT NTN Operating Bands and Channel Arrangements",
+   "Band B254 (L+S band) UE RF Requirements",
+   "Band B253 (Extended L-band) UE RF Requirements",
+   "Regulatory Emission Mask Evaluation for B253",
+   "Band B252 (IoT-NTN FDD S-band) UE RF Requirements"
+  ],
+  "thin_source": false,
+  "page": "ntn-radio-requirements",
+  "group": "ntn",
+  "batch": 3,
+  "source_files": [
+   "36.764_features.md"
+  ]
+ },
+ {
+  "spec": "38.101-1",
+  "type": "TS",
+  "title": "NR; User Equipment (UE) Radio Transmission and Reception; Part 1: Range 1 Standalone (Release 20)",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 5,
+  "chars": 93709,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NR; User Equipment (UE) Radio Transmission and Reception; Part 1: Rang",
+   "Overview",
+   "Document Structure & Feature Index",
+   "Major Feature Groups",
+   "Key RF Characteristics Summary"
+  ],
+  "thin_source": false,
+  "page": "nr-ue-rf",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.101-1_38101-1-k10_cover_features.md",
+   "38.101-1_38101-1-k10_s00-05_features.md",
+   "38.101-1_38101-1-k10_s06-06_features.md",
+   "38.101-1_38101-1-k10_s07-XX_features.md",
+   "38.101-1_38101-1-k10_sAnnexes_features.md"
+  ]
+ },
+ {
+  "spec": "38.101-2",
+  "type": "TS",
+  "title": "NR; UE radio transmission and reception; Part 2: Range 2 Standalone",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 27098,
+  "six_g_mentions": 0,
+  "key_features": [
+   "FR2 operating bands and CA/UL MIMO/multi-direction/LP-WUS band sets",
+   "UE channel bandwidth, guardbands and CA bandwidth classes",
+   "Channel arrangement: spacing, NR-ARFCN raster and synchronization rast",
+   "UE maximum output power by power class and configured transmitted powe",
+   "Additional MPR (A-MPR) and network signalling (NS) values"
+  ],
+  "thin_source": false,
+  "page": "nr-ue-rf",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.101-2_features.md"
+  ]
+ },
+ {
+  "spec": "38.101-3",
+  "type": "TS",
+  "title": "NR; User Equipment (UE) Radio Transmission and Reception; Part 3: Range 1 and Range 2 Interworking Operation with Other Radios (Release 20)",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 4,
+  "chars": 41512,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NR; User Equipment (UE) Radio Transmission and Reception; Part 3: Rang",
+   "Overview",
+   "Document Scope",
+   "Major Feature Groups",
+   "Key RF Characteristics Summary"
+  ],
+  "thin_source": false,
+  "page": "nr-ue-rf",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.101-3_38101-3-k10_cover_features.md",
+   "38.101-3_38101-3-k10_s00-05_features.md",
+   "38.101-3_38101-3-k10_s06-XX_features.md",
+   "38.101-3_38101-3-k10_sAnnexes_features.md"
+  ]
+ },
+ {
+  "spec": "38.101-5",
+  "type": "TS",
+  "title": "NR; UE radio transmission and reception; Part 5: Satellite access RF and performance requirements",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 15452,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NTN Operating Bands and Frequency Ranges FR1-NTN / FR2-NTN",
+   "UE Channel Bandwidth and Transmission Bandwidth Configuration",
+   "Channel Raster and Synchronization Raster",
+   "TX-RX Frequency Separation",
+   "Conducted Transmitter Characteristics for FR1-NTN"
+  ],
+  "thin_source": false,
+  "page": "ntn-radio-requirements",
+  "group": "ntn",
+  "batch": 3,
+  "source_files": [
+   "38.101-5_features.md"
+  ]
+ },
+ {
+  "spec": "38.104",
+  "type": "TS",
+  "title": "NR; Base Station (BS) radio transmission and reception",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 31032,
+  "six_g_mentions": 0,
+  "key_features": [
+   "BS Classes: Wide Area, Medium Range, Local Area, HAPS, ATG",
+   "Regional Requirements",
+   "Contiguous / Non-contiguous Spectrum and Multi-band Operation",
+   "OTA Co-location with Other Base Stations",
+   "Operating Bands and Frequency Ranges FR1 / FR2-1 / FR2-2"
+  ],
+  "thin_source": false,
+  "page": "nr-base-station-rf",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.104_features.md"
+  ]
+ },
+ {
+  "spec": "38.106",
+  "type": "TS",
+  "title": "NR; User Equipment (UE) Radio Access Capabilities",
+  "version": "20.0.0",
+  "date": null,
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 8252,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NR; User Equipment (UE) Radio Access Capabilities",
+   "Overview",
+   "Content Structure",
+   "Supported Features by Category",
+   "Information Element Categories"
+  ],
+  "thin_source": false,
+  "page": "nr-ue-rf",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.106_features.md"
+  ]
+ },
+ {
+  "spec": "38.108",
+  "type": "TS",
+  "title": "Satellite Access Node Radio Transmission and Reception (NR)",
+  "version": "20.0.0",
+  "date": null,
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 301034,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Clause 1: Scope",
+   "Clause 2: References",
+   "Clause 3: Definitions, symbols and abbreviations",
+   "Clause 4: General",
+   "Clause 5: Operating bands and channel arrangement"
+  ],
+  "thin_source": false,
+  "page": "ntn-radio-requirements",
+  "group": "ntn",
+  "batch": 3,
+  "source_files": [
+   "38.108_features.md"
+  ]
+ },
+ {
+  "spec": "38.115-2",
+  "type": "TS",
+  "title": "NR; Repeater conformance testing; Part 2: Radiated conformance testing",
+  "version": null,
+  "date": null,
+  "release": null,
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 6234,
+  "six_g_mentions": 0,
+  "key_features": [
+   "General Radiated Test Conditions and Declarations",
+   "Radiated Transmitter Characteristics",
+   "Radiated Receiver Characteristics",
+   "NCR-MT Radiated Performance Requirements",
+   "Test Signals, Environments and Tolerances (Annexes A, B, C)"
+  ],
+  "thin_source": false,
+  "page": "iab-and-repeaters",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.115-2_features.md"
+  ]
+ },
+ {
+  "spec": "38.133",
+  "type": "TS",
+  "title": "NR; Requirements for support of radio resource management - Cover and Table of Contents",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 22,
+  "chars": 749664,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Applicability of Requirements and Band Grouping",
+   "RRC_IDLE State Mobility: Cell Reselection and Idle-mode Measurements",
+   "RRC_INACTIVE State Mobility and Small Data Transmission",
+   "RRC_CONNECTED Mobility: Handover, RRC Re-establishment, Random Access,",
+   "Timing: UE Transmit Timing, Timer Accuracy, Timing Advance, Synchroniz"
+  ],
+  "thin_source": false,
+  "page": "nr-rrm",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.133_38133-k10_0_cover_features.md",
+   "38.133_38133-k10_10_sA0606-sA0611_features.md",
+   "38.133_38133-k10_11_sA07-sA0704_features.md",
+   "38.133_38133-k10_12_sA0705-sA0705_features.md",
+   "38.133_38133-k10_13_sA0706-sA0711_features.md",
+   "38.133_38133-k10_14_sA08-sA09_features.md",
+   "38.133_38133-k10_15_sA10-sA10_features.md",
+   "38.133_38133-k10_16_sA11-sA12_features.md",
+   "38.133_38133-k10_17_sA13-sA14_features.md",
+   "38.133_38133-k10_18_sA15-sA16_features.md",
+   "38.133_38133-k10_19_sA17-sA18_features.md",
+   "38.133_38133-k10_1_s0-s7_features.md",
+   "38.133_38133-k10_20_sA19-sAXX_features.md",
+   "38.133_38133-k10_21_sB01-sXX_features.md",
+   "38.133_38133-k10_2_s8-s8_features.md",
+   "38.133_38133-k10_3_s9-s9_features.md",
+   "38.133_38133-k10_4_s10-s11_features.md",
+   "38.133_38133-k10_5_s12-s13_features.md",
+   "38.133_38133-k10_6_sA01-sA03_features.md",
+   "38.133_38133-k10_7_sA04-sA0406_features.md",
+   "38.133_38133-k10_8_sA0407-sA05_features.md",
+   "38.133_38133-k10_9_sA06-sA0605_features.md"
+  ]
+ },
+ {
+  "spec": "38.141-1",
+  "type": "TS",
+  "title": "NR; Base Station (BS) Radio Transmission and Reception; Part 1: Range 1 Standalone",
+  "version": "20.0.0",
+  "date": null,
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 9804,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NR; Base Station (BS) Radio Transmission and Reception; Part 1: Range ",
+   "Overview",
+   "Document Scope",
+   "Major Content Sections",
+   "Key RF Specifications Summary"
+  ],
+  "thin_source": false,
+  "page": "nr-base-station-rf",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.141-1_features.md"
+  ]
+ },
+ {
+  "spec": "38.141-2",
+  "type": "TS",
+  "title": "NR; Base Station (BS) conformance testing Part 2: Radiated conformance testing",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 25013,
+  "six_g_mentions": 0,
+  "key_features": [
+   "OTA test system uncertainty and test tolerances",
+   "Radiated reference points, BS classes, regional requirements",
+   "Manufacturer declarations D.1 to D.144",
+   "Test configurations NRTC1 to NRTC5 and NRTC-SBFD",
+   "Requirement and test configuration applicability"
+  ],
+  "thin_source": false,
+  "page": "nr-base-station-rf",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.141-2_features.md"
+  ]
+ },
+ {
+  "spec": "38.174",
+  "type": "TS",
+  "title": "NR; Integrated Access and Backhaul (IAB) radio transmission and reception",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 24144,
+  "six_g_mentions": 0,
+  "key_features": [
+   "IAB Requirement Sets, Classes and Applicability",
+   "Operating Bands and Channel Arrangement",
+   "Conducted Transmitter Characteristics",
+   "Conducted Receiver Characteristics",
+   "Conducted Performance Requirements for IAB-DU and IAB-MT"
+  ],
+  "thin_source": false,
+  "page": "iab-and-repeaters",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.174_features.md"
+  ]
+ },
+ {
+  "spec": "38.176-2",
+  "type": "TS",
+  "title": "NR; Integrated Access and Backhaul (IAB) conformance testing; Part 2: Radiated conformance testing",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 21773,
+  "six_g_mentions": 0,
+  "key_features": [
+   "OTA test system measurement uncertainty and interpretation of results",
+   "Radiated reference points and IAB classes",
+   "Regional requirements",
+   "Manufacturer declarations",
+   "Test configurations IABTC1 to IABTC5"
+  ],
+  "thin_source": false,
+  "page": "iab-and-repeaters",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.176-2_features.md"
+  ]
+ },
+ {
+  "spec": "38.307",
+  "type": "TS",
+  "title": "NR; Requirements on User Equipments (UEs) supporting a release-independent frequency band",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 17952,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Release-Independent Feature Framework",
+   "FR1 Operating Bands, Power Classes and Channel Bandwidths",
+   "FR1 Carrier Aggregation: Intra-band and Inter-band",
+   "FR1 Supplementary Uplink",
+   "Other Release-Independent Features for FR1"
+  ],
+  "thin_source": false,
+  "page": "nr-ue-rf",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.307_features.md"
+  ]
+ },
+ {
+  "spec": "38.508-1",
+  "type": "TS",
+  "title": "5GS; User Equipment (UE) conformance specification; Part 1: Common test environment",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 6,
+  "chars": 100859,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Common test environments, test equipment requirements and reference te",
+   "Test frequencies for NR FR1/FR2, CA, NR-DC, EN-DC, NE-DC, sidelink and",
+   "Physical layer parameters for DCI and SCI formats",
+   "Reference system configurations and simulated cells",
+   "Test states"
+  ],
+  "thin_source": false,
+  "page": "ue-conformance-testing",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.508-1_38508-1-k00_cover_features.md",
+   "38.508-1_38508-1-k00_s00-s040311_features.md",
+   "38.508-1_38508-1-k00_s040312-s0405_features.md",
+   "38.508-1_38508-1-k00_s0406-s0414_features.md",
+   "38.508-1_38508-1-k00_s05-s07_features.md",
+   "38.508-1_38508-1-k00_sAnnexes_features.md"
+  ]
+ },
+ {
+  "spec": "38.508-2",
+  "type": "TS",
+  "title": "5GS; UE conformance specification; Part 2: Common Implementation Conformance Statement (ICS) proforma",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 19177,
+  "six_g_mentions": 0,
+  "key_features": [
+   "ICS Proforma Scope and Applicability",
+   "ICS Proforma Structure and Conventions (A.1)",
+   "UE and Supplier Identification (A.2, A.3)",
+   "UE Implementation Types (A.4.1)",
+   "UE Service Capabilities (A.4.2)"
+  ],
+  "thin_source": false,
+  "page": "ue-conformance-testing",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.508-2_features.md"
+  ]
+ },
+ {
+  "spec": "38.521-1",
+  "type": "TS",
+  "title": "NR; User Equipment (UE) Conformance Specification; Part 1: Signaling Aspects (Cover)",
+  "version": "20.0.0",
+  "date": null,
+  "release": "20",
+  "tsg": "RAN",
+  "files": 8,
+  "chars": 1499413,
+  "six_g_mentions": 2,
+  "key_features": [
+   "NR; User Equipment (UE) Conformance Specification; Part 1: Signaling A",
+   "Overview",
+   "Key Testing Domains",
+   "Test Structure",
+   "Content Sections"
+  ],
+  "thin_source": false,
+  "page": "ue-conformance-testing",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.521-1_38521-1-k00_cover_features.md",
+   "38.521-1_38521-1-k00_s00-s05_features.md",
+   "38.521-1_38521-1-k00_s06-s0602C_features.md",
+   "38.521-1_38521-1-k00_s0602D-s060304_features.md",
+   "38.521-1_38521-1-k00_s0603A-s0604L_features.md",
+   "38.521-1_38521-1-k00_s0605_features.md",
+   "38.521-1_38521-1-k00_s0700_features.md",
+   "38.521-1_38521-1-k00_sAnnexes_features.md"
+  ]
+ },
+ {
+  "spec": "38.521-3",
+  "type": "TS",
+  "title": "NR; UE conformance specification; Radio transmission and reception; Part 3: Range 1 and Range 2 Interworking operation with other radios",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 22085,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Relationship between minimum requirements, test tolerances and test re",
+   "Applicability of minimum requirements and fallback rules",
+   "Specification clause suffix scheme",
+   "Applicability and test coverage rules for NSA and SA/NSA devices",
+   "E-UTRA anchor-agnostic configuration for EN-DC FR1 and FR2 tests"
+  ],
+  "thin_source": false,
+  "page": "ue-conformance-testing",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.521-3_features.md"
+  ]
+ },
+ {
+  "spec": "38.522",
+  "type": "TS",
+  "title": "NR; UE conformance specification; Applicability of radio transmission, radio reception and radio resource management test cases",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 7643,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Test Case Conditions and Selection Criteria",
+   "Tested Band, CA/DC Configuration and Subtest Selection Criteria",
+   "RF Conformance Test Case Applicability: FR1 Standalone",
+   "RF Conformance Test Case Applicability: FR2 Standalone",
+   "RF Conformance Test Case Applicability: NR/LTE and FR1/FR2 Interworkin"
+  ],
+  "thin_source": false,
+  "page": "ue-conformance-testing",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.522_features.md"
+  ]
+ },
+ {
+  "spec": "38.733",
+  "type": "TR",
+  "title": "NR; Earth Exploration Satellite Service (EESS) protection and PC1 for NR band(s) at 40GHz",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 6990,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Work item objective for EESS protection and n259 PC1",
+   "Regulatory background: ITU WRC-23 Resolution 243 and Japan",
+   "A-MPR evaluation for EESS protection in 36-37 GHz",
+   "UE additional spurious emission requirements and new Network Signallin",
+   "BS/IAB/Repeater requirements for EESS protection"
+  ],
+  "thin_source": false,
+  "page": "spectrum-bands-and-coexistence",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.733_features.md"
+  ]
+ },
+ {
+  "spec": "38.742",
+  "type": "TR",
+  "title": "Study on GNSS resilient NR-NTN operation",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 15707,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study scope, objectives and GNSS unavailability scenarios",
+   "Impact evaluation methodology: differential delay and Doppler",
+   "PRACH tolerance limits and performance evaluation",
+   "Connected mode impact evaluation",
+   "Initial access solutions 1A to 1G"
+  ],
+  "thin_source": false,
+  "page": "gnss-resilient-ntn",
+  "group": "ntn",
+  "batch": 3,
+  "source_files": [
+   "38.742_features.md"
+  ]
+ },
+ {
+  "spec": "38.745",
+  "type": "TR",
+  "title": "Study on AI/ML for NG-RAN: multi-hop UE trajectory, AI/ML assisted intra-CU LTM and other handover enhancements",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 4789,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Multi-hop UE Trajectory",
+   "AI/ML Assisted Intra-CU LTM",
+   "AI/ML Assisted Inter-CU LTM",
+   "Conclusion and Rel-20 Recommendations"
+  ],
+  "thin_source": true,
+  "page": "ltm-and-mobility",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.745_features.md"
+  ]
+ },
+ {
+  "spec": "38.765",
+  "type": "TR",
+  "title": "NR; Study on Enhanced Coverage and Capacity with NR and LTE in Unlicensed Spectrum",
+  "version": "20.0.0",
+  "date": null,
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 2563,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NR; Study on Enhanced Coverage and Capacity with NR and LTE in Unlicen",
+   "Overview",
+   "Key Topics",
+   "Regulatory Considerations",
+   "Technical Specifications Covered"
+  ],
+  "thin_source": true,
+  "page": "spectrum-bands-and-coexistence",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.765_features.md"
+  ]
+ },
+ {
+  "spec": "38.766",
+  "type": "TR",
+  "title": "NR; Co-existence study on HPUE with up to 32dBm maximum output power",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 7033,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope: HPUE (up to 32 dBm) Co-existence for FWA",
+   "Co-existence Simulation Scenarios",
+   "Network Layout Models: Urban, Suburban and Rural Macro",
+   "Propagation Model: Pathloss, LOS Probability, O2I Loss",
+   "BS and UE Antenna Characteristics"
+  ],
+  "thin_source": false,
+  "page": "spectrum-bands-and-coexistence",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.766_features.md"
+  ]
+ },
+ {
+  "spec": "38.769",
+  "type": "TR",
+  "title": "Study on solutions for Ambient IoT (Internet of Things) in NR",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 160824,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Evaluation methodology: distance targets, latency definition, scenario",
+   "Ambient IoT device architectures: Device 1, 2a, 2b, C and clocks",
+   "Physical layer: common aspects, R2D, D2R, timing, random access, Topol",
+   "Device (un)availability: Direction 1 and Direction 2 solutions",
+   "Protocol stack, paging, random access, data transmission, Topology 2 R"
+  ],
+  "thin_source": false,
+  "page": "aiot-radio-study",
+  "group": "iot",
+  "batch": 3,
+  "source_files": [
+   "38.769_features.md"
+  ]
+ },
+ {
+  "spec": "38.863",
+  "type": "TR",
+  "title": "NR; Non-Terrestrial Networks (NTN) related RF and co-existence aspects",
+  "version": null,
+  "date": null,
+  "release": null,
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 12098,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Regulatory Aspects for NTN Satellite Bands and HAPS",
+   "Co-existence Study at 2 GHz: NTN, HAPS and TN",
+   "Co-existence Study at 17/27 GHz",
+   "Co-existence Study for NTN HPUE in FR1",
+   "Co-existence Study at 11/14 GHz"
+  ],
+  "thin_source": false,
+  "page": "ntn-radio-requirements",
+  "group": "ntn",
+  "batch": 3,
+  "source_files": [
+   "38.863_features.md"
+  ]
+ },
+ {
+  "spec": "38.905",
+  "type": "TR",
+  "title": "NR; Derivation of test points for radio transmission and reception User Equipment (UE) conformance test cases",
+  "version": "20.0.1",
+  "date": "2026-10",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 26642,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Purpose and Scope: Storage of Test Point Derivations for NR RF Conform",
+   "Test Point Selection Dimensions",
+   "FR1 Single Carrier, NR CA and UL MIMO Test Points",
+   "FR1 SUL Test Point Rules",
+   "FR1 V2X Test Points"
+  ],
+  "thin_source": false,
+  "page": "ue-conformance-testing",
+  "group": "ran",
+  "batch": 1,
+  "source_files": [
+   "38.905_features.md"
+  ]
+ },
+ {
+  "spec": "38.914",
+  "type": "TR",
+  "title": "Study on 6G Scenarios and Requirements",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "RAN",
+  "files": 1,
+  "chars": 18610,
+  "six_g_mentions": 10,
+  "key_features": [
+   "Study Purpose and Objectives (Introduction, clause 1)",
+   "Deployment Scenarios: Indoor Hotspot, Dense Urban, Rural, Urban Macro,",
+   "Key Performance Indicators",
+   "Architecture and Migration Requirements",
+   "Operational Requirements"
+  ],
+  "thin_source": false,
+  "page": "6g-kpis-and-targets",
+  "group": "foundations",
+  "batch": 1,
+  "source_files": [
+   "38.914_features.md"
+  ]
+ },
+ {
+  "spec": "21.900",
+  "type": "TR",
+  "title": "Technical Specification Group working methods",
+  "version": "20.0.0",
+  "date": "2025-12",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 40858,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Support Team responsibilities and code point registration",
+   "Specification numbering scheme",
+   "Version nomenclature and Releases",
+   "Three-stage methodology and specification creation lifecycle",
+   "Change Request regime"
+  ],
+  "thin_source": false,
+  "page": "3gpp-releases-and-specs",
+  "group": "foundations",
+  "batch": 1,
+  "source_files": [
+   "21.900_features.md"
+  ]
+ },
+ {
+  "spec": "22.011",
+  "type": "TS",
+  "title": "Service accessibility",
+  "version": "21.0.0",
+  "date": "2026-09",
+  "release": "21",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 26460,
+  "six_g_mentions": 6,
+  "key_features": [
+   "Roaming: international, national, shared networks",
+   "Location Registration",
+   "PLMN Selection: general principles and stored lists",
+   "Automatic Network Selection Mode",
+   "Manual Network Selection Mode"
+  ],
+  "thin_source": false,
+  "page": "service-requirements-baseline",
+  "group": "foundations",
+  "batch": 1,
+  "source_files": [
+   "22.011_features.md"
+  ]
+ },
+ {
+  "spec": "22.101",
+  "type": "TS",
+  "title": "Service aspects; Service principles",
+  "version": "21.0.0",
+  "date": "2026-09",
+  "release": "21",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 54301,
+  "six_g_mentions": 2,
+  "key_features": [
+   "Standardisation of Service Capabilities, Shared Networks, Network Shar",
+   "Efficient Use of Network Resources: Traffic Patterns, Mass Registratio",
+   "Selected IP Traffic Offload, SIPTO",
+   "Role Split, PLMN Architecture, EPS",
+   "User Data Convergence, UDC"
+  ],
+  "thin_source": false,
+  "page": "service-requirements-baseline",
+  "group": "foundations",
+  "batch": 1,
+  "source_files": [
+   "22.101_features.md"
+  ]
+ },
+ {
+  "spec": "22.137",
+  "type": "TS",
+  "title": "Service requirements for Integrated Sensing and Communication; Stage 1",
+  "version": "21.0.0",
+  "date": "2026-09",
+  "release": "21",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 9877,
+  "six_g_mentions": 10,
+  "key_features": [
+   "Wireless Sensing Service Concept and Terminology",
+   "Sensing Operation Modes: Monostatic, Bistatic, Multistatic",
+   "Sensing Security and Privacy Aspects",
+   "5G Wireless Sensing General Service Capabilities",
+   "Sensing Configuration and Authorization"
+  ],
+  "thin_source": false,
+  "page": "isac-service-requirements",
+  "group": "sensing",
+  "batch": 3,
+  "source_files": [
+   "22.137_features.md"
+  ]
+ },
+ {
+  "spec": "22.173",
+  "type": "TS",
+  "title": "IMS Multimedia Telephony Service and supplementary services; Stage 1",
+  "version": "21.0.0",
+  "date": "2026-09",
+  "release": "21",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 18834,
+  "six_g_mentions": 2,
+  "key_features": [
+   "IMS Multimedia Telephony Service Description",
+   "Default Media Handling Capabilities",
+   "Time/Date Association, Additional Timing Information, Allow/Block List",
+   "Multi-device and Multi-Identity",
+   "Caller Identity Verification Results Delivery"
+  ],
+  "thin_source": false,
+  "page": "mmtel-and-media-handling",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "22.173_features.md"
+  ]
+ },
+ {
+  "spec": "22.179",
+  "type": "TS",
+  "title": "Mission Critical Push To Talk (MCPTT); Stage 1",
+  "version": "21.0.0",
+  "date": "2026-09",
+  "release": "21",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 33957,
+  "six_g_mentions": 0,
+  "key_features": [
+   "MCPTT Service Overview and Scope",
+   "Group Affiliation, Call and Transmission Model",
+   "Request Handling and Queuing Concepts",
+   "MCPTT User, MCPTT UE and User Profile Model",
+   "MCPTT Priority Model"
+  ],
+  "thin_source": false,
+  "page": "mission-critical-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "22.179_features.md"
+  ]
+ },
+ {
+  "spec": "22.228",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "21.0.0",
+  "date": "2026-09",
+  "release": "21",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 35846,
+  "six_g_mentions": 10,
+  "key_features": [
+   "Key Definitions and Abbreviations",
+   "Introduction",
+   "High Level Requirements",
+   "Standardised Service Capability Approach",
+   "User Service Requirements"
+  ],
+  "thin_source": true,
+  "page": "ims-voice-messaging",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "22.228_features.md"
+  ]
+ },
+ {
+  "spec": "22.261",
+  "type": "TS",
+  "title": "Service requirements for the 5G system; Stage 1",
+  "version": "20.8.1",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 36186,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Migration to 5G and legacy interworking",
+   "Network slicing (6.1)",
+   "Diverse mobility management and service continuity (6.2)",
+   "Multiple access technologies (6.3)",
+   "Resource efficiency and efficient user plane (6.4, 6.5)"
+  ],
+  "thin_source": false,
+  "page": "service-requirements-baseline",
+  "group": "foundations",
+  "batch": 1,
+  "source_files": [
+   "22.261_features.md"
+  ]
+ },
+ {
+  "spec": "22.268",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "21.0.0",
+  "date": "2026-09",
+  "release": "21",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 12702,
+  "six_g_mentions": 6,
+  "key_features": [
+   "Key Definitions and Abbreviations",
+   "Features / Functional Capabilities"
+  ],
+  "thin_source": true,
+  "page": "service-requirements-baseline",
+  "group": "foundations",
+  "batch": 1,
+  "source_files": [
+   "22.268_features.md"
+  ]
+ },
+ {
+  "spec": "22.280",
+  "type": "TS",
+  "title": "Mission Critical Services Common Requirements (MCCoRe); Stage 1",
+  "version": "21.0.0",
+  "date": "2026-09",
+  "release": "21",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 43645,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Group communications: general, status, configuration, affiliation, hie",
+   "Charging (5.1.8, 5.5.2)",
+   "Emergency Alert triggered by Location (5.1.9)",
+   "Broadcast Groups (5.2, 6.5, 7.5)",
+   "Late communication entry (5.3)"
+  ],
+  "thin_source": false,
+  "page": "mission-critical-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "22.280_features.md"
+  ]
+ },
+ {
+  "spec": "22.870",
+  "type": "TR",
+  "title": "Study on 6G Use Cases and Service Requirements; Stage 1",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 32615,
+  "six_g_mentions": 32,
+  "key_features": [
+   "Study scope and 6G usage scenarios",
+   "Key 6G terminology: AI Service, Computing Service, System Data, Intent",
+   "Legacy service support, interworking and non-3GPP access",
+   "Security, privacy and Lawful Interception",
+   "Resilience, disaster and power-outage handling"
+  ],
+  "thin_source": false,
+  "page": "6g-usage-scenarios",
+  "group": "foundations",
+  "batch": 1,
+  "source_files": [
+   "22.870_features.md"
+  ]
+ },
+ {
+  "spec": "22.883",
+  "type": "TR",
+  "title": "Study on Energy Efficiency as service criteria Phase 2",
+  "version": "20.0.0",
+  "date": "2025-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11810,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Energy-Related Characteristics as Service Criteria",
+   "UE Energy Saving Service Options",
+   "Dynamic Service Adjustment Based on Energy Information",
+   "Carbon Emission Attribution to Subscribers",
+   "Service Adjustment Based on Energy Supply Mix"
+  ],
+  "thin_source": false,
+  "page": "energy-and-sustainability",
+  "group": "energy",
+  "batch": 1,
+  "source_files": [
+   "22.883_features.md"
+  ]
+ },
+ {
+  "spec": "22.887",
+  "type": "TR",
+  "title": "Study on satellite access - Phase 4",
+  "version": "20.0.0",
+  "date": "2025-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 42335,
+  "six_g_mentions": 0,
+  "key_features": [
+   "IMS Voice Call Using GEO Access",
+   "Resilient Notification Service",
+   "Resilient Satellite Communication for Public Safety",
+   "Service Continuity through Multi-Orbit Satellite Access",
+   "Mobile Base Station Relay (MBSR) over Multi-Orbit Satellite Networks"
+  ],
+  "thin_source": false,
+  "page": "satellite-service-scenarios",
+  "group": "ntn",
+  "batch": 3,
+  "source_files": [
+   "22.887_features.md"
+  ]
+ },
+ {
+  "spec": "23.137",
+  "type": "TS",
+  "title": "Integrated Sensing and Communication; Stage 2",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11863,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Sensing Service scope and gNB-based sensing",
+   "Sensing architecture, reference points and service-based interfaces",
+   "Functional entities: SenF, NEF, AF, NRF, gNB",
+   "Authorization and revocation of Sensing Service Consumers and Requests",
+   "SenF discovery and selection, gNB (SenE) discovery and re-selection"
+  ],
+  "thin_source": false,
+  "page": "isac-architecture",
+  "group": "sensing",
+  "batch": 3,
+  "source_files": [
+   "23.137_features.md"
+  ]
+ },
+ {
+  "spec": "23.167",
+  "type": "TS",
+  "title": "IP Multimedia Subsystem (IMS) emergency sessions",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 25506,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Architectural principles for IMS emergency sessions",
+   "Naming, addressing and TELURI handling",
+   "Location information principles for emergency sessions",
+   "IP-CAN expectations and media support",
+   "Emergency CSCF (E-CSCF) reference architecture and reference points"
+  ],
+  "thin_source": false,
+  "page": "ims-architecture-and-security",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "23.167_features.md"
+  ]
+ },
+ {
+  "spec": "23.203",
+  "type": "TS",
+  "title": "Policy and charging control architecture",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 110459,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Charging requirements and models",
+   "Policy control: gating, QoS control, APN-AMBR, conflict handling",
+   "Subscriber spending limits over Sy",
+   "Usage monitoring control",
+   "Application detection and control, solicited and unsolicited"
+  ],
+  "thin_source": false,
+  "page": "policy-control-and-ursp",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "23.203_features.md"
+  ]
+ },
+ {
+  "spec": "23.222",
+  "type": "TS",
+  "title": "Functional architecture and information flows to support Common API Framework for 3GPP Northbound APIs (Stage 2, Release 20)",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 26735,
+  "six_g_mentions": 0,
+  "key_features": [
+   "CAPIF Scope and Concept (Introduction, clause 1)",
+   "Architectural Requirements",
+   "Business Relationships, Including RNAA",
+   "Functional Model, Entities and Reference Points",
+   "Deployment Models"
+  ],
+  "thin_source": false,
+  "page": "capif-and-exposure",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "23.222_features.md"
+  ]
+ },
+ {
+  "spec": "23.228",
+  "type": "TS",
+  "title": "IP Multimedia Subsystem (IMS) - Stage 2",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 333603,
+  "six_g_mentions": 0,
+  "key_features": [
+   "IMS Concepts and Relationship to CS and IPCAN",
+   "IMS Service Concepts and Service Control: ISC, Sh, Si, Ma, QoS, SIP fo",
+   "Naming and Addressing: user identities, GRUU, wildcards, ENUM, PSIs",
+   "Signalling and Mobility Concepts",
+   "Roles of Session Control Functions: P-CSCF, I-CSCF, S-CSCF, BGCF"
+  ],
+  "thin_source": false,
+  "page": "ims-architecture-and-security",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "23.228_features.md"
+  ]
+ },
+ {
+  "spec": "23.247",
+  "type": "TS",
+  "title": "Architectural enhancements for 5G multicast-broadcast services; Stage 2",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 29961,
+  "six_g_mentions": 0,
+  "key_features": [
+   "MBS Service Concept and Delivery Methods",
+   "Multicast MBS Session State Model",
+   "MBS Architecture, Reference Points and Functional Entities",
+   "Interworking with EPS eMBMS",
+   "UE and AF Authorization and MBS Subscription Data"
+  ],
+  "thin_source": false,
+  "page": "multicast-broadcast-services",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "23.247_features.md"
+  ]
+ },
+ {
+  "spec": "23.255",
+  "type": "TS",
+  "title": "Application layer support for Uncrewed Aerial System (UAS); Functional architecture and information flows",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 18763,
+  "six_g_mentions": 0,
+  "key_features": [
+   "UAS Application Enabler (UAE) Functional Architecture",
+   "Identities: UAV ID, UAS ID, UASS ID, UAE Server ID",
+   "Usage of SEAL Services",
+   "UAE Layer Registration",
+   "Communications between UAVs using Unicast Uu"
+  ],
+  "thin_source": false,
+  "page": "uas-and-drones",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.255_features.md"
+  ]
+ },
+ {
+  "spec": "23.272",
+  "type": "TS",
+  "title": "Circuit Switched (CS) fallback in Evolved Packet System (EPS); Stage 2",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 20869,
+  "six_g_mentions": 0,
+  "key_features": [
+   "CS Fallback (CSFB) to UTRAN/GERAN",
+   "SMS over SGs and SMS-only UEs",
+   "SGs interface and MME/MSC association management",
+   "Combined EPS/IMSI attach, detach, TA/LA update",
+   "Idle mode Signalling Reduction (ISR) interaction"
+  ],
+  "thin_source": false,
+  "page": "epc-4g-baseline",
+  "group": "architecture",
+  "batch": 1,
+  "source_files": [
+   "23.272_features.md"
+  ]
+ },
+ {
+  "spec": "23.280",
+  "type": "TS",
+  "title": "Common functional architecture to support mission critical services; Stage 2",
+  "version": "20.5.1",
+  "date": "2026-10",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 175250,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Introduction and Key Definitions",
+   "Assumptions: Service Continuity and Trust Domain",
+   "Architectural Requirements: Profiles, Affiliation, Bearer Management, ",
+   "Business Relationships",
+   "Functional Model, Entities and Reference Points"
+  ],
+  "thin_source": false,
+  "page": "mission-critical-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.280_features.md"
+  ]
+ },
+ {
+  "spec": "23.281",
+  "type": "TS",
+  "title": "Functional architecture and information flows to support Mission Critical Video (MCVideo); Stage 2",
+  "version": "20.5.1",
+  "date": "2026-10",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 26081,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Architectural requirements: media routing, affiliation, device invento",
+   "MCVideo functional model, entities and reference points MCVideo-1 to M",
+   "On-network group call: pre-arranged, chat, broadcast",
+   "Emergency and imminent peril group calls, emergency alert",
+   "Group call handling with preconfigured regroup"
+  ],
+  "thin_source": false,
+  "page": "mission-critical-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.281_features.md"
+  ]
+ },
+ {
+  "spec": "23.282",
+  "type": "TS",
+  "title": "Functional architecture and information flows to support Mission Critical Data (MCData); Stage 2",
+  "version": "20.3.1",
+  "date": "2026-10",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 27675,
+  "six_g_mentions": 0,
+  "key_features": [
+   "MCData service suite scope: SDS, file distribution, data streaming, IP",
+   "Transmission control, lossless communication and congestion handling (",
+   "Reception control, deferred delivery and auto-receive (5.2)",
+   "Short Data Service capability (5.3, 7.4)",
+   "File distribution capability (5.4, 7.5)"
+  ],
+  "thin_source": false,
+  "page": "mission-critical-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.282_features.md"
+  ]
+ },
+ {
+  "spec": "23.283",
+  "type": "TS",
+  "title": "Mission Critical Communication Interworking with Land Mobile Radio Systems; Stage 2",
+  "version": "20.1.0",
+  "date": "2026-01",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 27443,
+  "six_g_mentions": 0,
+  "key_features": [
+   "IWF Interworking Architecture and Reference Points IWF1 to IWF4",
+   "Key Management and Packet Format Requirements for LMR E2EE",
+   "Group Affiliation and De-affiliation",
+   "Group Management: Regrouping and Group Configuration Sharing",
+   "Group Calls: Pre-arranged, Late Entry, Release"
+  ],
+  "thin_source": false,
+  "page": "mission-critical-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.283_features.md"
+  ]
+ },
+ {
+  "spec": "23.286",
+  "type": "TS",
+  "title": "Application layer support for Vehicle-to-Everything (V2X) services; Functional architecture and information flows",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 25731,
+  "six_g_mentions": 0,
+  "key_features": [
+   "V2X Application Enabler (VAE) Architecture and Requirements",
+   "Business Relationships and Deployment Models",
+   "Identities: V2X user, UE, service, group and GEO ID",
+   "Usage of SEAL Services",
+   "V2X UE Registration"
+  ],
+  "thin_source": false,
+  "page": "v2x-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.286_features.md"
+  ]
+ },
+ {
+  "spec": "23.287",
+  "type": "TS",
+  "title": "Architecture enhancements for 5G System (5GS) to support Vehicle-to-Everything (V2X) services",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 19887,
+  "six_g_mentions": 0,
+  "key_features": [
+   "V2X architecture over PC5 and Uu, roaming and inter-PLMN",
+   "Functional entity roles for V2X",
+   "Authorization and provisioning of V2X policy/parameters",
+   "V2X communication over PC5: broadcast, groupcast and unicast",
+   "V2X communication over Uu: unicast and MBS"
+  ],
+  "thin_source": false,
+  "page": "v2x-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.287_features.md"
+  ]
+ },
+ {
+  "spec": "23.288",
+  "type": "TS",
+  "title": "Architecture enhancements for 5G System (5GS) to support network data analytics services",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 10766,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Reference Architecture",
+   "Functional Description",
+   "Procedures: Analytics Exposure and Context Handling",
+   "Procedures: Data Collection",
+   "Procedures: ML Model Lifecycle"
+  ],
+  "thin_source": false,
+  "page": "nwdaf-network-analytics",
+  "group": "ai",
+  "batch": 2,
+  "source_files": [
+   "23.288_features.md"
+  ]
+ },
+ {
+  "spec": "23.289",
+  "type": "TS",
+  "title": "Mission Critical services over 5G System; Stage 2",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 28051,
+  "six_g_mentions": 0,
+  "key_features": [
+   "MC System Resource Requirements over 5GS",
+   "Multiple Access and Session Connectivity",
+   "QoS for MCPTT, MCVideo and MCData",
+   "Network Slicing for MC Services",
+   "Public and Non-Public Network Use, Migration"
+  ],
+  "thin_source": false,
+  "page": "mission-critical-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.289_features.md"
+  ]
+ },
+ {
+  "spec": "23.304",
+  "type": "TS",
+  "title": "Proximity based Services (ProSe) in the 5G System (5GS)",
+  "version": "20.1.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 24111,
+  "six_g_mentions": 0,
+  "key_features": [
+   "5G ProSe Direct Discovery",
+   "5G ProSe Direct Communication: broadcast, groupcast, unicast",
+   "5G ProSe UE-to-Network Relay, Layer-2 and Layer-3",
+   "5G ProSe Multi-hop UE-to-Network Relay and Intermediate Relay",
+   "5G ProSe UE-to-UE Relay, single-hop and Layer-3 Multi-hop"
+  ],
+  "thin_source": false,
+  "page": "prose-and-relays",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.304_features.md"
+  ]
+ },
+ {
+  "spec": "23.366",
+  "type": "TR",
+  "title": "Functional architecture and information flows for Energy Saving Enablement Service",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 10053,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Energy Saving Enablement (ESE) SEAL Enabler Architecture",
+   "SEAL ESE Server and Client Functional Entities",
+   "ESE Reference Points: ESE-S, ESE-X, ESE-UU, ESE-C",
+   "Energy Data Collection and Processing",
+   "Energy Data Collection from ESE Client"
+  ],
+  "thin_source": false,
+  "page": "energy-saving-architecture",
+  "group": "energy",
+  "batch": 1,
+  "source_files": [
+   "23.366_features.md"
+  ]
+ },
+ {
+  "spec": "23.367",
+  "type": "TS",
+  "title": "System architecture for application energy consumption information collection and reporting; Stage 2",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 9159,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Application energy information collection and reporting scope",
+   "Reference architecture and functional entities",
+   "Reference points E1, N33, N110, E3, E5, E6, E8",
+   "Service-based architecture and information security model",
+   "Domain model: provisioning, reporting configuration, sessions, energy "
+  ],
+  "thin_source": false,
+  "page": "energy-saving-architecture",
+  "group": "energy",
+  "batch": 1,
+  "source_files": [
+   "23.367_features.md"
+  ]
+ },
+ {
+  "spec": "23.369",
+  "type": "TS",
+  "title": "Architecture support for Ambient power-enabled Internet of Things; Stage 2",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 28345,
+  "six_g_mentions": 0,
+  "key_features": [
+   "AIoT System Architecture and Connectivity Options",
+   "AIoT Functional Entities",
+   "Protocol Stacks",
+   "AIoT Services: Inventory, Command, Uplink Application Container Transf",
+   "Discovery and Selection of AIoT Nodes"
+  ],
+  "thin_source": false,
+  "page": "aiot-architecture",
+  "group": "iot",
+  "batch": 3,
+  "source_files": [
+   "23.369_features.md"
+  ]
+ },
+ {
+  "spec": "23.370",
+  "type": "TS",
+  "title": "Architecture for enabling Ambient IoT (AIoT) service in the application enablement layer",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 10364,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key Definitions and Abbreviations",
+   "Architectural Assumptions and Requirements",
+   "Features and Functional Capabilities",
+   "Informative annexes"
+  ],
+  "thin_source": false,
+  "page": "aiot-architecture",
+  "group": "iot",
+  "batch": 3,
+  "source_files": [
+   "23.370_features.md"
+  ]
+ },
+ {
+  "spec": "23.379",
+  "type": "TS",
+  "title": "Functional architecture and information flows to support Mission Critical Push To Talk (MCPTT); Stage 2",
+  "version": "20.4.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 29606,
+  "six_g_mentions": 0,
+  "key_features": [
+   "MCPTT service scope, architectural requirements and bearer management",
+   "Functional model, entities and reference points MCPTT-1 to MCPTT-10, I",
+   "Service configuration, authentication, affiliation and functional alia",
+   "MCPTT group selection, including remote change by an authorized user",
+   "Pre-established sessions"
+  ],
+  "thin_source": false,
+  "page": "mission-critical-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.379_features.md"
+  ]
+ },
+ {
+  "spec": "23.392",
+  "type": "TS",
+  "title": "Application enablement aspects for MMTel",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 19118,
+  "six_g_mentions": 0,
+  "key_features": [
+   "MMTel Enabler overview and scope",
+   "Architectural requirements",
+   "MMTel Enabler architecture, functional entities and reference points",
+   "Identities: APPID and MMTECID",
+   "DC application and profile management on the MMTel Enabler Server"
+  ],
+  "thin_source": false,
+  "page": "mmtel-and-media-handling",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "23.392_features.md"
+  ]
+ },
+ {
+  "spec": "23.401",
+  "type": "TS",
+  "title": "General Packet Radio Service (GPRS) enhancements for Evolved Universal Terrestrial Radio Access Network (E-UTRAN) access",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 373379,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key Definitions and Abbreviations",
+   "Architecture Model",
+   "High Level Functions",
+   "Network Elements",
+   "EPS Mobility Management and Connection Management States"
+  ],
+  "thin_source": false,
+  "page": "epc-4g-baseline",
+  "group": "architecture",
+  "batch": 1,
+  "source_files": [
+   "23.401_features.md"
+  ]
+ },
+ {
+  "spec": "23.433",
+  "type": "TS",
+  "title": "Service Enabler Architecture Layer for Verticals (SEAL); Data Delivery enabler for vertical applications",
+  "version": "20.4.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 29748,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SEALDD Architecture, Entities and Reference Points",
+   "Business Relationship Options",
+   "Architectural Requirements",
+   "Data Delivery Modes: Downlink/Uplink Pull and Push",
+   "Regular Connection Management: Signalling and Data Transmission"
+  ],
+  "thin_source": false,
+  "page": "seal-and-application-enablement",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.433_features.md"
+  ]
+ },
+ {
+  "spec": "23.434",
+  "type": "TS",
+  "title": "Service Enabler Architecture Layer for Verticals (SEAL); Functional architecture and information flows",
+  "version": "20.1.0",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 21247,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SEAL Architectural Requirements",
+   "Business Relationships for SEAL and VAL Services",
+   "Generic SEAL Functional Model: Entities, Signalling Plane and Referenc",
+   "Identities",
+   "Deployment of SEAL Servers and Clients"
+  ],
+  "thin_source": false,
+  "page": "seal-and-application-enablement",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.434_features.md"
+  ]
+ },
+ {
+  "spec": "23.435",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.0.0",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 13384,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key Definitions",
+   "Business Models",
+   "Architectural Requirements",
+   "Application Architecture",
+   "Identities"
+  ],
+  "thin_source": true,
+  "page": "network-slicing",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "23.435_features.md"
+  ]
+ },
+ {
+  "spec": "23.436",
+  "type": "TS",
+  "title": "Functional architecture and information flows for Application Data Analytics Enablement Service",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 28553,
+  "six_g_mentions": 0,
+  "key_features": [
+   "ADAE Architectural Requirements",
+   "ADAE Functional Architecture: on-network, off-network, SEAL AIMLE inte",
+   "ADAE Internal Architecture: A-DCCF and A-ADRF",
+   "ADAE Functional Entities and Reference Points",
+   "ADAE Identities and Common Values"
+  ],
+  "thin_source": false,
+  "page": "aiml-enablement-layer",
+  "group": "ai",
+  "batch": 2,
+  "source_files": [
+   "23.436_features.md"
+  ]
+ },
+ {
+  "spec": "23.437",
+  "type": "TS",
+  "title": "Service Enabler Architecture Layer for Verticals (SEAL); Spatial map and Spatial anchors",
+  "version": "20.4.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 19804,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Architectural Requirements for Spatial Anchors and Spatial Map",
+   "Identities and Common Values",
+   "Spatial Anchors (SAn) Service Functional Model and Service Based Archi",
+   "Spatial Anchor Creation, Update, Deletion and Retrieve",
+   "Spatial Anchor Discovery"
+  ],
+  "thin_source": false,
+  "page": "seal-and-application-enablement",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.437_features.md"
+  ]
+ },
+ {
+  "spec": "23.482",
+  "type": "TS",
+  "title": "Functional architecture and information flows for AIML Enablement Service",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 18614,
+  "six_g_mentions": 0,
+  "key_features": [
+   "AIMLE Architectural Requirements",
+   "On-Network, Off-Network, Multi-Operator and Roaming Architectures",
+   "Functional Entities and Reference Points",
+   "Identities",
+   "ML Model Retrieval, Management and Evaluation Information"
+  ],
+  "thin_source": false,
+  "page": "aiml-enablement-layer",
+  "group": "ai",
+  "batch": 2,
+  "source_files": [
+   "23.482_features.md"
+  ]
+ },
+ {
+  "spec": "23.501",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 74936,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Architecture Principles and Reference Architecture",
+   "Non-3GPP, Wireline and N5CW Access Architecture",
+   "ATSSS, NSWO, UPF Exposure and Energy Architecture",
+   "EPC Interworking Architecture",
+   "Architecture for SMS, IMS, LCS, 5G LAN and TSC/DetNet"
+  ],
+  "thin_source": true,
+  "page": "5g-system-architecture",
+  "group": "architecture",
+  "batch": 1,
+  "source_files": [
+   "23.501_features.md"
+  ]
+ },
+ {
+  "spec": "23.502",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 417679,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Connection, registration and mobility management (4.2), session manage",
+   "Interworking with EPC with and without N26 (4.11); untrusted and trust",
+   "Specific services: SMS over NAS, emergency services, IMS voice, locati",
+   "Network exposure: event exposure, parameter provisioning, AF traffic i",
+   "Policy framework: AM, SM and UE policy associations, BDT, PDTQ, CHF sp"
+  ],
+  "thin_source": true,
+  "page": "5g-procedures",
+  "group": "architecture",
+  "batch": 1,
+  "source_files": [
+   "23.502_features.md"
+  ]
+ },
+ {
+  "spec": "23.503",
+  "type": "TS",
+  "title": "Policy and charging control framework for the 5G System (5GS) - Stage 2",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 151375,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Mapping to TS 23.203 (Introduction)",
+   "Key Definitions and Abbreviations",
+   "High Level Architectural Requirements",
+   "Architecture Model and Reference Points",
+   "PCF Discovery, Selection and Binding via the BSF"
+  ],
+  "thin_source": false,
+  "page": "policy-control-and-ursp",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "23.503_features.md"
+  ]
+ },
+ {
+  "spec": "23.542",
+  "type": "TS",
+  "title": "Application layer support for Personal IoT Network",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 27325,
+  "six_g_mentions": 0,
+  "key_features": [
+   "PIN Application Enablement Architecture",
+   "Functional Entities: PIN Client, PEMC, PEGC, PIN Server, Application C",
+   "Reference Points PIN-1 to PIN-12 and Cardinality Rules",
+   "Identities",
+   "PIN Profile, Dynamic Profile and PIN Client Profile"
+  ],
+  "thin_source": false,
+  "page": "small-data-and-personal-iot",
+  "group": "iot",
+  "batch": 3,
+  "source_files": [
+   "23.542_features.md"
+  ]
+ },
+ {
+  "spec": "23.548",
+  "type": "TS",
+  "title": "5G System Enhancements for Edge Computing; Stage 2",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 27721,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Edge Computing Reference Architecture and Connectivity Models",
+   "EASDF (Edge Application Server Discovery Function)",
+   "Edge DNS Client (EDC) Functionality in the UE",
+   "EAS Discovery and Re-discovery, Distributed Anchor Model",
+   "EAS Discovery with Dynamic PSA Distribution"
+  ],
+  "thin_source": false,
+  "page": "edge-computing",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "23.548_features.md"
+  ]
+ },
+ {
+  "spec": "23.558",
+  "type": "TS",
+  "title": "Architecture for enabling Edge Applications",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 47564,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Edge Enabler Layer Architecture and Functional Entities",
+   "Reference Points EDGE-1..10, ECI-1..4, CLOUD-1..4 and Cardinality",
+   "Capability Exposure APIs of ECS, EES, CAS, EEC, CES",
+   "Roaming, Federation and Cloud-Interworking Architectures",
+   "Identities and Service Areas"
+  ],
+  "thin_source": false,
+  "page": "edge-computing",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "23.558_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-04",
+  "type": "TR",
+  "title": "Study on Core Network Enhanced Support for AI/ML; Phase 2",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 22230,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Use Cases and Key Issues",
+   "KI#1: UE Data Collection over User Plane, Solutions #1 to #21 and #32",
+   "KI#2: AI/ML-assisted User Plane Traffic Analytics, Solutions #22 to #3",
+   "Interim Agreements",
+   "Conclusions"
+  ],
+  "thin_source": false,
+  "page": "nwdaf-network-analytics",
+  "group": "ai",
+  "batch": 2,
+  "source_files": [
+   "23.700-04_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-14",
+  "type": "TR",
+  "title": "Study on Integrated Sensing and Communication; Stage 2",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 13383,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study scope and architectural assumptions/requirements",
+   "Key Issues KI#1 to KI#6",
+   "Sensing architecture and Sensing Function split (Solutions #1, #3 to #",
+   "Sensing service authorization and revocation (Solutions #2, #8 to #12,",
+   "Sensing Function and Sensing Entity discovery and (re-)selection (Solu"
+  ],
+  "thin_source": false,
+  "page": "isac-architecture",
+  "group": "sensing",
+  "batch": 3,
+  "source_files": [
+   "23.700-14_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-15",
+  "type": "TR",
+  "title": "Study on Use of sensing results for Vertical Applications",
+  "version": "20.1.0",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 8495,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key Issues",
+   "Architectural Requirements",
+   "Solutions",
+   "Deployment and Business Relationships",
+   "Overall Evaluation"
+  ],
+  "thin_source": false,
+  "page": "isac-architecture",
+  "group": "sensing",
+  "batch": 3,
+  "source_files": [
+   "23.700-15_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-19",
+  "type": "TR",
+  "title": "Study on Integration of satellite components in the 5G architecture; Phase 4",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 20647,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study scope and architectural assumptions",
+   "Key Issues KI#1 to KI#5",
+   "KI#1: IMS voice over NB-IoT NTN (GEO) connected to EPC, Solutions #1 t",
+   "KI#2: IMS enhancement for GEO NB-IoT access, Solutions #12 to #20",
+   "KI#3: IMS emergency call over NB-IoT NTN, Solutions #21 to #25"
+  ],
+  "thin_source": false,
+  "page": "satellite-voice-security-charging",
+  "group": "ntn",
+  "batch": 3,
+  "source_files": [
+   "23.700-19_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-26",
+  "type": "TR",
+  "title": "Study on Application Enablement for Ambient IoT Services; Phase 2",
+  "version": "20.1.0",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 15515,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope and Objectives (Introduction, clause 1)",
+   "Architectural Assumptions and Requirements",
+   "AIoT Application Enablement Architecture",
+   "Key Issues",
+   "AIoT Service Provisioning and Task Control Workflow"
+  ],
+  "thin_source": false,
+  "page": "aiot-architecture",
+  "group": "iot",
+  "batch": 3,
+  "source_files": [
+   "23.700-26_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-30",
+  "type": "TR",
+  "title": "Study on Architecture support of Ambient power-enabled IoT (AIoT); Phase 2",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 15733,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope and Architectural Assumptions",
+   "Key Issue #1: AIoT Services under the RRC-based UE Reader Option",
+   "Key Issue #2: Support of DO-A Capable AIoT Devices",
+   "DO-A Device Registration Solutions (Solutions #2, #4, #9, #11, #13, #1",
+   "DO-A Data Transfer and Routing to AF (Solutions #1, #5, #6, #8, #10)"
+  ],
+  "thin_source": false,
+  "page": "aiot-architecture",
+  "group": "iot",
+  "batch": 3,
+  "source_files": [
+   "23.700-30_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-35",
+  "type": "TR",
+  "title": "Study on Service Enabler Architecture Layer (SEAL) Phase 4",
+  "version": "20.2.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 20430,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study scope and objectives",
+   "SEAL technical gaps #1 to #8",
+   "SEAL adoption gaps",
+   "Architecture requirement on API design guidance",
+   "Technical solution #1: New SEALDD services and regular connection mana"
+  ],
+  "thin_source": false,
+  "page": "seal-and-application-enablement",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.700-35_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-39",
+  "type": "TR",
+  "title": "Study on logging and recording of mission critical services, Phase 2",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 9860,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study scope and impacted specifications",
+   "Recording scenarios 1 to 5",
+   "Key issues KI#1 to KI#19",
+   "Recording target configuration: central Recording configuration data (",
+   "Recording of session-based traffic: MCVideo pull/push, MSRP, private c"
+  ],
+  "thin_source": false,
+  "page": "mission-critical-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.700-39_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-43",
+  "type": "TR",
+  "title": "Study on CAPIF Phase 4",
+  "version": "20.1.0",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 9277,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key Issues",
+   "Architecture, Deployment, Business Relationships",
+   "Solutions",
+   "Overall Evaluation and Conclusions",
+   "Annex A: Change History"
+  ],
+  "thin_source": false,
+  "page": "capif-and-exposure",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "23.700-43_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-44",
+  "type": "TR",
+  "title": "Study on Application Enablement to Support Energy Saving Phase 2",
+  "version": "20.1.0",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 24634,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Architectural Requirements and Assumptions for SEAL Energy Saving",
+   "Key Issues #1 to #6",
+   "SEAL Energy Saving Enablement (ESE) Functional Architecture",
+   "ESE Energy Saving Candidate Entity Service",
+   "ESE Energy Data Collection and Processing Service"
+  ],
+  "thin_source": false,
+  "page": "energy-saving-architecture",
+  "group": "energy",
+  "batch": 1,
+  "source_files": [
+   "23.700-44_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-51",
+  "type": "TR",
+  "title": "Study on Application enabler for XR Services Phase 3",
+  "version": "20.1.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 17720,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Policy Enforcement Notification (KI#1, Solution #1, clause 5.2)",
+   "Transmission Enhancement Based on XR Traffic Characteristics (KI#2, So",
+   "QoS Setting and Adjustment Based on Available Bitrate (KI#3, Solution ",
+   "Data Transmission Quality Guarantee for Complex Tethered Device Scenar",
+   "SEALDD-Provided QoS Requirements per XR Traffic Type (KI#1, Solution #"
+  ],
+  "thin_source": false,
+  "page": "xr-and-immersive-media",
+  "group": "media",
+  "batch": 3,
+  "source_files": [
+   "23.700-51_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-52",
+  "type": "TR",
+  "title": "Study on SEAL data delivery Phase 3",
+  "version": "20.0.0",
+  "date": "2025-12",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 19761,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope and Motivation (Introduction, clause 1)",
+   "Multicast/Broadcast Data Delivery Requirement",
+   "Key Issue #1: Unified Multicast/Broadcast Delivery over 4G eMBMS and 5",
+   "Key Issue #2: SEALDD-S and SEALDD-UU User Plane",
+   "Key Issue #3: Traffic Pattern Awareness and Delivery Optimization"
+  ],
+  "thin_source": false,
+  "page": "multicast-broadcast-services",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "23.700-52_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-56",
+  "type": "TR",
+  "title": "Study on system architecture enhancement for next generation real time communication; Phase 3",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 18508,
+  "six_g_mentions": 0,
+  "key_features": [
+   "ADC Establishment in Alerting Phase for Early Media (Key Issue #1; Sol",
+   "Capability Exposure Enhancements for eMMTel Services and IMS DC Events",
+   "Dynamic Configuration of MDC2 Endpoints over DC3/DC4 (Key Issue #3; So",
+   "DCSF Discovery and Registration in HSS",
+   "DC Application Downloading Events and Analytics"
+  ],
+  "thin_source": false,
+  "page": "mmtel-and-media-handling",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "23.700-56_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-57",
+  "type": "TR",
+  "title": "Study on application enablement aspects for MMTel Phase 2",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 8420,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study scope",
+   "Key Issues KI#1 to KI#6",
+   "Architectural requirements",
+   "Alignment of application calling flows with the IMS Capability Exposur",
+   "DC Application list search (Solution #1; clause 6.1)"
+  ],
+  "thin_source": false,
+  "page": "mmtel-and-media-handling",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "23.700-57_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-65",
+  "type": "TR",
+  "title": "Study on architecture enhancements for Short Message Service to Emergency Response Centre (SMS to EC)",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 10436,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Architectural Assumptions and Requirements",
+   "Key Issues",
+   "Features and Functional Capabilities (candidate solutions, clause 6)",
+   "Conclusions",
+   "Informative annex"
+  ],
+  "thin_source": false,
+  "page": "sms-and-messaging",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "23.700-65_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-67",
+  "type": "TR",
+  "title": "Study on Energy Efficiency and Energy Saving; Phase 2",
+  "version": "20.0.0",
+  "date": "2025-12",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 16799,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study scope and Key Issues KI#1, KI#2, KI#3",
+   "EIF exposure enhancements: UE categorization, energy per bit, top cont",
+   "Energy consumption calculation and renewable-energy estimation/exposur",
+   "Slice/5GC energy-driven policy control: AM, SM, BDT policy (6.2, 6.13)",
+   "Energy-aware PDTQ and BDT policy negotiation with the AF (6.3, 6.25)"
+  ],
+  "thin_source": false,
+  "page": "energy-saving-architecture",
+  "group": "energy",
+  "batch": 1,
+  "source_files": [
+   "23.700-67_features.md"
+  ]
+ },
+ {
+  "spec": "23.700-83",
+  "type": "TR",
+  "title": "Study on application layer support for AI/ML services Phase 2",
+  "version": "20.2.0",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 26220,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Architectural Assumptions for AIMLE, ADAES and ML Repository",
+   "Key Issues KI#1 to KI#8",
+   "Enhanced AI/ML Enablement Architecture: Multi-operator and Roaming Mod",
+   "ML Model Inference by AIMLE, Inference Exposure and Feedback (Solution",
+   "ML Model Performance Monitoring, Evaluation and Maintenance (Solutions"
+  ],
+  "thin_source": false,
+  "page": "aiml-enablement-layer",
+  "group": "ai",
+  "batch": 2,
+  "source_files": [
+   "23.700-83_features.md"
+  ]
+ },
+ {
+  "spec": "23.947",
+  "type": "TR",
+  "title": "Guidelines for 3GPP Application Enablement usage",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 20310,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Purpose and scope: developer guidance on combining CAPIF, EDGEAPP and ",
+   "Common API Framework (CAPIF) overview and API lifecycle",
+   "Edge Application Enablement (EDGEAPP) overview",
+   "Service Enabler Architecture Layer (SEAL) overview",
+   "Inter-framework relationships"
+  ],
+  "thin_source": false,
+  "page": "capif-and-exposure",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "23.947_features.md"
+  ]
+ },
+ {
+  "spec": "23.949",
+  "type": "TR",
+  "title": "SEAL services usage guidance",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 24480,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SEAL layer role and interaction with the 3GPP system",
+   "Network Resource Management, NRM",
+   "SEAL Data Delivery, SEALDD",
+   "Network Slice Capability Exposure, NSCE",
+   "Location Management, LM/LMS"
+  ],
+  "thin_source": false,
+  "page": "seal-and-application-enablement",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "23.949_features.md"
+  ]
+ },
+ {
+  "spec": "26.114",
+  "type": "TS",
+  "title": "IMS; Multimedia Telephony; Media handling and interaction",
+  "version": "20.1.1",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 36073,
+  "six_g_mentions": 0,
+  "key_features": [
+   "MTSI system and client architecture",
+   "Speech, video, real-time text and still image codec requirements",
+   "SDP offer/answer media configuration",
+   "RTP profile negotiation with SDPCapNeg",
+   "Bandwidth negotiation, b=AS and a=bw-info"
+  ],
+  "thin_source": false,
+  "page": "mmtel-and-media-handling",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "26.114_features.md"
+  ]
+ },
+ {
+  "spec": "26.132",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 10831,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key Definitions and Abbreviations",
+   "Interface Definitions",
+   "Features / Functional Capabilities"
+  ],
+  "thin_source": true,
+  "page": "mmtel-and-media-handling",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "26.132_features.md"
+  ]
+ },
+ {
+  "spec": "26.501",
+  "type": "TS",
+  "title": "5G Media Streaming (5GMS); General description and architecture",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 28662,
+  "six_g_mentions": 0,
+  "key_features": [
+   "5GMS architecture, functions and reference points",
+   "Media delivery session identification",
+   "Service Access Information for downlink and uplink",
+   "Provisioning Sessions and Content Hosting / Content Publishing",
+   "Content preparation and network media processing"
+  ],
+  "thin_source": false,
+  "page": "media-and-xr",
+  "group": "media",
+  "batch": 3,
+  "source_files": [
+   "26.501_features.md"
+  ]
+ },
+ {
+  "spec": "26.506",
+  "type": "TS",
+  "title": "5G Real-time Media Communication Architecture (Stage 2)",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 20384,
+  "six_g_mentions": 0,
+  "key_features": [
+   "RTC Architecture and Generalized Media Delivery Architecture",
+   "RTC Functions and Entities",
+   "RTC Reference Points and Interfaces",
+   "Edge Computing Extension of RTC",
+   "QoE Metrics Reporting"
+  ],
+  "thin_source": false,
+  "page": "real-time-communication",
+  "group": "media",
+  "batch": 3,
+  "source_files": [
+   "26.506_features.md"
+  ]
+ },
+ {
+  "spec": "26.802",
+  "type": "TR",
+  "title": "Multicast Architecture Enhancement for 5G Media Streaming",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 22514,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Background: MBMS, xMB, MB2, MBMS client and 5MBS",
+   "DVB-MABR reference architecture",
+   "5GMS and 5MBS baseline architectures and client architectures",
+   "Key Issue 1: Multicast ABR in 5G Media Streaming",
+   "Key Issue 2: Nmb2 design between MBSF and MBSTF"
+  ],
+  "thin_source": false,
+  "page": "5g-media-streaming",
+  "group": "media",
+  "batch": 3,
+  "source_files": [
+   "26.802_features.md"
+  ]
+ },
+ {
+  "spec": "26.804",
+  "type": "TR",
+  "title": "(title not captured in the source summary)",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 236504,
+  "six_g_mentions": 1,
+  "key_features": [
+   "Key topic scope and objectives",
+   "Content Preparation (5.2)",
+   "Traffic Identification (5.3)",
+   "HTTP/3 in the Media Delivery System (5.4)",
+   "Uplink Media Streaming (5.5)"
+  ],
+  "thin_source": true,
+  "page": "5g-media-streaming",
+  "group": "media",
+  "batch": 3,
+  "source_files": [
+   "26.804_features.md"
+  ]
+ },
+ {
+  "spec": "26.813",
+  "type": "TR",
+  "title": "Avatar Representation and Communication",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 21268,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Avatar use cases and potential requirements",
+   "Avatar representation formats: MPEG Reference Avatar, glTF 2.0, MPEG-I",
+   "Advanced avatars: 3D Gaussian Splat and mesh-bound ML avatars",
+   "Animation approaches: morph target, blend shape, linear blend skinning",
+   "2D avatar representation, generation and animation"
+  ],
+  "thin_source": false,
+  "page": "avatars-and-codecs",
+  "group": "media",
+  "batch": 3,
+  "source_files": [
+   "26.813_features.md"
+  ]
+ },
+ {
+  "spec": "26.858",
+  "type": "TR",
+  "title": "Study on APIs for 3GPP Speech and Audio Codecs",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11357,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Common Audio Codec API Primitives",
+   "Web Interfaces",
+   "Common APIs",
+   "Recommendations",
+   "Annex A: C APIs of 3GPP Codecs"
+  ],
+  "thin_source": false,
+  "page": "avatars-and-codecs",
+  "group": "media",
+  "batch": 3,
+  "source_files": [
+   "26.858_features.md"
+  ]
+ },
+ {
+  "spec": "26.940",
+  "type": "TR",
+  "title": "Study on Ultra Low Bit rate Speech Codecs",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 17382,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Objective: ULBC for IMS Voice over GEO",
+   "Application Scenarios 1 to 4",
+   "Mouth-to-Ear Delay Estimation for GEO",
+   "NB-IoT NTN System Parameters for Voice",
+   "RAN Simulation for Feasible Bitrates"
+  ],
+  "thin_source": false,
+  "page": "satellite-voice-security-charging",
+  "group": "ntn",
+  "batch": 3,
+  "source_files": [
+   "26.940_features.md"
+  ]
+ },
+ {
+  "spec": "26.941",
+  "type": "TR",
+  "title": "Network Slicing Extensions for 5G media services",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 25674,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope and Objectives",
+   "Network Slicing Architecture and URSP-based Slice Selection",
+   "Network-initiated Slice Replacement without Application Influence",
+   "AF-requested Slice Replacement via PCF API",
+   "AF-requested Slice Replacement via NEF API"
+  ],
+  "thin_source": false,
+  "page": "network-slicing",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "26.941_features.md"
+  ]
+ },
+ {
+  "spec": "26.942",
+  "type": "TR",
+  "title": "Study on Media Energy Consumption Exposure and Evaluation Framework",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 26450,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope and Energy Terminology",
+   "Background: Energy and Carbon Accounting for Media",
+   "Existing 3GPP Energy Mechanisms: OAM, EIF, UE Data Collection, QMC",
+   "Media Application Service Models: Generalised, 5GMS, RTC",
+   "External Standards, Industry Work and Regulatory Studies"
+  ],
+  "thin_source": false,
+  "page": "energy-saving-architecture",
+  "group": "energy",
+  "batch": 1,
+  "source_files": [
+   "26.942_features.md"
+  ]
+ },
+ {
+  "spec": "26.966",
+  "type": "TR",
+  "title": "Evaluation of new HEVC coding tools",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 20005,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Scenario #1.1/#1.2: Stereoscopic 3D streaming and low-delay",
+   "Scenario #2: High quality photography",
+   "Scenario #3: Optimising multi-bitrate delivery",
+   "Scenario #4: Pose correction optimisation",
+   "Scenario #5: Video with changeable background (alpha)"
+  ],
+  "thin_source": false,
+  "page": "xr-and-immersive-media",
+  "group": "media",
+  "batch": 3,
+  "source_files": [
+   "26.966_features.md"
+  ]
+ },
+ {
+  "spec": "28.104",
+  "type": "TS",
+  "title": "Management and orchestration; Management Data Analytics (MDA)",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 20755,
+  "six_g_mentions": 0,
+  "key_features": [
+   "MDA Functionality and Service Framework",
+   "MDA in the Management Loop",
+   "Coverage Related Analytics",
+   "SLS Analysis",
+   "MDA Assisted Fault Management"
+  ],
+  "thin_source": false,
+  "page": "closed-loops-sons-and-analytics",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.104_features.md"
+  ]
+ },
+ {
+  "spec": "28.105",
+  "type": "TS",
+  "title": "Management and orchestration - Artificial Intelligence / Machine Learning (AI/ML) management",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 12129,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Concepts and Overview",
+   "AI/ML Management Framework",
+   "Lifecycle Management Capabilities",
+   "ML Model Training",
+   "ML Model Testing"
+  ],
+  "thin_source": false,
+  "page": "ai-ml-management",
+  "group": "ai",
+  "batch": 2,
+  "source_files": [
+   "28.105_features.md"
+  ]
+ },
+ {
+  "spec": "28.111",
+  "type": "TS",
+  "title": "Management and orchestration; Fault Management (FM)",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 14094,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Service Based Fault Management MnS",
+   "FM Requirements",
+   "Solution Components",
+   "Alarm Records and Alarm Types",
+   "Alarm Identification"
+  ],
+  "thin_source": false,
+  "page": "performance-fault-and-trace",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.111_features.md"
+  ]
+ },
+ {
+  "spec": "28.310",
+  "type": "TS",
+  "title": "Management and orchestration; Energy efficiency of 5G",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 19772,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Energy Efficiency (EE) KPI Framework for Run Phase",
+   "Data Volume (DV) Measurement Collection",
+   "Power, Energy and Environmental (PEE) Measurement Collection",
+   "Energy Saving States and Concepts",
+   "Energy Saving for Capacity Booster Cells"
+  ],
+  "thin_source": false,
+  "page": "energy-saving-architecture",
+  "group": "energy",
+  "batch": 1,
+  "source_files": [
+   "28.310_features.md"
+  ]
+ },
+ {
+  "spec": "28.312",
+  "type": "TS",
+  "title": "Management and orchestration; Intent driven management services for mobile networks",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 27920,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Intent concept, intent types by user role and intent expectations",
+   "Intent driven MnS and intent translation",
+   "Intent decomposition and traceability",
+   "Intent driven closed-loop and relation to rules and policies",
+   "Intent content model: expectation, targets, objects, context"
+  ],
+  "thin_source": false,
+  "page": "intent-management",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.312_features.md"
+  ]
+ },
+ {
+  "spec": "28.313",
+  "type": "TS",
+  "title": "Management and orchestration; Self-Organizing Networks (SON) for 5G networks",
+  "version": "20.1.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 18215,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SON Deployment Models: Centralized, Distributed and Hybrid",
+   "Self-establishment of a New RAN NE",
+   "Distributed RACH Optimization",
+   "Distributed Mobility Robustness Optimization, MRO",
+   "ANR Management in NG-RAN"
+  ],
+  "thin_source": false,
+  "page": "closed-loops-sons-and-analytics",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.313_features.md"
+  ]
+ },
+ {
+  "spec": "28.314",
+  "type": "TS",
+  "title": "Management and orchestration; Plug and connect; Concepts and requirements",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 9678,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Plug and Connect (PnC) Concept",
+   "PnC Network Scenarios: Non-Secure Operator Network and External Networ",
+   "PnC Security Aspects: Root Certificate Acquisition, CA and OAM SeGW De",
+   "PnC Business Level Requirements",
+   "PnC Use Case: Automated NE Connection to SCS"
+  ],
+  "thin_source": false,
+  "page": "provisioning-slices-onboarding",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.314_features.md"
+  ]
+ },
+ {
+  "spec": "28.315",
+  "type": "TS",
+  "title": "Management and orchestration - Plug and Connect - Procedure flows",
+  "version": "20.0.0",
+  "date": null,
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 6644,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Functional Architecture and Elements",
+   "High-level Plug-and-Connect Procedure",
+   "Initial IP Autoconfiguration",
+   "Certificate Enrolment",
+   "Establishing Secure Connection"
+  ],
+  "thin_source": false,
+  "page": "provisioning-slices-onboarding",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.315_features.md"
+  ]
+ },
+ {
+  "spec": "28.319",
+  "type": "TS",
+  "title": "Management and orchestration; Access control for management services",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 8651,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Role-Based Access Control for Management Services",
+   "Access Control Entities and Authentication/Authorization Flow",
+   "Identity Information Model",
+   "Role Information Model",
+   "AccessRule Information Model"
+  ],
+  "thin_source": false,
+  "page": "provisioning-slices-onboarding",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.319_features.md"
+  ]
+ },
+ {
+  "spec": "28.531",
+  "type": "TS",
+  "title": "Management and orchestration; Provisioning",
+  "version": "20.1.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 23296,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Network Slice Instance (NSI) and NSSI Provisioning Lifecycle",
+   "Network Slice and Slice Subnet Information Models",
+   "NSI Allocation, Deallocation, Modification",
+   "NSSI Allocation, Deallocation, Modification",
+   "NSI and NSSI Activation / Deactivation"
+  ],
+  "thin_source": false,
+  "page": "provisioning-slices-onboarding",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.531_features.md"
+  ]
+ },
+ {
+  "spec": "28.532",
+  "type": "TS",
+  "title": "Management and orchestration; Generic management services",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 23180,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Common notification header parameters",
+   "Generic provisioning management service: CRUD operations",
+   "Provisioning notifications",
+   "Actions on managed objects",
+   "Performance assurance: threshold crossing notification"
+  ],
+  "thin_source": false,
+  "page": "provisioning-slices-onboarding",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.532_features.md"
+  ]
+ },
+ {
+  "spec": "28.533",
+  "type": "TS",
+  "title": "Management and orchestration; Architecture framework",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 18077,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Management Services (MnS) as the building block of SBMA",
+   "MnS component types A, B, C and MnS producer profile / versioning",
+   "Management capability exposure governance",
+   "Management Function (MnF) concept",
+   "Management data analytics capability"
+  ],
+  "thin_source": false,
+  "page": "management",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.533_features.md"
+  ]
+ },
+ {
+  "spec": "28.537",
+  "type": "TS",
+  "title": "Management and orchestration; Management capabilities",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 13020,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Heartbeat",
+   "Discovery of Management Services via MnS Registry",
+   "Producing and Reporting Management Data",
+   "Coordinating and Storing Management Data",
+   "Managing External Management Data"
+  ],
+  "thin_source": false,
+  "page": "sbma-management-architecture",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.537_features.md"
+  ]
+ },
+ {
+  "spec": "28.540",
+  "type": "TS",
+  "title": "Management and orchestration - 5G Network Resource Model (NRM) - Stage 1",
+  "version": null,
+  "date": null,
+  "release": null,
+  "tsg": "SA",
+  "files": 1,
+  "chars": 8614,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Features and Functional Capabilities",
+   "Informative annex"
+  ],
+  "thin_source": false,
+  "page": "network-resource-models",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.540_features.md"
+  ]
+ },
+ {
+  "spec": "28.541",
+  "type": "TS",
+  "title": "Management and orchestration; 5G Network Resource Model (NRM); Stage 2 and stage 3",
+  "version": "20.4.1",
+  "date": "2026-10",
+  "release": "20",
+  "tsg": "SA",
+  "files": 3,
+  "chars": 54294,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Information model definitions for NR NRM",
+   "Information model definitions for 5GC NRM",
+   "Information model definitions for SBA support of IMS",
+   "Information model definitions for network slice NRM",
+   "Solution Set definitions: OpenAPI and YANG"
+  ],
+  "thin_source": false,
+  "page": "network-resource-models",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.541_28541-k41_cover_features.md",
+   "28.541_28541-k41_s00-s04_features.md",
+   "28.541_28541-k41_s05-sAnnexes_features.md"
+  ]
+ },
+ {
+  "spec": "28.550",
+  "type": "TS",
+  "title": "Management and orchestration; Performance assurance",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 19315,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Performance Assurance Scope and PM Service Overview",
+   "Management Data Analytics",
+   "NF Measurement Job Control Service",
+   "NSSI, NSI and Network/Sub-network Measurement Job Control Services",
+   "Performance Data File Reporting Services"
+  ],
+  "thin_source": false,
+  "page": "performance-fault-and-trace",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.550_features.md"
+  ]
+ },
+ {
+  "spec": "28.552",
+  "type": "TS",
+  "title": "Management and orchestration; 5G performance measurements",
+  "version": "20.4.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 13950,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Measurement families",
+   "Performance indicators for NF, slice subnet, slice and tenant",
+   "Subcounter naming",
+   "Filters and filter naming",
+   "Measurement type naming and measurement results"
+  ],
+  "thin_source": false,
+  "page": "performance-fault-and-trace",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.552_features.md"
+  ]
+ },
+ {
+  "spec": "28.554",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 9043,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key References and Definitions",
+   "KPI Concept and Template",
+   "Features / Functional Capabilities"
+  ],
+  "thin_source": true,
+  "page": "performance-fault-and-trace",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.554_features.md"
+  ]
+ },
+ {
+  "spec": "28.558",
+  "type": "TS",
+  "title": "Management and orchestration; UE level measurements for 5G system",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 9173,
+  "six_g_mentions": 0,
+  "key_features": [
+   "UE Level Measurement Concept and Purpose",
+   "UE Level Measurement Collection and Reporting via TraceJob/MDT",
+   "UPF Packet Delay Measurements via QoS Monitoring",
+   "UPF Available Bitrate Measurements",
+   "gNB Packet Delay Measurements"
+  ],
+  "thin_source": false,
+  "page": "performance-fault-and-trace",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.558_features.md"
+  ]
+ },
+ {
+  "spec": "28.561",
+  "type": "TS",
+  "title": "Management and orchestration; Management aspects of network digital twins",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 18924,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Network Digital Twin (NDT) concept and NDT MnS",
+   "Relation of NDTs to network automation functions",
+   "NDT function and NDT job life-cycle management, NDTJob state model",
+   "Control and LCM of NDT jobs, synchronization with network",
+   "NDT support for network automation"
+  ],
+  "thin_source": false,
+  "page": "network-digital-twin",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.561_features.md"
+  ]
+ },
+ {
+  "spec": "28.567",
+  "type": "TS",
+  "title": "Management and orchestration; Management aspects of closed control loops",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 15067,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Closed Control Loop (CCL) concepts, steps and characteristic informati",
+   "Dynamic control and composition of CCLs - DynCCL",
+   "CCL performance monitoring and consumer feedback - CCLPERF",
+   "CCL usage scenarios - CCLUSE",
+   "CCL conflict management and coordination - CONF"
+  ],
+  "thin_source": false,
+  "page": "closed-loops-sons-and-analytics",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.567_features.md"
+  ]
+ },
+ {
+  "spec": "28.622",
+  "type": "TS",
+  "title": "Generic Network Resource Model (NRM) Integration Reference Point (IRP); Information Service (IS)",
+  "version": "20.4.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 24518,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Generic NRM containment and naming",
+   "MnS Agent for Service Based Management Architecture",
+   "Vendor specific data container",
+   "Links and reference-point end points",
+   "Notification subscription control"
+  ],
+  "thin_source": false,
+  "page": "network-resource-models",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.622_features.md"
+  ]
+ },
+ {
+  "spec": "28.623",
+  "type": "TS",
+  "title": "Generic Network Resource Model (NRM) Integration Reference Point (IRP); Solution Set (SS) definitions",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 7115,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Generic NRM Solution Set Scope and Applicability",
+   "OpenAPI Definitions of the Generic NRM",
+   "YANG Definitions of the Generic NRM",
+   "YANG Schema Mount Rules for ManagedElement and SubNetwork",
+   "MnS Producer Specific Schema Definitions (RESTful, Annex E.1.0)"
+  ],
+  "thin_source": false,
+  "page": "network-resource-models",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.623_features.md"
+  ]
+ },
+ {
+  "spec": "28.657",
+  "type": "TS",
+  "title": "Telecommunication management - Evolved Universal Terrestrial Radio Access Network (E-UTRAN) Network Resource Model (NRM) Integration Reference Point (IRP) - Requirements",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 3678,
+  "six_g_mentions": 0,
+  "key_features": [
+   "General Requirements",
+   "E-UTRAN NRM Requirements",
+   "ng-eNB NRM Requirements"
+  ],
+  "thin_source": true,
+  "page": "network-resource-models",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.657_features.md"
+  ]
+ },
+ {
+  "spec": "28.658",
+  "type": "TS",
+  "title": "E-UTRAN Network Resource Model (NRM) IRP; Information Service (IS)",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 9616,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Protocol-neutral E-UTRAN and ng-eNB network resource model",
+   "eNB and ng-eNB function management (ENBFunction, ExternalENBFunction; ",
+   "E-UTRAN generic, FDD and TDD cell models and external cells",
+   "Neighbour cell relations and frequency relations",
+   "ANR and X2 allow/block list control"
+  ],
+  "thin_source": false,
+  "page": "network-resource-models",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.658_features.md"
+  ]
+ },
+ {
+  "spec": "28.659",
+  "type": "TS",
+  "title": "Telecommunication management; E-UTRAN Network Resource Model (NRM) Integration Reference Point (IRP); Solution Set (SS) definitions",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 9179,
+  "six_g_mentions": 0,
+  "key_features": [
+   "E-UTRAN NRM IRP Solution Set scope (Scope, clause 1, clause 4)",
+   "CORBA Solution Set architecture and naming (Annex A.0, A.1)",
+   "IS-to-CORBA IOC attribute mapping (Annex A.2)",
+   "CORBA IDL definitions (Annex A.3)",
+   "XML Solution Set architecture and mapping (Annex B.0-B.2)"
+  ],
+  "thin_source": false,
+  "page": "network-resource-models",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.659_features.md"
+  ]
+ },
+ {
+  "spec": "28.869",
+  "type": "TR",
+  "title": "Study on cloud aspects of management and orchestration",
+  "version": "20.0.0",
+  "date": "2025-12",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 13863,
+  "six_g_mentions": 1,
+  "key_features": [
+   "Cloud-native Concepts and NF Deployment Terminology",
+   "Cloud-native Design Principles and Cloud Deployment Types",
+   "VNF Generic OAM Functions: Configuration Management",
+   "VNF Generic OAM Functions: Policy Management",
+   "VNF Generic OAM Functions: Traffic Management"
+  ],
+  "thin_source": false,
+  "page": "sbma-management-architecture",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.869_features.md"
+  ]
+ },
+ {
+  "spec": "28.881",
+  "type": "TR",
+  "title": "Study on intent driven management service for mobile network phase 4",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 21121,
+  "six_g_mentions": 1,
+  "key_features": [
+   "Radio Service Intent Enhancements: reliability, civic area, assurance ",
+   "Radio Network Intent Enhancements: RAN feature context, transient over",
+   "Intent Decomposition Assistance and Reporting",
+   "Intent Traceability",
+   "Invariant Guidance in Intent Contexts"
+  ],
+  "thin_source": false,
+  "page": "intent-management",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.881_features.md"
+  ]
+ },
+ {
+  "spec": "28.882",
+  "type": "TR",
+  "title": "Study on Artificial Intelligence / Machine Learning (AI/ML) management Phase 3",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 13612,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Management support to UE-side model training data collection",
+   "Management support to OAM-centric NW-side model training",
+   "Management of Vertical Federated Learning",
+   "Management support to data collection for two-sided model training / C",
+   "Energy-aware Federated Learning client selection"
+  ],
+  "thin_source": false,
+  "page": "ai-ml-management",
+  "group": "ai",
+  "batch": 2,
+  "source_files": [
+   "28.882_features.md"
+  ]
+ },
+ {
+  "spec": "28.883",
+  "type": "TR",
+  "title": "Management and orchestration - Study on management aspects of Network Digital Twins Phase 2",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 7481,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Use Cases, Requirements and Solutions",
+   "Conclusions and Recommendations"
+  ],
+  "thin_source": false,
+  "page": "network-digital-twin",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.883_features.md"
+  ]
+ },
+ {
+  "spec": "28.884",
+  "type": "TR",
+  "title": "Study on Service Based Management Architecture (SBMA) enhancements for 5G-Advanced",
+  "version": null,
+  "date": null,
+  "release": null,
+  "tsg": "SA",
+  "files": 1,
+  "chars": 12355,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Message bus principles in SBMA",
+   "Use case 1: Integration of SBMA with 5GC and 5G access network archite",
+   "Use case 2: Management data streaming based on message bus",
+   "Use case 3: Historical alarms",
+   "Use case 4: Software management for 5G PNFs"
+  ],
+  "thin_source": false,
+  "page": "sbma-management-architecture",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.884_features.md"
+  ]
+ },
+ {
+  "spec": "28.885",
+  "type": "TR",
+  "title": "Study on energy efficiency and energy saving aspects of 5G advanced networks",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11010,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Energy-related characteristics for NEs/NFs: energy capacity, availabil",
+   "Service adjustment under energy rationing",
+   "Energy rationing information management",
+   "Network slice (S-NSSAI) EC/EE estimation and reporting for EIF",
+   "ManagedNFProfile energy enhancements"
+  ],
+  "thin_source": false,
+  "page": "energy-saving-architecture",
+  "group": "energy",
+  "batch": 1,
+  "source_files": [
+   "28.885_features.md"
+  ]
+ },
+ {
+  "spec": "28.886",
+  "type": "TR",
+  "title": "Study on Management Data Analytics (MDA) phase 4",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 7524,
+  "six_g_mentions": 0,
+  "key_features": [
+   "MDA Scope Clarification for Closed Loop Control Management",
+   "Supported Domain Information in MDAFunction",
+   "Enhanced Mobility Performance Analysis for NSA Deployments",
+   "MDA Assisted Failure Resolution",
+   "Radio Resource Optimization Based on Per SSB Usage"
+  ],
+  "thin_source": false,
+  "page": "closed-loops-sons-and-analytics",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.886_features.md"
+  ]
+ },
+ {
+  "spec": "28.887",
+  "type": "TR",
+  "title": "Study on Data management phase 3",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 7245,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study scope: management of management data",
+   "Time information for external management data, Use Case#1-1",
+   "Access control for performance metrics in MSAC, Use Case#2-1",
+   "Granularity period derivation in ManagementDataCollection, Use Case#3-",
+   "Clarification of the condition attribute in ManagementDataCollection, "
+  ],
+  "thin_source": false,
+  "page": "sbma-management-architecture",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.887_features.md"
+  ]
+ },
+ {
+  "spec": "28.888",
+  "type": "TR",
+  "title": "Management and orchestration; Study on Enhanced exposure of management services",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 9019,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Exposure of management services to external MnS consumers: concepts an",
+   "Authorization of external MnS consumers using CAPIF",
+   "Access control on notifications",
+   "Transformation of MnS information for external MnS consumers",
+   "Conclusions and recommendations"
+  ],
+  "thin_source": false,
+  "page": "capif-and-exposure",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "28.888_features.md"
+  ]
+ },
+ {
+  "spec": "28.891",
+  "type": "TR",
+  "title": "Study on Charging Aspects of CAPIF phase 3",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 6627,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Concepts and Background",
+   "Topic #1: Converged Charging for Service API/AEF, CAPIF-1/1e and CAPIF",
+   "Topic #2: Converged Charging of Multiple API Providers",
+   "Topic #3: Charging Impact of API Invoker Authorization and Authenticat",
+   "Evaluation and Conclusion"
+  ],
+  "thin_source": false,
+  "page": "ims-and-api-charging",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "28.891_features.md"
+  ]
+ },
+ {
+  "spec": "28.893",
+  "type": "TR",
+  "title": "Study on charging aspects of Integrated Sensing and Communication (ISAC)",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 6809,
+  "six_g_mentions": 0,
+  "key_features": [
+   "ISAC background, architecture and business roles",
+   "Charging for sensing service request and result (use cases 1.1, soluti",
+   "Charging for sensing performance parameters and QoS targets (use cases",
+   "Charging for sensing data (use case 1.3, solutions 6 and 7)",
+   "Charging for sensing request cancellation (use case 1.4, solutions 8 a"
+  ],
+  "thin_source": false,
+  "page": "charging-for-new-services",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "28.893_features.md"
+  ]
+ },
+ {
+  "spec": "28.894",
+  "type": "TR",
+  "title": "Study on charging aspects of satellite access Phase 4",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 10145,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study scope: charging for satellite access Phase 4",
+   "Background: IMS voice over GEO and UE-satellite-UE communication",
+   "Topic #1: Charging for IMS voice over NB-IoT NTN (GEO) connected to EP",
+   "Topic #2: Charging for UE-satellite-UE communication for non-IMS servi",
+   "Conclusions and recommendations"
+  ],
+  "thin_source": false,
+  "page": "charging-for-new-services",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "28.894_features.md"
+  ]
+ },
+ {
+  "spec": "28.896",
+  "type": "TR",
+  "title": "Study on management enhancements related to NR MIMO",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 6757,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NR MIMO, SSB Beam, CD-SSB/NCD-SSB and CSI-RS Background",
+   "SSB Beam Modification for 3-D Coverage Optimization",
+   "SSB Beam Modification Along with User Distribution",
+   "Power Management for SSB Beam Optimization",
+   "Configuring the Number of SSB Beams"
+  ],
+  "thin_source": false,
+  "page": "closed-loops-sons-and-analytics",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "28.896_features.md"
+  ]
+ },
+ {
+  "spec": "32.156",
+  "type": "TS",
+  "title": "Telecommunication management; Fixed Mobile Convergence (FMC) Model repertoire",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 16292,
+  "six_g_mentions": 0,
+  "key_features": [
+   "FMC Model Repertoire scope and requirements",
+   "Naming rules for IOCs, attributes and attribute fields",
+   "Attribute model element and attribute properties",
+   "Association, aggregation, composition, generalization, dependency, com",
+   "Multiplicity and role / role-attribute"
+  ],
+  "thin_source": false,
+  "page": "network-resource-models",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "32.156_features.md"
+  ]
+ },
+ {
+  "spec": "32.158",
+  "type": "TS",
+  "title": "Management and orchestration; Design rules for REpresentational State Transfer (REST) Solution Sets (SS)",
+  "version": "20.1.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 19578,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Information models and resource archetypes",
+   "Managed object naming, DN to URI mapping and canonical URI",
+   "Message content formats and media types",
+   "URI structure and NRM root",
+   "Response status codes and versioning"
+  ],
+  "thin_source": false,
+  "page": "network-resource-models",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "32.158_features.md"
+  ]
+ },
+ {
+  "spec": "32.160",
+  "type": "TS",
+  "title": "Management and orchestration - Management service template",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11468,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key Definitions and Abbreviations",
+   "Features and Functional Capabilities",
+   "Informative annexes"
+  ],
+  "thin_source": false,
+  "page": "network-resource-models",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "32.160_features.md"
+  ]
+ },
+ {
+  "spec": "32.240",
+  "type": "TS",
+  "title": "Charging management; Charging architecture and principles",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 20537,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Common Charging Architecture and Charging Mechanisms",
+   "Offline Charging Functions: CTF, CDF, CGF, OFCS",
+   "Online Charging Functions: CTF enhancements, OCF, IMS GWF, RF, ABMF",
+   "Converged Charging Functions: CTF, CCS (CHF, ABMF, RF, CGF), CEF",
+   "Charging Reference Points and Service Based Interface"
+  ],
+  "thin_source": false,
+  "page": "charging-architecture",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "32.240_features.md"
+  ]
+ },
+ {
+  "spec": "32.254",
+  "type": "TS",
+  "title": "Charging management; Exposure function northbound Application Program Interfaces (APIs) charging",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 13441,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Northbound API Charging Scope and Architecture",
+   "Chargeable Northbound API Procedures",
+   "AI/ML Support in NEF Northbound API Charging",
+   "SCEF Offline Charging and EA-SCE-CDR",
+   "SCEF Online Charging over Ro (IEC and ECUR)"
+  ],
+  "thin_source": false,
+  "page": "ims-and-api-charging",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "32.254_features.md"
+  ]
+ },
+ {
+  "spec": "32.255",
+  "type": "TS",
+  "title": "Charging management; 5G data connectivity domain charging; Stage 2",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 25925,
+  "six_g_mentions": 0,
+  "key_features": [
+   "5G data connectivity converged charging architecture: CTF in SMF, CHF ",
+   "Charging requirements and collected charging information",
+   "Charging Identifier handling",
+   "PCC rules and charging, including MA PDU session rating groups",
+   "SSC mode handling"
+  ],
+  "thin_source": false,
+  "page": "5g-converged-charging",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "32.255_features.md"
+  ]
+ },
+ {
+  "spec": "32.256",
+  "type": "TS",
+  "title": "Charging management; 5G connection and mobility domain charging; stage 2",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 20639,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Converged Charging Architecture for 5G Connection and Mobility",
+   "Consumer CHF to Business CHF Architecture / Network Slice Charging",
+   "AMF Charging Requirements",
+   "CHF Selection",
+   "AMF Trigger Conditions and AMF Charging Profile"
+  ],
+  "thin_source": false,
+  "page": "5g-converged-charging",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "32.256_features.md"
+  ]
+ },
+ {
+  "spec": "32.260",
+  "type": "TS",
+  "title": "Telecommunication management; Charging management; IP Multimedia Subsystem (IMS) charging",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 33555,
+  "six_g_mentions": 0,
+  "key_features": [
+   "IMS Charging Architecture: Offline, Online and Converged",
+   "Charging Method Selection and Charging Function Addresses",
+   "IMS Charging Correlation: ICID, Related ICID, Access Network Charging ",
+   "SDP Handling in Charging",
+   "Trigger Conditions and Location Capture at Session Release"
+  ],
+  "thin_source": false,
+  "page": "ims-and-api-charging",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "32.260_features.md"
+  ]
+ },
+ {
+  "spec": "32.290",
+  "type": "TS",
+  "title": "Telecommunication management - Charging management",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 12788,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key Definitions and Abbreviations",
+   "Architecture",
+   "Features / Functional Capabilities"
+  ],
+  "thin_source": false,
+  "page": "charging-architecture",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "32.290_features.md"
+  ]
+ },
+ {
+  "spec": "32.291",
+  "type": "TS",
+  "title": "Charging management; 5G system, charging service; Stage 3",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 19633,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Charging Function (CHF) and NF Service Consumer roles",
+   "Nchf_ConvergedCharging service and operations",
+   "Nchf_OfflineOnlyCharging service and operations",
+   "HTTP usage, resources and custom operations",
+   "Notification (re-authorization and abort)"
+  ],
+  "thin_source": false,
+  "page": "5g-converged-charging",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "32.291_features.md"
+  ]
+ },
+ {
+  "spec": "32.298",
+  "type": "TS",
+  "title": "Charging management; Charging Data Record (CDR) parameter description",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 18406,
+  "six_g_mentions": 0,
+  "key_features": [
+   "CDR Parameter, Abstract Syntax and Encoding Framework",
+   "Generic CDR Parameters",
+   "CS Domain CDR Parameters",
+   "PS Domain CDR Parameters",
+   "CP Data Transfer Domain CDR Parameters"
+  ],
+  "thin_source": false,
+  "page": "charging-architecture",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "32.298_features.md"
+  ]
+ },
+ {
+  "spec": "32.422",
+  "type": "TS",
+  "title": "Telecommunication management; Subscriber and equipment trace; Trace control and configuration management",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 27308,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Management-based Trace and MDT activation",
+   "Signalling-based Trace activation across UMTS, EPS and 5GS",
+   "Signalling-based and management-based MDT activation",
+   "Continuous MDT (C-MDT)",
+   "5GC UE level measurements collection"
+  ],
+  "thin_source": false,
+  "page": "performance-fault-and-trace",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "32.422_features.md"
+  ]
+ },
+ {
+  "spec": "32.423",
+  "type": "TS",
+  "title": "Telecommunication management; Subscriber and equipment trace; Trace data definition and management",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11794,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Levels of detail: Minimum, Medium, Maximum",
+   "Trace record content template and M/O/X/CM classification",
+   "Core-network trace records: MSC Server, MGW, SGSN, GGSN, HSS, BM-SC, P",
+   "5GC NF trace records: AMF, SMF, PCF, AUSF, NEF, NRF, NSSF, UDM, UPF, S",
+   "RAN trace records: UTRAN, E-UTRAN, gNB-CU-CP, gNB-CU-UP, gNB-DU, ng-eN"
+  ],
+  "thin_source": false,
+  "page": "performance-fault-and-trace",
+  "group": "management",
+  "batch": 2,
+  "source_files": [
+   "32.423_features.md"
+  ]
+ },
+ {
+  "spec": "32.872",
+  "type": "TR",
+  "title": "Study on 5GA roaming charging reliability enhancement",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 12179,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope and Roaming Charging Architectures",
+   "Topic 1: Local Breakout Inter-CHF (N40+N107) Failure Handling",
+   "Topic 2: Home Routed Charging Failure Handling",
+   "Topic 3: Local Breakout V-SMF to H-CHF (N40+N47) Failure Handling",
+   "Storage and Later Delivery of Charging Data Requests (CTF / V-CHF)"
+  ],
+  "thin_source": false,
+  "page": "charging-for-new-services",
+  "group": "charging",
+  "batch": 2,
+  "source_files": [
+   "32.872_features.md"
+  ]
+ },
+ {
+  "spec": "33.116",
+  "type": "TS",
+  "title": "Security Assurance Specification (SCAS) for the MME network product class",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 6843,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Assumptions for MME Security Functional Testing",
+   "Authentication and Key Agreement Tests",
+   "Security Mode Command Procedure Tests",
+   "Intra-RAT Mobility Security Tests",
+   "Inter-RAT Mobility Security Tests"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.116_features.md"
+  ]
+ },
+ {
+  "spec": "33.117",
+  "type": "TS",
+  "title": "Catalogue of general security assurance requirements",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 17264,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Catalogue scope and testing ground rules",
+   "SBA/SBI transport layer protection (4.2.2.2.2)",
+   "Access token verification failure handling, same PLMN and different PL",
+   "Client credentials assertion validation for indirect communication (4.",
+   "Data and information protection (4.2.3.2)"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.117_features.md"
+  ]
+ },
+ {
+  "spec": "33.180",
+  "type": "TS",
+  "title": "Security of the Mission Critical (MC) service",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 33205,
+  "six_g_mentions": 0,
+  "key_features": [
+   "MC security architecture: signalling plane, application plane, media s",
+   "User authentication with OpenID Connect and the MCX profile",
+   "MCX user service authorisation with access tokens",
+   "Inter-domain authorisation and token exchange",
+   "MC user migration authentication and authorisation"
+  ],
+  "thin_source": false,
+  "page": "mission-critical-services",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "33.180_features.md"
+  ]
+ },
+ {
+  "spec": "33.203",
+  "type": "TS",
+  "title": "3G security; Access security for IP-based services",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 36767,
+  "six_g_mentions": 0,
+  "key_features": [
+   "IMS Security Architecture and Five Security Associations",
+   "Secure Access to IMS: Authentication, Re-authentication, Confidentiali",
+   "Network Topology Hiding",
+   "SIP Privacy Handling in IMS and with Non-IMS Networks",
+   "IMS AKA Authentication and Key Agreement"
+  ],
+  "thin_source": false,
+  "page": "ims-architecture-and-security",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "33.203_features.md"
+  ]
+ },
+ {
+  "spec": "33.210",
+  "type": "TS",
+  "title": "Network Domain Security (NDS); IP network layer security",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 15816,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NDS/IP Security Domains and Security Gateways",
+   "IPsec Security Services and Security Associations",
+   "ESP Profile: Tunnel Mode, Encryption/Authentication Transforms, IV Con",
+   "IKEv2 Profile",
+   "Security Policy Granularity"
+  ],
+  "thin_source": false,
+  "page": "5g-security-architecture",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.210_features.md"
+  ]
+ },
+ {
+  "spec": "33.216",
+  "type": "TS",
+  "title": "Security Assurance Specification (SCAS) for the evolved Node B (eNB) network product class",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 8799,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SCAS Scope and Relationship to TS 33.117",
+   "Control and User Plane Protection Requirements",
+   "AS Algorithm Selection and AS Security Mode Command",
+   "RRC Integrity Check and EIA0 Selection",
+   "Key Refresh at the eNB"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.216_features.md"
+  ]
+ },
+ {
+  "spec": "33.226",
+  "type": "TS",
+  "title": "IMS-specific security requirements and test cases (Security Assurance Specification, SCAS) for IMS network product classes",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 6232,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Structure of Security Requirements",
+   "IMS Network Function Requirements and Test Cases",
+   "General Baseline, Hardening and Vulnerability Testing"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.226_features.md"
+  ]
+ },
+ {
+  "spec": "33.328",
+  "type": "TS",
+  "title": "IP Multimedia Subsystem (IMS) media plane security",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 15155,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key management solutions overview: SDES, KMS, certificate fingerprints",
+   "Security architecture: e2ae, e2e with SDES, e2e with KMS, e2DCe, e2e f",
+   "Support requirements, integrity and confidentiality (5.1 to 5.3)",
+   "Authentication, authorization and security properties per mode (5.4, 5",
+   "Media security mechanisms: SRTP, TLS for MSRP, DTLS for data channels "
+  ],
+  "thin_source": false,
+  "page": "ims-architecture-and-security",
+  "group": "voice",
+  "batch": 3,
+  "source_files": [
+   "33.328_features.md"
+  ]
+ },
+ {
+  "spec": "33.501",
+  "type": "TS",
+  "title": "Security architecture and procedures for 5G system",
+  "version": "20.3.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 56707,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Security architecture and domains",
+   "Security requirements per entity: UE, gNB, ng-eNB, AMF, SEAF, UDM/SIDF",
+   "Core network security: SBA, NRF, NEF, SCP, SEPP, IPUPS, signalling mon",
+   "Algorithms and algorithm selection",
+   "Primary authentication: 5G AKA and EAP-AKA'"
+  ],
+  "thin_source": false,
+  "page": "5g-security-architecture",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.501_features.md"
+  ]
+ },
+ {
+  "spec": "33.502",
+  "type": "TS",
+  "title": "Security-related events handling",
+  "version": "20.1.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 7735,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Security Related Events Handling Architecture",
+   "General, Storage, Configuration, Delivery and Other Requirements",
+   "Common Information Elements",
+   "Malformed Message Events",
+   "Authorization Failure Events"
+  ],
+  "thin_source": false,
+  "page": "5g-security-architecture",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.502_features.md"
+  ]
+ },
+ {
+  "spec": "33.503",
+  "type": "TS",
+  "title": "Security aspects of Proximity based Services (ProSe) in the 5G System (5GS)",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 20681,
+  "six_g_mentions": 0,
+  "key_features": [
+   "5G ProSe Security Architecture: 5G PKMF and PAnF",
+   "PC5/PC3a/PC8 and Network Domain Security",
+   "Open 5G ProSe Direct Discovery Security",
+   "Restricted 5G ProSe Direct Discovery Security, Model A and Model B",
+   "Protection of Discovery Messages over PC5"
+  ],
+  "thin_source": false,
+  "page": "prose-and-relays",
+  "group": "verticals",
+  "batch": 3,
+  "source_files": [
+   "33.503_features.md"
+  ]
+ },
+ {
+  "spec": "33.511",
+  "type": "TS",
+  "title": "Security Assurance Specification (SCAS) for the next generation Node B (gNodeB) network product class",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 7776,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SCAS Scope and Relationship to TS 33.117 / TS 33.523",
+   "Air Interface Integrity, Ciphering and Replay Protection",
+   "UP Security Policy Enforcement from SMF",
+   "AS Algorithm Selection and Handover",
+   "Key Refresh and Dual Connectivity Key Update"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.511_features.md"
+  ]
+ },
+ {
+  "spec": "33.512",
+  "type": "TS",
+  "title": "5G Security Assurance Specification (SCAS) - Access and Mobility management Function (AMF)",
+  "version": "20.1.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 7697,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Structure of Each Test Case",
+   "Authentication and Key Agreement",
+   "Security Mode Command Procedure",
+   "Security in Intra-RAT Mobility",
+   "5G-GUTI Allocation"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.512_features.md"
+  ]
+ },
+ {
+  "spec": "33.513",
+  "type": "TS",
+  "title": "5G Security Assurance Specification (SCAS); User Plane Function (UPF)",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 7773,
+  "six_g_mentions": 0,
+  "key_features": [
+   "UPF SCAS scope and relationship to TS 33.117",
+   "N3 user data confidentiality, integrity and replay protection tests (4",
+   "N9 user data protection within a PLMN (4.2.2.4)",
+   "N4 signalling data protection (4.2.2.5)",
+   "TEID uniqueness (4.2.2.6)"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.513_features.md"
+  ]
+ },
+ {
+  "spec": "33.514",
+  "type": "TS",
+  "title": "5G Security Assurance Specification (SCAS) for the Unified Data Management (UDM) network product class",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11936,
+  "six_g_mentions": 0,
+  "key_features": [
+   "UDM-specific SCAS scope and baseline inheritance from TS 33.117",
+   "SUPI De-concealment from SUCI",
+   "Rejection of SUCIs with Invalid ECIES Public Key",
+   "Rejection of Uncompressed Point in Profile B SUCI",
+   "Synchronization Failure Handling"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.514_features.md"
+  ]
+ },
+ {
+  "spec": "33.515",
+  "type": "TS",
+  "title": "5G Security Assurance Specification (SCAS) for the Session Management Function (SMF)",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 4585,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SMF-Specific SCAS Scope and Approach",
+   "Priority of UP Security Policy, TC_UP_POLICY_PRECEDENCE_SMF",
+   "UP Security Policy Check, TC_UP_SECURITY_POLICY_SMF",
+   "Charging ID Uniqueness, TC_CHARGING_ID_UNIQUENESS_SMF",
+   "Technical Baseline and Hardening Adaptations"
+  ],
+  "thin_source": true,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.515_features.md"
+  ]
+ },
+ {
+  "spec": "33.517",
+  "type": "TS",
+  "title": "5G Security Assurance Specification (SCAS) for the Security Edge Protection Proxy (SEPP) network product class",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11918,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SEPP-specific security requirements and test cases, scope and approach",
+   "Separation of cryptographic material of peer SEPPs and IPX providers",
+   "Connection-specific scope of IPX cryptographic material",
+   "Serving PLMN ID mismatch handling",
+   "Confidential IE replacement in the original N32-f message"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.517_features.md"
+  ]
+ },
+ {
+  "spec": "33.518",
+  "type": "TS",
+  "title": "5G Security Assurance Specification (SCAS) for the Network Repository Function (NRF)",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 10377,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NRF SCAS Scope and Approach",
+   "NF Discovery Authorization Based on Expected NF Profile",
+   "Client Credentials Assertion Validation Failure Handling",
+   "NF Access Token Request Verification",
+   "Technical Baseline, Hardening and Basic Vulnerability Testing Adaptati"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.518_features.md"
+  ]
+ },
+ {
+  "spec": "33.519",
+  "type": "TS",
+  "title": "Security Assurance Specification (SCAS) for the Network Exposure Function (NEF) network product class",
+  "version": null,
+  "date": null,
+  "release": null,
+  "tsg": "SA",
+  "files": 1,
+  "chars": 4884,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key Definitions and Abbreviations",
+   "Features and Functional Capabilities",
+   "Informative annex"
+  ],
+  "thin_source": true,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.519_features.md"
+  ]
+ },
+ {
+  "spec": "33.521",
+  "type": "TS",
+  "title": "5G Security Assurance Specification (SCAS); Network Data Analytics Function (NWDAF)",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 7941,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NWDAF SCAS Scope and Relationship to TS 33.117",
+   "Data Masking on Integration Analysis, TC_DATA_MASKING",
+   "Fine-grained Authorization Based on Analytics ID, TC_NWDAF_ANALYTICS_I",
+   "ML Model Asset Access Control in Cross-NWDAF Provisioning, TC_NWDAF_ML",
+   "Inherited Data Protection, Hardening and Vulnerability Testing Baselin"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.521_features.md"
+  ]
+ },
+ {
+  "spec": "33.523",
+  "type": "TS",
+  "title": "5G Security Assurance Specification (SCAS); split gNB product classes",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 10686,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Split gNB SCAS scope and inheritance from TS 33.511 and TS 33.117",
+   "gNB-CU Security Requirements",
+   "gNB-CU-CP Security Requirements, including SMF Policy-Based UP Protect",
+   "gNB-CU-UP Security Requirements, including UE-CU-UP User Data Protecti",
+   "gNB-DU Security Requirements over F1"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.523_features.md"
+  ]
+ },
+ {
+  "spec": "33.531",
+  "type": "TS",
+  "title": "Security Assurance Specification (SCAS) for the Common API Framework (CAPIF) core function",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11431,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SCAS Scope and Relationship to TS 33.117",
+   "Authorization for Nested API Invocation",
+   "AEF_PSK Computation Verification",
+   "Validation of Onboarding Credentials",
+   "Validation of resOwnerId Claim in RNAA"
+  ],
+  "thin_source": false,
+  "page": "capif-and-exposure",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "33.531_features.md"
+  ]
+ },
+ {
+  "spec": "33.545",
+  "type": "TS",
+  "title": "Security aspects of NR Femto",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 16015,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NR Femto Security Architecture and Functional Entities",
+   "Reuse of TS 33.320 H(e)NB Security Framework",
+   "SeGW Security Requirements for N2/N3/N4/N9 and NR Femto MS Link",
+   "Locally Deployed UPF Security",
+   "Device Authentication with IKEv2 Certificates"
+  ],
+  "thin_source": false,
+  "page": "security-for-new-services",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.545_features.md"
+  ]
+ },
+ {
+  "spec": "33.546",
+  "type": "TS",
+  "title": "Security Assurance Specification (SCAS) for NR Femto",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 4723,
+  "six_g_mentions": 0,
+  "key_features": [
+   "NR Femto SCAS Scope and Approach",
+   "NR Femto Device Authentication Failure",
+   "Hosting Party Mutual Authentication",
+   "Technical Baseline, Network Device, Hardening and Vulnerability Testin"
+  ],
+  "thin_source": true,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.546_features.md"
+  ]
+ },
+ {
+  "spec": "33.547",
+  "type": "TS",
+  "title": "(title not captured in the source summary)",
+  "version": "20.0.1",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 4867,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key References",
+   "Features / Functional Capabilities",
+   "Test Case Structure"
+  ],
+  "thin_source": true,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.547_features.md"
+  ]
+ },
+ {
+  "spec": "33.700-23",
+  "type": "TR",
+  "title": "Study on security aspects of Common API Framework (CAPIF) phase 4",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 12246,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope and Baseline",
+   "Group Authorization for UE-deployed API Invoker, KI#1",
+   "Security for Open Discover Service API, KI#2",
+   "Purpose-based Authorization, KI#3",
+   "API Invoker Certificate Unavailability, KI#4"
+  ],
+  "thin_source": false,
+  "page": "capif-and-exposure",
+  "group": "core",
+  "batch": 2,
+  "source_files": [
+   "33.700-23_features.md"
+  ]
+ },
+ {
+  "spec": "33.700-30",
+  "type": "TR",
+  "title": "Study on security aspects of satellite access in 5G phase 4",
+  "version": "20.0.1",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 14788,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study scope: NAS security with multiple satellites in Store and Forwar",
+   "Architecture assumption: split-MME architecture",
+   "Key Issue #1: authenticated UE exchanging NAS messages with multiple s",
+   "Solution #1: satellite-specific NAS keys derived from KASME",
+   "Solution #2: satellite-specific NAS COUNT construction"
+  ],
+  "thin_source": false,
+  "page": "satellite-voice-security-charging",
+  "group": "ntn",
+  "batch": 3,
+  "source_files": [
+   "33.700-30_features.md"
+  ]
+ },
+ {
+  "spec": "33.703",
+  "type": "TR",
+  "title": "Study on transitioning to Post Quantum Cryptography (PQC) in 3GPP",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 18955,
+  "six_g_mentions": 3,
+  "key_features": [
+   "Study Scope and Transition Background",
+   "PQC Security Levels, Hybrid/Standalone Schemes, Agility and Diversity",
+   "PQC Status of Protocols Updated by Other SDOs: COSE, IKEv2, JOSE, PKI,",
+   "3GPP Considerations for IETF Protocols",
+   "Threats to 3GPP-specified Protocols: SUCI and MIKEY-SAKKE"
+  ],
+  "thin_source": false,
+  "page": "pqc-and-6g-security",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.703_features.md"
+  ]
+ },
+ {
+  "spec": "33.714",
+  "type": "TR",
+  "title": "Study on security aspect of support for ambient power-enabled internet of things phase 2",
+  "version": "20.0.1",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 18001,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope: Topology 2 Intermediate UE, DO-A Capable AIoT Devices, Pu",
+   "KI#1 Authorization of Intermediate UE",
+   "KI#2 Authentication for DO-A Capable AIoT Devices",
+   "KI#3 Protection of Information During AIoT Service Communication",
+   "KI#4 DO-A Capable AIoT Device ID Protection"
+  ],
+  "thin_source": false,
+  "page": "aiot-security-and-data",
+  "group": "iot",
+  "batch": 3,
+  "source_files": [
+   "33.714_features.md"
+  ]
+ },
+ {
+  "spec": "33.724",
+  "type": "TR",
+  "title": "Study on security aspects of Wireless Access Backhaul (WAB) nodes for NR",
+  "version": "20.0.1",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 8273,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope and Security Architecture",
+   "KI#1: Security of the link between WAB-gNB and OAM",
+   "KI#2: Security protection against compromised WAB nodes",
+   "KI#3: Secure N2, N3 and Xn interfaces for MWAB nodes",
+   "KI#4: Protection of MWAB-gNB control plane over BH PDU sessions"
+  ],
+  "thin_source": false,
+  "page": "security-for-new-services",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.724_features.md"
+  ]
+ },
+ {
+  "spec": "33.730",
+  "type": "TR",
+  "title": "Study on Security Assurance Specification (SCAS) for container-based products",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 10103,
+  "six_g_mentions": 0,
+  "key_features": [
+   "GCNP Model and Assumptions",
+   "Critical Assets",
+   "Threat Catalogue",
+   "Applicability of Existing TS 33.117 Test Cases",
+   "Security Requirements and Test Cases from Containerisation"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.730_features.md"
+  ]
+ },
+ {
+  "spec": "33.746",
+  "type": "TR",
+  "title": "Study on security aspects for NR Femto phase 2",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11714,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope, Architecture and Assumptions",
+   "Detection of Misconfigured or Compromised NR Femto Devices, KI#1",
+   "Security and Privacy for Local Access and Local UPF, KI#2",
+   "Security Protection for the NR Femto MS, KI#3",
+   "Mitigation of QoS-based Attacks in Edge Computing, KI#4"
+  ],
+  "thin_source": false,
+  "page": "security-for-new-services",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.746_features.md"
+  ]
+ },
+ {
+  "spec": "33.755",
+  "type": "TR",
+  "title": "Study on best security practice for the Service-Based Architecture (SBA)",
+  "version": "20.0.1",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 13964,
+  "six_g_mentions": 7,
+  "key_features": [
+   "Study Scope and Method",
+   "Token Privilege and Audience Restriction (BSP#1, #29, #41)",
+   "Token Replay Prevention and Sender-Constrained Tokens (BSP#2, #42)",
+   "Client Authentication and End-to-End TLS (BSP#3, #37, #39)",
+   "OAuth 2.0 Flows Not Used in 5G SBA (BSP#4-#6, #8-#18, #22-#24, #38)"
+  ],
+  "thin_source": false,
+  "page": "5g-security-architecture",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.755_features.md"
+  ]
+ },
+ {
+  "spec": "33.758",
+  "type": "TR",
+  "title": "Study on security for a PLMN hosting a Non-Public Network (NPN) phase 2",
+  "version": "20.0.1",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 7187,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope and Architecture with N9 across PLMN and PNI-NPN",
+   "Security Assumptions",
+   "Evaluation of SBA Interface Protection for NFs in the PNI-NPN Domain",
+   "Key Issue 1: TEID Issue on N9",
+   "Key Issue 2: Inter-domain Security on N9"
+  ],
+  "thin_source": false,
+  "page": "5g-security-architecture",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.758_features.md"
+  ]
+ },
+ {
+  "spec": "33.771",
+  "type": "TR",
+  "title": "Study on supporting Authenticated Encryption with Associated Data (AEAD) algorithms",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 18048,
+  "six_g_mentions": 6,
+  "key_features": [
+   "Study Scope and Terminology",
+   "KI#1 Algorithm Selection and Negotiation",
+   "KI#2 AEAD Algorithm Interface",
+   "KI#3 AEAD Keys and Key Derivation",
+   "KI#4 Authenticated Encryption and Integrity Protection of User Plane"
+  ],
+  "thin_source": false,
+  "page": "crypto-256bit-algorithms",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.771_features.md"
+  ]
+ },
+ {
+  "spec": "33.777",
+  "type": "TR",
+  "title": "Study on security and privacy aspects of integrated sensing and communication",
+  "version": "20.0.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11067,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope: security and privacy of gNB-based sensing for aerial obje",
+   "KI#1: Security of sensing service authorization and sensing result exp",
+   "KI#2: Security protection for sensing service operations",
+   "KI#3: Privacy for sensing",
+   "KI#4: Active attacks in sensing"
+  ],
+  "thin_source": false,
+  "page": "isac-security-privacy-charging",
+  "group": "sensing",
+  "batch": 3,
+  "source_files": [
+   "33.777_features.md"
+  ]
+ },
+ {
+  "spec": "33.778",
+  "type": "TR",
+  "title": "Study on providing Pre-Shared Key (PSK) for Multipath Extension for QUIC (MPQUIC) / Transport Layer Security (TLS)",
+  "version": "20.0.1",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 6533,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Key References",
+   "Key Issue",
+   "Candidate Solutions",
+   "Conclusions"
+  ],
+  "thin_source": false,
+  "page": "security-for-new-services",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.778_features.md"
+  ]
+ },
+ {
+  "spec": "33.785",
+  "type": "TR",
+  "title": "Study on security for core network enhanced support for AI/ML phase 2",
+  "version": "20.0.1",
+  "date": "2026-04",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 11684,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope: Security and Privacy of UE Data Collection for AI/ML",
+   "Key Issue #1: Security of UE Connection Setup with Data Collection NF",
+   "Key Issue #2: Security and Authorization for Exposure of UE Data towar",
+   "UE-to-DCF Connection Security Solutions",
+   "UE Data Exposure Security Solutions"
+  ],
+  "thin_source": false,
+  "page": "security-for-new-services",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.785_features.md"
+  ]
+ },
+ {
+  "spec": "33.786",
+  "type": "TR",
+  "title": "Study on Artificial Intelligence Machine Learning (AIML) enablement service security",
+  "version": "20.0.1",
+  "date": "2026-07",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 13869,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Study Scope and Security Baseline",
+   "Key Issue #1: Authorization for AIMLE Service Security for AIML member",
+   "Key Issue #2: Secure AIMLE ML Model Access",
+   "Solution #1: Token-based authorization for AIMLE services",
+   "Solution #2: Authorization of AIMLE clients acting as FL members"
+  ],
+  "thin_source": false,
+  "page": "security-for-new-services",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.786_features.md"
+  ]
+ },
+ {
+  "spec": "33.916",
+  "type": "TR",
+  "title": "Security Assurance Methodology (SECAM) for 3GPP network products",
+  "version": "20.0.0",
+  "date": "2026-06",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 16730,
+  "six_g_mentions": 0,
+  "key_features": [
+   "SECAM Scheme Overview and Scope",
+   "Accreditation Model and Roles",
+   "Evaluation Output and Operator Acceptance",
+   "Single Assurance Level and Security Baseline",
+   "SCAS Writing Process"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.916_features.md"
+  ]
+ },
+ {
+  "spec": "33.926",
+  "type": "TR",
+  "title": "Security Assurance Specification (SCAS) threats and critical assets in 3GPP network product classes",
+  "version": "20.2.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 21083,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Generic Network Product (GNP) class model",
+   "Generic critical assets",
+   "Generic threat catalogue, STRIDE-based",
+   "Generic assets and threats for SBA network functions",
+   "Per-class annexes for EPC/RAN: MME (A), PGW (B), eNB (C)"
+  ],
+  "thin_source": false,
+  "page": "security-assurance-scas",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "33.926_features.md"
+  ]
+ },
+ {
+  "spec": "35.240",
+  "type": "TS",
+  "title": "Snow 5G based 256-bit algorithm set (256-NEA4, 256-NIA4, 256-NCA4), Document 1: Algorithm Specification",
+  "version": "20.1.0",
+  "date": "2026-09",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 10045,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Algorithm Family Overview and Core Algorithms",
+   "Notation and Bit Ordering",
+   "128-bit IV Construction, Make_5GIV",
+   "Keystream Generator (KSG) Interface",
+   "128-bit Key Usage"
+  ],
+  "thin_source": false,
+  "page": "crypto-256bit-algorithms",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "35.240_features.md"
+  ]
+ },
+ {
+  "spec": "35.241",
+  "type": "TS",
+  "title": "Specification of the Snow 5G based 256-bits algorithm set: 256-NEA4 encryption, 256-NIA4 integrity and 256-NCA4 authenticated encryption for 5G - Document 2: Implementation test data",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 3253,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Preliminary Information",
+   "Test Data Conventions",
+   "POLYVAL Dot Function Test Vectors",
+   "Snow 5G Stream Cipher Test Vectors"
+  ],
+  "thin_source": true,
+  "page": "crypto-256bit-algorithms",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "35.241_features.md"
+  ]
+ },
+ {
+  "spec": "35.242",
+  "type": "TS",
+  "title": "Snow 5G based 256-bit algorithm set, Document 3: Design Conformance Test Data",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 3907,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Snow 5G Algorithm Set Document Structure (Introduction, clauses 2 and ",
+   "Design Conformance Test Data Scope",
+   "256-NEA4 Encryption Test Data",
+   "256-NIA4 Integrity Test Data",
+   "256-NCA4 Authenticated Encryption Test Data"
+  ],
+  "thin_source": true,
+  "page": "crypto-256bit-algorithms",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "35.242_features.md"
+  ]
+ },
+ {
+  "spec": "35.243",
+  "type": "TS",
+  "title": "Specification of the AES based 256-bits algorithm set: 256-NEA5, 256-NIA5 and 256-NCA5 for 5G; Document 1: Algorithm specification",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 13779,
+  "six_g_mentions": 0,
+  "key_features": [
+   "256-bit Algorithm Family and Mode Overview",
+   "Notation and Bit Ordering Conventions",
+   "Initial Value (IV) Specification and Make_5GIV Mapping",
+   "Keystream Generator (KSG) Interface",
+   "128-bit Key Usage"
+  ],
+  "thin_source": false,
+  "page": "crypto-256bit-algorithms",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "35.243_features.md"
+  ]
+ },
+ {
+  "spec": "35.244",
+  "type": "TS",
+  "title": "AES based 256-bit algorithm set (256-NEA5, 256-NIA5, 256-NCA5): Document 2, Implementation Test Data",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 2098,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Implementers Test Data for 256-NEA5, 256-NIA5 and 256-NCA5",
+   "POLYVAL Dot Function Test Vectors",
+   "AES-256 Counter Mode Stream Cipher Test Vectors"
+  ],
+  "thin_source": true,
+  "page": "crypto-256bit-algorithms",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "35.244_features.md"
+  ]
+ },
+ {
+  "spec": "35.245",
+  "type": "TS",
+  "title": "AES based 256-bit algorithm set (256-NEA5, 256-NIA5, 256-NCA5): Document 3, design conformance test data",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 4756,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Design conformance test data for 256-NEA5 encryption",
+   "Design conformance test data for 256-NIA5 integrity",
+   "Design conformance test data for 256-NCA5 authenticated encryption",
+   "Test data notation conventions",
+   "Position within the three-document algorithm specification set (Introd"
+  ],
+  "thin_source": true,
+  "page": "crypto-256bit-algorithms",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "35.245_features.md"
+  ]
+ },
+ {
+  "spec": "35.246",
+  "type": "TS",
+  "title": "ZUC based 256-bit algorithm set (256-NEA6, 256-NIA6, 256-NCA6), Document 1: Algorithm Specification",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 9270,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Algorithm Family Overview",
+   "Notation and Bit Ordering",
+   "128-bit IV Construction, Make_5GIV",
+   "Keystream Generator (KSG) Interface",
+   "128-bit Key Usage"
+  ],
+  "thin_source": false,
+  "page": "crypto-256bit-algorithms",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "35.246_features.md"
+  ]
+ },
+ {
+  "spec": "35.247",
+  "type": "TS",
+  "title": "Specification of the ZUC based 256-bits algorithm set: 256-NEA6 encryption, 256-NIA6 integrity and 256-NCA6 authenticated encryption algorithm for 5G - Document 2: Implementation test data",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 3142,
+  "six_g_mentions": 0,
+  "key_features": [
+   "Features and Functional Capabilities",
+   "Informative annex"
+  ],
+  "thin_source": true,
+  "page": "crypto-256bit-algorithms",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "35.247_features.md"
+  ]
+ },
+ {
+  "spec": "35.248",
+  "type": "TS",
+  "title": "ZUC based 256-bit algorithm set, Document 3: Design Conformance Test Data",
+  "version": "20.0.0",
+  "date": "2026-03",
+  "release": "20",
+  "tsg": "SA",
+  "files": 1,
+  "chars": 3248,
+  "six_g_mentions": 0,
+  "key_features": [
+   "ZUC 256-bit Algorithm Set Document Structure (Introduction, clauses 2 ",
+   "Design Conformance Test Data Scope",
+   "Test Data Notation",
+   "256-NEA6 Encryption Test Data",
+   "256-NIA6 Integrity Test Data"
+  ],
+  "thin_source": true,
+  "page": "crypto-256bit-algorithms",
+  "group": "security",
+  "batch": 2,
+  "source_files": [
+   "35.248_features.md"
+  ]
+ }
+]

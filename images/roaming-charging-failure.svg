@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Roaming charging failure</title>
+<desc id="d">A failure between charging functions causes the request to be stored and delivered later, with an unknown session indication when needed.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="300" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Roaming charging failure</text>
+<text x="24" y="54" class="s" text-anchor="start">Store and deliver later</text>
+<rect x="24.0" y="84" width="202.5" height="100" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="125" y="132" class="l" text-anchor="middle">Visited side</text>
+<text x="125" y="148" class="s" text-anchor="middle">Sends a charging request.</text>
+<line x1="226.5" y1="134.0" x2="260.5" y2="134.0" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="260.5" y="84" width="202.5" height="100" rx="9" fill="#2a2210" stroke="#fbbf24" stroke-width="1.4"/>
+<text x="362" y="132" class="l" text-anchor="middle">Failure</text>
+<text x="362" y="148" class="s" text-anchor="middle">Link or function down.</text>
+<line x1="463.0" y1="134.0" x2="497.0" y2="134.0" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="497.0" y="84" width="202.5" height="100" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="598" y="132" class="l" text-anchor="middle">Store</text>
+<text x="598" y="148" class="s" text-anchor="middle">Request kept.</text>
+<line x1="699.5" y1="134.0" x2="733.5" y2="134.0" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="733.5" y="84" width="202.5" height="100" rx="9" fill="#0f2a22" stroke="#34d399" stroke-width="1.4"/>
+<text x="835" y="124" class="l" text-anchor="middle">Deliver later</text>
+<text x="835" y="140" class="s" text-anchor="middle">Home side replies or flags</text>
+<text x="835" y="154" class="s" text-anchor="middle">unknown session.</text>
+</svg>

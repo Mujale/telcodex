@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Variants with their own RRM text</title>
+<desc id="d">Eight boxes: RedCap, NTN, ATG, low-power wake-up receiver, sidelink V2X, SBFD, NR-DC and multi-USIM.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="300" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Variants with their own RRM text</text>
+<text x="24" y="54" class="s" text-anchor="start">Appearing in the contents of TS 38.133</text>
+<rect x="24.0" y="72" width="217.5" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="133" y="102" class="l" text-anchor="middle">RedCap</text>
+<rect x="255.5" y="72" width="217.5" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="364" y="102" class="l" text-anchor="middle">NTN</text>
+<rect x="487.0" y="72" width="217.5" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="596" y="102" class="l" text-anchor="middle">ATG</text>
+<rect x="718.5" y="72" width="217.5" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="827" y="102" class="l" text-anchor="middle">LP-WUR</text>
+<rect x="24.0" y="138" width="217.5" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="133" y="168" class="l" text-anchor="middle">Sidelink V2X</text>
+<rect x="255.5" y="138" width="217.5" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="364" y="168" class="l" text-anchor="middle">SBFD</text>
+<rect x="487.0" y="138" width="217.5" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="596" y="168" class="l" text-anchor="middle">NR-DC</text>
+<rect x="718.5" y="138" width="217.5" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="827" y="168" class="l" text-anchor="middle">Multi-USIM gaps</text>
+</svg>

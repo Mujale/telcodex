@@ -1,0 +1,330 @@
+======== 23.369 28345
+# 3GPP TS 23.369 V20.1.0 (2026-09) - Architecture support for Ambient power-enabled Internet of Things; Stage 2
+
+## Feature Index
+
+- AIoT System Architecture and Connectivity Options (clauses 4.1-4.4)
+- AIoT Functional Entities (clause 4.5)
+- Protocol Stacks (clause 4.6)
+- AIoT Services: Inventory, Command, Uplink Application Container Transfer (clause 5.2)
+- Discovery and Selection of AIoT Nodes (clause 5.3)
+- Assistance Information to NG-RAN (clause 5.4)
+- AIoT Device Profile Management (clause 5.5)
+- AF Authorization for AIoT Services (clause 5.6)
+- Identifiers (clause 5.7)
+- Filtering Information (clause 5.8)
+- Service Operation Result Aggregation (clause 5.9)
+- AIoT Device Location (clause 5.10)
+- AIoT Device Context in AIOTF (clause 5.11)
+- DO-A Capable AIoT Device Registration (clauses 5.12, 6.2.6)
+- DO-A Reachability Subscription (clauses 5.13, 6.2.7)
+- AIoT UE Reader Subscription and Authorization (clauses 5.14, 6.2.10)
+- AF Parameter Provisioning (clauses 5.15, 6.2.11)
+- AIoT Device Power Saving / DO-A Only Traffic (clause 5.16)
+- Inventory and Command Procedures (clauses 6.2.2, 6.2.3)
+- Indirect Connectivity Message Delivery via AMF (clause 6.2.4)
+- AIoT Session Release (clause 6.2.5)
+- Uplink Application Container Transfer and AF Subscription Procedures (clauses 6.2.8, 6.2.9)
+- Network Function Services (clause 7)
+
+## Scope and Deployments (clause 1)
+
+The specification defines 5G System architecture enhancements for Ambient power-enabled IoT (AIoT), meeting the requirements of TS 22.369 for the device types, traffic types, use cases and connectivity topologies in TS 38.300. Two deployments are supported:
+
+- An isolated private network (e.g. SNPN) that does not interact with a public network, using security aspects of TS 33.369.
+- A public network (PLMN) supporting DO-A Capable AIoT Devices that use UICCs, using security aspects of TS 33.340.
+
+Key terms (clause 3.1): AIoT Device (energy-harvesting IoT device with limited energy storage), DO-A Capable AIoT Device (can initiate device-originated autonomous data delivery), AIoT Area, Target Area (list of AIoT Areas), External Area Identifier and External Target Area (used between NEF and AF; pre-configured identifier or geographic location such as civic address or GAD shapes).
+
+## AIoT System Architecture (clause 4)
+
+### General Concept (clause 4.1)
+
+AIoT is a 5GS service for devices powered by harvesting radio waves, light, motion, heat or other sources. The architecture provides AIoT Device identification, inventory, delivery of application data to and from devices, and disabling of devices.
+
+### Reader Architectures and Connectivity (clauses 4.2.1-4.2.3)
+
+- **NG-RAN reader architecture**: NG-RAN (a gNB with AIoT functions, possibly AIoT-only) acts as AIoT Reader. Two connectivity options:
+  - **Direct Connectivity** (4.2.2.2): AIOTF communicates with NG-RAN over the AIOT2 reference point.
+  - **Indirect Connectivity via AMF** (4.2.2.3): AIOTF talks to the AMF, which uses N2 to NG-RAN.
+- **UE Reader architecture** (4.2.3): a UE acts as AIoT Reader. Messages go via RRC (UE to NG-RAN), NGAP (NG-RAN to AMF) and an SBI interface (AMF to AIOTF).
+- A deployment may use only one connectivity option and need not deploy the NFs and interfaces of the other (NOTE 5 of 4.2.2.1).
+- NEF architecture of TS 23.501 clause 4.2.3 applies, with a southbound interface from NEF to AIOTF (4.2.1).
+
+### Reference Points and Service-Based Interfaces (clauses 4.3, 4.4)
+
+- AIOT1: AIoT Device to AIOTF. AIOT2: NG-RAN to AIOTF.
+- AIOT3: AIOTF to AMF. AIOT4: AIOTF to NEF. AIOT5: AIOTF to NRF. AIOT6: AIOTF to ADM. AIOT7: ADM to UDR. AIOT8: ADM to NEF.
+- Reused: N1, N2, N8 (AMF-UDM), N33 (NEF-AF), N52 (NEF-UDM).
+- New SBIs: Naiotf and Nadm. Enhanced SBIs: Namf, Nnef, Naf, Nnrf.
+
+### Functional Entities (clause 4.5)
+
+- **AIoT Device (4.5.1)**: supports AIoT NAS toward the AIOTF (TS 24.369) and the AIoT radio interface toward the reader (TS 38.300). Registration and Uplink Application Container Transfer procedures apply only to DO-A Capable devices.
+- **NG-RAN (4.5.2)**: communicates with AIOTF directly or indirectly, serves one or more readers, supports inventory and command procedures, AIoT Uplink/Downlink Transport for DO-A devices, may aggregate device responses per assistance information, and determines AIOTF IDs from AIOTF Short IDs.
+- **AIOTF (4.5.3)**: terminates AIoT NAS; connects to NG-RAN directly or via AMF; authorises AF requests; triggers NG-RAN service operations with assistance information; reports results; handles AF subscriptions and notifications (uplink container transfer, DO-A reachability); selects NG-RAN, RAN Readers and UE Readers; retrieves UE Reader ID and NG-RAN node ID from the serving AMF; selects AMF; allocates Correlation IDs; retrieves AIoT Device Profile Data and AF subscription data from ADM; manages AIoT Device context; aggregates responses.
+- **NEF (4.5.4)**: exposure API for third-party AFs, interaction with AF and AIOTF, AIOTF selection, AF request authorisation, retrieval of the UE Reader's serving AMF from UDM and mapping to AIOTF.
+- **AF (4.5.5)**: interacts with core network for AIoT; trusted AFs may talk directly to AIOTF and ADM withou
+--- more headings:
+### Protocol Stacks (clause 4.6)
+## AIoT Services (clause 5.2)
+### Inventory Service (clause 5.2.1)
+### Command Service (clause 5.2.2)
+### Uplink Application Container Transfer Service (clause 5.2.3)
+## Discovery and Selection (clause 5.3)
+## Assistance Information to NG-RAN (clause 5.4)
+## AIoT Device Profile Management (clause 5.5)
+## AF Authorization for AIoT Services (clause 5.6)
+## Identifiers (clause 5.7)
+## Filtering Information (clause 5.8)
+## Service Operation Result Aggregation (clause 5.9)
+## AIoT Device Location (clause 5.10)
+## AIoT Device Context in AIOTF (clause 5.11)
+## DO-A Capable AIoT Device Registration (clauses 5.12, 6.2.6)
+## Subscription for DO-A Reachability (clauses 5.13, 6.2.7)
+## AIoT UE Reader Subscription and Authorization (clauses 5.14, 6.2.10)
+## AF Parameter Provisioning (clauses 5.15, 6.2.11)
+## AIoT Device Power Saving (clause 5.16)
+## Inventory Procedures (clause 6.2.2)
+### General Inventory Procedure (6.2.2.1)
+### Inventory for DO-A Capable AIoT Device (6.2.2.2)
+## Command Procedures (clause 6.2.3)
+### General Command Procedure (6.2.3.1)
+### Command for DO-A Capable AIoT Device (6.2.3.2)
+## Indirect Connectivity Procedures via AMF (clause 6.2.4)
+## AIoT Session Release (clause 6.2.5)
+## Uplink Application Container Transfer Procedures (clauses 6.2.8, 6.2.9)
+## Network Function Services (clause 7)
+## Change History (Annex A)
+======== 23.370 10364
+# 3GPP TS 23.370 V20.0.0 (2026-09)
+**Technical Specification**
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Architecture for enabling Ambient IoT (AIoT) service in the application enablement layer (Release 20)
+---
+Note: large parameter/reference tables summarised from captions, headers and sample rows. The information-element tables in clause 7 were read by caption, headers and the first rows only.
+
+## Document Overview
+TS 23.370 specifies an Ambient IoT (AIoT) enablement layer. It sits between 3rd-party AIoT applications (VAL layer) and the 5G system AIoT services of TS 23.369. It gives the application architecture, functions, procedures and information flows that let applications use 3GPP AIoT capabilities such as inventory and command. The introduction motivates AIoT as low-power, maintenance-free and ultra-low-complexity IoT for verticals such as manufacturing, logistics, warehousing, smart grid, agriculture and smart home.
+
+## Scope and Applicability (clause 1)
+- It defines the application architecture, functionalities, procedures and information flows for AIoT in the application enablement layer, aligned with the service requirements in TS 22.369 and the 5G architecture for AIoT in TS 23.369.
+- Only the NG-RAN reader is applicable. The UE Reader and DO-A capable AIoT devices are not applicable.
+
+## Key Definitions and Abbreviations (clause 3)
+- Ambient IoT device: as defined in TS 22.261.
+- AIoT: Ambient IoT. AIoTE: AIoT enablement. AIOTF: Ambient IoT Function. AIOTEC and AIOTES: AIoT enablement client and server. ASP: Application service provider.
+
+## Architectural Assumptions and Requirements (clause 4)
+- Assumptions:
+  - The architecture aligns with the 5G system architecture for AIoT in TS 23.369 clause 4.
+  - It takes the API framework of TS 23.222 (CAPIF) as a baseline.
+- Requirements AR-4.2-a to k. The enablement layer shall support:
+  - provisioning of AIoT application information and device information by consumers,
+  - periodic and event-triggered event reporting to the application layer,
+  - authentication and authorization of application-layer consumers,
+  - exposure of value-added AIoT information,
+  - history data queries,
+  - device monitoring, including location and location deviation,
+  - consumption of the AIoT services of TS 23.369,
+  - scenario-based inventory and command with a result per scenario.
+
+## Features and Functional Capabilities
+
+### 1. On-network architecture (clauses 5.1, 5.2)
+- The AIoTE server acts as an AF toward 5GC NFs such as the NEF and AIOTF. The network interface is N33 via the NEF, or Naiotf via the AIOTF (TS 23.369).
+- The AIoTE server may use SEAL services, for example the ADAES server, over SEAL-S (TS 23.434).
+- The VAL server uses AIoT-S for AIoT services. The AIoTE client acts only as a service consumer, not as a reader in this release, and uses AIoT-AE toward the server and AIoT-C toward the VAL client.
+- VAL-UU is out of 3GPP scope.
+
+### 2. Functional entities (clause 5.3)
+- AIoTE server functions:
+  - Interact with the core network via NEF or AIOTF to obtain device data.
+  - Enrich the processing of service requests (for example aggregate concurrent requests for the same area) and of device data (categorise, aggregate, count, store, statistics).
+  - Expose value-added information to consumers.
+  - Provision AIoT devices (device profiles) as requested.
+  - Monitor AIoT devices (presence, location, location deviation).
+  - Support periodic and event-triggered inventory, history queries, and scenario inventory and command.
+  - Act as the CAPIF API exposing function.
+- AIoTE client: acts as the AIoT service consumer.
+
+### 3. Reference points and service-based interfaces (clauses 5.4, 5.5)
+- Reference points: AIoT-S (VAL server and AIoTE server), AIoT-C (VAL client and AIoTE client), AIoT-AE (AIoTE client and server), SEAL-C, SEAL-S, SEAL-UU.
+- Service-based interfaces: Aiote (the AIoTE server provides services to the VAL server and AIoTE client), and Nnef/Naiotf (the AIoTE server as a trusted AF using the 5GC SBA).
+
+### 4. Functional capabilities (clause 6)
+- Scenario-based inventory (6.2): the 3rd party associates inventory with a service scenario and supplies few parameters, such as a scenario ID. Each scenario has its own aggregation interval and events.
+- Application data provisioning (6.3): the 3rd party provisions application objects, regions, scenarios, expected events, and the device-to-object association. The server uses this to turn network inventory results into application events.
+- AIoT device information provisioning (6.4): store, update and delete AIoT device profiles via a request/response API.
+- Device presence monitoring (6.5): a subscribe/notify API.
+- Statistical device information (6.6): counts per device type and changes since the last report.
+- Historical data query (6.7): from local storage, with optional statistics such as maximum, minimum and average.
+- Location deviation monitoring (6.8): the server generates location deviation analytics internally or via the ADAES.
+
+### 5. Workflow of using the enablement service (clause 7.2)
+- Steps:
+  - Provision device information.
+  - Pr
+--- more headings:
+### 6. Exposure of statistical AIoT device information (clause 7.3)
+### 7. Scenario-based inventory and command (clause 7.4)
+### 8. Historical data query (clause 7.5)
+### 9. AIoT device information provisioning (clause 7.6)
+### 10. AIoT service data provisioning (clause 7.7)
+### 11. Device presence monitoring (clause 7.8)
+### 12. Location deviation monitoring (clause 7.9.1)
+### 13. Business relationships (clause 8)
+## Informative annexes
+======== 23.700-26 15515
+# 3GPP TR 23.700-26 V20.1.0 (2026-07) - Study on Application Enablement for Ambient IoT Services; Phase 2 (Release 20)
+
+## Feature Index
+
+- Study Scope and Objectives (Introduction, clause 1)
+- Architectural Assumptions and Requirements (clause 4)
+- AIoT Application Enablement Architecture (clauses 5, 7.1, 7.2, 7.14, 9.2)
+- Key Issues (clause 6)
+- AIoT Service Provisioning and Task Control Workflow (clauses 7.3, 7.6, 7.7, 7.13)
+- AIoT Device Presence Monitoring and Provisioning (clauses 7.4, 7.11, 7.15)
+- AIoT Discovery and Monitoring Services (clause 7.5)
+- Value-Added Information Exposure (clauses 7.8, 7.9, 7.10)
+- Location Monitoring and Deviation Analytics (clause 7.12)
+- AIoT Device Profile Provisioning (clause 7.15)
+- Evaluation and Conclusions (clauses 8, 9)
+
+## Study Scope and Objectives
+
+- The study covers how Ambient IoT (AIoT) services are supported in the application enablement layer. It is aligned with SA1 requirements in TS 22.369 and the SA2 architecture in TS 23.369 (Rel-19) (Introduction).
+- It identifies key issues, architecture requirements and solutions, with recommendations for normative work (Introduction).
+- Aspects studied: enriched processing of AIoT device data exposed by other working groups (e.g. SA2), value-added AIoT device information for consumers, and monitoring of AIoT devices to minimise service interruption (clause 1).
+- Normative references include TS 22.369, TS 23.369, TR 23.700-30, TS 23.434 (SEAL), TS 23.542 (PINAPP), TS 23.436 (ADAE) and TS 23.222 (CAPIF) (clause 2).
+
+## Architectural Assumptions and Requirements
+
+Assumptions (clause 4.1):
+- The AIoT architecture in the application enablement layer should align with the 5GS AIoT architecture in clause 4 of TS 23.369 (AA-4.1-a).
+- It should use the API framework in TS 23.222 as a baseline (AA-4.1-b).
+
+Requirements on the AIoT enabler layer (clause 4.2):
+- Support provisioning of AIoT application information by consumers (AR-4.2-a).
+- Support AIoT service event reporting to the application layer (AR-4.2-b), either event-triggered or periodic (AR-4.2-c).
+- Support authentication (AR-4.2-d) and authorization (AR-4.2-e) of application layer consumers.
+- Support exposing value-added AIoT information to consumers (AR-4.2-f).
+- Support history data query for AIoT devices (AR-4.2-g).
+- Support monitoring of AIoT devices (AR-4.2-h).
+- Support consumption of the inventory and command services of TS 23.369 (AR-4.2-i).
+
+## Key Issues
+
+- **KI #1 Enhance application enablement layer for AIoT** (clause 6.1): AIoT devices are low complexity, with limited memory and compute, so they cannot run a VAL client or a SEAL client. The SEAL server can only reach the network through N33 via NEF (untrusted AF) or the AIOTF interface (trusted AF). The study asks whether to enhance the architecture or add a new enabler for AIoT inventory and command services.
+- **KI #2 Exposing value-added AIoT information** (clause 6.2): 5GC only returns (potentially huge) device ID lists. Gaps include categorisation by service granularity and threshold detection, aggregation of requests across areas, and mapping RAN reader IDs to location. Open issues: enriched processing (filtering, categorisation, consolidation) and using SA2 exposure to provide value-added information.
+- **KI #3 Provisioning and monitoring AIoT device presence** (clause 6.3): threshold-driven inventory checks, remediation when a device moves to another target area, and monitoring on different schedules and criteria, e.g. for groups. Open issues: provisioning of device information, managing concurrent monitoring, and enhanced status, location or trajectory information.
+- **KI #4 AIoT Data Management** (clause 6.4): semantic gaps between network results and application needs (physical vs logical location, device ID vs application object, network inventory result vs application event such as shipping, counting or state change). Open issues: aligning inventory result data to application semantics, and configuring and exposing the conversion for ERP, MES and WMS systems.
+
+## AIoT Application Enablement Architecture
+
+Clause 7.0 maps solutions to key issues: Sol #1, #2, #14 address KI#1; Sol #3 addresses all four; Sol #4, #11, #15 address KI#3; Sol #5, #7 address KI#2-4; Sol #6, #13 address KI#2 and #4; Sol #8, #9, #10 address KI#2; Sol #12 addresses KI#2 and #3.
+
+### Solution #1: AIoT Management Server/Client model (clause 7.1)
+- The AIoT Management Server (AMS) acts as an AF. It reaches the core through NEF over N33 when untrusted, or directly through AIOTF when trusted (TS 23.369 clauses 4.5.4 and 4.5.5).
+- AMS functions: enrich processing of requests and collected data, provide value-added information, provision and monitor AIoT devices, expose monitoring information, and act as a CAPIF API exposing function.
+- The AIoT Management Client (AMC) only acts as a service consumer and is not a UE reader in this release.
+- Reference points: AM-S (VAL server to AMS, an instance of CAPIF-2), AM-X (AMS to SEAL servers, e.g. ADAES), AM-C (VAL client to AMC), AM-UU (AMC to AMS).
+
+### Solution #2: AIoTApp enabler (clause 7.2)
+- A new application enabler, AIoTApp, acts as a SEAL layer function entity.
+- 
+--- more headings:
+### Solution #14: AIoTE server/client model (clause 7.14)
+### Architecture conclusion (clauses 5, 9.2)
+## AIoT Service Provisioning and Task Control Workflow
+### Solution #3: Enabler layer workflow (clause 7.3)
+### Solution #6: Service data provisioning (clause 7.6)
+### Solution #7: AIoT task execution (clause 7.7)
+### Solution #13: AIoT data processing management (clause 7.13)
+## AIoT Device Presence Monitoring and Provisioning
+### Solution #4: Presence information subscription (clause 7.4)
+### Solution #11: Provision and monitor presence (clause 7.11)
+### Solution #15: AIoT information provisioning (clause 7.15)
+## AIoT Discovery and Monitoring Services
+### Solution #5 (clause 7.5)
+## Value-Added Information Exposure
+### Solution #8: Value-added exposure via AIoTApp (clause 7.8)
+### Solution #9: Periodic and event-triggered inventory (clause 7.9)
+### Solution #10: History data query (clause 7.10)
+## Location Monitoring and Deviation Analytics
+### Solution #12 (clause 7.12)
+## Evaluation and Conclusions
+======== 23.700-30 15733
+# 3GPP TR 23.700-30 V20.0.0 (2026-03) - Study on Architecture support of Ambient power-enabled IoT (AIoT); Phase 2 (Release 20)
+
+## Feature Index
+
+- Study Scope and Architectural Assumptions (clauses 1, 4)
+- Key Issue #1: AIoT Services under the RRC-based UE Reader Option (clause 5.1)
+- Key Issue #2: Support of DO-A Capable AIoT Devices (clause 5.2)
+- DO-A Device Registration Solutions (Solutions #2, #4, #9, #11, #13, #14, #18)
+- DO-A Data Transfer and Routing to AF (Solutions #1, #5, #6, #8, #10)
+- Sensor and Time-based Data Collection (Solutions #3, #15, #16)
+- DO-A Configuration, Activation and Power Saving (Solutions #7, #12, #17, #19)
+- UE Reader Architecture for Topology 2 (clause 7.1.1)
+- Agreed Principles and Conclusions for KI#2 (clauses 7.1.2, 8)
+
+## Study Scope and Architectural Assumptions
+
+The study covers extra architecture support for Rel-19 AIoT Devices (TS 23.369) in Topology 2 using the RRC-based option (TR 23.700-13 clause 8.1.3.3). It also covers new AIoT Devices that support the DO-A traffic type, as set out in RAN WID RP-251885 and RAN SID RP-251884 (clause 1).
+
+Traffic types studied (clause 4.1):
+- DT: device-terminated.
+- DO-DTT: device-originated, device-terminated triggered.
+- DO-A: device-originated, autonomous.
+
+Assumptions and requirements (clauses 4.1 and 4.2):
+- TS 23.369 reference architectures are the baseline, and the AIoT Device is agnostic to topology.
+- For Topology 2 (Key Issue #1) there is no Rel-19 device impact. Only a UE under network control acts as intermediate node, and only indirect connectivity (NG-RAN, AMF, AIOTF) applies.
+- Solutions build on 5GS principles (TS 23.501) and AIoT principles (TS 23.369), and respect the ultra-low complexity, cost and resource limits of devices.
+- Coordination is needed with RAN WGs, SA WG3 (security) and SA WG5 (charging).
+
+## Key Issue #1: AIoT Services under the RRC-based UE Reader Option
+
+Clause 5.1 limits scope to CM-CONNECTED UE Readers in RRC_CONNECTED state. Aspects studied:
+- How to authorize and revoke UE Readers, based on the TR 23.700-13 interim conclusion.
+- Impact of NG-RAN node and UE Reader selection, with RAN WG3 coordination.
+- Whether and how the AIOTF can give UE Reader information to NG-RAN to assist selection.
+
+Table 6.0-1 maps no solution to KI#1. All 19 solutions map to KI#2, and KI#1 is concluded through interim agreements in clause 7.1.1.
+
+## Key Issue #2: Support of DO-A Capable AIoT Devices
+
+Clause 5.2 studies Topology 1 and Topology 2 support for DO-A capable devices:
+- How a device autonomously informs the network of its presence (registration-like procedure) and what triggers it.
+- Whether and how to consider device power consumption.
+- How a device autonomously sends data to the AIOTF.
+- How the AIOTF routes the received data to an AF.
+- Whether and how to enhance the Inventory and Command procedures of TS 23.369.
+- Naiotf, Namf and Nnef interface enhancements.
+
+KI#1 conclusions are the basis for Topology 2 support.
+
+## DO-A Device Registration Solutions
+
+Several solutions define how a DO-A device becomes known to the network.
+
+### Device-initiated registration
+
+- **Solution #2** (clause 6.2): The device sends a Registration Request with a Pending data indication to the AIOTF via NG-RAN. The AIOTF authenticates it and returns Registration Accept. It then uses the TS 23.369 Command procedure (Read Request) to fetch the data and reports it to the AF via NEF. The NG-RAN selects the AIOTF from selection information (PLMN ID, NID, Third Party ID). Several details are editor's notes.
+- **Solution #9** (clause 6.9): The Reader broadcasts access parameters for contention-based uplink resources. The AF requests DO-A activation via NEF, and the AIOTF selects NG-RAN nodes and Readers. The device does Random Access, sends an AIoT Registration Request with its permanent ID, and the AIOTF validates it against DO-A capability and target AF in the device profile. Registration Accept returns a Temporary ID, which is replaced with a new one in each Data Transfer Response. Topology 1 uses RAN Readers. Topology 2 uses UE Readers, with the AMF holding UE Reader capability and authorization and the AIOTF selecting UE Readers via the AMF.
+- **Solution #11** (clause 6.11): Registration carries Device ID, registration type (initial, periodic, mobility) and security parameters. NG-RAN selects the AIOTF by OAM configuration, stored AIOTF information, or AIOTF information in the Temporary ID. The new AIOTF may fetch device context (security parameters, last Reader, service context) from the last serving AIOTF, and the ADM tells the old AIOTF to release context. Routing to the AF uses ADM allowed/subscribed AF data or an AF ID sent by the device.
+- **Solution #14** (clause 6.14): Registration types are initial, mobility (device left its AIoT Registration Area) and periodic. The AIOTF terminates NAS and authenticates, and the Accept carries a new Temporary ID, AIoT Registration Area and periodic registration timer. The ADM stores the serving AIOTF and triggers context release in the old AIOTF.
+- **Solution #18** (clause 6.18): Registration is initial or mobility. A registration area can be a Reader list, AIoT TAC or AIoT Ar
+--- more headings:
+### Network-triggered registration
+## DO-A Data Transfer and Routing to AF
+## Sensor and Time-based Data Collection
+## DO-A Configuration, Activation and Power Saving
+## UE Reader Architecture for Topology 2 (Interim Agreements, clause 7.1.1)
+## Agreed Principles and Conclusions for KI#2
+### Registration for Topology 1 (clause 7.1.2.1, 8.2.1)
+### DO-A data transfer (clauses 7.1.2.2, 8.2.2)
+### Inventory and Command (clauses 7.1.2.3, 8.2.3)
+### Power saving (clause 7.1.2.4)
+### Conclusions (clause 8)

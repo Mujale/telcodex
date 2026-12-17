@@ -1,0 +1,240 @@
+======== 26.501 28662
+# 3GPP TS 26.501 V20.0.0 (2026-09) - 5G Media Streaming (5GMS); General description and architecture (Release 20)
+
+## Feature Index
+
+- 5GMS architecture, functions and reference points (clauses 4.1 to 4.3)
+- Media delivery session identification (clause 4.1.3)
+- Service Access Information for downlink and uplink (clauses 4.2.3, 4.3.3)
+- Provisioning Sessions and Content Hosting / Content Publishing (clauses 5.3, 5.4, 6.2)
+- Content preparation and network media processing (clauses 4.0.4, 7)
+- Downlink session establishment: progressive download, DASH, multiple manifests, multiple service locations (clause 5.2)
+- Per-application authorisation of media session handling, OAuth 2.0 and CAPIF (clauses 4.11, 5.2.5, 5.3.3, 6.3.3)
+- Metrics (QoE) collection and reporting (clause 5.5)
+- Consumption reporting (clause 5.6)
+- Dynamic policies, Service Operation Points, Background Data Transfer, L4S ECN marking, QoS monitoring (clauses 5.7, 6.9)
+- Network slicing for 5GMS (clauses 4.4, 5.8, 6.9.6, Annexes F, G)
+- Network Assistance, AF-based and ANBR-based (clauses 5.9, 6.5, 6.7)
+- Uplink media streaming and remote control (clause 6)
+- Edge processing (clauses 4.5, 8)
+- Delivery via eMBMS and via MBS (clauses 4.6, 4.9, 5.10, 5.12)
+- Data collection, reporting and exposure (clauses 4.7, 5.11, 6.8)
+- In-band client data reporting (clause 5.13)
+- Content preparation of DRM-protected content (clause 5.14)
+- 3GPP Service URL handling (clauses 4.10, 9)
+- Energy information collection, reporting and exposure (clauses 4.12, 10)
+- Multi-access media delivery with ATSSS (Annex H)
+- Deployment independent of the 5G System (Annex I)
+- Informative collaboration scenarios (Annexes A to E)
+
+## Scope (clause 1)
+
+The specification defines the 5G Media Streaming (5GMS) architecture. Supported services include MNO and third-party downlink media streaming and MNO and third-party uplink media streaming. The architecture covers network and UE functions and APIs, backwards compatible functions for E-UTRAN deployments (with and without MBMS) and 5G specific features. It is split into independent components so that deployments can have different degrees of integration between 5G MNOs and Content Providers. It is specified as a set of extensions to TS 23.501. Support of 5GMS over MBMS with 5GC is not considered (note in clause 1).
+
+## 5GMS Feature Overview (informative, clause 4.0)
+
+Table 4.0.1-1 indexes the principal features and the clauses defining their procedures.
+
+| Feature | Description clause | Downlink procedures | Uplink procedures |
+| --- | --- | --- | --- |
+| Content hosting | 4.0.2 | 5.4 | Not applicable |
+| Content publishing | 4.0.3 | Not applicable | 6.2.3 |
+| Content preparation | 4.0.4 | Not defined | Not defined |
+| Network assistance | 4.0.5 | 5.9 | 6.5, 6.7 |
+| Dynamic policies | 4.0.6 | 5.8, 5.7.6 | 6.9 |
+| Remote control | 4.0.7 | Not applicable | 6.6 |
+| Consumption reporting | 4.0.8 | 5.6 | Not applicable |
+| QoE metrics reporting | 4.0.9 | 5.5 | Not applicable |
+| Edge processing | 4.0.10 | 8 | 8 |
+| eMBMS delivery | 4.0.11 | 5.10 | Not applicable |
+| Data collection, reporting and exposure | 4.0.12 | 5.11 | 6.8 |
+| Service URL handling | 4.0.13 | 9, 5.10.7 | 9 |
+| MBS delivery | 4.0.14 | 5.12 | Not applicable |
+| Energy information collection, reporting and exposure | 4.0.15 | 10 | 10 |
+
+Streaming is defined as delivery of time-continuous media that is predominantly sent in one direction and consumed as received (live or on-demand, real-time or non-real-time stored for later consumption). References to MPEG-DASH apply equally to HLS unless noted.
+--- more headings:
+## Architecture and Functions (clauses 4.1 to 4.3)
+### Overall Architecture (clause 4.1.1)
+### Generalized Media Delivery Architecture (clause 4.1.2)
+### Media Delivery Session Identification (clause 4.1.3)
+### Downlink Architecture (clause 4.2)
+### Service Access Information, Downlink (clause 4.2.3)
+### Uplink Architecture (clause 4.3)
+## Provisioning and Content Hosting / Publishing (clauses 5.3, 5.4, 6.2)
+### Downlink Provisioning (clause 5.3)
+### Content Hosting Configuration (clause 5.4)
+### Uplink Provisioning and Content Publishing (clause 6.2)
+## Content Preparation and Media Processing (clauses 4.0.4, 7)
+## Downlink Session Establishment (clause 5.2)
+## Security and Authorisation (clauses 4.11, 5.2.5, 6.3.3)
+## Metrics (QoE) Collection and Reporting (clause 5.5)
+## Consumption Reporting (clause 5.6)
+## Dynamic Policies (clauses 4.0.6, 5.7, 5.8, 6.9)
+## Network Assistance (clauses 4.0.5, 5.9, 6.5, 6.7)
+## Uplink Media Streaming (clause 6)
+## Edge Processing (clauses 4.5, 8)
+## Delivery via eMBMS (clauses 4.6, 5.10, Annex C)
+## Delivery via MBS (clauses 4.9, 5.12)
+## Data Collection, Reporting and Exposure (clauses 4.7, 5.11, 6.8, Annex D)
+## In-band Client Data Reporting (clause 5.13)
+## Content Preparation of DRM-Protected Content (clause 5.14)
+## 3GPP Service URL Handling (clauses 4.10, 9)
+## Energy Information Collection, Reporting and Exposure (clauses 4.12, 10)
+## Multi-access Media Delivery (Annex H, informative)
+## Informative Collaboration and Deployment Annexes
+## Document Change History (Annex J)
+======== 26.802 22514
+# 3GPP TR 26.802 V20.0.0 (2026-06) - Multicast Architecture Enhancement for 5G Media Streaming
+
+## Feature Index
+
+- Scope and study objectives (clause 1)
+- Background: MBMS, xMB, MB2, MBMS client and 5MBS (clause 4.2)
+- DVB-MABR reference architecture (clause 4.3)
+- 5GMS and 5MBS baseline architectures and client architectures (clause 4.4)
+- Key Issue 1: Multicast ABR in 5G Media Streaming (clause 5.2)
+- Key Issue 2: Nmb2 design between MBSF and MBSTF (clause 5.3)
+- Key Issue 3: Collaboration and deployment scenarios (clause 5.4)
+- Key Issue 4: Reuse of the MBMS service layer (clause 5.5)
+- Key Issue 5: Client architecture options (clause 5.6)
+- Key Issue 6: Hybrid services (clause 5.7)
+- Key Issue 7: 5GMS via eMBMS (clause 5.8)
+- Key Issue 8: In-session unicast repair for MBS Object Distribution (clause 5.9)
+- Key Issue 9: MBS User Service and delivery protocols for eMBMS (clause 5.10)
+- Key Issue 10: MBMS functionality not supported in MBS (clause 5.11)
+- Key Issue 11: Combined MBS multicast and unicast (clause 5.12)
+- Potential standardization areas (clause 6)
+- Potential solutions: MABR mapping, interworking, MBS User Service (clause 7)
+- Conclusions and recommended normative work (clause 8)
+
+## Scope and Study Objectives (clause 1)
+
+This is a study (Technical Report) on potential enhancements to 5G Media Streaming (5GMS, TS 26.501) for multicast-broadcast media streaming. Objectives:
+- Define scenarios for multicast ingestion or distribution, including IGMP termination options (RFC 2236, 4604, 3376). Examples: transparent multicast delivery, multicast linear IPTV, hybrid unicast/multicast (MooD or service continuity), and multicast ABR for OTT live streaming.
+- Identify key issues and gaps in 5GMS, document architecture extensions, procedures and protocols, and select scenarios to support.
+- A later revision adds key issues for in-session unicast repair, MBS User Service and delivery protocols for eMBMS, and MBMS functionality not supported in MBS. Work is coordinated with SA2, SA3, SA5, SA6, DASH-IF, CTA WAVE, MPEG, 5G-MAG, DVB and IETF.
+
+Terms (clause 3.1) include 5MBS User Service, MBS Session types (see TS 23.247) and Multicast ABR (MABR). MABR is the delivery of ABR segments over multicast, with a client-side function that switches between unicast and multicast.
+
+## Background and Related Work (clause 4)
+
+### Existing MBMS (clause 4.2.2)
+- **End-to-end model** (4.2.2.1): the Application Service Provider publishes content to the BM-SC over xMB. The BM-SC uses MBMS User Services, MBMS bearers and unicast to reach the MBMS Client. The MBMS-aware application uses MBMS-APIs (TS 26.347).
+- **Delivery methods** (4.2.2.2): download, streaming, transparent and group communications, selected by the "Session Type" property (TS 26.346). The MBMS Bearer Service is identified by a TMGI.
+- **MBMS User Service** (4.2.2.3): covers announcement and discovery, initiation and termination, and data transfer (TS 26.346 clause 5). Functionality evolved to include DASH-over-MBMS, Generic Application Service (HLS and hybrid), service continuity, associated delivery procedures (file repair, reporting), and MBMS Operation on Demand.
+- **xMB** (4.2.2.4, TS 26.348): lets the content provider create, modify and terminate services and sessions and deliver content. User plane procedures are file push and pull, DASH and HLS ingestion, RTP streaming, and transport. Transparent delivery has a Proxy mode and a Forward-Only mode, with specific session properties (Table 4.2.2.4-1 maps the procedures to delivery modes).
+- **MB2** (4.2.2.5, TS 29.468 and TS 23.468
+--- more headings:
+### SA2 5MBS study (clause 4.2.3, TR 23.757)
+### DVB-MABR Phase 1 (clause 4.3.2)
+### Common architecture (clause 4.4)
+## Key Issue 1: Multicast ABR in 5GMS (clause 5.2)
+## Key Issue 2: Nmb2 Design (clause 5.3)
+## Key Issue 3: Collaboration and Deployment Scenarios (clause 5.4)
+## Key Issue 4: Reuse of the MBMS Service Layer (clause 5.5)
+## Key Issue 5: Client Architecture Options (clause 5.6)
+## Key Issue 6: Hybrid Services (clause 5.7)
+## Key Issue 7: 5GMS via eMBMS (clause 5.8)
+## Key Issue 8: In-session Unicast Repair for MBS Object Distribution (clause 5.9)
+## Key Issue 9: MBS User Service and Delivery Protocols for eMBMS (clause 5.10)
+## Key Issue 10: MBMS Functionality Not Supported in MBS (clause 5.11)
+## Key Issue 11: Combined MBS Multicast and Unicast (clause 5.12)
+## Potential Standardization Areas (clause 6)
+## Potential Solutions (clause 7)
+## Conclusions and Next Steps (clause 8)
+## Change History (Annex A)
+======== 26.506 20384
+# 3GPP TS 26.506 V20.0.0 (2026-09) - 5G Real-time Media Communication Architecture (Stage 2)
+
+## Feature Index
+
+- RTC Architecture and Generalized Media Delivery Architecture (clause 4.1)
+- RTC Functions and Entities (clause 4.2)
+- RTC Reference Points and Interfaces (clause 4.3)
+- Edge Computing Extension of RTC (clauses 4.4, 6)
+- QoE Metrics Reporting (clauses 4.5, 5.2.3)
+- Media Consumption Reporting (clauses 4.6, 5.2.4)
+- Dynamic Policies and Application-specific PDU Handling (clauses 4.7, 7)
+- Energy Information Collection, Reporting and Exposure (clauses 4.8, 8)
+- Provisioning and Configuration Procedures (clauses 5.2.1, 5.2.2)
+- Call Flows for Collaboration Scenarios 1 to 3 (clauses 5.3 to 5.5)
+- Collaboration Scenario Architecture Variants (Annex A)
+- Architecture Variants for RTC Application (Annex B)
+
+## Scope (clause 1)
+
+The specification defines a real-time media communication (RTC) architecture integrated into the 5G System, based on the 5GMS architecture. It covers reference points and interfaces for collaboration between a 5G operator and a third-party media communication provider (including AR providers), call flows for different RTC service types, and functionality relevant to AR such as split rendering and spatial computing.
+
+Key terms (clause 3.1): RTC Application (Native WebRTC App or Web App), RTC endpoint (an entity with a WebRTC Framework instance; a UE with an RTC Client and Application, or an RTC AS), RTC Client (RTC Access Function plus RTC Media Session Handler), RTC Access Function, WebRTC Framework, and Application Data Unit (for example a video frame or slice).
+
+Note: the extracted text had gaps where figures and some tables were omitted, so only text actually present was summarised.
+
+## RTC Architecture (clause 4.1)
+
+- **RTC definition (4.1.1)**: Delivery of delay-sensitive media between peers with 5G network support, for example AR conversational service (TR 26.998). Two main functions sit in the trusted DN: the RTC AF (an Application Function dedicated to RTC) and the RTC AS (an Application Server dedicated to RTC). An RTC endpoint may be a UE or an RTC AS, possibly at the edge. The WebRTC Signalling Function may be co-located with the RTC AF, in which case RTC-5 interactions may be replaced by RTC-4 signalling.
+- **RTC Application types (4.1.1)**: Native WebRTC App (uses RTC-6 and RTC-7) and Web App (uses W3C WebRTC APIs in a browser). Details are in Annex B.
+- **Generalized Media Delivery architecture (4.1.2)**: A generalization integrating 5GMS and RTC. The RTC architecture takes precedence on any misalignment. Full 5GMS and RTC integration is not addressed.
+  - Entities (4.1.2.3): Media AF, Media AS, Media Client (Media Session Handler, Media Access Function), Media-aware Application. Table 4.1.2.3-1 maps these to RTC AF, RTC AS, RTC Client, RTC MSH, RTC Access Function and Native WebRTC App.
+  - Reference points M1 to M13 (4.1.2.4), mapped to RTC reference points in Table 4.1.2.4-1. M2, M9 and M13 are not defined by RTC. M3 is defined but left for future study. M10 is defined but not further specified. M8 and M13 are private.
+  - APIs (4.1.2.5): Maf_Provisioning (M1), Maf_SessionHandling (M5/M3), Mas_Configuration (M3), Media Session Handling Client API (M6/M11), Media Access Control API (M7/M11), client-facing media transport at M4 (also carrying in-band energy information), and an application-private API at M8.
+
+## Functions and Entities (clause 4.2)
+
+- **Provisioning Function (4.2.2)**: Lets the application provider provision QoS support, charging, QoE and consumption data collection, ICE (STUN
+--- more headings:
+## Interfaces (clause 4.3)
+## Edge Computing Extension (clauses 4.4 and 6)
+## QoE Metrics Reporting (clause 4.5, 5.2.3)
+## Media Consumption Reporting (clause 4.6, 5.2.4)
+## Dynamic Policies and Application-specific PDU Handling (clauses 4.7 and 7)
+## Energy Information Collection, Reporting and Exposure (clauses 4.8 and 8)
+## Provisioning and Configuration Procedures (clause 5)
+## Call Flows (clauses 5.3 to 5.5)
+## Collaboration Scenario Architecture Variants (Annex A, normative)
+## Architecture Variants for RTC Application (Annex B, normative)
+## Change History (Annex C)
+======== 23.700-51 17720
+# 3GPP TR 23.700-51 V20.1.0 (2026-03) - Study on Application enabler for XR Services Phase 3 (Release 20)
+
+## Feature Index
+
+- Policy Enforcement Notification (KI#1, Solution #1, clause 5.2)
+- Transmission Enhancement Based on XR Traffic Characteristics (KI#2, Solution #2, clause 5.3)
+- QoS Setting and Adjustment Based on Available Bitrate (KI#3, Solution #3, clause 5.4)
+- Data Transmission Quality Guarantee for Complex Tethered Device Scenarios via PINAPP (KI#4, Solution #4, clause 5.5)
+- SEALDD-Provided QoS Requirements per XR Traffic Type (KI#1, Solution #5, clause 5.6)
+- Flow Alignment Notification / Multi-modal Flow Delay Difference Measurement (KI#1, Solution #6, clause 5.7)
+- Traffic Identification and Differentiated QoS for Multiplexed Media Flows (KI#5, Solution #7, clause 5.8)
+- QoS Differentiation for Non-3GPP (Tethered) Devices (KI#4, Solution #8, clause 5.9)
+- Data Burst Support for XR Transmission (KI#1, Solution #9, clause 5.10)
+- Expedited Transfer Support for XR Transmission (KI#1, Solution #10, clause 5.11)
+- Business Relationship Enhancement (clause 6)
+- Conclusions (clause 8)
+
+## Scope and Context
+
+The study covers application enabling layer key issues and solutions for XR services, including QoS differentiation and policy control for non-3GPP tethered devices. It identifies possible enhancements to other enablement frameworks such as SEAL/SEALDD, ADAES and PINAPP (clause 1). It builds on TS 22.261 requirements and on the 5GC support for XRM services in TS 23.501, 23.502 and 23.503. The Introduction notes that Rel-19 SA6 defined XR services in the application enablement layer, and SA2 Rel-19 XRM_Ph2 added power saving, multiplexed data flow support and enhanced monitoring and data exposure. This phase focuses on tethered devices, traffic characteristics analytics and provisioning, end-to-end multiplexed flow support, application layer transmission enhancement and information exposure.
+
+Note: some solution procedures are shown as enhancements (bold italic in the original) to TS 23.433 (SEALDD) and TS 23.542 (PIN). Tables of information elements were not populated in the extracted text, so IE contents are not described here.
+
+## Key Issues (clause 4)
+
+- **KI#1 Transmission enhancement in application layer (4.1)**: Rel-19 did not study carrying multiple XR VAL clients' traffic of the same XR service on one SEAL-UU connection. Policies (multi-modal flows alignment, synchronization, UE-to-UE) exist, but the VAL server cannot know whether and when they are enforced, so policy enforcement notification is studied. SEALDD could also support QoS based on the Expedited Transfer Indication (TS 23.501 clause 5.37.10). Studies how to support policy (including expedited transfer indication and enforcement notification) and XR policy configuration, management and synchronization across multiple VAL clients.
+- **KI#2 Analytics and provisioning of XR traffic characteristics (4.2)**: Video, audio and haptic flows have different frame sizes, inter-arrival times and periodicities. Examples: 60 FPS gives a frame every 16.67 ms, I frames are 2-3 times larger than P frames, and Hi-Fi audio (48 kHz/24-bit) gives an interval of about 21.3 ms. Periodicity can help NG-RAN configure connected-mode DRX. Studies how to measure and provide the characteristics and how to use them to improve QoS/QoE.
+- **KI#3 Utilizing XR network information exposure (4.3)**: 5GS exposes congestion information, data rate, round trip delay, available bitrate and data rate limitation to the AF (TS 23.501 clause 5.37.4). Studies how SEALDD can adapt traffic (for examp
+--- more headings:
+## Policy Enforcement Notification (Solution #1, clause 5.2)
+## Transmission Enhancement Based on Traffic Characteristics (Solution #2, clause 5.3)
+## QoS Setting and Adjustment Based on Available Bitrate (Solution #3, clause 5.4)
+## Tethered Device Quality Guarantee Based on PINAPP (Solution #4, clause 5.5)
+## SEALDD-Provided QoS per XR Traffic Type (Solution #5, clause 5.6)
+## Flow Alignment Notification (Solution #6, clause 5.7)
+## Multiplexed Media Flows: Traffic Identification and Differentiated QoS (Solution #7, clause 5.8)
+## QoS Differentiation for Non-3GPP Tethered Devices (Solution #8, clause 5.9)
+## Data Burst Support (Solution #9, clause 5.10)
+## Expedited Transfer Support (Solution #10, clause 5.11)
+## Business Relationships (clause 6)
+## Overall Evaluation (clause 7)
+## Conclusions (clause 8)
+## Change History (Annex A)

@@ -1,0 +1,313 @@
+##### 32.240 (1 files, 20537 bytes)
+
+# 3GPP TS 32.240 V20.1.0 (2026-09) - Charging management; Charging architecture and principles
+
+## Feature Index
+
+- Common Charging Architecture and Charging Mechanisms (clauses 4.0-4.2)
+- Offline Charging Functions: CTF, CDF, CGF, OFCS (clause 4.3.1)
+- Online Charging Functions: CTF enhancements, OCF, IMS GWF, RF, ABMF (clause 4.3.2)
+- Converged Charging Functions: CTF, CCS (CHF, ABMF, RF, CGF), CEF (clause 4.3.3)
+- Charging Reference Points and Service Based Interface (clauses 4.4, 4.6)
+- Architecture Mapping (clause 4.5)
+- Charging Data Generation and Quota Supervision (clause 5.1)
+- Charging Data Transfer: Offline, Online, Converged (clause 5.2)
+- Charging Levels and Charging Data Correlation (clause 5.3)
+- Completeness of Charging Information in IMS (clause 5.3.4.4)
+- Charging Data Configuration and Parameter Categories (clause 5.4)
+- Charging Information Utilisation, Credit Pooling and Inter-operator Settlement (clause 5.5)
+- Service Specific Charging (clause 6)
+- Annex B: Single IMSI Architecture for EU Roaming
+- Annex C: Fixed Broadband Access Convergence
+- Annex D: Distributed Charging Trigger Function
+- Annex E: High Level Overall Charging Architecture
+- Annex F: Distributed CHF Deployment Models
+- Annex G: Business to Business (B2B) Charging
+
+## Scope and Role of the Specification (clauses 1, 3)
+
+TS 32.240 is the umbrella ("tier 1") charging specification. It lays down common charging principles and a logical common charging architecture that applies to all 3GPP do
+
+##### 32.298 (1 files, 18406 bytes)
+
+# 3GPP TS 32.298 V20.1.0 (2026-09) - Charging management; Charging Data Record (CDR) parameter description
+
+Note: large parameter catalogues (clause 5.1) summarised from clause structure, introductions and sampled parameter definitions; every parameter was not transcribed.
+
+## Feature Index
+
+- CDR Parameter, Abstract Syntax and Encoding Framework (clauses 1, 4, 5.0)
+- Generic CDR Parameters (clause 5.1.1)
+- CS Domain CDR Parameters (clause 5.1.2.1)
+- PS Domain CDR Parameters (clause 5.1.2.2)
+- CP Data Transfer Domain CDR Parameters (clause 5.1.2.4)
+- Exposure Function API CDR Parameters (clause 5.1.2.5)
+- IMS CDR Parameters (clause 5.1.3.1)
+- Service Level CDR Parameters: MMS, LCS, PoC, MBMS, MMTel, SMS, ProSe, Monitoring Event (clause 5.1.4)
+- Converged Charging CHF-CDR Common Parameters (clause 5.1.5)
+- CDR Abstract Syntax (ASN.1) Specification (clause 5.2)
+- CDR Encoding Rules and Version Indication (clause 6)
+
+## CDR Parameter, Abstract Syntax and Encoding Framework
+
+- The spec defines CDR parameters, abstract syntax and encoding rules for all CDR types in the 3GPP charging management series (clause 1). CDR transfer to the Billing Domain is specified in TS 32.297, not here.
+- Related specs: architecture in TS 32.240, CDR transfer in TS 32.295, Diameter charging in TS 32.299, service-based charging in TS 32.290 and the 5G charging service in TS 32.291 (clause 1).
+- The architecture reference is the offline and converged charging architectures in TS 32.240 (clause 4). The s
+
+##### 32.290 (1 files, 12788 bytes)
+
+# 3GPP TS 32.290 V20.0.0 (2026-09)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Telecommunication management; Charging management
+5G system; Services, operations and procedures of charging using Service Based Interface (SBI) (Release 20)
+
+---
+
+## Document Overview
+
+TS 32.290 specifies the services, operations and procedures of 5G charging over the service based interface of the Charging Function (CHF). It covers the charging architecture and scenarios, and maps the common charging architecture of TS 32.240 onto the 5G system. It follows the methodology of TS 23.501 and TS 23.502 (clause 1). The protocol for the service based interface is specified in TS 32.291. The consumer-specific charging content is left to "middle tier" charging specifications.
+
+## Scope and Applicability (clause 1)
+
+- Relates to TS 32.240 (common 3GPP charging architecture) and TS 32.291 (SBI protocol).
+- Applies to NFs that contain a Charging Trigger Function (CTF) and act as NF service consumers of the CHF.
+
+## Key Definitions and Abbreviations (clause 3)
+
+- **NF service**: functionality exposed by an NF through a service based interface and consumed by other authorized NFs.
+- **NF service operation**: the elementary unit an NF service is composed of.
+- **Charging session**: the association between the CHF (NF service producer) and the NF service consumer.
+- **Nchf**: service based interface exhibited by the Charging Functi
+
+##### 32.255 (1 files, 25925 bytes)
+
+# 3GPP TS 32.255 V20.3.0 (2026-09) - Charging management; 5G data connectivity domain charging; Stage 2 (Release 20)
+
+Note: large parameter/message-field tables (6.2.2.1, 6.2.2.2, 6.2.1.2.1) are summarised from captions, headers and sample rows. The Annex F change history was not summarised.
+
+## Feature Index
+
+- Scope and charging framework relationships (clause 1)
+- 5G data connectivity converged charging architecture: CTF in SMF, CHF as CDF, CGF, Ga, Bd, N40/N47/N107/N108 (clauses 4.1, 4.2, 4.3)
+- Charging requirements and collected charging information (clauses 5.1.2, 5.1.3)
+- Charging Identifier handling (clause 5.1.4)
+- PCC rules and charging, including MA PDU session rating groups (clause 5.1.5)
+- SSC mode handling (clauses 5.1.6, 5.2.1.5)
+- Presence Reporting Area charging (clause 5.1.7)
+- CHF selection and charging method selection (clauses 5.1.8, 5.1.11, 5.1.9.2, Annex A)
+- Roaming charging: Home Routed, Local Breakout, inter-CHF, satellite roaming (clauses 5.1.9, 5.2.2.12, 5.2.2.18)
+- Secondary RAT volume reporting and emergency PDU sessions (clauses 5.1.10, 5.1.12)
+- I-SMF deployments (clauses 5.1.13, 5.2.1.10, 5.2.2.14)
+- URLLC, 5G LAN-type, CIoT, application based, IMS data channel charging (clauses 5.1.14 to 5.1.18)
+- NPN (SNPN, PNI-NPN), satellite backhaul, TSC, network sharing charging (clauses 5.1.19 to 5.1.22)
+- Flow Based Charging (FBC) with triggers and chargeable events (clause 5.2.1.4)
+- QoS flow Based Charging (QBC) and Roaming QBC (clauses 5.2.1.6, 5.2
+
+##### 32.256 (1 files, 20639 bytes)
+
+# 3GPP TS 32.256 V20.1.0 (2026-09) - Charging management; 5G connection and mobility domain charging; stage 2 (Release 20)
+
+## Feature Index
+
+- Converged Charging Architecture for 5G Connection and Mobility (clauses 4.1, 4.2)
+- Consumer CHF to Business CHF Architecture / Network Slice Charging (clauses 4.3, 5.2.2.6)
+- AMF Charging Requirements (clause 5.1.2)
+- CHF Selection (clauses 5.1.3, 5.1.5.2)
+- AMF Trigger Conditions and AMF Charging Profile (clause 5.2.1.2)
+- Independent Trigger Activation/Deactivation by CHF (clause 5.2.1.2.3)
+- UE Presence in Presence Reporting Area Charging (clauses 5.1.4, 5.2.1.3)
+- Special Charging Cases: NR RedCap, PNI-NPN, SNPN, Satellite Access, UAS (clauses 5.2.1.4 to 5.2.1.8)
+- Registration Management Charging, PEC / IEC / ECUR (clause 5.2.2.2)
+- Connection Management (N2 Connection) Charging (clause 5.2.2.3)
+- Location Reporting Charging (clause 5.2.2.4)
+- Roaming Registration Charging (clauses 5.1.5, 5.2.2.5)
+- CHF CDR Generation Triggers (clause 5.2.3)
+- Charging Data Request / Response Message Contents (clause 6.1.1)
+- CHF CDR Content on Bam (clause 6.1.3)
+- Charging Information Definitions (clause 6.2.1)
+- Operation Type Field Support (clause 6.2.3)
+- Charging Characteristics (Annex A)
+
+Note: large message-content and parameter tables are summarised at field-group level from the table text.
+
+## Scope and Role
+
+The specification defines converged online and offline charging for the 5G connection and mobility domain, based on the stage 2 d
+
+##### 32.291 (1 files, 19633 bytes)
+
+# 3GPP TS 32.291 V20.1.0 (2026-09) - Charging management; 5G system, charging service; Stage 3
+
+Note: large data-type and binding tables summarised from captions, headers and sample rows; individual attribute rows are not transcribed in full.
+
+## Feature Index
+
+- Scope and relationship to other charging specifications (clause 1)
+- Charging Function (CHF) and NF Service Consumer roles (clause 4)
+- Nchf_ConvergedCharging service and operations (clauses 5.2, 6.1)
+- Nchf_OfflineOnlyCharging service and operations (clauses 5.3, 6.2)
+- HTTP usage, resources and custom operations (clauses 6.1.2, 6.1.3, 6.2.3)
+- Notification (re-authorization and abort) (clauses 5.2.2.5, 6.1.5)
+- Common charging data model: request, response, quota and usage units (clause 6.1.6.2.1)
+- Domain-specific charging information (clauses 6.1.6.2.2 to 6.1.6.2.19)
+- Triggers and quota-management enumerations (clause 6.1.6.3)
+- Error handling and application errors (clauses 6.1.7, 6.2.6)
+- Feature negotiation (clauses 6.1.8, 6.2.7)
+- Extensibility (clause 6.1.9.2)
+- Bindings of CDR fields, IEs and resource attributes (clause 7)
+- Security and OAuth2 authorization (clause 8)
+- OpenAPI specification (Annex A)
+
+## Scope and Related Specifications
+
+Clause 1 states that the document specifies the protocol used for the charging service based interface (Nchf). API and data type definitions align with the common charging architecture in TS 32.240. Related specifications named in the scope:
+
+- TS 32.240: common 3GPP cha
+
+##### 32.260 (1 files, 33555 bytes)
+
+# 3GPP TS 32.260 V20.1.0 (2026-09) - Telecommunication management; Charging management; IP Multimedia Subsystem (IMS) charging (Release 20)
+
+Note: large parameter/CDR tables summarised from captions, headers and sample rows. Narrative clauses (4, 5, 6.1.3.1-6.1.3.2, 6.2.1.0, 6.4.1, Annex B) were read in full. Per-node CDR tables for P-CSCF, MRFC, MGCF, BGCF, SIP AS, IBCF, TRF, ATCF and TF (6.1.3.4, 6.1.3.6-6.1.3.10, 6.1.3.12-6.1.3.14) and the node-by-operation matrices in 6.3.2/6.3.3 were not read field by field.
+
+## Feature Index
+
+- IMS Charging Architecture: Offline, Online and Converged (clause 4)
+- Charging Method Selection and Charging Function Addresses (clause 5.1.1)
+- IMS Charging Correlation: ICID, Related ICID, Access Network Charging Identifier, IOI, Loopback, FE Identifier List (clause 5.1.2)
+- SDP Handling in Charging (clause 5.1.3)
+- Trigger Conditions and Location Capture at Session Release (clause 5.1.4)
+- Real-Time Tariff Information (RTTI) Support (clauses 5.1.5, 5.2.2.1.17, 5.2.2.1.18)
+- Served User Identification (clause 5.1.6)
+- Single Charging Session from AS/ATCF Acting as B2BUA, "OneChargingSession" (clauses 5.1.7, 5.2.2.1.20)
+- Roaming Architecture for Voice over IMS: Local Breakout and Home Routed (clauses 5.1.8, 5.1.8A, 5.2.2.1.21)
+- Network Provided Location Information, UE Location and Time Zone (clauses 5.1.9, 5.1.13)
+- IMS Transit Functions and TRF Charging (clauses 5.1.9A, 5.1.10)
+- IMS Service Continuity Charging, SCC AS and ATCF (clauses 5.1.
+
+##### 32.254 (1 files, 13441 bytes)
+
+# 3GPP TS 32.254 V20.0.0 (2026-06) - Charging management; Exposure function northbound Application Program Interfaces (APIs) charging
+
+Note: large parameter/reference tables (message field tables 6.3.2 to 6.3.4, bindings 6.4) are summarised from captions, headers and representative rows.
+
+## Feature Index
+
+- Northbound API Charging Scope and Architecture (clauses 1, 4)
+- Chargeable Northbound API Procedures (clause 5.1.1)
+- AI/ML Support in NEF Northbound API Charging (clause 5.1.2)
+- SCEF Offline Charging and EA-SCE-CDR (clauses 5.2, 6.1)
+- SCEF Online Charging over Ro (IEC and ECUR) (clauses 5.3, 6.2)
+- NEF and CCF Converged Charging over Nchf (clause 5.4, 6.2a)
+- CAPIF Core Function Converged Charging (clauses 5.4.2.8, 6.6, Annex C)
+- CHF CDR Generation Triggers (clause 5.4.3)
+- Northbound API Charging Information Elements (clause 6.3)
+- Supported Features Negotiation (NAPS-CH) (clause 6.3.1.3)
+- Charging Characteristics (Annex A)
+- 5G VN Group Management Charging (Annex B)
+
+## Northbound API Charging Scope and Architecture
+
+Clause 1 defines offline, online and converged charging for northbound APIs. It is based on TS 23.682 for the T8 reference point between SCEF and SCS/AS and on TS 23.501 for the NEF. It maps the common charging architecture of TS 32.240 onto northbound APIs and specifies CDR structure and content for offline charging. Related specs are TS 32.298 (CDR parameters), 32.295 (CDR transfer), 32.297 (CDR file transfer), 32.299 (Diameter charging), 32.290 (SBI
+
+##### 28.891 (1 files, 6627 bytes)
+
+# 3GPP TR 28.891 V20.0.0 (2026-06)
+**Technical Report**
+3rd Generation Partnership Project; Technical Specification Group Service and System Aspects; Study on Charging Aspects of CAPIF phase 3 (Release 20)
+---
+
+## Document Overview
+This study looks at how Converged Charging supports the CAPIF (Common API Framework, TS 23.222) enhancements and the new charging scenarios they bring. It is organised in three topics, each with use cases, potential charging requirements, key issues, solutions, an evaluation and a conclusion.
+
+## Scope (clause 1)
+The study covers:
+- Charging scenarios and requirements for service API/AEF instantiation and multiple-provider interoperability.
+- Charging solutions and impacts for API invoker authorization and authentication.
+
+## Concepts and Background (clause 4)
+- The CAPIF core function (CCF) offers centralised CAPIF APIs for onboarding, discovery, security and monitoring of exposed APIs.
+- API invokers use CAPIF-1 and CAPIF-2. CAPIF-1e and CAPIF-2e extend these to invokers outside the PLMN trust domain.
+- CAPIF-6e is the new reference point that connects CCFs of different providers and trust domains. TS 23.222 already covers CCF interconnection within one trust domain over CAPIF-6.
+- The study assesses charging for this multi-provider framework.
+
+## Topic #1: Converged Charging for Service API/AEF, CAPIF-1/1e and CAPIF-4/4e (clause 5.1)
+- Use cases: charging API invokers for services (5.1.2.1), and differentiated charging for external invokers onbo
+
+##### 28.893 (1 files, 6809 bytes)
+
+# 3GPP TR 28.893 V20.0.0 (2026-09) - Study on charging aspects of Integrated Sensing and Communication (ISAC)
+
+## Feature Index
+
+- ISAC background, architecture and business roles (clause 4)
+- Charging for sensing service request and result (use cases 1.1, solutions 1 to 4)
+- Charging for sensing performance parameters and QoS targets (use cases 1.2, 1.5, solutions 5 and 10)
+- Charging for sensing data (use case 1.3, solutions 6 and 7)
+- Charging for sensing request cancellation (use case 1.4, solutions 8 and 9)
+- Converged charging for ISAC applications (clause 5.2)
+- Conclusions and recommendations (clauses 5.1.6, 5.2.6, 6)
+
+## Scope and Background (clauses 1, 4)
+
+- Studies charging for sensing and communication, based on SA1 TS 22.137 and the SA2 work from Rel-19 and Rel-20. It identifies business models and use cases, charging scenarios and requirements, and evaluates solutions (clause 1).
+- The SA2 architecture (TS 23.137 clause 4.2) adds the Sensing Function (SenF) and a gNB acting as Sensing Entity (SenE). SEN1 links NEF and SenF for untrusted AFs. SEN2 links SenF and the gNB. SEN3 serves AFs in the trusted domain (clause 4.1).
+- Business roles: ISAC-MNO provides ISAC services and ISAC-SC (Sensing Service Consumer) consumes them (clause 4.2).
+- SA1 charging requirement (TS 22.137 clause 5.2.5): the 5G system shall support charging for wireless sensing service, for example based on sensing KPIs and duration (clause 4.3).
+
+## Topic 1: Charging for Sensing Service (clause
+
+##### 28.894 (1 files, 10145 bytes)
+
+# 3GPP TR 28.894 V20.0.0 (2026-09) - Study on charging aspects of satellite access Phase 4 (Release 20)
+
+## Feature Index
+
+- Study scope: charging for satellite access Phase 4 (clause 1)
+- Background: IMS voice over GEO and UE-satellite-UE communication (clause 4)
+- Topic #1: Charging for IMS voice over NB-IoT NTN (GEO) connected to EPC (clause 5.1)
+  - Solution #1.1: Dynamic NTN access handover charging trigger (clause 5.1.5.1)
+  - Solution #1.2: IMS charging using IP packets (clause 5.1.5.2)
+  - Solution #1.3: IMS charging using UHRR (clause 5.1.5.3)
+- Topic #2: Charging for UE-satellite-UE communication for non-IMS services via NGSO (clause 5.2)
+  - Solution #2.1: Satellite ID in PDU session charging information (clause 5.2.5.1)
+  - Solution #2.2: Satellite change trigger at SMF (clause 5.2.5.2)
+  - Solution #2.3: Satellite ID, UE-SAT-UE indication and new chargeable events (clause 5.2.5.3)
+- Conclusions and recommendations (clauses 5.1.7, 5.2.7, 6)
+
+## Study Scope
+
+The report studies charging for satellite access Phase 4, based on TS 22.261 and the TR 23.700-19 study (clause 1). It covers two things:
+
+- Charging for IMS voice calls over GEO via NB-IoT NTN connecting to EPC.
+- Charging for UE-satellite-UE communication for non-IMS services via NGSO satellite access.
+
+Defined term (clause 3.1): UE-Satellite-UE Communication is communication between UEs under one or more serving satellites, where user traffic does not transit the ground segment. Abbreviations introduced incl
+
+##### 32.872 (1 files, 12179 bytes)
+
+# 3GPP TR 32.872 V20.0.0 (2026-06) - Study on 5GA roaming charging reliability enhancement (Release 20)
+
+## Feature Index
+
+- Study Scope and Roaming Charging Architectures (clauses 1, 4)
+- Topic 1: Local Breakout Inter-CHF (N40+N107) Failure Handling (clause 5.1)
+  - Failure between CTF and V-CHF (KI #1.1)
+  - Failure between V-CHF and H-CHF (KI #1.2)
+  - Trigger Conditions of V-CHF (KI #1.3)
+- Topic 2: Home Routed Charging Failure Handling (clause 5.2)
+- Topic 3: Local Breakout V-SMF to H-CHF (N40+N47) Failure Handling (clause 5.3)
+- Storage and Later Delivery of Charging Data Requests (CTF / V-CHF)
+- Abnormal Message Handling and "Unknown session" Indication
+- Service-Based Architecture Failure Handling Reuse (TS 29.500)
+- Conclusions and Recommendations for Normative Work (clauses 5.1.6, 5.2.6, 5.3.6, 6)
+
+## Study Scope and Background
+
+The study covers reliability and recoverability of roaming charging interactions, for both Local Breakout (LBO) and Home Routed (HR) roaming (clause 1). Objectives: identify roaming charging reliability enhancement scenarios and requirements, and investigate potential solutions.
+
+Background (clause 4):
+- Roaming charging for data connectivity (HR, LBO with N47, LBO with N107) is specified in TS 32.255; common failure handling (CTF detected failure, CHF detected failure, CHF as NF consumer detected failure, retry, response codes) is in clause 5.5 of TS 32.290 (clause 4.1).
+- HR: N40 is used between H-SMF and H-CHF and between V-SMF and V-CHF 

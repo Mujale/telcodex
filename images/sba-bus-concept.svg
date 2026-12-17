@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Service-based idea</title>
+<desc id="d">Eight network function boxes, such as AMF, SMF, PCF, UDM and NRF, sharing a common service-based bus.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="300" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Service-based idea</text>
+<text x="24" y="54" class="s" text-anchor="start">Functions offer and consume services over one common fabric</text>
+<rect x="24.0" y="72" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="133" y="98" class="l" text-anchor="middle">AMF</text>
+<text x="133" y="114" class="s" text-anchor="middle">Access and mobility</text>
+<rect x="255.5" y="72" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="364" y="98" class="l" text-anchor="middle">SMF</text>
+<text x="364" y="114" class="s" text-anchor="middle">Sessions</text>
+<rect x="487.0" y="72" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="596" y="98" class="l" text-anchor="middle">PCF</text>
+<text x="596" y="114" class="s" text-anchor="middle">Policy</text>
+<rect x="718.5" y="72" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="827" y="98" class="l" text-anchor="middle">UDM</text>
+<text x="827" y="114" class="s" text-anchor="middle">Subscriptions</text>
+<rect x="24.0" y="144" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="133" y="170" class="l" text-anchor="middle">NRF</text>
+<text x="133" y="186" class="s" text-anchor="middle">Discovery</text>
+<rect x="255.5" y="144" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="364" y="170" class="l" text-anchor="middle">NSSF</text>
+<text x="364" y="186" class="s" text-anchor="middle">Slice selection</text>
+<rect x="487.0" y="144" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="596" y="170" class="l" text-anchor="middle">NEF</text>
+<text x="596" y="186" class="s" text-anchor="middle">Exposure</text>
+<rect x="718.5" y="144" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="827" y="170" class="l" text-anchor="middle">AUSF</text>
+<text x="827" y="186" class="s" text-anchor="middle">Authentication</text>
+<text x="480" y="288" class="s" text-anchor="middle">Any function can call another through the common framework; discovery finds the right instance.</text>
+</svg>

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 484" width="960" height="484" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Where families appear</title>
+<desc id="d">A matrix of ten radio feature families against UE RF, RRM and base station specifications.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="484" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Where families appear</text>
+<text x="24" y="54" class="s" text-anchor="start">A tick means the supplied summaries mention it in that specification family</text>
+<text x="388" y="90" class="l" text-anchor="middle">UE RF</text>
+<text x="605" y="90" class="l" text-anchor="middle">RRM</text>
+<text x="822" y="90" class="l" text-anchor="middle">BS RF</text>
+<rect x="30" y="102" width="900" height="30" rx="6" fill="#0e1526" stroke="#223049"/>
+<text x="40" y="120" class="l" text-anchor="start">Carrier aggregation</text>
+<text x="388" y="120" class="l" text-anchor="middle">✓</text>
+<text x="605" y="120" class="l" text-anchor="middle">✓</text>
+<text x="822" y="120" class="l" text-anchor="middle">✓</text>
+<rect x="30" y="136" width="900" height="30" rx="6" fill="#0a0e1a" stroke="#223049"/>
+<text x="40" y="154" class="l" text-anchor="start">Dual connectivity</text>
+<text x="388" y="154" class="l" text-anchor="middle">✓</text>
+<text x="605" y="154" class="l" text-anchor="middle">✓</text>
+<text x="822" y="154" class="l" text-anchor="middle">-</text>
+<rect x="30" y="170" width="900" height="30" rx="6" fill="#0e1526" stroke="#223049"/>
+<text x="40" y="188" class="l" text-anchor="start">Supplementary uplink</text>
+<text x="388" y="188" class="l" text-anchor="middle">✓</text>
+<text x="605" y="188" class="l" text-anchor="middle">-</text>
+<text x="822" y="188" class="l" text-anchor="middle">✓</text>
+<rect x="30" y="204" width="900" height="30" rx="6" fill="#0a0e1a" stroke="#223049"/>
+<text x="40" y="222" class="l" text-anchor="start">UL MIMO</text>
+<text x="388" y="222" class="l" text-anchor="middle">✓</text>
+<text x="605" y="222" class="l" text-anchor="middle">-</text>
+<text x="822" y="222" class="l" text-anchor="middle">-</text>
+<rect x="30" y="238" width="900" height="30" rx="6" fill="#0e1526" stroke="#223049"/>
+<text x="40" y="256" class="l" text-anchor="start">Sidelink V2X</text>
+<text x="388" y="256" class="l" text-anchor="middle">✓</text>
+<text x="605" y="256" class="l" text-anchor="middle">✓</text>
+<text x="822" y="256" class="l" text-anchor="middle">-</text>
+<rect x="30" y="272" width="900" height="30" rx="6" fill="#0a0e1a" stroke="#223049"/>
+<text x="40" y="290" class="l" text-anchor="start">RedCap</text>
+<text x="388" y="290" class="l" text-anchor="middle">✓</text>
+<text x="605" y="290" class="l" text-anchor="middle">✓</text>
+<text x="822" y="290" class="l" text-anchor="middle">-</text>
+<rect x="30" y="306" width="900" height="30" rx="6" fill="#0e1526" stroke="#223049"/>
+<text x="40" y="324" class="l" text-anchor="start">LP-WUS/WUR</text>
+<text x="388" y="324" class="l" text-anchor="middle">✓</text>
+<text x="605" y="324" class="l" text-anchor="middle">✓</text>
+<text x="822" y="324" class="l" text-anchor="middle">-</text>
+<rect x="30" y="340" width="900" height="30" rx="6" fill="#0a0e1a" stroke="#223049"/>
+<text x="40" y="358" class="l" text-anchor="start">NTN</text>
+<text x="388" y="358" class="l" text-anchor="middle">✓</text>
+<text x="605" y="358" class="l" text-anchor="middle">✓</text>
+<text x="822" y="358" class="l" text-anchor="middle">-</text>
+<rect x="30" y="374" width="900" height="30" rx="6" fill="#0e1526" stroke="#223049"/>
+<text x="40" y="392" class="l" text-anchor="start">ATG</text>
+<text x="388" y="392" class="l" text-anchor="middle">✓</text>
+<text x="605" y="392" class="l" text-anchor="middle">✓</text>
+<text x="822" y="392" class="l" text-anchor="middle">✓</text>
+<rect x="30" y="408" width="900" height="30" rx="6" fill="#0a0e1a" stroke="#223049"/>
+<text x="40" y="426" class="l" text-anchor="start">SBFD</text>
+<text x="388" y="426" class="l" text-anchor="middle">-</text>
+<text x="605" y="426" class="l" text-anchor="middle">✓</text>
+<text x="822" y="426" class="l" text-anchor="middle">✓</text>
+<text x="480" y="472" class="s" text-anchor="middle">A dash means not confirmed in the supplied summaries.</text>
+</svg>

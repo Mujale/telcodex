@@ -1,0 +1,43 @@
+# What is 6G?
+
+In [3GPP](glossary.html#g-3gpp) terms, 6G is the next generation of mobile system being studied after 5G, within the [IMT-2030](glossary.html#g-itu-r-imt-2030) framework. The work is still at the study and requirements stage in the material behind this site. This page gives you the plain-language picture: the scenarios the system is meant to serve, the principles behind its design, and the names you will meet on other pages.
+
+> **Status:** Study level. The two anchor documents are TR 22.870 (service use cases) and TR 38.914 (radio scenarios and requirements). No 6G system specification is included in the supplied material, so nothing here describes a finished design.
+
+## A system defined by usage scenarios
+
+The service study organises its work around six usage scenarios that line up with the framework used by ITU-R for IMT-2030. Three of them grow out of the 5G triangle: immersive communication extends enhanced mobile broadband, hyper reliable and low-latency communication extends ultra-reliable low-latency service, and massive communication extends machine-type connectivity. Three are broader: ubiquitous connectivity aims at rural, remote and indoor coverage, AI and communication treats AI as both a user and a provider of network services, and integrated sensing and communication uses radio signals to learn about the environment.
+
+![A ring of the six usage scenarios around a central box. This is an original telcodex.io diagram titled The six usage scenarios.](images/what-is-6g-scenarios-ring.svg "The six usage scenarios named in the use case study")
+
+Each scenario has its own page of detail: see [usage scenarios and use cases](6g-usage-scenarios.html) for the service view and [KPIs and targets](6g-kpis-and-targets.html) for how the radio study measures them.
+
+## Four design principles
+
+Beside the scenarios, the study lists principles taken from the ITU-R framework: sustainability, security with resilience, reaching people who are still unconnected, and intelligence available everywhere. They shape requirements across the board. Sustainability shows up as energy and carbon information that can influence how services are delivered, which is explored in [energy and sustainability](energy-and-sustainability.html). Security and resilience show up as requirements for protecting identities, planning for quantum-capable attackers and keeping service running during failures, covered in [security](security.html) and [restoration and resilience](restoration-and-resilience.html).
+
+![Four principle boxes: sustainability, security and resilience, connecting the unconnected, ubiquitous intelligence.](images/what-is-6g-principles.svg "Design principles named alongside the usage scenarios")
+
+## Names you will see
+
+The radio study talks about [6GR](glossary.html#g-6gr), the 6G radio, and about 6G [RAN](glossary.html#g-ran). The service study uses "6G system" and "6G core" in its requirements. Several Release 21 service texts already mention a 6G RAN as one of the access technologies a requirement applies to, which tells you the term is being written into stage 1 specifications. Some other items are defined terms in the service study, for example 6G AI Service, 6G Computing Service and 6G System Data; they are listed on the [usage scenarios](6g-usage-scenarios.html) page.
+
+## What 6G shares with 5G
+
+The studies assume that 6G supports existing 5G services unless a requirement says otherwise, and that interworking and service continuity are kept as simple as possible. The radio study also asks for a design where standalone operation is the starting point and where terrestrial and satellite access share as much as possible, a theme developed in [satellite and NTN](ntn-3gpp.html). Because so much carries over, the pages about the [5G system architecture](5g-system-architecture.html) and the [service requirements baseline](service-requirements-baseline.html) are part of understanding 6G, not a detour.
+
+## What is still open
+
+The radio study lists decisions on fundamental radio design, including waveform, numerology and channel coding, as items for later work, so those choices are not stated in the sources. The same goes for final spectrum, covered in [spectrum bands and coexistence](spectrum-bands-and-coexistence.html), and for dates, which are covered on the [timeline](6g-timeline.html) page.
+
+## In short
+
+- 6G is organised around six usage scenarios and four design principles.
+- Three scenarios extend 5G; three are new in emphasis: ubiquitous coverage, AI and sensing.
+- The material is at the study and requirements stage, with open choices on the radio design.
+
+## Where to look in the specifications
+
+- TR 22.870 clause 4 - the usage scenarios and design principles.
+- TR 38.914 clause 1 - purpose of the radio study and its targets.
+- TR 21.900 - how reports and specifications are produced, if you need background.

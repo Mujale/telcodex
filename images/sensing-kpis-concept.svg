@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Service categories per group</title>
+<desc id="d">Bars: object detection and tracking has four categories, environment monitoring one and motion monitoring two.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="300" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Service categories per group</text>
+<text x="24" y="54" class="s" text-anchor="start">How many of the seven categories fall in each group</text>
+<text x="280" y="100" class="l" text-anchor="end">Object detection and tracking</text>
+<rect x="290" y="84" width="540" height="22" rx="5" fill="url(#gr)"/>
+<text x="838" y="100" class="s" text-anchor="start">4 categories</text>
+<text x="280" y="134" class="l" text-anchor="end">Environment monitoring</text>
+<rect x="290" y="118" width="135" height="22" rx="5" fill="url(#gr)"/>
+<text x="433" y="134" class="s" text-anchor="start">1 categories</text>
+<text x="280" y="168" class="l" text-anchor="end">Motion monitoring</text>
+<rect x="290" y="152" width="270" height="22" rx="5" fill="url(#gr)"/>
+<text x="568" y="168" class="s" text-anchor="start">2 categories</text>
+<text x="480" y="288" class="s" text-anchor="middle">Counts only; targets are in the specification table.</text>
+</svg>

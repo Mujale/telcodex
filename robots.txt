@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /tools/
+Disallow: /.agents/
+Disallow: /.kiro/
 
 Sitemap: https://telcodex.io/sitemap.xml

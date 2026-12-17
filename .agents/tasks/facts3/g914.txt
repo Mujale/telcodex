@@ -1,0 +1,21 @@
+- Deployment Scenarios (clause 4): Indoor Hotspot, Dense Urban, Rural, Urban Macro, Sub-Urban Macro, High Speed Train, Extreme Long-Distance Coverage, Urban Coverage for Massive Connection, Air-to-Ground, NTN, Urban Grid, Highway, Indoor Factory, Single Cell with Large Coverage
+- Targets: energy efficiency (network and device), enhanced spectral efficiency, enhanced coverage (cell-edge and UL), channel bandwidth of at least 200 MHz for deployments above 2 GHz and around 7 GHz, reuse of the 5G mid-band (~3.5 GHz) site grid at around 7 GHz with comparable coverage, scalable and forward-compatible design 
+Scenarios are described by carrier frequency, aggregated bandwidth, layout/ISD/orbit, BS and UE antenna elements, UE distribution/speed and service profile. Detailed simulation parameters (channel model, Tx power, ports) belong in another TR. In Indoor hotspot, Dense urban, Rural, Urban macro, Sub-urban macro, High speed train, 
+- Large cells and continuous coverage; emphasis on pedestrian and moderate-speed vehicles, energy saving and positioning.
+- Orbits from VLEO to GSO including LEO and MEO; transparent (RAN on ground) or regenerative (RAN on board) payload.
+- Used for reliability, positioning and sensing KPI evaluation.
+### Positioning Accuracy (clause 5.1.14, Table 5.1.14-1)
+- Dense Urban: DL 30 / UL 10 Mbit/s, latency DL 10 ms / UL 30 ms (or 40 ms total), 99% success, 6 users per TRxP; 95% satisfied can also be reported internally. Used for immersive communication.
+### Sensing-related Requirement (clause 5.1.17, Table 5.1.17-1)
+- Detection probability and false alarm probability, horizontal/vertical localisation accuracy and velocity accuracy (90% confidence) for passive sensing targets.
+- RAN sharing, network slicing, TN and NTN design, enhanced service awareness, resilience beyond NR, lower CAPEX/OPEX and energy consumption, non-public networks, network performance monitoring.
+- Standardised measurement data collection (AI/ML and sensing data) under operator control, preserving user privacy, anonymity and consent.
+- Spectrum (5.3.1): improved utilisation and flexible DL/UL use across carriers; scalability including fragmented spectrum; UEs with different bandwidth capabilities; TN frequency ranges 410 MHz to 52.6 GHz including existing NR bands; paired and unpaired TN spectrum; at least existing NR-NTN bands with paired spectrum; operatio
+- Network resilience (5.3.5): accessibility and service continuity with minimum interruption under any failure; GNSS-free NTN operation in idle and connected states.
+- Immersive communication (5.4.2): uses the composite requirement of clause 5.1.16.
+- Sensing (5.4.4): at least detection/tracking of passive objects (UAVs, humans, vehicles, AGVs) and communication assistance; a common sensing framework is recommended.
+- UAV (5.4.9): coverage, high-capacity connectivity and mobility, with dedicated and non-dedicated deployments.
+- Vehicular (5.4.10): Uu-based services; LTE V2X and NR sidelink reused as is.
+- Mission critical (5.4.11): MCPTT, MCVideo, MCData; 5G broadcast, NR multicast and NR sidelink reused as is.
+- Positioning (5.4.12): RAT-dependent and RAT-independent techniques (e.g. ECID, A-GNSS) meeting clause 5.1.14.
+- NTN (5.4.13): interworking and mobility within NTN and between TN and NTN; GSO, MEO, LEO, multi-orbit and HAPS; harmonised TN/NTN design.

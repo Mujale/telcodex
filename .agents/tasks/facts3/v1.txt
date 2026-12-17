@@ -1,0 +1,330 @@
+======== 22.228 35846
+# 3GPP TS 22.228 V21.0.0 (2026-09)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects  
+Service requirements for the Internet Protocol (IP) Multimedia core network Subsystem (IMS); Stage 1 (Release 21)
+
+---
+
+## Document Overview
+
+The present document defines the service requirements, from the users' and operators' perspective, for supporting IP multimedia applications through the IMS. It is a Stage 1 specification. Release 21 adds 6G RAN and 6G system references, AI-agent related definitions, advanced media user experience (clause 7.17) and the Intelligent Communication Assistant (clause 12).
+
+## Scope and Applicability (clause 1)
+
+- IP multimedia applications are supported by IP multimedia sessions in the IM CN Subsystem. These sessions use IP connectivity bearers (e.g. GPRS). Examples are speech communication, real time multimedia applications and shared online whiteboards.
+- The TS does not in general standardise the usage of IP multimedia applications. It identifies the requirements needed to enable their support.
+- To align with non-3GPP IP applications, the general approach is to adopt non-3GPP IP based solutions.
+- Legacy tele- and supplementary services are not re-standardised as IP multimedia applications. Multimedia equivalents may be created with toolkits.
+
+## Key Definitions and Abbreviations (clause 3)
+
+### Definitions (clause 3.1)
+
+- **Access independence**: ability to access IP multimedia services over any access network that provides IP connectivity. This covers 3GPP accesses (6G RAN, NG-RAN, E-UTRAN, UTRAN, GERAN), non-3GPP accesses with specified interworking (WLAN, DOCSIS, WiMAX, cdma2000) and other accesses outside 3GPP scope (xDSL, PSTN, satellite, WLAN without interworking).
+- **Conference / Conference Focus**: a session with two or more participants. The focus hosts conferences (creation, maintenance, media manipulation) and implements the conference policy (talk burst control, priorities, participant rights).
+- **Telepresence / Telepresence System**: a conference with a strongly realistic audio-visual experience (audio/video quality, eye contact, spatial audio, natural image size). The system is the set of functions, devices and network elements that capture, deliver, manage and render multiple high quality streams.
+- **IMS Inter UE Transfer**: IMS-level transfer of all or some media components of a session between UEs of the same end-user, maintaining service continuity.
+- **INIPUI (IMS Network-Independent Public User Identity)**: a Public User Identity as a SIP URI whose domain is a Shared Domain Name. Related roles are INIPUI User, Host, Registry (maps INIPUIs to IMS NNI-routable identifiers) and Operator. The Shared Domain Name is served by multiple IMS operators.
+- **Intelligent Communication Assistant**: a virtual assistant with AI capabilities (e.g. AI Agent) located in the operator network. It interacts with users through several modalities (voice, video, text, gestures) over IMS.
+- **IP multimedia application / service / session**: an application handling several media types in a synchronised way; the user experience provided by such applications; and a set of senders, receivers and data streams supported by the IM CN Subsystem. A user may invoke concurrent applications and sessions.
+- **Personal mobility / Terminal mobility**: access to services from any terminal based on a personal identifier, versus the terminal's ability to access services from different locations or in motion.
+- **Spoofed call**: a call where caller identity creation, modification or removal results in unauthorised or illegal use of that identity.
+- **Unsolicited Communication (UC)**: bulk communication in IMS where the benefit favours the sender, e.g. SP
+--- more headings:
+### Abbreviations (clause 3.2)
+## References (clause 2)
+## Introduction (clause 4)
+## High Level Requirements (clause 5)
+### Session and service support
+### Roaming, interconnection and access
+### Identity, UE and user aspects
+### Overload control
+## Standardised Service Capability Approach (clause 6)
+## User Service Requirements (clause 7)
+### General (clause 7 intro)
+### Subscriptions and access (clauses 7.1, 7.2)
+### Capability negotiation and redirection (clauses 7.3, 7.4)
+### Invoking a session (clause 7.5)
+### Handling an incoming session (clause 7.6)
+### Handling an ongoing session (clauses 7.7, 7.8)
+### Conferences (clause 7.10)
+### Multicast (clause 7.11)
+### Local numbers (clause 7.12)
+### User determined user busy (clause 7.13)
+### IMS Inter-UE Transfer (clause 7.14)
+### Prevention of Unsolicited Communication, PUCI (clause 7.15)
+### Push Notification (clause 7.16)
+### Advanced media service user experience (clause 7.17)
+## Interworking Requirements (clause 8)
+## IP Addressing (clause 9)
+## Interconnection Requirements (clause 10)
+## Support of WebC IMS Client Access to IMS (clause 11)
+## Intelligent Communication Assistant (clause 12)
+## Annexes
+### Annex A (informative): Example IP multimedia application scenarios
+### Annex B (informative): Business models use cases
+### Annex C (informative): Basic communication cases for IMS networks
+### Annex D (normative): Access to IMS via non-3GPP access or via NPNs using alternative authentication
+### Annex E (informative): Example use cases for IMS Inter UE Transfer
+### Annex G (informative): Example use cases for IMS-Based Telepresence
+### Annex H (informative): Support of WebC client access to IMS
+### Annex I (informative): Change history
+======== 22.173 18834
+# 3GPP TS 22.173 V21.0.0 (2026-09) - IMS Multimedia Telephony Service and supplementary services; Stage 1
+
+## Feature Index
+
+- IMS Multimedia Telephony Service Description (clause 4)
+- Default Media Handling Capabilities (clause 4.2)
+- Time/Date Association, Additional Timing Information, Allow/Block Lists (clauses 4.3 to 4.5)
+- Multi-device and Multi-Identity (clause 4.6)
+- Caller Identity Verification Results Delivery (clause 4.7)
+- Interworking and Media Aspects (clause 7)
+- Identification Services: OIP, OIR, TIP, TIR (clauses 8.2.1 to 8.2.4)
+- Malicious Communication Identification, MCID (clause 8.2.5)
+- Anonymous Communication Rejection, ACR (clause 8.2.6)
+- Communication Diversion, CDIV (clause 8.2.7)
+- Communication Waiting, CW (clause 8.2.8)
+- Communication Hold, HOLD (clause 8.2.9)
+- Communication Barring, OCB/ICB incl. dynamic blocking (clause 8.2.10)
+- Call Completion: CCBS, CCNR, CCNL (clauses 8.2.11, 8.2.23, 8.2A.1)
+- Message Waiting Indication, MWI (clause 8.2.12)
+- Conference, CONF and Three-Party, 3PTY (clauses 8.2.13, 8.2.18)
+- Advice of Charge, AOC (clause 8.2.14)
+- Explicit Communication Transfer, ECT (clause 8.2.15)
+- Reverse Charging and Closed User Group (clauses 8.2.16, 8.2.17)
+- Flexible Alerting, Personal Network Management, CAT, CRS (clauses 8.2.19 to 8.2.22)
+- Enhanced Calling Name, eCNAM (clause 8.2.24)
+- Administration, USSD, Announcements and Tones, Authorization (clauses 8.3, 8.4)
+- IMS Multimedia Telephony with Enhanced Voice (clause 9)
+- AI Enhanced IMS Services (clause 10)
+- Annexes: terminal guidelines, interaction table, access applicability, network determined user busy, II-NNI classification, Enterprise IP-PBX services, SS codes
+
+## Scope
+
+Defines the IMS Multimedia Telephony service and the minimum set of capabilities needed for multi-vendor and multi-operator interoperability of Multimedia Telephony and its supplementary services. This is a Stage 1 (requirements) specification; Stage 3 is in TS 24.173.
+
+## Service Description (clause 4)
+
+### General Service Characteristics
+
+- Real time bidirectional conversational transfer of speech, video and optionally other data between two or more users.
+- Point to point between terminals, or between a terminal and a network entity. Usually symmetrical, but media components and bit rates can differ per direction.
+- A communication can start with one media type and add others later.
+- Typical usage is traditional telephony: any user to any user regardless of operator and access.
+- Supplementary service behaviour is almost identical to CS voice and PSTN/ISDN.
+- A supplementary service applies to all media components of the communication.
+
+### Default Media Handling (4.2)
+
+- Full duplex speech, real time video (simplex or full duplex), Real-Time Text, file transfer, video/picture/audio clip sharing, fax, CS data.
+- Support for each is optional in a UE, but at least one common standardized format per media type is required.
+- Fulfils the ITU-T F.703 Total Conversation requirement.
+- Adding, removing and modifying individual media within a communication.
+
+### Service Options (4.3 to 4.5)
+
+- Activation, deactivation and invocation of services may be tied to time/date, including time zone for roaming.
+- Network may provide additional timing information on active services, which the user may extend dynamically.
+- Allow/block lists may be associated with services, per service or shared.
+
+### Multi-device and Multi-Identity (4.6)
+
+- Users may use multiple public user identities (not necessarily their own, possibly from different subscriptions and operators) for outgoing and incoming calls.
+- Identity owner must grant permission and can revoke it. Permissions are asymmetric.
+- User selects the identity per outgoing communication. Network indicates which identity an
+--- more headings:
+### Caller Identity Verification Results Delivery (4.7)
+## Interworking (clause 7)
+## Supplementary Services (clause 8)
+### Identification Services
+### Malicious Communication Identification (MCID)
+### Anonymous Communication Rejection (ACR)
+### Communication Diversion (CDIV)
+### Communication Waiting (CW)
+### Communication Hold (HOLD)
+### Communication Barring (CB)
+### Completion of Communications (CCBS, CCNR, CCNL)
+### Message Waiting Indication (MWI)
+### Conference (CONF) and Three-Party (3PTY)
+### Advice of Charge (AOC)
+### Explicit Communication Transfer (ECT)
+### Reverse Charging and Closed User Group
+### Flexible Alerting, PNM, CAT and CRS
+### Enhanced Calling Name (eCNAM)
+## Concepts Associated with Supplementary Services (8.3, 8.4)
+## IMS Multimedia Telephony with Enhanced Voice (clause 9)
+## AI Enhanced IMS Services (clause 10)
+## Annexes
+======== 23.228 333603
+# 3GPP TS 23.228 V20.1.0 (2026-09)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; IP Multimedia Subsystem (IMS); Stage 2 (Release 20)
+
+---
+
+## Document Overview
+
+TS 23.228 is the stage-2 service description of the IP Multimedia Core Network Subsystem (IMS). It defines the concepts, architecture roles, identities, procedures and information flows that enable IP multimedia services over SIP, and contains normative annexes for specific IP-Connectivity Access Networks (GPRS/EPS, 5GS, WLAN, 3GPP2, fixed access, satellite NB-IoT(GEO)), roaming models, border control, NAT traversal, optimal media routing, business trunking, WebRTC access, PS Data Off, RLOS, service based architecture, IMS data channel, event exposure, UE-satellite-UE communication, third party identity (RCD) signing, capability exposure and optimised voice signalling. Version 20.1.0 is a Release 20 document dated September 2026. Foreword (version numbering rules), clause 2 (reference list) and the contents table were read but carry no features; the change history (Annex AI) is summarised at the end.
+
+## Feature Index
+
+- Scope and Applicability (clause 1)
+- Definitions, Reference Points and Abbreviations (clause 3)
+- IMS Concepts and Relationship to CS and IPCAN (clauses 4.0, 4.1)
+- IMS Service Concepts and Service Control: ISC, Sh, Si, Ma, QoS, SIP forking (clause 4.2)
+- Naming and Addressing: user identities, GRUU, wildcards, ENUM, PSIs (clause 4.3)
+- Signalling and Mobility Concepts (clauses 4.4, 4.5)
+- Roles of Session Control Functions: P-CSCF, I-CSCF, S-CSCF, BGCF (clause 4.6)
+- MRF, MRB, Security, Charging, Groups, GUP, NAT (clauses 4.7 to 4.12)
+- IMS Communication Service and Application Identification (clause 4.13)
+- Border Control (clause 4.14)
+- Transit and Roaming Architectures (clauses 4.15, 4.15a, 4.15b)
+- Multimedia Telephony, SMS, Number Portability, Carrier Selection (clauses 4.16 to 4.19)
+- Service Centralization, Overlap Signalling, ECN (clauses 4.20 to 4.22)
+- Load Balancing, Restoration, Overload Control, Business Trunking (clauses 4.23 to 4.26)
+- IMS Procedures: CSCF Discovery, Registration, De-registration (clauses 5.0 to 5.3)
+- IP Multimedia Session Procedures: QoS interaction, preconditions, events, PSIs, transcoding (clauses 5.4)
+- Session Flows: S-S, origination, termination, no-preconditions (clauses 5.4a to 5.7a)
+- Routing Interrogation, SLF, Mid-session Routing, Session Release (clauses 5.8 to 5.10)
+- Enhanced Multimedia Services: hold, anonymity, codec negotiation, identity, redirection, transfer (clause 5.11)
+- Unregistered and Unknown User Termination, Emergency, MRFC/MRFP (clauses 5.12 to 5.15)
+- IMS Messaging, Session Refresh, Transit, GRUU, MPS, Overload Control Procedures (clauses 5.16 to 5.22)
+- Information Flow Template (Annex A)
+- GPRS/EPS Access to IMS (Annex E)
+- Routing Subsequent Requests through the S-CSCF (Annex F)
+- NAT Traversal (Annex G) and Example HSS Deployment (Annex H)
+- Border Control Functions (Annex I)
+- Dynamic User Allocation to Application Servers (Annex J)
+- Inter-IMS Network to Network Interface (Annex K)
+- Common IMS in 3GPP2 Systems (Annex L)
+- IMS Local Breakout (Annex M)
+- Fixed xDSL, Fiber and Ethernet Access (Annex N)
+- Transcoding with MRFC/MRFP (Annex P)
+- Optimal Media Routing (Annex Q)
+- Distribution of Network Provided Location Information (Annex R)
+- Business Trunking (Annex S)
+- Trusted WLAN Access (Annex T), WebRTC Access (Annex U), Untrusted WLAN Access (Annex V)
+- IMS Services for Roaming Users without IMS-level Roaming Interfaces (Annex W)
+- IMS 3GPP PS Data Off Service Accessibility (Annex X)
+- 5GS Access to IMS (Annex Y)
+- IMS-based Restricted Local Operator Services, RLOS (Annex Z)
+- Service Based Architecture in I
+--- more headings:
+## Scope and Applicability (clause 1)
+## Key Definitions, Reference Points and Abbreviations (clause 3)
+### Definitions (clause 3.1)
+### Symbols / Reference Points (clause 3.2)
+### Abbreviations (clause 3.3)
+## IMS Concepts (clause 4.0 to 4.1)
+## IMS Service Concepts and Service Control (clause 4.2)
+### Home-network based services (clause 4.2.1)
+### Non-international number formats (clause 4.2.2)
+### Roaming users (clause 4.2.3)
+### IMS Service Control Interface, ISC (clause 4.2.4)
+### HSS to service platform interfaces, Sh and Si (clause 4.2.4a)
+### S-CSCF Service Control Model (clause 4.2.4b)
+### I-CSCF to AS reference point, Ma (clause 4.2.4c)
+### QoS Requirements for IM CN Subsystem Sessions (clause 4.2.5)
+### QoS Requirements for IM CN Subsystem Signalling (clause 4.2.6)
+### SIP Forking (clause 4.2.7)
+## Naming and Addressing Concepts (clause 4.3)
+### Address Management (clause 4.3.1)
+### Private User Identities (clause 4.3.3.1)
+### Public User Identities (clause 4.3.3.2)
+### Globally Routable User Agent URI, GRUU (clauses 4.3.3.2a, 4.3.3.5)
+### Wildcarded Public User Identity (clause 4.3.3.2b)
+### SIP Routing, Dialled Numbers and TEL URI (clauses 4.3.3.3 to 4.3.3.3b)
+### Relationship of Private and Public User Identities (clause 4.3.3.4)
+### Network Node Identification and E.164 Resolution (clauses 4.3.4, 4.3.5)
+### Public Service Identities (clause 4.3.6)
+## Signalling and Mobility Concepts (clauses 4.4, 4.5)
+## Roles of Session Control Functions (clause 4.6)
+### P-CSCF (clause 4.6.1)
+### I-CSCF (clause 4.6.2)
+### S-CSCF (clause 4.6.3)
+### BGCF (clause 4.6.4)
+## MRF, MRB, Security, Charging, Groups, GUP and NAT (clauses 4.7 to 4.12)
+## IMS Communication Service and Application Identification (clause 4.13)
+## Border Control (clause 4.14)
+## Transit and Roaming Architectures (clauses 4.15, 4.15a, 4.15b)
+### IMS in Transit Network Scenarios (clause 4.15)
+### Local Breakout Roaming Architecture for Voice over IMS (clause 4.15a)
+### Home Routed Roaming Architecture (clause 4.15b)
+======== 23.167 25506
+# 3GPP TS 23.167 V20.1.0 (2026-09) - IP Multimedia Subsystem (IMS) emergency sessions (Release 20)
+
+## Feature Index
+
+- Architectural principles for IMS emergency sessions (clause 4.1)
+- Naming, addressing and TELURI handling (clause 4.2, Annex G)
+- Location information principles for emergency sessions (clause 4.3)
+- IP-CAN expectations and media support (clauses 4.4, 4.5)
+- Emergency CSCF (E-CSCF) reference architecture and reference points (clause 5)
+- UE and IMS functional entity roles (clause 6)
+- UE detectable and non UE detectable emergency sessions (clauses 7.1.1, 7.1.2)
+- Emergency session establishment using LRF/RDF (clause 7.1.3)
+- IMS emergency registration (clause 7.2)
+- Emergency session establishment in the serving IMS network (clause 7.3)
+- Anonymous emergency session without registration (clause 7.4)
+- Interworking with PSAPs (clause 7.5)
+- Retrieving location information (clause 7.6, Annex C)
+- eCall over IMS (NG-eCall) and MSD transfer (clause 7.7)
+- Emergency Call Server call flows per NENA I2 (Annex D)
+- Support per IP-CAN (Annexes E, F, H, I, J, L)
+- Domain priority and selection rules (Annex H.5, H.6)
+- Roaming without IMS-level roaming interfaces, GIBA based (Annex K)
+- Emergency from 5G ProSe Remote UE via UE-to-Network Relay (Annex M)
+- Test eCall over IMS (Annex N)
+
+## Scope and Purpose
+
+Stage 2 description of emergency services in IMS, including IM emergency services for eCall (clause 1). It also covers access network aspects needed to provide IMS emergency services. Related specifications include TS 23.228 (IMS), 23.401 (EPS), 23.402 (non-3GPP access to EPC), 23.271 (location), 23.216 and 23.237 (SRVCC/DRVCC), 23.292 (ICS), and 23.501/23.502 (5GS). Emergency support in different IP-CANs is summarised in informative Annex E.
+
+Key definitions (clause 3.1): E-CSCF, Emergency Call Server (ECS = LRF plus routing proxy or redirect server), Location Retrieval Function (LRF), Routing Determination Function (RDF), Location Server, ESQK, ESRK, ESRN, Last Routing Option (LRO), PSAP, NG-eCall (eCall over IMS), MSD, CLF.
+
+## Architectural Principles for IMS Emergency Sessions (clause 4.1)
+
+- Emergency services are independent of the IP-CAN for detection and routing. They must be possible over at least cellular (terrestrial or satellite), fixed broadband, nomadic, WLAN access to EPC and non-3GPP access to 5GC.
+- Emergency numbers and types, and associated URN information, received via mobility management (TS 24.008, 24.301, 24.501) are used only within the same country, subject to validity (country or PLMN/SNPN). Numbers received via WLAN are used only with permission from the PLMN selected in 3GPP access. NB-IoT (GEO) follows the same rules, with optional MME UE location verification.
+- All emergency numbers, emergency SIP URIs and TELURIs from TS 22.101, plus special SIP indications, are supported. Emergency sessions are prioritised over non-emergency sessions.
+- Emergency sessions are possible for users with a barred public user identity.
+- The UE detects the emergency session itself where possible. Non UE detectable cases are also supported.
+- UE with credentials registers (emergency registration) or, if already registered in its home network, may skip additional emergency registration. UE without credentials establishes the session without a security association and includes an equipment identifier. Networks may reject UEs without credentials where regulation requires credentialed emergency calls.
+- Emergency service is not a subscription service. When roaming, emergency services are provided by the visited network. If emergency registration fails and the serving IMS indicates support for anonymous sessions, the UE attempts an anonymous emergency session (principle 9a).
+- A home P-CSCF that detects an emergency
+--- more headings:
+## Naming and Addressing (clause 4.2, Annex G)
+## Location Information Principles (clause 4.3)
+## IP-CAN Expectations (clause 4.4)
+## Media (clause 4.5)
+## Reference Architecture and Reference Points (clause 5)
+## Functional Roles (clause 6)
+### UE (clause 6.1)
+### P-CSCF (clause 6.2.1)
+### E-CSCF (clause 6.2.2)
+### Location Retrieval Function (clause 6.2.3)
+### S-CSCF, AS, HSS and others (clauses 6.2.4 to 6.2.12)
+## Emergency Session Procedures (clause 7)
+### UE Detectable Emergency Session (clause 7.1.1)
+### Non UE Detectable Emergency Session (clause 7.1.2)
+### Establishment using LRF/RDF (clause 7.1.3)
+### IMS Registration for Emergency Session (clause 7.2)
+### Emergency Session Establishment in the Serving IMS Network (clause 7.3)
+### Emergency Session Establishment without Registration (clause 7.4)
+### Interworking with PSAP (clause 7.5)
+### Retrieving Location Information (clause 7.6)
+## eCall over IMS and MSD Transfer (clause 7.7)
+## Fixed Broadband Access (Annex C)
+## ECS Call Flows per NENA I2 (Annex D, informative)
+## Support per IP-CAN (Annexes E, F, H, I, J, L)
+## Domain Selection Rules (Annex H.5, H.6)
+## Roaming Without IMS-level Roaming Interfaces (Annex K)
+## 5G ProSe Remote UE Emergency via UE-to-Network Relay (Annex M)
+## Test eCall over IMS (Annex N)
+## Change History (Annex O)

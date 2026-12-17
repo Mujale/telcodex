@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Moving from 5G to 6G radio</title>
+<desc id="d">Four boxes: standalone 6G radio, mobility with NR, mobility with LTE focused on IMS voice, and no interworking with 2G or 3G.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="300" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Moving from 5G to 6G radio</text>
+<text x="24" y="54" class="s" text-anchor="start">Interworking statements in the radio and service studies</text>
+<rect x="24.0" y="72" width="449.0" height="76" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="248" y="108" class="l" text-anchor="middle">6G standalone RAN</text>
+<text x="248" y="124" class="s" text-anchor="middle">The radio study assumes a standalone design.</text>
+<rect x="487.0" y="72" width="449.0" height="76" rx="9" fill="#0f2a22" stroke="#34d399" stroke-width="1.4"/>
+<text x="712" y="108" class="l" text-anchor="middle">With NR</text>
+<text x="712" y="124" class="s" text-anchor="middle">Inter-RAT mobility between 6G radio and NR.</text>
+<rect x="24.0" y="162" width="449.0" height="76" rx="9" fill="#0f2a22" stroke="#34d399" stroke-width="1.4"/>
+<text x="248" y="198" class="l" text-anchor="middle">With LTE</text>
+<text x="248" y="214" class="s" text-anchor="middle">At least idle-mode mobility; connected 6G to 4G focused on IMS voice.</text>
+<rect x="487.0" y="162" width="449.0" height="76" rx="9" fill="#2a2210" stroke="#fbbf24" stroke-width="1.4"/>
+<text x="712" y="198" class="l" text-anchor="middle">2G and 3G</text>
+<text x="712" y="214" class="s" text-anchor="middle">No interworking is required.</text>
+</svg>

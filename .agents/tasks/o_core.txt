@@ -1,0 +1,809 @@
+##### 29.511 (1 files, 22994 bytes)
+
+# 3GPP TS 29.511 V20.0.0 (2026-06)
+
+**Technical Specification**
+
+3rd Generation Partnership Project;
+Technical Specification Group Core Network and Terminals;
+5G System;
+Equipment Identity Register Services;
+Stage 3
+(Release 20)
+
+---
+
+## Document Information
+
+The present document describes the stage 3 protocol and data model for the N5g-eir Service Based Interface between the 5G-EIR and its consumers. It provides the stage 3 protocol definitions and message flows, and specifies the API for each service offered by the 5G-EIR.
+
+---
+
+## Scope (clause 1)
+
+The present document describes the stage 3 protocol and data model for the N5g-eir Service Based Interface between the 5G-EIR and its consumers over which the service to check the equipment identity as described in 3GPP TS 23.501 [2] is performed. It provides the stage 3 protocol definitions and message flows, and specifies the API for each service offered by the 5G-EIR.
+
+The 5G System stage 2 architecture and procedures are specified in 3GPP TS 23.501 [2] and 3GPP TS 23.502 [3].
+
+The Technical Realization of the Service Based Architecture and the Principles and Guidelines for Services Definition are specified in 3GPP TS 29.500 [4] and 3GPP TS 29.501 [5].
+
+---
+
+## Definitions and Abbreviations (clause 3)
+
+### Key Definitions (clause 3.1)
+
+| Term | Definition |
+|------|-----------|
+| N5g-eir | Service-based interface exhibited by 5G-EIR |
+
+### Key Abbreviations (clause 3.2)
+
+| Abbreviation | Full Term |
+|--------------|-----------|
+| 5G-EIR | 5G-Equipment Identity Register |
+| EIR | Equipment Identity Register |
+| PEI | Permanent Equipment Identifier |
+
+---
+
+## Overview (clause 4)
+
+### Introduction (clause 4.1)
+
+N5g-eir is a Service-based interface exhibited by 5G-EIR (5G-Equipment Identity Register) which is an optional network function that supports the following functionality:
+
+- Check the status of Equipment's identity (e.g. to check that it has not been prohibited listed)
+
+**Reference Point N17** shows the interaction between the 5G-Equipment Identity Register 5G-EIR and the AMF (Access and Mobility Management Function) enabling the check of the status of the mobile equipment identity.
+
+**Procedure**: During an
+
+##### 29.673 (1 files, 7110 bytes)
+
+# 3GPP TS 29.673 V20.0.0 - 5G System; UE radio Capability Management Services; Stage 3
+
+## Feature Index
+
+- UCMF Overview and Services (clauses 4, 5.1)
+- Resolve: Retrieve UE Radio Capability by ID or Dictionary Entry (clause 5.2.2.2)
+- Assign: Obtain a PLMN-assigned UE Radio Capability ID (clause 5.2.2.3)
+- Subscribe, Unsubscribe and Notify of Dictionary Entry Events (clauses 5.2.2.4 to 5.2.2.6)
+- Nucmf_UECapabilityManagement API: Resources and Methods (clause 6.1.3)
+- UCMF Notification Callback (clause 6.1.5)
+- Data Model: Structures, Enumerations and Binary Data (clause 6.1.6)
+- Error Handling, Security and Redirection (clauses 6.1.7 to 6.1.10)
+- OpenAPI Specification (Annex A)
+
+## UCMF Overview and Services
+
+The UE radio Capability Management Function (UCMF) offers its services to NFs such as the AMF and MME over the Nucmf service based interface (TS 23.501 clause 6.2.5, TS 23.502). It stores a dictionary that maps UE Radio Capability IDs (Manufacturer-assigned or PLMN-assigned) to UE Radio Access Capability Information.
+
+The single service is **Nucmf_UECapabilityManagement**, with consumers AMF and MME. It covers:
+- Resolving a UE Radio Capability ID into the UE radio access capability and the UE Radio Capability for Paging.
+- Obtaining a PLMN-assigned UE Radio Capability ID for given capability information.
+- Subscribing and unsubscribing to dictionary entry notifications.
+- Notification of creation and deletion of dictionary entries.
+
+| Operation | Semantics | Purpose |
+| --- | --- | --- |
+| Resolve | Request/Response | Retrieve capability information for a UE Radio Capability ID, or fetch a dictionary entry by ID |
+| Assign | Request/Response | Create or look up a PLMN-assigned UE Radio Capability ID for given capability information |
+| Subscribe | Subscribe/Notify | Create a subscription to dictionary entry events |
+| Unsubscribe | Subscribe/Notify | Delete a subscription |
+| Notify | Subscribe/Notify | UCMF notifies about dictionary events |
+
+## Resolve Service Operation
+
+Used by a consumer (for example an AMF) that has received an unknown UE Radio Capability ID.
+
+- **Retrieve by UE Radio Capability ID**: HTTP GET on the Dictionary Entries collection w
+
+##### 29.535 (1 files, 38367 bytes)
+
+# 3GPP TS 29.535 V20.1.0 (2026-09) - 5G System; AKMA Anchor Services; Stage 3
+
+## Document Overview
+- **Standard**: 3GPP Technical Specification
+- **Number**: TS 29.535
+- **Version**: V20.1.0 (Release 20)
+- **Date**: 2026-09
+- **Working Group**: TSG-CT (Core Network and Terminals)
+- **Stage**: Stage 3
+- **Subject**: AKMA Anchor Services for 5G System
+
+---
+
+## Feature Index
+
+1. [Service Overview and Architecture](#service-overview-and-architecture)
+2. [AKMA Anchor Function (AAnF)](#akma-anchor-function-aanf)
+3. [Service Operations](#service-operations)
+4. [API Definitions](#api-definitions)
+5. [Data Model and Types](#data-model-and-types)
+6. [Error Handling and Application Errors](#error-handling-and-application-errors)
+7. [Security and Authentication](#security-and-authentication)
+8. [Feature Negotiation](#feature-negotiation)
+9. [Definitions and Abbreviations](#definitions-and-abbreviations)
+10. [References](#references)
+
+---
+
+## Service Overview and Architecture
+
+### Scope (Clause 1)
+The present document specifies the stage 3 protocol and data model for the AAnF Service Based Interface. It provides stage 3 protocol definitions and message flows, and specifies the API for each service offered by the AAnF.
+
+The 5G System stage 2 architecture and procedures are specified in 3GPP TS 23.501, 3GPP TS 23.502, and 3GPP TS 33.535. The Technical Realization of the Service Based Architecture and the Principles and Guidelines for Services Definition are specified in 3GPP TS 29.500 and 3GPP TS 29.501.
+
+### Services Offered by the AAnF (Clause 4)
+
+#### 4.1 Introduction
+The AKMA Anchor Service is used for the AAnF to store AKMA related key material and provide AKMA Application Key information. The AAnF offers the following service:
+
+- **Naanf_AKMA**: This service enables NF service consumers to request the AAnF to store AKMA related key material or get AKMA Application Key information from the AAnF.
+
+#### 4.1 Service Table (Table 4.1-1)
+
+| Service Name | Description | Service Operations | Operation Semantics | Example Consumer(s) |
+| --- | --- | --- | --- | --- |
+| Naanf_AKMA | Enables NF service consumers to request the AAnF to store AKMA related key material or get AKMA Ap
+
+##### 29.309 (1 files, 35529 bytes)
+
+# 3GPP TS 29.309 V20.0.0 (2026-06)
+
+**Technical Specification**
+
+3rd Generation Partnership Project;
+Technical Specification Group Core Network and Terminals;
+5G System;
+Bootstrapping Server Function (GBA BSF) Services;
+Stage 3
+(Release 20)
+
+---
+
+## Document Information
+
+- **Title**: 5G System; Bootstrapping Server Function (GBA BSF) Services; Stage 3
+- **Specification**: 3GPP TS 29.309 V20.0.0
+- **Release**: Release 20 (2026-06)
+- **Status**: Technical Specification
+- **Copyright**: © 2026, 3GPP Organizational Partners (ARIB, ATIS, CCSA, ETSI, TSDSI, TTA, TTC). All rights reserved.
+
+---
+
+## Feature Index
+
+- Scope and Normative References
+- Definitions and Abbreviations
+- Reference Architecture and Overview
+- GBA BSF Services (Nbsp_GBA Service)
+- Service Operations (BootstrapInfo, PushInfo)
+- API Definitions and HTTP Usage
+- API Resources and Custom Operations
+- Data Model and Structured Types
+- Simple Data Types and Enumerations
+- Error Handling and Security
+- OpenAPI Specification
+
+---
+
+## Scope and Normative References
+
+### Scope (clause 1)
+
+The present document specifies the stage 3 protocol and data model for the Nbsp Service Based Interface. It provides stage 3 protocol definitions and message flows, and specifies the API for each service offered by the GBA BSF (clause 1).
+
+**Related Specifications**:
+- 5G System stage 2 architecture and procedures: TS 23.501 [2] and TS 23.502 [3]
+- SBA-enabled GBA stage 2 architecture and procedures: TS 33.220 [14] and TS 33.223 [15]
+- Technical Realization of Service Based Architecture: TS 29.500 [4]
+- Principles and Guidelines for Services Definition: TS 29.501 [5]
+
+### References (clause 2)
+
+**Key Reference Documents**:
+- [1] 3GPP TR 21.905: Vocabulary for 3GPP Specifications
+- [2] 3GPP TS 23.501: System Architecture for the 5G System; Stage 2
+- [3] 3GPP TS 23.502: Procedures for the 5G System; Stage 2
+- [4] 3GPP TS 29.500: 5G System; Technical Realization of Service Based Architecture; Stage 3
+- [5] 3GPP TS 29.501: 5G System; Principles and Guidelines for Services Definition; Stage 3
+- [6] OpenAPI: OpenAPI Specification Version 3.0.0
+- [7] 3GPP TR 21.900: Technical Specification Group working methods
+- [8] 3GPP TS 33.
+
+##### 29.550 (1 files, 28755 bytes)
+
+# 3GPP TS 29.550 V20.0.0 (2026-06): Steering of Roaming Application Function Services
+
+**Technical Specification Group**: Core Network and Terminals  
+**Release**: 20  
+**Date**: 2026-06  
+**Stage**: 3
+
+---
+
+## Feature Index
+
+1. [Document Overview](#document-overview)
+2. [References](#references)
+3. [Definitions, Symbols and Abbreviations](#definitions-symbols-and-abbreviations)
+4. [Architecture Overview](#architecture-overview)
+5. [SOR-AF Services](#sor-af-services)
+6. [Nsoraf_SteeringOfRoaming Service API](#nsoraf_steeringoroaming-service-api)
+7. [Data Model Structures](#data-model-structures)
+8. [Error Handling and Feature Negotiation](#error-handling-and-feature-negotiation)
+9. [OpenAPI Specification](#openapi-specification)
+
+---
+
+## Document Overview
+
+### Scope
+
+The present document specifies the stage 3 protocol and data model for the Nsoraf Service Based Interface. It provides stage 3 protocol definitions, message flows, and specifies the API for each service offered by the SOR-AF (Steering of Roaming Application Function).
+
+**Key architectural references:**
+- 5G System stage 2 architecture and procedures: TS 23.501, TS 23.502
+- 5G Steering of Roaming stage 2 procedures: TS 23.122
+- Technical Realization of Service Based Architecture: TS 29.500 and TS 29.501
+
+### Key Terminology
+
+**SoR Information**: In this specification, refers to the following HPLMN (Home Public Land Mobile Network) information:
+
+a) An indication of whether the SOR-AF requires the UDM to request an acknowledgement from the UE for successful reception of Steering of Roaming information; and
+
+b) One of the following:
+   - A list of preferred PLMN/access technology combinations with an indication that it is included
+   - A secured packet with an indication that it is included
+   - The HPLMN indication that "no change of the 'Operator Controlled PLMN Selector with Access Technology' list stored in the UE is needed and thus no list of preferred PLMN/access technology combinations is provided"
+
+**NOTE**: The secured packet contains the list of preferred PLMN/access technology combinations encapsulated with a security mechanism as described in TS 31.115.
+
+---
+
+## References
+
+### Normative Ref
+
+##### 29.544 (1 files, 15011 bytes)
+
+# 3GPP TS 29.544 V20.0.0 - 5G System Secured Packet Application Function (SP-AF) Services
+
+**Document Number:** 3GPP TS 29.544  
+**Version:** V20.0.0  
+**Release Date:** 2026-06  
+**Release:** Release 20  
+**Title:** 5G System; Secured Packet Application Function (SP-AF) Services; Stage 3  
+**Technical Specification Group:** Core Network and Terminals  
+
+---
+
+## Feature Index
+
+1. [Scope](#scope)
+2. [References](#references)
+3. [Definitions and Abbreviations](#definitions-and-abbreviations)
+4. [Overview](#overview)
+5. [SP-AF Services](#sp-af-services)
+6. [Nspaf_SecuredPacket Service API](#nspaf-securedpacket-service-api)
+7. [HTTP Usage](#http-usage)
+8. [Resources and Operations](#resources-and-operations)
+9. [Data Model](#data-model)
+10. [Error Handling](#error-handling)
+11. [Security](#security)
+12. [OpenAPI Specification](#openapi-specification)
+
+---
+
+## Scope
+
+### Clause 1: Scope
+
+This document specifies the stage 3 protocol and data model for the **Nspaf Service Based Interface**. It defines:
+- Stage 3 protocol definitions and message flows
+- API for each service offered by the SP-AF (Secured Packet Application Function)
+
+**Related Architecture Documents:**
+- TS 23.501 [2]: 5G System stage 2 architecture
+- TS 23.502 [3]: 5G System procedures
+- TS 29.500 [4]: Service Based Architecture technical realization
+- TS 29.501 [5]: Services definition principles and guidelines
+
+---
+
+## References
+
+### Clause 2: References
+
+**Key Standards:**
+- 3GPP TS 23.501: System Architecture for the 5G System; Stage 2
+- 3GPP TS 23.502: Procedures for the 5G System; Stage 2
+- 3GPP TS 29.500: Technical Realization of the Service Based Architecture
+- 3GPP TS 29.501: Principles and Guidelines for Services Definition  
+- IETF RFC standards for HTTP/REST interfaces
+- 3GPP TR 21.905: Vocabulary for 3GPP Specifications
+
+---
+
+## Definitions and Abbreviations
+
+### Clause 3: Definitions, Symbols and Abbreviations
+
+**Key Terms:**
+- **SP-AF:** Secured Packet Application Function
+- **Nspaf:** Service Based Interface reference point for SP-AF services
+- **OpenAPI:** Open standard for describing REST APIs
+
+**Symbols (Clause 3.2):**
+- Standard notation for REST/HTTP API definitions
+
+**Abbreviation
+
+##### 29.578 (1 files, 6904 bytes)
+
+# 3GPP TS 29.578 V20.0.0 (2026-06) - 5G System; Mobile Number Portability Services; Stage 3
+
+## Feature Index
+
+- Scope and Reference Model (clauses 1, 4)
+- Nmnpf_NPStatus Service (clause 5.2)
+  - Get Service Operation: MNPF Status Information Retrieval (clause 5.2.2.2)
+- Nmnpf_NPStatus API (clause 6.1)
+  - URI Structure and HTTP Usage (clauses 6.1.1, 6.1.2)
+  - NPstatus Resource (clause 6.1.3)
+  - Data Model (clause 6.1.6)
+  - Error Handling (clause 6.1.7)
+  - Feature Negotiation (clause 6.1.8)
+  - Security and OAuth2 Authorization (clause 6.1.9)
+- OpenAPI Specification (Annex A)
+- Withdrawn API Versions (Annex B)
+
+## Scope and Reference Model
+
+The specification defines the stage 3 protocol and data model for the Nmnpf service based interface exposed by the Mobile Number Portability Function (MNPF). It gives the protocol definitions, message flows and API of each service the MNPF offers (clause 1).
+
+- Stage 2 architecture and procedures: TS 23.501 and TS 23.502.
+- Stage 2 requirements for the Nmnpf services: TS 23.540. The MNPF functionality is listed in clause 6.7 of TS 23.540.
+- Service based architecture realization and service definition principles: TS 29.500 and TS 29.501.
+
+In the 5GC, the MNPF offers its services over Nmnpf to the SMS-GMSC, NRF and SCP (clause 4.1).
+
+## Nmnpf_NPStatus Service
+
+The MNPF offers a single service, Nmnpf_NPStatus, the "MNPF Number portability Status Service" (clause 5.1). It is defined by the API in clause 6.1 and the OpenAPI file TS29578_Nmnpf_NPStatus.yaml (Annex A.2), with apiName "nmnpf-npstatus". Consumer NFs (SMS-GMSC, NRF, SCP) use it to retrieve the UE's subscription network. The service description is in clause 6.7.1 of TS 23.540.
+
+### Get Service Operation: MNPF Status Information Retrieval (clause 5.2.2.2)
+
+Get is the only operation defined.
+
+1. The NF service consumer sends a GET request to the resource that represents the UE's number portability status. The request identifies the UE by GPSI (/{gpsi}).
+2. On success, the MNPF returns 200 OK with the UE's Number Portability Status Information in the body.
+3. If no valid information exists for the UE, the MNPF returns 404 Not Found, with additional error information i
+
+##### 29.541 (1 files, 27822 bytes)
+
+# 3GPP TS 29.541 V20.0.0 (2026-06)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Core Network and Terminals  
+5G System; Network Exposure (NE) function services for Non-IP Data Delivery (NIDD) and Short Message Services (SMS); Stage 3 (Release 20)
+
+---
+
+## Document Overview
+
+The present document specifies the stage 3 protocol and data model for the Nnef service based southbound interfaces of the Network Exposure Function (NEF). It defines two services: Nnef_SMContext, used by an SMF to manage SM Contexts for Non-IP Data Delivery (NIDD) on the NEF, and Nnef_SMService, used by an SMS-SC to send Mobile Originated (MO) SMS via the NEF. Both are HTTP/2 + JSON service based APIs with OpenAPI 3.0.0 definitions in Annex A.
+
+## Scope and Applicability (clause 1)
+
+The document gives stage 3 protocol definitions, message flows and the API for each service offered by the NEF for NIDD and SMS. The 5G System stage 2 architecture and procedures are in TS 23.501 [2] and TS 23.502 [3]. The Service Based Architecture realization and the service definition guidelines are in TS 29.500 [4] and TS 29.501 [5] (clause 1).
+
+## References (clause 2)
+
+Key references include:
+- TS 23.501 [2] and TS 23.502 [3]: 5G System architecture and procedures (stage 2)
+- TS 29.500 [4] and TS 29.501 [5]: SBA technical realization; service definition principles
+- OpenAPI 3.0.0 [6]
+- TS 33.501 [8] and IETF RFC 6749 [9]: security architecture and OAuth 2.0
+- TS 29.510 [10]: NRF services
+- IETF RFC 9113 [11] (HTTP/2), RFC 8259 [12] (JSON), RFC 9457 [13] (Problem Details)
+- TS 29.571 [14]: common data types
+- TS 29.522 [15]: NEF northbound APIs
+- TS 29.503 [16]: UDM services
+- TS 29.542 [17]: session management services for NIDD (downlink NIDD delivery resource)
+- TS 23.540 [18]: service based SMS stage 2
+- TS 29.577 [19]: IP-SM-GW and SMS Router services (SmsData, SmsDeliveryData)
+- TS 23.040 [20] and TS 24.011 [21]: SMS technical realization and mobile radio interface support
+
+## Definitions and Abbreviations (clause 3)
+
+Terms (clause 3.1) and symbols (clause 3.2) are void. Abbreviations (clause 3.3) defined here: DNN, MO, NEF, NIDD, SM, SMF, NSSAI, RDS (R
+
+##### 29.542 (1 files, 9044 bytes)
+
+# 3GPP TS 29.542 V20.0.0 (2026-06) - 5G System; Session Management Services for Non-IP Data Delivery (NIDD); Stage 3
+
+## Feature Index
+
+- Nsmf_NIDD Service Overview and Reference Model (clauses 4, 5.1)
+- Delivery Service Operation for NEF-Anchored MT Data (clause 5.2.2.2)
+- Nsmf_NIDD API: URI Structure and HTTP Usage (clauses 6.1.1, 6.1.2)
+- Individual PDU Session Resource and "deliver" Custom Operation (clause 6.1.3)
+- Data Model: DeliverReqData, DeliverAddInfo, DeliverError (clause 6.1.6)
+- Binary Data Handling for Mobile Terminated Data (clause 6.1.6.5)
+- Error Handling (clause 6.1.7)
+- Feature Negotiation (clause 6.1.8)
+- Security / OAuth2 Authorization (clause 6.1.9)
+- HTTP Redirection (clause 6.1.10)
+- OpenAPI Specification (Annex A)
+
+## Nsmf_NIDD Service Overview
+
+TS 29.542 specifies the stage 3 protocol and data model of the Nsmf service based interface for Non-IP Data Delivery (NIDD). It defines the service offered by the SMF to NF consumers (the NEF) for delivering Mobile Terminated (MT) non-IP data to a UE's PDU session. Stage 2 architecture and procedures are in TS 23.501 and TS 23.502. The service based architecture is in TS 29.500 and TS 29.501.
+
+### Reference Model (clause 4)
+
+- The SMF offers services to NF consumers via the Nsmf service based interface.
+- **N29** is the reference point between the (H-)SMF and the NEF.
+- SMF functionality is listed in clause 6.2.2 of TS 23.501.
+- Abbreviations used: NIDD, MT, NEF, SMF, H-SMF, I-SMF, V-SMF, AMF, 5GC.
+
+### Services Offered by the SMF for NIDD (clause 5.1)
+
+| Service Name | Description | Example Consumer | API |
+|---|---|---|---|
+| Nsmf_NIDD | Allows an NF consumer to deliver NIDD MT data to PDU sessions | NEF | TS29542_Nsmf_NIDD.yaml, apiName "nsmf-nidd", clause 6.1, Annex A.2 |
+
+### Nsmf_NIDD Service Description (clause 5.2.1)
+
+- The service operates on PDU Sessions.
+- It lets the NEF deliver NEF-anchored MT data for a given PDU session of a UE towards the SMF.
+- Single service operation: **Delivery** (Request/Response), consumer: NEF.
+
+## Delivery Service Operation (clause 5.2.2.2)
+
+- Transfers NEF-anchored MT data for a given PDU session.
+- Used in the "NEF anchored Mobile Terminated Data Transp
+
+##### 29.551 (1 files, 47727 bytes)
+
+# 3GPP TS 29.551 V20.0.0 (2026-06)
+
+## Document Information
+
+**Title:** 5G System; Packet Flow Description Management Service; Stage 3 (Release 20)
+
+**Working Group:** TSG Core Network and Terminals (CT)
+
+**Document Type:** Technical Specification
+
+---
+
+## Feature Index
+
+- Foreword
+- Scope and References (clause 1-2)
+- Definitions and Abbreviations (clause 3)
+- Packet Flow Description Management Service (clause 4)
+  - Service Description and Architecture (clause 4.1)
+  - Service Operations (clause 4.2)
+- Nnef_PFDmanagement API (clause 5)
+  - API Introduction and HTTP Usage (clause 5.1-5.2)
+  - Resources (clause 5.3)
+  - Data Model (clause 5.6)
+  - Error Handling and Security (clause 5.7-5.9)
+- Annexes (OpenAPI specification, Change history)
+
+---
+
+## Foreword
+
+This Technical Specification has been produced by the 3rd Generation Partnership Project (3GPP). The contents of the present document are subject to continuing work within the TSG and may change following formal TSG approval. Version numbering follows the pattern x.y.z where x indicates TSG approval status, y indicates technical changes, and z indicates editorial changes.
+
+---
+
+## 1 Scope
+
+The present document provides the stage 3 specification of the PFD Management Service of the 5G system. The stage 2 definition and related procedures of the PFD Management Service are contained in 3GPP TS 23.502 and 3GPP TS 23.503. The 5G System Architecture is defined in 3GPP TS 23.501 (clause 1).
+
+The Packet Flow Description Function (PFDF) provides the PFD Management Service to NF service consumers such as Session Management Function (SMF) and Network Data Analytics Function (NWDAF). The PFDF is functionality within the Network Exposure Function (NEF). The technical realization of the Service Based Architecture and principles for services definition are specified in 3GPP TS 29.500 and 3GPP TS 29.501 (clause 1).
+
+---
+
+## 2 References
+
+The document defines normative and informative references to 3GPP specifications and IETF RFCs, including:
+
+- **3GPP TS 23.501:** System Architecture for the 5G System; Stage 2 (clause 2)
+- **3GPP TS 23.502:** Procedures for the 5G System; Stage 2 (clause 2)
+- **3GPP TS 23.503:** Policy an
+
+##### 29.566 (1 files, 37106 bytes)
+
+# 3GPP TS 29.566 V20.1.0 (2026-09)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Core Network and Terminals  
+5G System; Energy Information Function Services; Stage 3 (Release 20)
+
+---
+
+## Scope and Overview
+
+The present specification (TS 29.566) specifies the stage 3 protocol and data model for the Neif Service Based Interface (clause 1). It provides stage 3 protocol definitions and message flows, and specifies the API for each service offered by the Energy Information Function (EIF).
+
+The 5G System stage 2 architecture and procedures are specified in 3GPP TS 23.501 [2], 3GPP TS 23.502 [3] and 3GPP TS 23.503 [17]. The Technical Realization of the Service Based Architecture and the Principles and Guidelines for Services Definition are specified in 3GPP TS 29.500 [4] and 3GPP TS 29.501 [5].
+
+The Energy Information Function (EIF) provides services to NF service consumers (e.g., NEF, AF, PCF) via the Neif service-based interface to manage energy information and its exposure as defined in 3GPP TS 23.502 [3] and 3GPP TS 23.503 [17] within the frame of Energy Efficiency and Energy Saving functionalities and services (clause 4).
+
+**Key Abbreviation:** EIF = Energy Information Function (clause 3.3)
+
+---
+
+## Neif_EventExposure Service - Overview and Operations
+
+### Service Description (clause 5.2.1)
+
+The Neif_EventExposure service exposed by the EIF enables an NF service consumer to:
+- Create/update/delete an Energy Event Exposure Subscription at the EIF
+- Receive energy consumption information related event(s) reporting
+
+### Service Operations (clause 5.2.2)
+
+The service operations defined for the Neif_EventExposure Service are (clause 5.2.2.1):
+
+| Service Operation Name | Description | Initiated by |
+| --- | --- | --- |
+| Neif_EventExposure_Subscribe | Used by an NF service consumer to create/update an Energy Event Exposure Subscription | e.g., NEF, AF, PCF |
+| Neif_EventExposure_Unsubscribe | Used by an NF service consumer to delete an existing Energy Event Exposure Subscription | e.g., NEF, AF, PCF |
+| Neif_EventExposure_Notify | Used by the EIF to report energy consumption information related event(s) | EIF |
+
+---
+
+#
+
+##### 29.598 (1 files, 15140 bytes)
+
+# 3GPP TS 29.598 - 5G System; Unstructured Data Storage Services; Stage 3 (Nudsf)
+
+## Feature Index
+
+- UDSF Overview and Unstructured Data Storage (clauses 1, 4)
+- Nudsf_DataRepository Service: Query, Create, Update, Delete, Notify, Subscribe, Unsubscribe (clause 5.2)
+- Nudsf_Timer Service: Start, Update, Stop, Search, Notify (clause 5.3)
+- Nudsf_DataRepository API: HTTP usage, multipart encoding, resources, data model (clause 6.1)
+- Nudsf_Timer API: HTTP usage, resources, data model (clause 6.2)
+- Optional Features and Feature Negotiation (clauses 6.1.8, 6.2.8)
+- Error Handling and Application Errors (clauses 6.1.7, 6.2.7)
+- OAuth2 Security and Scopes (clauses 6.1.9, 6.2.9)
+- OpenAPI Specifications (Annex A)
+- Search, Counting and HTTP Multipart Examples (Annexes B, C)
+
+## Scope and Overview
+
+TS 29.598 defines the stage 3 protocol and data model of the Nudsf service based interface offered by the Unstructured Data Storage Function (UDSF). The architecture is in TS 23.501 and TS 23.502. Service-based architecture realization follows TS 29.500 and TS 29.501.
+
+- Any 5GS NF can use the UDSF to store and retrieve unstructured data, meaning data whose structure is not defined in 3GPP specifications.
+- Any NF can also use the UDSF to run timers and be notified on expiry.
+- The UDSF is deployed in the same network as the control plane NF. One UDSF may be shared by all NFs in the PLMN, or an NF may have its own UDSF, depending on operator configuration.
+- Two services are offered:
+
+| Service | Clause | OpenAPI file | apiName | Annex |
+| --- | --- | --- | --- | --- |
+| Nudsf_DataRepository | 6.1 | TS29598_Nudsf_DataRepository.yaml | nudsf-dr | A.2 |
+| Nudsf_Timer | 6.2 | TS29598_Nudsf_Timer.yaml | nudsf-timer | A.3 |
+
+Nudsf_DataRepository corresponds to the Nudsf_UnstructuredDataManagement service in TS 23.501 and TS 23.502.
+
+## Nudsf_DataRepository Service
+
+The UDSF acts as NF Service Producer and offers storage of unstructured data to any NF service consumer. Data is organised as realm / storage / record, where a record consists of mandatory meta (RecordMeta) and zero or more opaque blocks. Operations are Query, Create, Update, Delete, Notify, Subscribe and Unsubscribe
+
+##### 29.594 (1 files, 13253 bytes)
+
+# 3GPP TS 29.594 V20.0.0 (2026-09) - 5G System; Spending Limit Control Service; Stage 3
+
+## Feature Index
+
+- Nchf_SpendingLimitControl Service Overview (clause 4.1)
+- Nchf_SpendingLimitControl_Subscribe: Initial Spending Limit Retrieval (clause 4.2.2.2)
+- Nchf_SpendingLimitControl_Subscribe: Intermediate Spending Limit Report Retrieval (clause 4.2.2.3)
+- Nchf_SpendingLimitControl_Unsubscribe (clause 4.2.3)
+- Nchf_SpendingLimitControl_Notify: Spending Limit Report (clause 4.2.4.2)
+- Nchf_SpendingLimitControl_Notify: Subscription Termination by CHF (clause 4.2.4.3)
+- Service API: URI Structure, HTTP Usage, Resources (clauses 5.1 to 5.4)
+- Callback Notifications (clause 5.5)
+- Data Model (clause 5.6)
+- Error Handling (clause 5.7)
+- Optional Features: SubscriptionExpirationTimeControl, NotificationCorrelation, ES3XX (clause 5.8)
+- Security / OAuth2 (clause 5.9)
+- OpenAPI Specification (Annex A)
+- 5GC and EPC Interworking Support (Annex B)
+- Wireless and Wireline Convergence Access Support (Annex C)
+
+## Nchf_SpendingLimitControl Service Overview
+
+The specification gives the stage 3 definition of the Spending Limit Control service of the 5G System. The service is provided by the Charging Function (CHF) and lets an NF service consumer retrieve policy counter status information. Stage 2 is in TS 23.502 and TS 23.503. Policy counter management inside the CHF is in TS 32.240. Stage 3 call flows are in TS 29.513.
+
+### Key Concepts (clause 3.1)
+
+- **Policy counter**: a mechanism in the CHF that tracks spending applicable to a subscriber.
+- **Policy counter status**: a label, not standardized, tied to the counter value relative to the spending limits. Labels are configured jointly in CHF and PCF. The number of possible statuses is one more than the number of thresholds.
+- **Spending limit**: the usage limit of a policy counter (monetary, volume, duration).
+- **Spending limit report**: a notification with the current policy counter status, sent from the CHF to the PCF.
+
+### Service Description (clause 4.1)
+
+- Enables the consumer (e.g. PCF) to retrieve policy counter status and spending limit reporting per UE from the CHF.
+- Enables the consumer to unsubscribe when reporting 
+
+##### 29.524 (1 files, 8581 bytes)
+
+# 3GPP TS 29.524 V20.0.0 (2026-06) - 5G System; Cause codes mapping between 5GC interfaces; Stage 3
+
+## Feature Index
+
+- Scope of Cause Code Mapping (clause 1)
+- AMF Mapping of 5GC HTTP Responses to 5GMM Cause Codes (clause 4)
+  - Nausf_UEAuthentication on N12 (clause 4.2)
+  - Nsmf_PDUSession on N11 (clause 4.3)
+  - Nudm_UEContextManagement and Nudm_SubscriberDataManagement on N8 (clause 4.4)
+  - N5g-eir_EquipmentIdentityCheck on N17 (clause 4.5)
+  - Nnssf_NSSelection on N22 (clause 4.6)
+  - Nnsacf_NSAC on N80 (clause 4.7)
+- SMF Mapping of 5GC HTTP Responses to 5GSM Cause Codes (clause 5)
+  - Npcf_SMPolicyControl on N7 (clause 5.2)
+  - Nudm_UEContextManagement and Nudm_SubscriberDataManagement on N10 (clause 5.3)
+  - N4 (PFCP) Cause to 5GSM Cause (clause 5.4)
+  - Nnsacf_NSAC on N81 (clause 5.5)
+
+## Scope of Cause Code Mapping
+
+The specification defines how a 5GC network function translates errors received from other NFs (or the UPF) into NAS cause values that are sent to the UE. Three mappings are covered (clause 1):
+
+- **AMF**: HTTP responses (status codes plus protocol or application errors) returned by 5GC NFs to the AMF, mapped to 5GMM cause values sent to the UE.
+- **SMF (SBI)**: HTTP responses returned by 5GC NFs to the SMF, mapped to 5GSM cause values sent to the UE.
+- **SMF (N4)**: N4/PFCP errors returned by the UPF to the SMF, mapped to 5GSM cause values sent to the UE.
+
+The NAS protocol and cause definitions are in TS 24.501. The SBI errors come from the NF service specifications (TS 29.509, 29.502, 29.503, 29.511, 29.531, 29.536, 29.512) and the N4 causes from TS 29.244.
+
+## AMF Mapping to 5GMM Cause Codes
+
+Clause 4 defines the mapping performed by the AMF between HTTP responses returned by NF services it consumes and the 5GMM cause values sent to the UE.
+
+**No mapping is required** for:
+- Nsmsf_SMService_Activate, Deactivate and UplinkSMS operations (TS 29.540)
+- Npcf_AMPolicyControl operations (TS 29.507)
+- Npcf_UEPolicyControl operations (TS 29.525)
+
+### Nausf_UEAuthentication on N12 (clause 4.2)
+
+**Request rejected by AUSF** (Table 4.2.2-1):
+- 403 SERVING_NETWORK_NOT_AUTHORIZED maps to one of: #11 PLMN not allowed, #73 Serving network not authoriz
+
+##### 29.506 (1 files, 32292 bytes)
+
+# 3GPP TS 29.506 V20.0.0 (2026-06): Usage of the Unified Data Repository services for Ambient IoT Data
+
+**Technical Specification Group**: Core Network and Terminals  
+**Release**: 20  
+**Date**: 2026-06  
+**Stage**: 3
+
+---
+
+## Feature Index
+
+1. [Document Overview](#document-overview)
+2. [References](#references)
+3. [Definitions and Abbreviations](#definitions-and-abbreviations)
+4. [Architecture Overview](#architecture-overview)
+5. [Nudr_DataRepository Service API Resources](#nudr_datarepository-service-api-resources)
+6. [Data Model and Structures](#data-model-and-structures)
+7. [Notifications](#notifications)
+8. [Error Handling and Feature Negotiation](#error-handling-and-feature-negotiation)
+9. [OpenAPI Specification](#openapi-specification)
+
+---
+
+## Document Overview
+
+### Scope
+
+The present document specifies the usage of the Unified Data Repository services for Ambient IoT Data. It provides the resource definition and data model for Ambient IoT data used over the Nudr Service Based Interface. The protocol definition for Nudr Service Based Interface specific to Ambient IoT data is specified herein (Clause 1, TS 29.506).
+
+**Key architectural references:**
+- 5G System stage 2 architecture and procedures: TS 23.501, TS 23.502, TS 23.369
+- Stage 3 protocol definition for common Nudr Service Based Interface: TS 29.504
+- Technical Realization of Service Based Architecture: TS 29.500 and TS 29.501
+
+### Document Structure
+
+| Component | Description |
+| --- | --- |
+| Foreword | Modal verbs specification and normative language definitions |
+| Scope | Specifies usage of Nudr_DataRepository for Ambient IoT data (Clause 1) |
+| References | Normative and non-specific references to 3GPP and IETF specifications (Clause 2) |
+| Definitions and abbreviations | Terms and definitions from TR 21.905 and TS 23.369 (Clause 3) |
+| Overview | Usage context and 5GC NF access patterns (Clause 4) |
+| Main technical content | Nudr_DataRepository Service API specification (Clause 5) |
+| Annexes | Normative OpenAPI specification and informative change history |
+
+---
+
+## References
+
+### Normative References (Clause 2)
+
+| Reference | Title |
+| --- | --- |
+| [1] 3GPP TR 21.905 | Vocabulary for
+
+##### 29.586 (1 files, 7314 bytes)
+
+# 3GPP TS 29.586 V20.0.0 (2026-06): SideLink Positioning Key Management Services
+
+**Technical Specification**: 5G System; SideLink Positioning Key Management Services; Stage 3  
+**Release**: 20 (2026-06)
+
+---
+
+## Overview
+
+This specification specifies the stage 3 protocol and data model for the Nslpkmf Service Based Interface to support ranging based service and sidelink positioning in 5G system. It provides stage 3 protocol definitions, message flows, and specifies the API for each service offered by the SLPKMF as specified in TS 33.533.
+
+**Scope**: 
+- Ranging based service and sidelink positioning in 5G system (TS 23.586)
+- Service Based Architecture technical realization (TS 29.500, TS 29.501)
+- Sidelink Positioning Key Management Function (SLPKMF) services
+
+---
+
+## Services Offered by SLPKMF
+
+### Nslpkmf_Discovery Service
+
+**Service Description**: Provides discovery-related services for sidelink positioning key management, enabling authorization and key derivation for discovery procedures.
+
+**Service Operations**:
+
+1. **AnnouncementAuthorization**: Authorization for announcement procedures in sidelink discovery
+   - Enables UEs to authorize announcement of sidelink positioning information
+   - Manages authorization credentials for announcement
+
+2. **MonitorAuthorization**: Authorization for monitoring procedures in sidelink discovery
+   - Enables UEs to monitor sidelink discovery signals
+   - Provides authorization for monitoring operations
+
+3. **DiscoveryAuthorization**: Authorization for discovery procedures
+   - Authorizes discovery-related operations
+   - Manages discovery-specific credentials
+
+### Nslpkmf_SLPKMFKeyRequest Service
+
+**Service Description**: Provides key request services for sidelink positioning operations.
+
+**Service Operations**:
+
+1. **UnicastKey**: Unicast key request operation
+   - Enables UEs to request encryption/integrity keys for sidelink positioning
+   - Supports unicast key exchange mechanisms
+
+---
+
+## API Definitions
+
+### Nslpkmf_Discovery Service API
+
+**Introduction**:
+- Uses Nslpkmf_Discovery service API
+- URI structure: `{apiRoot}/<apiName>/<apiVersion>`
+
+**HTTP Usage**:
+- HTTP/2 (IETF RFC 9113) as specified in TS 29.500 clau

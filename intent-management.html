@@ -3,99 +3,80 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Intent-Driven Management Explained | telcodex.io</title>
-<meta name="description" content="Intent-driven management in 3GPP (TS 28.312): what intent is, how a desired outcome is expressed as targets and translated into network configuration, the intent lifecycle, and typical use cases." />
-<meta name="keywords" content="intent-driven management, intent, TS 28.312, 3GPP SA5, autonomous networks, zero-touch, intent lifecycle" />
+<title>Intent-driven management explained | telcodex.io</title>
+<meta name="description" content="How intents are expressed and handled in 3GPP management: the content model, translation, negotiation, lifecycle states and a phase 4 study of enhancements." />
+<meta name="keywords" content="intent-driven management, intent, TS 28.312, intent lifecycle" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://telcodex.io/intent-management.html" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="favicon.svg" />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="telcodex.io" />
-<meta property="og:title" content="Intent-Driven Management Explained" />
-<meta property="og:description" content="Intent-driven management in 3GPP (TS 28.312): what intent is, how a desired outcome is expressed as targets and translated into network configuration, the intent lifecycle, and typical use cases." />
+<meta property="og:title" content="Intent-driven management explained" />
+<meta property="og:description" content="How intents are expressed and handled in 3GPP management: the content model, translation, negotiation, lifecycle states and a phase 4 study of enhancements." />
 <meta property="og:url" content="https://telcodex.io/intent-management.html" />
 <meta property="og:image" content="https://telcodex.io/images/og-image.svg" />
 <meta property="og:image:type" content="image/svg+xml" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Intent-driven management explained" />
+<meta name="twitter:description" content="How intents are expressed and handled in 3GPP management: the content model, translation, negotiation, lifecycle states and a phase 4 study of enhancements." />
 <meta name="twitter:image" content="https://telcodex.io/images/og-image.svg" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"Intent-Driven Management Explained","description":"Intent-driven management in 3GPP (TS 28.312): what intent is, how a desired outcome is expressed as targets and translated into network configuration, the intent lifecycle, and typical use cases.","author":{"@type":"Organization","name":"telcodex.io"},"publisher":{"@type":"Organization","name":"telcodex.io"},"mainEntityOfPage":"https://telcodex.io/intent-management.html","inLanguage":"en"}
+{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"Intent-driven management","description":"How intents are expressed and handled in 3GPP management: the content model, translation, negotiation, lifecycle states and a phase 4 study of enhancements.","inLanguage":"en","datePublished":"2026-12-17","dateModified":"2026-12-17","author":{"@type":"Organization","name":"telcodex.io","url":"https://telcodex.io/"},"publisher":{"@type":"Organization","name":"telcodex.io","url":"https://telcodex.io/"},"mainEntityOfPage":"https://telcodex.io/intent-management.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://telcodex.io/"},{"@type":"ListItem","position":2,"name":"Management & Automation","item":"https://telcodex.io/management.html"},{"@type":"ListItem","position":3,"name":"Intent-driven management","item":"https://telcodex.io/intent-management.html"}]}]}
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1740697015974190" crossorigin="anonymous"></script>
 <!-- STEP 2: Google Funding Choices (CMP) snippet -- paste here -->
 <link rel="stylesheet" href="assets/page.css" />
 </head>
-<body>
-<div class="topbar"><div class="inner"><nav><a href="/">Home</a><a href="articles.html">Articles</a><a href="glossary.html">Glossary</a><a href="about.html">About</a></nav></div></div>
-<header class="site"><div class="inner">
-  <a class="brandlink" href="/"><div class="brand"><span class="logo">6G</span><div><h1>6G Network Evolution</h1><div class="sub">The 6G Standards &amp; Architecture Codex</div></div></div></a>
-</div></header>
-<nav class="topics"><div class="inner">
-  <a href="/" data-key="home">Home</a>
-  <a href="standardization.html" data-key="standardization">Standardization &amp; Timeline</a>
-  <a href="features.html" data-key="features">Features</a>
-  <a href="architecture.html" data-key="architecture">Network Architecture</a>
-  <a href="ran.html" data-key="ran">RAN</a>
-  <a href="core.html" data-key="core">Core</a>
-  <a href="management.html" data-key="management">Network Management</a>
-</div></nav>
-
+<body data-group="management">
+<a class="skip-link" href="#doc">Skip to content</a>
+<div class="topbar"><div class="inner"><nav aria-label="Utility"><a href="/">Home</a><a href="start-here.html">Start here</a><a href="topics.html">Browse topics</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><form class="tsearch" role="search" action="search.html" method="get"><label class="sr-only" for="siteSearch">Search the site</label><input id="siteSearch" type="search" name="q" placeholder="Search topics, terms, specs" autocomplete="off" aria-autocomplete="list" aria-controls="siteSugg" aria-expanded="false" /><div class="sugg" id="siteSugg" role="listbox" aria-label="Search suggestions" hidden></div></form></div></div>
+<header class="site"><div class="inner"><a class="brandlink" href="/"><div class="brand"><div class="logo"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="hdrLogo" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#fff"/><g fill="none" stroke="url(#hdrLogo)" stroke-width="3.6" stroke-linecap="round"><path d="M23.6 16A13 13 0 0 0 23.6 36"/><path d="M40.4 16A13 13 0 0 1 40.4 36"/><path d="M18.5 10A21 21 0 0 0 18.5 42" opacity=".65"/><path d="M45.5 10A21 21 0 0 1 45.5 42" opacity=".65"/></g><circle cx="32" cy="26" r="5" fill="url(#hdrLogo)"/><path d="M32 31L24.5 54H39.5Z" fill="url(#hdrLogo)"/><path d="M28 46H36" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></div><div><span class="bname">telcodex.io</span><div class="sub">The 6G Standards &amp; Architecture Codex</div></div></div></a></div></header>
+<nav class="topics" aria-label="Main"><div class="inner"><div class="nav-d"><a href="start-here.html" data-group="start">Start here</a><a href="foundations.html" data-group="foundations">Foundations</a><a href="architecture.html" data-group="architecture">Architecture</a><a href="ran.html" data-group="ran">RAN</a><a href="core.html" data-group="core">Core</a><a href="ai-and-analytics.html" data-group="ai">AI &amp; Analytics</a><a href="management.html" data-group="management" class="active">Management</a><a href="security.html" data-group="security">Security</a><details class="dd"><summary class="">Specialised</summary><ul><li><a href="topics.html#grp-ntn" class="dd-first">All specialised topics</a></li><li><a href="ntn-3gpp.html" data-group="ntn">Satellite &amp; NTN</a></li><li><a href="isac.html" data-group="sensing">Sensing &amp; Positioning</a></li><li><a href="ambient-iot.html" data-group="iot">IoT &amp; Ambient IoT</a></li><li><a href="ims-voice-messaging.html" data-group="voice">IMS, Voice &amp; Messaging</a></li><li><a href="verticals.html" data-group="verticals">Verticals &amp; Public Safety</a></li><li><a href="media-and-xr.html" data-group="media">Media, XR &amp; Codecs</a></li></ul></details><details class="dd"><summary class="">More</summary><ul><li><a href="topics.html#grp-energy" class="dd-first">Energy and charging</a></li><li><a href="energy-and-sustainability.html" data-group="energy">Energy &amp; Sustainability</a></li><li><a href="charging-architecture.html" data-group="charging">Charging</a></li></ul></details><details class="dd"><summary class="">Reference</summary><ul><li><a href="topics.html">Browse by topic</a></li><li><a href="a-z-index.html">A-Z index</a></li><li><a href="spec-lookup.html">Spec lookup</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="whats-new.html">What&#x27;s new</a></li><li><a href="site-map.html">Site map</a></li></ul></details></div><details class="nav-m"><summary>Browse by topic</summary><div class="nav-m-body"><div class="nm-stage"><h2>A. Basics</h2><ul><li><a href="start-here.html" data-group="start">Start here</a></li><li><a href="foundations.html" data-group="foundations">6G Foundations</a></li></ul></div><div class="nm-stage"><h2>B. System</h2><ul><li><a href="architecture.html" data-group="architecture">System Architecture</a></li><li><a href="ran.html" data-group="ran">Radio Access Network</a></li><li><a href="core.html" data-group="core">Core Network &amp; Exposure</a></li></ul></div><div class="nm-stage"><h2>C. Intelligence and operations</h2><ul><li><a href="ai-and-analytics.html" data-group="ai">AI &amp; Analytics</a></li><li><a href="management.html" data-group="management">Management &amp; Automation</a></li><li><a href="energy-and-sustainability.html" data-group="energy">Energy &amp; Sustainability</a></li><li><a href="security.html" data-group="security">Security &amp; Privacy</a></li><li><a href="charging-architecture.html" data-group="charging">Charging</a></li></ul></div><div class="nm-stage"><h2>D. Specialised features</h2><ul><li><a href="ntn-3gpp.html" data-group="ntn">Satellite &amp; NTN</a></li><li><a href="isac.html" data-group="sensing">Sensing &amp; Positioning</a></li><li><a href="ambient-iot.html" data-group="iot">IoT &amp; Ambient IoT</a></li><li><a href="ims-voice-messaging.html" data-group="voice">IMS, Voice &amp; Messaging</a></li><li><a href="verticals.html" data-group="verticals">Verticals &amp; Public Safety</a></li><li><a href="media-and-xr.html" data-group="media">Media, XR &amp; Codecs</a></li></ul></div><div class="nm-stage"><h2>E. Reference</h2><ul><li><a href="topics.html" data-group="reference">Reference</a></li></ul></div><div class="nm-stage"><h2>Tools</h2><ul><li><a href="topics.html">Browse by topic</a></li><li><a href="a-z-index.html">A-Z index</a></li><li><a href="spec-lookup.html">Spec lookup</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="whats-new.html">What&#x27;s new</a></li><li><a href="site-map.html">Site map</a></li></ul></div></div></details></div></nav>
 <div class="layout">
-  <main>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="management.html">Management &amp; Automation</a></li><li aria-current="page">Intent-driven management</li></ol></nav>
+    <div class="meta-bar"><a class="chip chip-group" href="management.html">Management &amp; Automation</a><span class="chip chip-normative">Normative</span><span class="chip chip-study">Study report</span><span class="mb-item">4 min read</span><span class="mb-item">Updated December 2026</span><span class="mb-item"><a href="start-here.html">Step 43 of 94 in the learning path</a></span></div>
+    <aside class="pathbox" aria-label="Before you read"><strong>Before you read</strong><span class="pb-links"><a href="management.html">Management and automation</a><a href="sbma-management-architecture.html">SBMA management architecture</a></span></aside>
+    <details class="toc-m"><summary>On this page</summary><nav class="toc" id="toc-m"><a href="#sec-0">The concept</a><a href="#sec-1">What an intent contains</a><a href="#sec-2">Handling an intent</a><a href="#sec-3">Phase 4 study</a><a href="#sec-4">Intent in the 6G use case study</a><a href="#sec-5">In short</a><a href="#sec-6">Where to look in the specifications</a></nav></details>
     <article class="doc" id="doc">
 <!-- prerendered -->
-<h1>Intent-Driven Management Explained</h1>
-<p>Intent-driven management flips how networks are run: instead of telling the network <em>how</em> to do something step by step, you tell it <em>what outcome</em> you want, and it figures out the rest. This page explains what "intent" means in 3GPP, how it turns a goal into real configuration, and where it fits in the move toward self-running networks.</p>
-<blockquote><p><strong>Status:</strong> Intent-driven management is <strong>normative in 3GPP (TS 28.312)</strong>, introduced in Release 17 and expanded steadily through Releases 18–20. It is a key enabler for autonomous and 6G networks.</p></blockquote>
-<h2 id="sec-0">What "intent" means</h2>
-<p>An <strong>intent</strong> is a statement of the desired state of a network or service, given by a consumer (for example, an operator's management system) to a producer (a management function) — <strong>without saying how to achieve it</strong>. The system works out the "how" itself.</p>
-<p>3GPP places intent at the top of a ladder of abstraction:</p>
-<ul><li><strong>Rule</strong> — the most specific: "set this cell's transmit power to X."</li><li><strong>Policy</strong> — conditional: "if coverage drops below a threshold, increase power."</li><li><strong>Intent</strong> — outcome-based: "keep weak-signal coverage in this area under 5%."</li></ul>
-<p>That shift from "how" to "what" is the whole point — the operator states a goal, and the network determines the actions.</p>
-<h2 id="sec-1">How a goal is expressed</h2>
-<p>An intent is structured so a machine can act on it. It contains one or more <strong>expectations</strong>, and each expectation has:</p>
-<ul><li>An <strong>object</strong> — what it applies to (a set of cells, a slice, a geographic area).</li><li>One or more <strong>targets</strong> — the measurable goals, each with a name (e.g. a throughput or coverage metric), a condition (greater than, less than, between), and a value or range.</li><li>A <strong>context</strong> — the scope and conditions (area, time, UE group, frequency).</li></ul>
-<p>So "ensure average uplink throughput above 10 Mbps for this user group in this area" becomes a precise, checkable target the system can pursue.</p>
-<h2 id="sec-2">From intent to configuration</h2>
-<p>A handling function on the producer side does the translation:</p>
-<ol><li>The consumer <strong>creates the intent</strong>.</li><li>The producer <strong>acknowledges</strong> it and can run a <strong>feasibility check</strong> — is this even achievable right now?</li><li>It <strong>translates</strong> the targets into concrete actions — adjusting parameters, invoking self-organising-network functions, allocating resources — possibly breaking a big intent into <strong>sub-intents</strong> for different domains.</li><li>It <strong>executes</strong> those actions.</li><li>It <strong>monitors continuously</strong> against the targets and corrects course if fulfilment slips.</li></ol>
-<h2 id="sec-3">The intent lifecycle</h2>
-<p>An intent moves through clear states so both sides always know where it stands — roughly: <strong>received → evaluating → fulfilling → fulfilled</strong>, and it can become <strong>degraded</strong> (was met, no longer is), <strong>suspended</strong>, or <strong>terminated</strong>. A report is issued at each change, so the consumer can see the fulfilment status, any conflicts with other intents, and achieved values.</p>
-<p>Later releases add richer behaviour: the system can <strong>explore</strong> what outcomes are achievable before committing, <strong>negotiate</strong> achievable target values when the exact ask isn't possible, use a <strong>utility function</strong> to trade off competing goals, and <strong>decompose and trace</strong> an intent into sub-intents.</p>
-<h2 id="sec-4">Handling conflicts</h2>
-<p>Because many intents run at once, the producer detects conflicts — at the intent, expectation, or target level — and resolves them, often by priority, reporting back to the consumer whose intent was pre-empted.</p>
-<h2 id="sec-5">Typical use cases</h2>
-<p>3GPP defines standardised intent use cases, including:</p>
-<ul><li><strong>Coverage assurance</strong> — keep weak-signal ratio under a threshold in an area.</li><li><strong>Capacity/throughput</strong> — assure user throughput for a group or area.</li><li><strong>Radio network and service delivery</strong> — deploy cells or a slice to meet a goal.</li><li><strong>Edge service support</strong>, <strong>energy saving</strong>, <strong>5G core</strong>, and <strong>maintenance</strong> intents.</li></ul>
-<h2 id="sec-6">Why it matters</h2>
-<p>Intent is the vehicle for higher levels of network autonomy: the operator states the goal, and a closed control loop pursues it automatically. It is a cornerstone of the autonomous-network and 6G vision, where networks are too large and dynamic to configure by hand.</p>
-<h2 id="sec-7">Reference points (3GPP)</h2>
-<ul><li><strong>TS 28.312</strong> — intent-driven management services (the primary spec).</li><li><strong>TS 28.100</strong> — levels of autonomous network (how intent enables higher autonomy).</li><li><strong>TS 28.567</strong> — closed control loops (the autonomous execution mechanism).</li><li><strong>TS 28.313 / TS 28.552 / TS 28.554</strong> — SON functions and the KPIs used to check fulfilment.</li></ul>
-<h2 id="sec-8">In short</h2>
-<p>Intent-driven management lets you ask the network for an outcome and trust it to deliver — stating "what" instead of "how" — and it's the foundation 3GPP builds on for autonomous, self-running networks.</p>
+<h1>Intent-driven management</h1>
+<p>An <a href="glossary.html#g-intent">intent</a> describes what someone wants from the network, such as an outcome or a limit, without saying how to achieve it. Intent-driven management lets the management system translate that statement into actions and keep checking that the goal is met. This page explains the idea, the structure of an intent, the lifecycle and a phase 4 study.</p>
+<blockquote><p><strong>Status:</strong> TS 28.312 (version 20.1.0) is normative. Its summary notes that large attribute tables and examples were sampled, so field-level detail is not covered here. TR 28.881 (version 20.0.0) is a study. An external industry model is referenced in the specification; this page does not name it.</p></blockquote>
+<h2 id="sec-0">The concept</h2>
+<p>TS 28.312 describes intents by the role of the user: someone who owns a business relationship with the network, a person operating the network and a function inside it. An intent states expectations, targets and a context for particular managed objects. A management service that handles intents is called an intent-driven management service. It must understand the intent, check it can be met, take the steps and report back. See <a href="management.html">management</a> for the wider framework.</p>
+<figure class="fig"><img alt="An intent being created, translated into actions, executed and reported on in a continuous loop. This is an original telcodex.io diagram." src="images/intent-lifecycle.svg" loading="lazy" decoding="async" /><figcaption>The intent lifecycle in outline</figcaption></figure>
+<h2 id="sec-1">What an intent contains</h2>
+<p>The content model has four main parts: an expectation, which says what outcome is wanted; targets, which give measurable values to reach; objects, which say what the expectation applies to; and a context, which describes the situation the intent holds in. Intents are handled by a function that can decompose them into smaller intents, pass some to other handlers and keep traceability from each part back to the original.</p>
+<figure class="fig"><img alt="An intent with expectation, targets, objects and context, and its decomposition into smaller intents. This is an original telcodex.io diagram." src="images/intent-structure.svg" loading="lazy" decoding="async" /><figcaption>The parts of an intent</figcaption></figure>
+<h2 id="sec-2">Handling an intent</h2>
+<p>The specification defines functionality around the intent:</p>
+<ul><li>querying what an intent handler can do,</li><li>reporting on how the intent is going,</li><li>checking whether it is feasible,</li><li>detecting and resolving conflicts between intents,</li><li>exploring options before committing,</li><li>degrading gracefully by following the preferences stated in the expectation,</li><li>negotiating fulfilment,</li><li>and moving through handling states from creation to removal.</li></ul>
+<p>Intents relate to the <a href="glossary.html#g-closed-control-loop">closed control loop</a>, since fulfilment often runs as a loop that monitors and adjusts; see <a href="closed-loops-sons-and-analytics.html">closed loops, SON and analytics</a>. They also relate to rules and policies, but an intent states goals, whereas a policy states what to do under conditions.</p>
+<h2 id="sec-3">Phase 4 study</h2>
+<p>TR 28.881 studies enhancements for the fifth generation advanced system. Topics include radio service intent enhancements (reliability, civic area and assurance duration), radio network intent enhancements such as feature context and transient overload, decomposition assistance and reporting, traceability, invariant guidance, interpretation assistance information, enhanced exploration, guarantee requirements, handling capability configuration and discovery, feasibility check with recommendations, state transitions, interaction with AI/ML management and with the digital twin, natural language translation, and core network service intent. Two topics, service protection intent and an intent handling function at a managed element, have no solution in the study.</p>
+<figure class="fig"><img alt="Pieces of the intent handling process: express, translate, decompose, negotiate and monitor. This is an original telcodex.io diagram." src="images/intent-decomposition.svg" loading="lazy" decoding="async" /><figcaption>Intent decomposition</figcaption></figure>
+<h2 id="sec-4">Intent in the 6G use case study</h2>
+<p>TR 22.870 lists intent-based service provisioning from subscribers and authorised third parties as a requirement for network <a href="glossary.html#g-ai-agent">AI agents</a>. This is a stage 1 potential requirement; see <a href="6g-ai-agents-and-services.html">6G AI agents and services</a>. A <a href="network-digital-twin.html">network digital twin</a> can help check an intent before it is applied.</p>
+<h2 id="sec-5">In short</h2>
+<ul><li>An intent states goals and limits, not steps.</li><li>Its content model has expectation, targets, objects and context.</li><li>A phase 4 study explores richer intents, but remains informative.</li></ul>
+<h2 id="sec-6">Where to look in the specifications</h2>
+<ul><li>TS 28.312 - intent-driven management services.</li><li>TR 28.881 - study on intent-driven management, phase 4.</li><li>TR 22.870 - intent in the AI agent requirements.</li></ul>
 </article>
-    <div class="ad ad-inline"><span class="ad-label">Advertisement</span></div>
+    
+    
+    <section class="nextsteps" aria-label="Where to go next"><h2 class="blk">Where to go next</h2><div class="cards"><a href="autonomous-networks.html"><strong>Autonomous networks</strong><span>The automation building blocks in 3GPP: closed control loops, SON, analytics, intent and digital twins, and...</span></a><a href="closed-loops-sons-and-analytics.html"><strong>Closed loops, SON and analytics</strong><span>Closed control loops, self-organising network functions and management data analytics: how they work, how...</span></a><a href="network-digital-twin.html"><strong>Network digital twin</strong><span>How a network digital twin is managed in 3GPP: concept, jobs and states, what twins support and the phase 2...</span></a></div></section>
+    <nav class="pathnav" aria-label="Learning path"><a class="pn pn-prev" rel="prev" href="management.html"><span>Previous in path</span><strong>Management and automation</strong></a><a class="pn pn-next" rel="next" href="autonomous-networks.html"><span>Next in path</span><strong>Autonomous networks</strong></a></nav>
+    <section class="related" aria-label="Related pages"><h2 class="blk">Related pages</h2><div class="cards"><a href="autonomous-networks.html"><strong>Autonomous networks</strong><span>The automation building blocks in 3GPP: closed control loops, SON, analytics, intent and digital twins, and...</span></a><a href="closed-loops-sons-and-analytics.html"><strong>Closed loops, SON and analytics</strong><span>Closed control loops, self-organising network functions and management data analytics: how they work, how...</span></a><a href="network-digital-twin.html"><strong>Network digital twin</strong><span>How a network digital twin is managed in 3GPP: concept, jobs and states, what twins support and the phase 2...</span></a><a href="6g-ai-agents-and-services.html"><strong>6G AI agents and services</strong><span>The AI clause of the 6G use case study: AI and computing services, network and third-party AI agents, AI...</span></a></div></section>
+    <div class="ad ad-inline" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
   </main>
-  <aside>
-    <div class="side-card"><h4>On this page</h4><nav class="toc" id="toc"><a href="#sec-0">What "intent" means</a><a href="#sec-1">How a goal is expressed</a><a href="#sec-2">From intent to configuration</a><a href="#sec-3">The intent lifecycle</a><a href="#sec-4">Handling conflicts</a><a href="#sec-5">Typical use cases</a><a href="#sec-6">Why it matters</a><a href="#sec-7">Reference points (3GPP)</a><a href="#sec-8">In short</a></nav></div>
-    <div class="ad rail"><span class="ad-label">Advertisement</span></div>
-  </aside>
+  <aside aria-label="Page sidebar"><div class="side-card"><div class="side-sec toc-sec"><h4>On this page</h4><nav class="toc" id="toc"><a href="#sec-0">The concept</a><a href="#sec-1">What an intent contains</a><a href="#sec-2">Handling an intent</a><a href="#sec-3">Phase 4 study</a><a href="#sec-4">Intent in the 6G use case study</a><a href="#sec-5">In short</a><a href="#sec-6">Where to look in the specifications</a></nav></div><div class="side-sec"><h4>In this section</h4><nav class="sidelist" aria-label="Section pages"><a href="management.html">Management and automation</a><a href="intent-management.html" aria-current="page" class="cur">Intent-driven management</a><a href="autonomous-networks.html">Autonomous networks</a><a href="closed-loops-sons-and-analytics.html">Closed loops, SON and analytics</a><a href="network-digital-twin.html">Network digital twin</a><a href="sbma-management-architecture.html">SBMA management architecture</a><a href="network-resource-models.html">Network resource models</a><a href="provisioning-slices-onboarding.html">Provisioning, slices and onboarding</a><a href="performance-fault-and-trace.html">Performance, fault and trace</a></nav></div><div class="ad rail" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div></div></aside>
 </div>
 
-<footer class="site"><div class="inner">
-  <span>&copy; <span id="yr"></span> telcodex.io &middot; The 6G Standards &amp; Architecture Codex.</span>
-  <nav class="flinks">
-    <a href="articles.html">Articles</a><a href="about.html">About</a><a href="contact.html">Contact</a>
-    <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a>
-    <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>
-    <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>
-    <button type="button" id="ccSettings">Cookie settings</button>
-    <button type="button" id="ccDoNotSell">Do Not Sell or Share My Info</button>
-  </nav>
-</div></footer>
+<footer class="site"><div class="inner"><div class="fcol"><span>&copy; <span id="yr"></span> telcodex.io &middot; The 6G Standards &amp; Architecture Codex.</span><span class="fnote">3GPP is a trademark of its organizational partners. telcodex.io is independent and not endorsed by 3GPP.</span></div><nav class="flinks" aria-label="Footer"><a href="start-here.html">Start here</a><a href="topics.html">Topics</a><a href="a-z-index.html">A-Z</a><a href="spec-lookup.html">Spec lookup</a><a href="glossary.html">Glossary</a><a href="whats-new.html">What&#x27;s new</a><a href="about.html">About</a><a href="editorial-policy.html">Editorial policy</a><a href="contact.html">Contact</a><a href="policy.html?doc=privacy">Privacy Policy</a><a href="policy.html?doc=cookie">Cookie Policy</a><a href="policy.html?doc=terms">Terms &amp; Conditions</a><a href="site-map.html">Site map</a><button type="button" id="ccSettings">Cookie settings</button><button type="button" id="ccDoNotSell">Do Not Sell or Share My Info</button></nav></div></footer>
 
 <div class="cc-banner hidden" id="ccBanner" role="dialog" aria-live="polite" aria-label="Cookie consent"><div class="cc-inner">
   <div class="cc-text"><strong>We value your privacy</strong>We use strictly necessary cookies to make this site work. With your consent we would also use cookies for analytics and advertising (including Google AdSense). You can accept all, reject all non-essential cookies, or choose per category. See our <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>, <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>.</div>
@@ -109,8 +90,7 @@
   <div class="cc-modal-actions"><button type="button" class="btn btn-outline" id="ccModalReject">Reject all</button><button type="button" class="btn btn-primary" id="ccModalSave">Save choices</button></div>
 </div></div>
 
-<script>window.PAGE={md:"articles/intent-management.md"};</script>
+<script>window.PAGE={"md":"content/intent-management.md","slug":"intent-management","group":"management","kind":"explainer"};</script>
 <script src="assets/page.js"></script>
 </body>
 </html>
-

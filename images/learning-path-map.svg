@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" width="960" height="360" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">The telcodex.io learning path</title>
+<desc id="d">Five stages in a row: basics, system, intelligence and operations, specialised features and reference, each listing the sections it contains.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="360" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">The learning path</text>
+<text x="24" y="54" class="s" text-anchor="start">Read in order, or jump to the stage you need</text>
+<rect x="24.0" y="80" width="171.2" height="70" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="110" y="120" class="l" text-anchor="middle">A. Basics</text>
+<line x1="195.2" y1="115" x2="209.2" y2="115" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="24.0" y="170" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="110" y="186" class="l" text-anchor="middle">Start here</text>
+<rect x="24.0" y="198" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="110" y="214" class="l" text-anchor="middle">6G Foundations</text>
+<rect x="209.2" y="80" width="171.2" height="70" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="295" y="120" class="l" text-anchor="middle">B. System</text>
+<line x1="380.4" y1="115" x2="394.4" y2="115" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="209.2" y="170" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="295" y="186" class="l" text-anchor="middle">System Architecture</text>
+<rect x="209.2" y="198" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="295" y="214" class="l" text-anchor="middle">Radio Access Network</text>
+<rect x="209.2" y="226" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="295" y="242" class="l" text-anchor="middle">Core Network &amp; Exposure</text>
+<rect x="394.4" y="80" width="171.2" height="70" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="112" class="l" text-anchor="middle">C. Intelligence and</text>
+<text x="480" y="127" class="l" text-anchor="middle">operations</text>
+<line x1="565.5999999999999" y1="115" x2="579.5999999999999" y2="115" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="394.4" y="170" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="480" y="186" class="l" text-anchor="middle">AI &amp; Analytics</text>
+<rect x="394.4" y="198" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="480" y="214" class="l" text-anchor="middle">Management &amp; Automation</text>
+<rect x="394.4" y="226" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="480" y="242" class="l" text-anchor="middle">Energy &amp; Sustainability</text>
+<rect x="394.4" y="254" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="480" y="270" class="l" text-anchor="middle">Security &amp; Privacy</text>
+<rect x="394.4" y="282" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="480" y="298" class="l" text-anchor="middle">Charging</text>
+<rect x="579.5999999999999" y="80" width="171.2" height="70" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="665" y="120" class="l" text-anchor="middle">D. Specialised features</text>
+<line x1="750.8" y1="115" x2="764.8" y2="115" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="579.5999999999999" y="170" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="665" y="186" class="l" text-anchor="middle">Satellite &amp; NTN</text>
+<rect x="579.5999999999999" y="198" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="665" y="214" class="l" text-anchor="middle">Sensing &amp; Positioning</text>
+<rect x="579.5999999999999" y="226" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="665" y="242" class="l" text-anchor="middle">IoT &amp; Ambient IoT</text>
+<rect x="579.5999999999999" y="254" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="665" y="270" class="l" text-anchor="middle">IMS, Voice &amp; Messaging</text>
+<rect x="579.5999999999999" y="282" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="665" y="291" class="l" text-anchor="middle">Verticals &amp; Public</text>
+<text x="665" y="306" class="l" text-anchor="middle">Safety</text>
+<rect x="579.5999999999999" y="310" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="665" y="326" class="l" text-anchor="middle">Media, XR &amp; Codecs</text>
+<rect x="764.8" y="80" width="171.2" height="70" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="850" y="120" class="l" text-anchor="middle">E. Reference</text>
+<rect x="764.8" y="170" width="171.2" height="24" rx="9" fill="#0e1526" stroke="#223049" stroke-width="1.4"/>
+<text x="850" y="186" class="l" text-anchor="middle">Reference</text>
+</svg>

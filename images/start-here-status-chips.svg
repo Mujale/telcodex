@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">How to read the status labels</title>
+<desc id="d">Six status labels used on telcodex.io pages, from study report to unconfirmed, each with a one-line meaning.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="300" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">How to read the status labels</text>
+<text x="24" y="54" class="s" text-anchor="start">Every page says what kind of material it explains</text>
+<rect x="24.0" y="72" width="294.6666666666667" height="84" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="171" y="104" class="l" text-anchor="middle">Study</text>
+<text x="171" y="120" class="s" text-anchor="middle">Technical report. Findings are informative,</text>
+<text x="171" y="134" class="s" text-anchor="middle">not yet requirements.</text>
+<rect x="332.6666666666667" y="72" width="294.6666666666667" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="104" class="l" text-anchor="middle">Normative</text>
+<text x="480" y="120" class="s" text-anchor="middle">Technical specification that defines</text>
+<text x="480" y="134" class="s" text-anchor="middle">behaviour or limits.</text>
+<rect x="641.3333333333334" y="72" width="294.6666666666667" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="789" y="104" class="l" text-anchor="middle">Stage 1</text>
+<text x="789" y="120" class="s" text-anchor="middle">Service requirements written from the user</text>
+<text x="789" y="134" class="s" text-anchor="middle">viewpoint.</text>
+<rect x="24.0" y="170" width="294.6666666666667" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="171" y="202" class="l" text-anchor="middle">Baseline</text>
+<text x="171" y="218" class="s" text-anchor="middle">5G and 5G-Advanced content that the 6G</text>
+<text x="171" y="232" class="s" text-anchor="middle">studies start from.</text>
+<rect x="332.6666666666667" y="170" width="294.6666666666667" height="84" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="202" class="l" text-anchor="middle">Legacy</text>
+<text x="480" y="218" class="s" text-anchor="middle">4G, 3G-era or IMS material that is still</text>
+<text x="480" y="232" class="s" text-anchor="middle">maintained.</text>
+<rect x="641.3333333333334" y="170" width="294.6666666666667" height="84" rx="9" fill="#2a2210" stroke="#fbbf24" stroke-width="1.4"/>
+<text x="789" y="202" class="l" text-anchor="middle">Unconfirmed</text>
+<text x="789" y="218" class="s" text-anchor="middle">The supplied sources do not settle this</text>
+<text x="789" y="232" class="s" text-anchor="middle">point.</text>
+</svg>

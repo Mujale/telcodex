@@ -1,0 +1,483 @@
+##### 28.537 (1 files, 13020 bytes)
+
+# 3GPP TS 28.537 V20.2.0 (2026-09) - Management and orchestration; Management capabilities
+
+## Feature Index
+
+- Heartbeat (clause 4)
+- Discovery of Management Services via MnS Registry (clause 5)
+- Producing and Reporting Management Data (clause 6.1)
+- Coordinating and Storing Management Data (clauses 6.2, 6.3)
+- Managing External Management Data (clause 6.4)
+- Discovery of Management Data (clause 6.5)
+- File Management: transfer, retrieval, push, download (clause 7)
+- Notification Support and Reliable Notification Transfer (clause 8)
+
+## Scope
+
+The specification defines use cases, requirements, solutions and procedures for five management capabilities of 5G networks: heartbeat, discovery of management services, managing management data, file management and notification support (clause 1). Stage 2 solutions reference TS 28.532 (generic provisioning MnS) and TS 28.622 (generic NRM IS). Stage 3 solutions reference RESTful HTTP (OpenAPI) and YANG/NETCONF definitions in TS 28.532 and TS 28.623.
+
+## Heartbeat (clause 4)
+
+Communication between MnS producers and consumers is monitored so th
+
+##### 28.884 (1 files, 12355 bytes)
+
+# 3GPP TR 28.884 (Release 20) - Study on Service Based Management Architecture (SBMA) enhancements for 5G-Advanced
+
+## Feature Index
+
+- Message bus principles in SBMA (clause 4.3)
+- Use case 1: Integration of SBMA with 5GC and 5G access network architecture (clause 5.1)
+- Use case 2: Management data streaming based on message bus (clause 5.2)
+- Use case 3: Historical alarms (clause 5.3)
+- Use case 4: Software management for 5G PNFs (clause 5.4, Annex A)
+- Use case 5: Inventory management for 5G (clause 5.5)
+- Use case 6: Merge operation (clause 5.6)
+- Use case 7: MnS selection in distributed deployments (clause 5.7)
+- Use case 8: Clarification on MnSAgent (clause 5.8)
+- Use case 9: Management and orchestration model separate from NRM (clause 5.9)
+- Use case 10: Multiple release support (clause 5.10)
+- Use case 11: PNF equipment modelling (clause 5.11)
+- Use case 12: OpenAPI wrapped YANG data (clause 5.12)
+- Use case 13: Actions in NRM (clause 5.13)
+- Conclusions and recommendations (clause 6)
+- Message bus implementation example (Annex B)
+
+## Scope and Background (clauses 1, 4)
+
+- St
+
+##### 28.887 (1 files, 7245 bytes)
+
+# 3GPP TR 28.887 V20.0.0 (2026-06) - Study on Data management phase 3
+
+## Feature Index
+
+- Study scope: management of management data (clause 1)
+- Time information for external management data, Use Case#1-1 (clauses 4.1, 5.1)
+- Access control for performance metrics in MSAC, Use Case#2-1 (clauses 4.2, 5.2)
+- Granularity period derivation in ManagementDataCollection, Use Case#3-1 (clauses 4.3.1, 5.3.1)
+- Clarification of the condition attribute in ManagementDataCollection, Use Case#3-2 (clauses 4.3.2, 5.3.2)
+- Clarification of supportedDataScope and mnsScope in MgmtDataInfo, Use Case#3-3 (clauses 4.3.3, 5.3.3)
+
+## Study Scope (Introduction, clause 1)
+
+Management data underpins OAM functions such as automation, optimisation and service assurance. This Technical Report studies enhancements to existing data discovery, collection, storage and access capabilities, and identifies new ones for 5G-Advanced. It targets interoperability, flexibility and secure handling. The references are mainly TS 28.622 (Generic NRM IS), TS 28.319 (access control for management services), TS 28.623 (SS defini
+
+##### 28.869 (1 files, 13863 bytes)
+
+# 3GPP TR 28.869 V20.0.0 (2025-12) - Study on cloud aspects of management and orchestration (Release 20)
+
+## Feature Index
+
+- Cloud-native Concepts and NF Deployment Terminology (clause 4)
+- Cloud-native Design Principles and Cloud Deployment Types (clauses 4.4, 4.5)
+- VNF Generic OAM Functions: Configuration Management (clause 5.1.1)
+- VNF Generic OAM Functions: Policy Management (clause 5.1.2)
+- VNF Generic OAM Functions: Traffic Management (clause 5.1.3)
+- VNF Generic OAM Functions: Upgrade (clause 5.1.4)
+- Relationship between SBMA, VNF Generic OAM Functions and NFV-MANO (clause 5.1.5)
+- LCM of NF Deployment via Deployment Management Reference Point (clauses 5.2.1, 5.2.3 to 5.2.6)
+- Management Data Streaming for Cloud-native NF Deployments (clause 5.2.2)
+- Observability for Cloud-native Network Functions (clause 5.2.7)
+- Placement of Cloud-native NFs (clause 5.3)
+- Conclusions and Recommendations (clause 6)
+- Example Implementations (Annexes A to H)
+
+## Scope (clause 1)
+
+The study covers cloud aspects of management and orchestration of the 5GS: use of ETSI VNF generic OAM functio
+
+##### 28.541 (3 files, 54294 bytes)
+
+# 3GPP TS 28.541 V20.4.1 (2026-10) - Management and orchestration; 5G Network Resource Model (NRM); Stage 2 and stage 3 (Release 20)
+
+Note: this document part contains only the cover page, copyright notice and table of contents (Foreword to Annex U). The feature list below is derived from the table of contents headings; clause bodies are in other split parts.
+
+## Feature Index
+
+- Information model definitions for NR NRM (clause 4)
+- Information model definitions for 5GC NRM (clause 5)
+- Information model definitions for SBA support of IMS (clause 5A)
+- Information model definitions for network slice NRM (clause 6)
+- Solution Set definitions: OpenAPI and YANG (clause 7)
+- Cell state handling (Annex A)
+- NetworkSlice and NetworkSliceSubnet state handling (Annex B)
+- GSMA GST, ServiceProfile and SliceProfile relation (Annex L, Annex P)
+- Managed NF Service state handling (Annex M)
+- QoS model usage for NG-RAN (Annex O)
+- PlantUML source for NRM diagrams (Annex Q)
+- Summary of management support to 5GC and RAN features (Annex T)
+
+## NR NRM (clause 4)
+
+Structure: imported and associated i
+
+##### 28.622 (1 files, 24518 bytes)
+
+# 3GPP TS 28.622 V20.4.0 (2026-09) - Generic Network Resource Model (NRM) Integration Reference Point (IRP); Information Service (IS)
+
+Note: large attribute-property tables (clause 4.4.1) and PlantUML annexes are summarised from captions, headers and sample rows. Prose, class definitions and constraints were read in full.
+
+## Feature Index
+
+- Generic NRM containment and naming (clauses 4.2, 4.3.1 to 4.3.11)
+- MnS Agent for Service Based Management Architecture (clause 4.3.2a)
+- Vendor specific data container (clause 4.3.9)
+- Links and reference-point end points (clauses 4.3.10, 4.3.11)
+- Notification subscription control (clause 4.3.22)
+- Heartbeat control (clause 4.3.21)
+- Notification list for lost notifications (clauses 4.3.81, 4.3.82)
+- Supported notifications capability (clause 4.3.61)
+- Performance metric jobs (clauses 4.3.31 to 4.3.33)
+- Threshold monitoring (clauses 4.3.16, 4.3.34)
+- Trace, MDT, RLF/RCEF/RRC report and 5GC UE measurement jobs (clauses 4.3.30, 4.3.35 to 4.3.40, 4.3.57 to 4.3.60, 4.3.67, 4.3.76, 4.3.80, 4.3.84)
+- QoE Measurement Collection job (clause 4.3.54)
+-
+
+##### 28.658 (1 files, 9616 bytes)
+
+# 3GPP TS 28.658 V20.0.0 (2026-09) - E-UTRAN Network Resource Model (NRM) IRP; Information Service (IS)
+
+Note: large attribute tables summarised from captions, headers and sample rows; the full attribute-property table (clause 4.4.1) was read but is condensed here by group.
+
+## Feature Index
+
+- Protocol-neutral E-UTRAN and ng-eNB network resource model (clauses 1, 4.1, 4.2)
+- eNB and ng-eNB function management (ENBFunction, ExternalENBFunction; clauses 4.3.1, 4.3.2)
+- E-UTRAN generic, FDD and TDD cell models and external cells (clauses 4.3.3 to 4.3.8)
+- Neighbour cell relations and frequency relations (clauses 4.3.9, 4.3.11, 4.3.27, 4.3.28)
+- ANR and X2 allow/block list control (clauses 4.3.1, 4.4.1)
+- MBMS: MCE, MBSFN area and M2/M3 links (clauses 4.3.12 to 4.3.15)
+- Relay Node and Donor eNB modelling (clauses 4.3.16 to 4.3.18)
+- Cell Outage Compensation information and notifications (clause 4.3.19, Annex A)
+- QCI to DSCP mapping (clause 4.3.20)
+- NM-centralized SON cell parameters (clause 4.3.21)
+- LWA/LWIP and WLAN mobility set management (clauses 4.3.22 to 4.3.25)
+- IoT-NTN suppo
+
+##### 28.657 (1 files, 3678 bytes)
+
+# 3GPP TS 28.657 V20.0.0 (2026-09)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Telecommunication management; Evolved Universal Terrestrial Radio Access Network (E-UTRAN) Network Resource Model (NRM) Integration Reference Point (IRP); Requirements (Release 20)
+
+---
+
+## Document Overview
+
+TS 28.657 is the requirements specification of the E-UTRAN NRM IRP family. It sits alongside TS 28.658 (Information Service) and TS 28.659 (Solution Set definitions) as listed in the Introduction. It is a short, requirements-only document and defines no information model or protocol itself.
+
+## Scope (clause 1)
+
+The document defines, in addition to the requirements in TS 32.101, TS 32.102 and TS 32.600, the requirements for the E-UTRAN and ng-eNB Network Resource Model (NRM) (clause 1).
+
+## Definitions and Abbreviations (clause 3)
+
+- Terms and abbreviations come from TS 32.150, TS 32.101, TS 32.102 and TS 21.905. Terms defined in this document take precedence (clauses 3.1, 3.2).
+- ng-eNB is defined in TS 38.300 (clause 3.
+
+##### 28.540 (1 files, 8614 bytes)
+
+# 3GPP TS 28.540 (Release 20, change history up to version 20.4.0)
+**Technical Specification**
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Management and orchestration; 5G Network Resource Model (NRM); Stage 1
+---
+## Document Overview
+TS 28.540 specifies stage 1 requirements for the Network Resource Model (NRM) of NR, NG-RAN, the 5G Core (5GC) and network slicing. Clause 4 gives concepts and background for each management area, and clause 5 lists labelled requirements (REQ-...) for each area.
+
+## Scope and Applicability (clause 1)
+The NRM requirements support management of:
+- 5G radio access network functions and features, covering the NR connectivity options of TS 37.340 and the NG-RAN architecture options of TS 38.401.
+- 5GC network functions and features defined in TS 23.501.
+- Network slices and network slice subnets.
+
+## Features and Functional Capabilities
+
+### 1. NG-RAN management (clauses 4.1, 5.1)
+- NG-RAN nodes are gNBs or ng-eNBs connected to 5GC. A gNB can be unsplit, or split into gNB-CU and gNB-DU(s), or into gNB-CU-CP,
+
+##### 32.156 (1 files, 16292 bytes)
+
+# 3GPP TS 32.156 V20.2.0 (2026-09) - Telecommunication management; Fixed Mobile Convergence (FMC) Model repertoire
+
+## Feature Index
+
+- FMC Model Repertoire scope and requirements (clauses 1, 4)
+- Naming rules for IOCs, attributes and attribute fields (clauses 5.1a, 5.2.1.3, 5.3.2.3, Annex G)
+- Attribute model element and attribute properties (clause 5.2.1, Annex B)
+- Association, aggregation, composition, generalization, dependency, comment (clauses 5.2.2 to 5.2.7)
+- Multiplicity and role / role-attribute (clauses 5.2.8, 5.2.9)
+- Xor constraint and choice stereotype (clauses 5.2.10, 5.3.6)
+- LifecycleStatus and deprecation procedure (clause 5.2.11)
+- Actions (clause 5.2.12)
+- Stereotypes: ProxyClass, InformationObjectClass, names, dataType, enumeration (clauses 5.3.1 to 5.3.5)
+- Association class, abstract class, predefined data types (clause 5.4)
+- Support qualifiers (clause 6)
+- UML diagram requirements (clause 7)
+- Intervening class design pattern (Annex C)
+- SupportIOC stereotype (Annexes E, F)
+- Optional-to-support vs optional-to-use (Annex H)
+
+## Scope and Requirements
+
+The sp
+
+##### 28.531 (1 files, 23296 bytes)
+
+# 3GPP TS 28.531 V20.1.0 (2026-06) - Management and orchestration; Provisioning
+
+## Feature Index
+
+- Network Slice Instance (NSI) and NSSI Provisioning Lifecycle (clause 4)
+- Network Slice and Slice Subnet Information Models (clauses 4.2-4.4)
+- NSI Allocation, Deallocation, Modification (clauses 5.1.1, 5.1.3, 5.1.9, 7.2, 7.4, 7.6)
+- NSSI Allocation, Deallocation, Modification (clauses 5.1.2, 5.1.4, 5.1.12, 7.3, 7.5, 7.7)
+- NSI and NSSI Activation / Deactivation (clauses 5.1.7, 5.1.8, 5.1.10, 5.1.11, 7.18-7.21)
+- Network Slice and Slice Subnet Feasibility Check and Reservation (clauses 5.1.6, 5.1.21, 7.13, 7.14)
+- NSSI Information, Capability and Management Data Retrieval (clauses 5.1.5, 5.1.14, 5.1.26, 7.8)
+- NSSI Configuration and Priority Management (clauses 5.1.13, 5.1.23)
+- NF Provisioning: Creation, Configuration, Modification, Deletion (clauses 5.1.17, 5.1.18, 7.10-7.12)
+- Sub-network Provisioning via ETSI NFV-MANO and NS Priority (clauses 5.1.19, 5.1.20, 5.1.24, 7.17)
+- Transport Network Coordination (clause 7.9)
+- IAB-node and WAB-node Location-based Configuration (clauses 5.
+
+##### 28.532 (1 files, 23184 bytes)
+
+# 3GPP TS 28.532 V20.2.0 (2026-09) - Management and orchestration; Generic management services (Release 20)
+
+Note: Large parameter tables, the XML schema (measData.xsd, clause 12.3.2.4) and the change history (Annex C) are summarised from captions, headers and sample rows. The OpenAPI YAML files of Annex A are not reproduced in the document; they are referenced to 3GPP Forge.
+
+## Feature Index
+
+- Common notification header parameters (clause 11.0.2)
+- Generic provisioning management service: CRUD operations (clause 11.1.1.1 - 11.1.1.4a)
+- Provisioning notifications (clause 11.1.1.7 - 11.1.1.13)
+- Actions on managed objects (clause 11.1.1.14)
+- Performance assurance: threshold crossing notification (clause 11.3.1.3)
+- Performance data file content and naming convention (clause 11.3.2.1)
+- Heartbeat notification (clause 11.4)
+- Streaming data reporting service (clause 11.5)
+- File data reporting service (clause 11.6)
+- Message bus data reporting service (clause 11.7)
+- Stage 3 RESTful HTTP solution set for provisioning (clause 12.1.1)
+- Integration with ONAP VES (clauses 12.1.2, 12.4.2
+
+##### 28.314 (1 files, 9678 bytes)
+
+# 3GPP TS 28.314 V20.1.0 (2026-09) - Management and orchestration; Plug and connect; Concepts and requirements (Release 20)
+
+## Feature Index
+
+- Plug and Connect (PnC) Concept (clause 4.1)
+- PnC Network Scenarios: Non-Secure Operator Network and External Network (clause 4.1.2)
+- PnC Security Aspects: Root Certificate Acquisition, CA and OAM SeGW Deployment (clause 4.1.3)
+- PnC Business Level Requirements (clause 5.1)
+- PnC Use Case: Automated NE Connection to SCS (clause 6.1.1)
+- IAB-node Connection to Management System (clause 6.1.2)
+- WAB-node Connection to Management System (clause 6.1.3)
+- Specification Level Requirements (clause 6.2)
+
+## Scope
+
+The specification defines concepts, use cases and requirements for Plug and Connect NE in 3GPP systems (clause 1). It belongs to a TS family with TS 28.315 (procedure flows) and TS 28.316 (data formats). Plug and Connect is the procedure by which a NE obtains basic connectivity information after power-up and connects to its management system (clause 3.1). The Software and Configuration Server (SCS) provides software and configuration func
+
+##### 28.315 (1 files, 6644 bytes)
+
+# 3GPP TS 28.315 V20.0.0
+**Technical Specification**
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Management and orchestration; Plug and Connect; Procedure flows (Release 20)
+---
+
+## Document Overview
+TS 28.315 is one of three Plug and Connect (PnC) specifications. TS 28.314 covers concepts and requirements, TS 28.315 (this document) covers procedure flows, and TS 28.316 covers data formats (Introduction). PnC lets a newly powered-up network element (NE) obtain IP configuration, certificates, a secure connection and software/configuration with no manual set-up.
+
+## Scope and References (clauses 1 and 2)
+The document specifies procedure flows for Plug and Connect NE in 3GPP systems. Key references are TS 28.314 (concepts and requirements), TS 28.316 (data formats, including FQDN and DHCP formats) and TS 28.532 (generic management services).
+
+## Functional Architecture and Elements (clause 4)
+The architecture is defined in TS 28.314 clause 4.1.2. It covers an NE connecting to the Secure Operator Network via an External Network or a Non-
+
+##### 28.319 (1 files, 8651 bytes)
+
+# 3GPP TS 28.319 V20.0.0 (2026-09) - Management and orchestration; Access control for management services (Release 20)
+
+## Feature Index
+
+- Role-Based Access Control for Management Services (clauses 4, 5)
+- Access Control Entities and Authentication/Authorization Flow (clause 4, clause 6)
+- Identity Information Model (clause 7.3.1)
+- Role Information Model (clause 7.3.2)
+- AccessRule Information Model (clause 7.3.3)
+- Notification Access Control (clause 7.3.4, REQ-MSAC-06)
+- Attribute Properties (clause 7.4.1)
+- RESTful HTTP Solution Set (Annex A.1)
+- NETCONF/YANG Solution Set (Annex A.2)
+
+## Scope
+
+The specification defines access control for management services (clause 1). It specifies the information model used to configure access control rules into the system (clause 7.0). Stage 2 relaxes NRM rules: no name-containment and no naming attribute in the object definitions.
+
+## Role-Based Access Control for Management Services (clauses 4, 5)
+
+- Motivation: management systems must handle growing numbers of human users, machine users and resources, with access applied on a need-to-know 
+
+##### 28.550 (1 files, 19315 bytes)
+
+# 3GPP TS 28.550 V20.0.0 (2026-09) - Management and orchestration; Performance assurance
+
+## Feature Index
+
+- Performance Assurance Scope and PM Service Overview (clauses 1, 4.1, 4.3)
+- Management Data Analytics (clauses 4.2, 5.1.5, 5.2.13)
+- NF Measurement Job Control Service (clauses 5.1.1.1, 5.2.1)
+- NSSI, NSI and Network/Sub-network Measurement Job Control Services (clauses 5.1.2.1, 5.1.3.1, 5.1.4.1, 5.2.4, 5.2.7, 5.2.10)
+- Performance Data File Reporting Services (clauses 5.1.x.2, 5.2.2, 5.2.5, 5.2.8, 5.2.11, 7.2)
+- Performance Data Streaming Services (clauses 5.1.x.3, 5.2.3, 5.2.6, 5.2.9, 5.2.12, 7.3, Annexes C, D, G, I)
+- Performance Threshold Monitoring (clauses 5.1.1.4, 5.1.2.4, 5.1.3.4, 5.2.14, 7.4, Annex F)
+- KPI Job Control MnS (clauses 5.1.6, 5.2.15, 7.5)
+- Performance Management for Multiple Tenants / NSaaS (clauses 4.4, 5.1.7, 5.2.16)
+- Measurement Job Operations: createMeasurementJob, stopMeasurementJob, listMeasurementJobs (clause 6)
+- Configurable Performance Measurement Control (clause 7.6)
+- RESTful HTTP Solution Set for Measurement Job Control (clause 8, Annex E)
+
+##### 28.552 (1 files, 13950 bytes)
+
+# 3GPP TS 28.552 V20.4.0 (2026-09) - Management and orchestration; 5G performance measurements
+
+Note: This specification is very large (about 1.2 MB across 19 chunks, with hundreds of near-identical measurement definitions). Clauses 1-4 (naming concepts), the structure of each measurement definition, and representative definitions from clauses 5.1, 5.18-5.20 and 6.2 were read in full. The remaining measurement definitions are summarised from clause titles and sampled definitions, not transcribed.
+
+## Feature Index
+
+- Scope: 5G NF and network slicing performance measurements (clause 1)
+- Measurement families (clause 3.3)
+- Performance indicators for NF, slice subnet, slice and tenant (clause 4.1)
+- Subcounter naming (clause 4.1a)
+- Filters and filter naming (clause 4.2)
+- Measurement type naming and measurement results (clauses 4.3, 4.4)
+- gNB measurements, all deployment scenarios (clause 5.1.1)
+- gNB measurements, non-split and split deployments (clauses 5.1.2, 5.1.3)
+- NSOEU measurements (clause 5.1.4)
+- AMF, SMF, UPF measurements (clauses 5.2, 5.3, 5.4)
+- PCF, UDM, common NF measu
+
+##### 28.554 (1 files, 9043 bytes)
+
+# 3GPP TS 28.554 V20.3.0 (2026-09)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects
+Management and orchestration; 5G end to end Key Performance Indicators (KPI) (Release 20)
+
+---
+
+Note: large parameter/reference tables summarised from captions, headers and sample rows. KPI formulas and per-KPI sub-clauses were sampled, not transcribed. Clause 6 KPI definitions were read in full for clauses 6.2.1 to 6.2.20, 6.3.1.1 to 6.3.1.3, 6.5.2, 6.6 and 6.7.1 to 6.7.2.2. Others were read through their descriptions and measurement fields.
+
+## Document Overview
+
+TS 28.554 defines end-to-end Key Performance Indicators (KPIs) for the 5G network and network slicing (clause 1). KPIs are built from the performance measurements in TS 28.552 and reported against managed objects. The document sets out the KPI categories and a common definition template, then lists the KPIs by category. Annex A gives use cases that motivate the KPIs.
+
+## Scope and Applicability (clause 1)
+
+- End-to-end KPIs for the 5G network and for network slicing.
+
+##### 28.558 (1 files, 9173 bytes)
+
+# 3GPP TS 28.558 V20.0.0 (2026-09) - Management and orchestration; UE level measurements for 5G system (Release 20)
+
+## Feature Index
+
+- UE Level Measurement Concept and Purpose (clause 4)
+- UE Level Measurement Collection and Reporting via TraceJob/MDT (clause 5, 6.1)
+- UPF Packet Delay Measurements via QoS Monitoring (clause 6.2.2.1)
+- UPF Available Bitrate Measurements (clause 6.2.2.2)
+- gNB Packet Delay Measurements (clause 6.3.1.1)
+- gNB Packet Loss Measurements (clauses 6.3.1.2, 6.3.1.3, 6.3.1.7)
+- UE Throughput Measurements (clause 6.3.1.4)
+- UE Data Volume Measurements (clause 6.3.1.5)
+- UE Packet Drop Rate Measurements (clause 6.3.1.6)
+- Measurement Definition Template (Annex A)
+
+## UE Level Measurement Concept and Purpose (clause 4)
+
+- UE level measurements are per UE, in addition to traditional performance measurements aggregated per measured object such as a cell.
+- They are required to support AI/ML for NG-RAN and NWDAF analytics.
+- They are produced by a 5GC network function or NG-RAN node for a particular UE and provided by the MnS producer to authorized consumer(s).
+
+
+
+##### 28.111 (1 files, 14094 bytes)
+
+# 3GPP TS 28.111 V20.0.0 (2026-09) - Management and orchestration; Fault Management (FM)
+
+Note: Annex B probable-cause tables (B.1 to B.4) summarised from captions, headers and sample rows.
+
+## Feature Index
+
+- Service Based Fault Management MnS (clauses 1, 4, 6.2)
+- FM Requirements (clause 5)
+- Solution Components (clause 6.1)
+- Alarm Records and Alarm Types (clauses 6.3, 7.3.1)
+- Alarm Identification (clause 6.4)
+- Alarm Lists (clauses 6.5, 7.3.2)
+- Alarm Retrieval and Filtering (clause 6.6, A.1.4)
+- Alarm Acknowledgement (clauses 6.7, 8.8)
+- Alarm Clearing, ADAC and ADMC (clause 6.8)
+- Alarm Commenting (clauses 6.9, 7.3.3, 8.9)
+- Alarm Correlation (clauses 6.10, 7.3.4, 8.7)
+- Reliability of Alarm Lists (clauses 6.11, 8.5, 8.10)
+- Alarm Notifications (clauses 6.12, 8)
+- Alarm List States (clause 6.13)
+- Alarm Record Life Cycle (clause 6.14)
+- Threshold Crossing Information (clauses 7.3.5 to 7.3.7)
+- Alarm History and Export (clauses 6.15, 6.16, 7.3.8)
+- Solution Sets: REST, ONAP VES, NETCONF/YANG (Annex A)
+- Probable Causes (Annex B)
+
+## Service Based Fault Management MnS
+
+TS 28.11
+
+##### 32.422 (1 files, 27308 bytes)
+
+# 3GPP TS 32.422 V20.3.0 (2026-09) - Telecommunication management; Subscriber and equipment trace; Trace control and configuration management (Release 20)
+
+Note: large parameter/bitmap and triggering-event tables (clauses 5.1, 5.4, 5.5, 5.10.3) are summarised from captions, headers and sample rows. Annex D (change history) was not summarised.
+
+## Feature Index
+
+- Scope: Trace, MDT, RLF, RCEF, RRC reporting and 5GC UE level measurements (clauses 1, 3)
+- Management-based Trace and MDT activation (clause 4.1.1)
+- Signalling-based Trace activation across UMTS, EPS and 5GS (clause 4.1.2)
+- Signalling-based and management-based MDT activation (clauses 4.1.1.x, 4.1.2.12 to 4.1.2.17)
+- Continuous MDT (C-MDT) (clauses 4.1.1.9.4, 4.1.1.9.5)
+- 5GC UE level measurements collection (clauses 4.1.1.10, 4.1.2.18)
+- Service Level Tracing for IMS (clauses 4.1.2.9, 4.1.4.6, 4.2.3.5, 4.2.5.5)
+- Trace Session deactivation (clauses 4.1.3, 4.1.4)
+- MDT trace selection conditions (clause 4.1.5)
+- Trace Recording Session start/stop triggering (clause 4.2)
+- RLF, RCEF and RRC reporting (clauses 4.3, 4.8, 4.11
+
+##### 32.423 (1 files, 11794 bytes)
+
+# 3GPP TS 32.423 V20.1.0 (2026-09) - Telecommunication management; Subscriber and equipment trace; Trace data definition and management (Release 20)
+
+Note: large per-NE trace record tables summarised from captions, headers, sample rows and surrounding prose; individual IE rows are not transcribed.
+
+## Feature Index
+
+- Scope: trace, MDT and 5GC UE level measurement data definition (clause 1)
+- Levels of detail: Minimum, Medium, Maximum (clause 3.1, 4.1)
+- Trace record content template and M/O/X/CM classification (clause 4.1)
+- Core-network trace records: MSC Server, MGW, SGSN, GGSN, HSS, BM-SC, PGW, MME, SGW, EIR (clauses 4.2-4.15)
+- 5GC NF trace records: AMF, SMF, PCF, AUSF, NEF, NRF, NSSF, UDM, UPF, SMSF, AF (clauses 4.18-4.28)
+- RAN trace records: UTRAN, E-UTRAN, gNB-CU-CP, gNB-CU-UP, gNB-DU, ng-eNB (clauses 4.6, 4.13, 4.30-4.33)
+- MDT trace records for LTE, UMTS and NR (clauses 4.16, 4.17, 4.34)
+- 5GC UE level measurement trace record (clause 4.35)
+- GPB / streaming trace record format: header, payload (clause 5.2.1-5.2.3)
+- Trace administrative messages (clause 5.2.4)
+- Streaming

@@ -1,0 +1,273 @@
+======== 26.114 36073
+# 3GPP TS 26.114 V20.1.1 (2026-09) - IMS; Multimedia Telephony; Media handling and interaction (Release 20)
+
+Note: Normative clauses 1-19 and the normative annexes G, L, S, W, Y and AC were read from the spec text. Large management-object leaf definitions, SDP example tables, QoS profile tables (Annex E), b=AS computation annexes (K, N, Q, Z), XML schemas and IANA registration annexes were summarised from headings, captions and sample content only.
+
+## Feature Index
+
+- MTSI system and client architecture (clause 4)
+- Speech, video, real-time text and still image codec requirements (clause 5)
+- SDP offer/answer media configuration (clause 6.2)
+- RTP profile negotiation with SDPCapNeg (clause 6.2.1a)
+- Bandwidth negotiation, b=AS and a=bw-info (clauses 6.2.5, 19)
+- Negotiated QoS alignment and 3gpp-qos-hint (clause 6.2.7)
+- Video extensions: CVO, ROI, RTP retransmission, FEC (clauses 6.2.3, 7.3.7, 7.4.5-7.4.7)
+- Delay Budget Information signalling (clauses 6.2.8, 7.3.8, Annex V)
+- ANBR access network bitrate recommendation (clauses 6.2.9, 10.7)
+- Data channel (DCMTSI) with bootstrap and application data channels (clauses 6.2.10, 6.2.12, 6.2.13)
+- RTP/RTCP data transport and Reduced-Size RTCP (clause 7)
+- Media flow, packetization and bit-rate control (clause 7.5)
+- Jitter buffer management (clause 8)
+- Packet-loss handling (clause 9)
+- Media adaptation: speech RTCP-APP, video TMMBR, ECN (clause 10)
+- Inter-working with CS, PSTN, IP networks and MGW behaviour (clause 12)
+- Supplementary services media handling (clause 14)
+- Management objects: network preference, QoE, media adaptation (clauses 15-17)
+- Quality of Experience metrics and QMC (clause 16)
+- MTSI client using fixed access (clause 18)
+- DTMF events (Annex G)
+- Facsimile over IP (Annex L)
+- Multi-party conference media handling, MSMTSI (Annex S)
+- CHEM error robustness (Annex W)
+- ITT4RT immersive teleconferencing (Annex Y)
+- AI/ML assisted media processing (Annex AC)
+
+## Scope and System Architecture
+
+Clause 1 defines a client for Multimedia Telephony Service for IMS (MTSI) that supports conversational speech (including DTMF), video and text over RTP, plus flexible data channel handling. The goal is a user experience equal to or better than circuit-switched conversational services using the same network resources. The spec covers signalling, transport, jitter buffer management, packet-loss handling, adaptation and interactivity such as adding or dropping media.
+
+- **System (clause 4.1)**: CSCF routes control-plane signalling. Application Servers may provide supplementary services such as hold, forwarding and multiparty. The spec scopes the media path only.
+- **Client (clause 4.2)**: Covers medi
+--- more headings:
+## Media Components and Codecs (clause 5)
+### Speech (clause 5.2.1)
+### Video (clause 5.2.2)
+### Real-time text and still images (clauses 5.2.3, 5.2.4)
+## SDP Media Configuration (clause 6)
+### General and RTP profile negotiation (clauses 6.1, 6.2.1, 6.2.1a)
+### ECN (clauses 6.1, 6.2.2.1, 6.2.3.2, 7.5.4)
+### Speech SDP offers and answers (clauses 6.2.2.2, 6.2.2.3)
+### Video SDP (clauses 6.2.3.1 to 6.2.3.6)
+### Text, synchronization and still images (clauses 6.2.4, 6.2.6, 6.2.11)
+### Bandwidth negotiation (clauses 6.2.5, 19)
+### Negotiated QoS (clause 6.2.7)
+### Other SDP attributes
+### Data channel (clause 6.2.10)
+### Session control (clause 6.3)
+## Data Transport (clause 7)
+### Payload formats (clause 7.4)
+### Media flow (clause 7.5)
+## Jitter Buffer Management (clause 8)
+## Packet-Loss Handling (clause 9)
+## Adaptation (clause 10)
+### Speech (clauses 10.2.x)
+### Video (clause 10.3)
+### ANBR (clause 10.7)
+## Inter-working (clause 12)
+## MSRP Media and Supplementary Services (clauses 13a, 14)
+## Management Objects (clauses 15, 16.3, 17)
+## Quality of Experience (clause 16)
+## MTSI Client in Terminal Using Fixed Access (clause 18)
+## Annex G: DTMF Events
+## Annex L: Facsimile over IP
+## Annex S: Multi-party Multimedia Conference Media Handling (MSMTSI)
+## Annex W: Coverage and Handoff Enhancements using Multimedia Error Robustness (CHEM)
+## Annex Y: Immersive Teleconferencing and Telepresence for Remote Terminals (ITT4RT)
+## Annex AC: AI/ML Assisted Media Processing
+## Informative Annexes
+======== 23.392 19118
+# 3GPP TS 23.392 V20.1.0 (2026-09) - Application enablement aspects for MMTel
+
+## Feature Index
+
+- MMTel Enabler overview and scope (clauses 1, 4)
+- Architectural requirements (clause 5)
+- MMTel Enabler architecture, functional entities and reference points (clause 6)
+- Identities: APPID and MMTECID (clause 7)
+- DC application and profile management on the MMTel Enabler Server (clauses 8.2.2 to 8.2.5)
+- DC application and profile management on DCAR (clauses 8.2.6 to 8.2.8)
+- DC application profile download to the UE (clause 8.3.2)
+- DC application profile update on the UE (clause 8.3.3)
+- DC application list search (clause 8.3.4)
+- Application call with Data Channel capability (clause 8.4.2)
+- Third-Party Call with Data Channel capability (clause 8.4.3)
+- A2P Application Data Channel (clause 8.4.4)
+- P2A Application Data Channel (clause 8.4.5)
+- Standalone Data Channel enablement (clause 8.4.6)
+- A2P avatar communication (clause 8.4.7)
+- Multiple call control coordination among Application Servers (clause 8.5)
+- Deployment guideline (clause 9)
+
+## Scope and Overview
+
+The TS specifies the application layer architecture and procedures to support the MMTel service, plus the service enabler layer capability exposure procedures and related APIs (clause 1). It builds on stage 1 and 2 work in TS 22.261, TS 23.228 and TS 26.114.
+
+The MMTel Enabler covers three areas (clause 4):
+- DC Application management: management of Data Channel applications and application profiles for PLMN operators offering MMTel with IMS Data Channel (clause 8.2).
+- DC Application downloading control: the profile downloaded to the UE controls which DC applications are downloaded (clause 8.3).
+- Usage of MMTel service by application or vertical service providers (clause 8.4): calls between an application and a DCMTSI client, Third-Party Calls, P2A Application Data Channel and A2P Application Data Channel.
+
+Defined terms (clause 3.1): "MMTel service" is an MTSI service per TS 26.114, with or without data channel support. "Root application" is the root page of a DC application the subscriber can select and use (GSMA NG.134). Abbreviations include DC, DCAR (Data Channel Application Repository), DCMTSI and DCSF.
+
+## Architectural Requirements (clause 5)
+
+- DC application management (AR-5.2.2-a to d): a MMTel service provider can upload, update and delete DC applications on DCAR, and configure, update, get and delete DC application profiles via the MMTel Enabler Server. DC application providers can get profile information. The Enabler controls UE downloading of DC applications by supplying the profile to the UE.
+- MMTel service enablement (AR-5.3.2-a, b): applications without IMS capabilitie
+--- more headings:
+## Architecture (clause 6)
+### MMTel Enabler architecture (clause 6.2)
+### Functional entities (clause 6.3)
+### Reference points (clause 6.4)
+## Identities (clause 7)
+## DC Application and Profile Management on the Server (clauses 8.2.2 to 8.2.5)
+## DC Application and Profile Management on DCAR (clauses 8.2.6 to 8.2.8)
+## DC Application Profile Download to the UE (clause 8.3.2)
+## DC Application Profile Update on the UE (clause 8.3.3)
+## DC Application List Search (clause 8.3.4)
+## Application Call with Data Channel Capability (clause 8.4.2)
+## Third-Party Call with Data Channel Capability (clause 8.4.3)
+## A2P Application Data Channel (clause 8.4.4)
+## P2A Application Data Channel (clause 8.4.5)
+## Standalone Data Channel Enablement (clause 8.4.6)
+## A2P Avatar Communication (clause 8.4.7)
+## Multiple Call Control Coordination (clause 8.5)
+## Deployment (clause 9)
+======== 23.700-57 8420
+# 3GPP TR 23.700-57 V20.0.0 (2026-03) - Study on application enablement aspects for MMTel Phase 2 (Release 20)
+
+## Feature Index
+
+- Study scope (clause 1)
+- Key Issues KI#1 to KI#6 (clause 4)
+- Architectural requirements (clause 5)
+- Alignment of application calling flows with the IMS Capability Exposure Framework (Solutions #3, #6; clauses 6.3, 6.6)
+- DC Application list search (Solution #1; clause 6.1)
+- Northbound interface of DCAR, MMTel-5 reference point (Solution #2; clause 6.2)
+- Enablement of standalone Data Channel (Solution #5; clause 6.5)
+- A2P avatar communication enablement (Solution #4; clause 6.4)
+- Virtual number support (KI#5, no solution; clause 6.7)
+- Overall evaluation and conclusions (clauses 7, 8)
+
+## Scope (clause 1)
+
+The study covers solutions for the remaining issues of the Rel-19 MMTel_APP work item: enabling MMTel calling with or without Data Channel (DC) using existing OMA APIs and capturing gaps, and giving applications capabilities for MMTel related value-added services. It also covers application enablement for MMTel based on the SA2 Rel-19 specifications (NEF, NG_RTC_Ph2 work item). The base specification is TS 23.392 (Application enablement aspects for MMTel).
+
+## Key Issues (clause 4)
+
+- **KI#1 Alignment with IMS Capability Exposure Framework (4.1)**: TS 23.392 has notes awaiting SA2 work (clauses 6.2.2, 8.4.2.2.1, 8.4.3.2.1). Rel-19 provides Annex AG of TS 23.228 (manage DC for an ongoing IMS session, create and terminate a standalone DC session) and, in TS 23.502 via N33, Nnef_ImsEventExposure, Nnef_ImsSessionManagement (create, update, delete, notify) and IMS parameter provisioning (ImsPP). Questions: how MMTel enabler flows consume these, and which capabilities apply for untrusted AF (via NEF) versus trusted AF (via NEF or directly from DCSF).
+- **KI#2 DC Application list search (4.2)**: with many DC Applications (e.g. over 20) page-by-page browsing is impractical; a standardized search in the MMTel-1 reference point is needed, including conditional search (e.g. by location, possibly combined with SEAL Location Management).
+- **KI#3 Standalone DC (4.3)**: let applications use Standalone DC (Annex AC.10 and AA.2.4 of TS 23.228) for interactions such as menu content without awareness of an IMS session.
+- **KI#4 Northbound interface of DCAR (4.4)**: interactions between MMTel Enabler Server and DCAR are FFS in TS 23.392 clauses 8.2.2.2, 8.2.3.2, 8.2.4.2; also usage reports; question whether MMTel-3 can be reused.
+- **KI#5 Virtual number (4.5)**: hides the real number for A2P/P2A scenarios, different from third-party identity (Annex AF) and TIR (TS 22.173). Modes described: AX (virtual number for all calls of A1), AXB 
+--- more headings:
+## Architectural Requirements (clause 5)
+## Solutions (clause 6)
+### DC Application list search (Solution #1, 6.1)
+### Northbound interface of DCAR (Solution #2, 6.2)
+### Alignment of application calling flows (Solutions #3 and #6, 6.3 and 6.6)
+### A2P avatar communication (Solution #4, 6.4)
+### Standalone DC enablement (Solution #5, 6.5)
+### Virtual number (Solution #7, 6.7)
+## Overall Evaluation and Conclusions (clauses 7, 8)
+======== 23.700-56 18508
+# 3GPP TR 23.700-56 V20.0.0 (2026-03) - Study on system architecture enhancement for next generation real time communication; Phase 3
+
+## Feature Index
+
+- ADC Establishment in Alerting Phase for Early Media (Key Issue #1; Solutions #1-#6, #15; conclusions clause 8.1)
+- Capability Exposure Enhancements for eMMTel Services and IMS DC Events (Key Issue #2; Solutions #7, #8, #9, #16; clause 8.2)
+- Dynamic Configuration of MDC2 Endpoints over DC3/DC4 (Key Issue #3; Solutions #10-#14, #17; clause 8.3)
+- DCSF Discovery and Registration in HSS (clauses 6.9, 6.14)
+- DC Application Downloading Events and Analytics (clause 6.8)
+- MMTel Audio/Video Media Exposure alongside Data Channel (clause 6.16)
+- Architectural Assumptions (clause 4.1)
+
+## Scope and Assumptions
+
+The report studies further enhancements to IMS data channel (DC) in three areas: application data channel (ADC) establishment in the alerting phase, IMS capability exposure, and dynamic configuration of MDC2 endpoints (clause 1). It is a Technical Report and is not normative.
+
+Architectural assumptions (clause 4.1):
+- The IMS and IMS DC architecture of TS 23.228 is the basis for all enhancements.
+- An AS may be trusted or untrusted.
+- Existing standardized APIs (e.g. OMA APIs) exposing MMTel services may be used when the service does not depend on IMS DC media.
+- OMA APIs are not extended to support Data Channel or the IMS Subscribe/Notify event framework of Annex AD of TS 23.228.
+
+Abbreviations introduced include A2P, ADC, DCAR, DCMF, DCMTSI, DCSF, MF, P2A and P2A2P (clause 3.2).
+
+## Key Issues (clause 5)
+
+- **KI#1 ADC establishment in alerting phase for early media (5.1)**: how UE and network exchange the capability, how ADC use in alerting phase is controlled, whether and how to download a specific list of DC applications for alerting phase, and how to establish and terminate an ADC in that phase.
+- **KI#2 Enhancements to capability exposure framework for eMMTel services (5.2)**: enhance the Rel-19 IMS event exposure framework to cover IMS DC events supported by the DCSF (e.g. application downloading) and non-DC events, identify new events beyond Table AD.2.5.3-1 of TS 23.228, assess OMA API coverage and close gaps. The KI does not transfer OMA API responsibility to 3GPP.
+- **KI#3 Dynamic configuration of MDC2 endpoints (5.3)**: define DC3/DC4 services and information elements between DCSF and NEF/AF for UE-initiated P2A and P2A2P ADC establishment.
+
+Table 6.0-1 maps solutions to key issues: #1-#6 and #15 to KI#1; #7, #8, #9 and #16 to KI#2; #10-#14 and #17 to KI#3.
+
+## ADC Establishment in Alerting Phase (KI#1)
+
+### Solution #1: UE-initiated P2A ADC in alerting phase (clause 6.1)
+
+- Capability nego
+--- more headings:
+### Solution #2: Network-initiated ADC in early media with subscription (clause 6.2)
+### Solutions #3 and #4: IMS ADC in alerting phase with or without BDC offer in initial INVITE (clauses 6.3, 6.4)
+### Solution #5: Early media (CAT) via DC AS-initiated A2P DC (clause 6.5)
+### Solution #6: Alerting-phase P2A ADC via Autolaunch/Autoload (clause 6.6)
+### Solution #15: Early media (CRS) via DC AS-initiated A2P DC (clause 6.15)
+### Conclusions for KI#1 (clause 8.1)
+## Capability Exposure and IMS DC Events (KI#2)
+### Solution #7: IMS DC events supported by DCSF (clause 6.7)
+### Solution #8: DC application downloading events and analytics (clause 6.8)
+### Solution #9: Capability exposure of DCSF events and DCSF discovery (clause 6.9)
+### Solution #16: Audio/video (MMTel media) alongside DC in exposure services (clause 6.16)
+### Conclusions for KI#2 (clause 8.2)
+## Dynamic Configuration of MDC2 Endpoints (KI#3)
+### Solution #10: Explicit subscription, notification and media instruction (clause 6.10)
+### Solution #11: DCSF services Ndcsf_SessionEvent and Ndcsf_ADCControl (clause 6.11)
+### Solution #12: Ndcsf_MDC2Connection service (clause 6.12)
+### Solution #13: Ndcas_Media_Management and service triggers (clause 6.13)
+### Solution #14: Dynamic MDC2 configuration with DCSF discovery by DC AS (clause 6.14)
+### Solution #17: Implicit subscription and notification (clause 6.17)
+### Conclusions for KI#3 (clause 8.3)
+## Document Notes
+======== 26.132 10831
+# 3GPP TS 26.132 V20.0.0 (2026-06)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects
+Speech and video telephony terminal acoustic test specification (Release 20)
+
+---
+
+Note: large parameter/reference tables summarised from captions, headers and sample rows. Clauses 1 to 6 and the narrowband clause 7 were read in detail. Clauses 8 to 10 (wideband, super-wideband, fullband) repeat the clause 7 structure and were confirmed from headings and sampled text. Annex algorithms, packet delay profiles and grid tables were summarised from captions and introductions.
+
+## Document Overview
+
+TS 26.132 specifies the test methods used to assess the minimum electro-acoustic performance requirements for GSM, 3G, LTE, NR and WLAN terminals providing narrowband, wideband, super-wideband or fullband telephony. The performance requirements themselves are in TS 26.131. This document holds the test methods and considerations (Introduction).
+
+The objective for narrowband services is quality as close as possible to ITU-T standards for PSTN circuits, though full compliance with ITU-T connection characteristics is not possible for technical and economic reasons (Introduction).
+
+## Scope and Applicability (clause 1)
+
+- Applies to any terminal that supports narrowband, wideband, super-wideband or fullband telephony, either stand-alone or as the telephony part of a multimedia service.
+- For 3G, LTE, NR and WLAN, requirements are in TS 26.131 and test methods in TS 26.132. For GSM, most requirements are in TS 43.050 and test methods in TS 51.010, which often harmonize with or refer to TS 26.131 and TS 26.132. GSM is included to avoid duplicating test methods for multi-access terminals.
+
+## Key Definitions and Abbreviations (clause 3)
+
+- Narrowband, wideband, super-wideband and fullband refer to the operating modes of the speech codecs in clause 5.2.
+- dB, dBr, dBm0, dBm0p and dBA follow ITU-T G.100. dBPa is sound pressure relative to 1 pascal, where 0 dBPa equals 94 dB SPL.
+- **3GPP softphone**: a telephony system on a general purpose computer or PDA that meets the 3GPP terminal acoustic requirements.
+- **Clock skew**: the difference between the clock of the device under test and the reference client, in parts per million.
+- **Electrical interface**: an analogue or digital, wired or wireless access to a UE for injecting and capturing signals electrically, typically for a headset.
+- **Traditional earpiece**: an acoustic outlet positioned at or near the ERP.
+- Abbreviations include HATS, MRP, ERP, DRP, ECRP, SLR, RLR, STMR, LSTR, TCLw, EL, MOS-LQO variants, MTSI, EVS, AMR and SS (system simulator).
+
+## Interface D
+--- more headings:
+## Features / Functional Capabilities
+### 1. Test Configurations and Setups (clause 5.1)
+### 2. Test Equipment, Codecs and Signals (clauses 5.2 to 5.4)
+### 3. Test Conditions (clause 6)
+### 4. Narrowband Telephony Test Methods (clause 7)
+### 5. Wideband, Super-Wideband and Fullband Test Methods (clauses 8 to 10)
+### 6. Annexes

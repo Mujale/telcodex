@@ -1,0 +1,380 @@
+##### 35.240 (1 files, 10045 bytes)
+
+# 3GPP TS 35.240 V20.1.0 (2026-09) - Snow 5G based 256-bit algorithm set (256-NEA4, 256-NIA4, 256-NCA4), Document 1: Algorithm Specification
+
+## Feature Index
+
+- Algorithm Family Overview and Core Algorithms (clause 4.1)
+- Notation and Bit Ordering (clause 4.2)
+- 128-bit IV Construction, Make_5GIV (clause 4.3)
+- Keystream Generator (KSG) Interface (clause 4.4)
+- 128-bit Key Usage (clause 4.5)
+- 256-AEAD1 Authenticated Encryption Construction (clause 5)
+- Mac5G Integrity Functions: ClearBits, pdot, Mac5G.Update, Mac5G.Final (clause 5.2.3)
+- Snow 5G Stream Cipher: LFSRs, FSM, Initialisation, Operation (clause 6)
+- Snow 5G KSG Interface Implementation (clause 6.5)
+- 256-NEA4/5/6 Confidentiality Algorithms (clause 7.1)
+- 256-NIA4/5/6 Integrity Algorithms (clause 7.2)
+- 256-NCA4/5/6 Combined Authenticated Encryption Algorithms (clause 7.3)
+- Mathematical Background of Mac5G (Annex A)
+- C/C++ Reference Code (Annex B)
+
+## Scope and Document Set
+
+- Specifies algorithms for the encryption and integrity function 256-NEA4, 256-NIA4 and the combined authenticated encryption 256-NCA4 for 3GPP systems (clause 1).
+- One of three documents: TS 35.240 (algorithm specification), TS 35.241 (implementation test data) and TS 35.242 (design conformance test data) (Introduction).
+
+## Algorithm Family Overview (4.1)
+
+- Three keystream generators serve as core functions: Snow 5G (x=4), AES-256 (x=5) and ZUC-256 (x=6). Keys are 256 bits and the IV is 128 bits.
+- Each core has three modes, shown in Tab
+
+##### 35.241 (1 files, 3253 bytes)
+
+# 3GPP TS 35.241 V20.0.0 (2026-03)
+**Technical Specification**
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Specification of the Snow 5G based 256-bits algorithm set: 256-NEA4 encryption, 256-NIA4 integrity and 256-NCA4 authenticated encryption for 5G; Document 2: Implementation test data (Release 20)
+---
+Note: large parameter/reference tables summarised from captions, headers and sample rows.
+
+## Document Overview
+This is the second of three documents specifying the Snow 5G based 256-bit algorithm set (Introduction). Document 1 (TS 35.240) is the algorithm specification, Document 2 (this one) gives implementation test data, and Document 3 (TS 35.242) gives design conformance test data. The test data is intended to help implementers check their implementations of 256-NEA4 (encryption), 256-NIA4 (integrity) and 256-NCA4 (combined authenticated encryption).
+
+## Scope and Applicability (clause 1)
+The document contains the implementation test data for the 256-NEA4 and 256-NIA4 functions and for the combined authenticated encryption function 256-NCA4, for 3GPP systems.
+
+## References and Definitions (clauses 2 and 3)
+- Normative references are TR 21.905 (vocabulary), TS 35.240 (algorithm specification) and TS 35.242 (design conformance test data).
+- Terms follow TR 21.905. Symbols (3.2) and abbreviations (3.3) are void.
+
+## Preliminary Information (clause 4)
+Clause 4.1 directs readers to TS 35.240 for the algorithm details and to T
+
+##### 35.243 (1 files, 13795 bytes)
+
+# 3GPP TS 35.243 V20.0.0 (2026-03) - Specification of the AES based 256-bits algorithm set: 256-NEA5, 256-NIA5 and 256-NCA5 for 5G; Document 1: Algorithm specification (Release 20)
+
+## Feature Index
+
+- 256-bit Algorithm Family and Mode Overview (clause 4.1)
+- Notation and Bit Ordering Conventions (clause 4.2)
+- Initial Value (IV) Specification and Make_5GIV Mapping (clause 4.3)
+- Keystream Generator (KSG) Interface (clause 4.4)
+- 128-bit Key Usage (clause 4.5)
+- Generic Authenticated Encryption 256-AEAD1 (clause 5)
+- AES-256 Keystream Generator in Counter Mode (clause 6)
+- Confidentiality Algorithms 256-NEA4/5/6 (clause 7.1)
+- Integrity Algorithms 256-NIA4/5/6 (clause 7.2)
+- Combined Algorithms 256-NCA4/5/6 (clause 7.3)
+- Mac5G Mathematical Background (Annex A)
+- Reference C/C++ Code (Annex B)
+
+## Scope and Document Set
+
+The specification contains the algorithm description usable as the encryption function 256-NEA5, the integrity protection function 256-NIA5 and the combined authenticated encryption function 256-NCA5 for 3GPP systems (clause 1). It is the first of three documents (Introduction): TS 35.243 (algorithm specification), TS 35.244 (implementation test data) and TS 35.245 (design conformance test data). The Snow 5G core (256-NxA4) is in TS 35.240 and the ZUC-256 core (256-NxA6) is in TS 35.246 (clause 2, clause 4.1).
+
+## 256-bit Algorithm Family and Mode Overview
+
+Clause 4.1 defines three keystream generators (Snow 5G, AES-256, ZUC-256), each with a 256-bit key and 
+
+##### 35.246 (1 files, 9270 bytes)
+
+# 3GPP TS 35.246 V20.0.0 (2026-03) - ZUC based 256-bit algorithm set (256-NEA6, 256-NIA6, 256-NCA6), Document 1: Algorithm Specification
+
+## Feature Index
+
+- Algorithm Family Overview (clause 4.1)
+- Notation and Bit Ordering (clause 4.2)
+- 128-bit IV Construction, Make_5GIV (clause 4.3)
+- Keystream Generator (KSG) Interface (clause 4.4)
+- 128-bit Key Usage (clause 4.5)
+- 256-AEAD1 Authenticated Encryption Construction and Mac5G Functions (clause 5)
+- ZUC-256 Stream Cipher: LFSR, Bit Reorganisation, Function F, SBoxes, L1/L2, Key/IV Loading, Operation (clause 6.2)
+- Configurable Initialisation Rounds Parameter P (clauses 6.1.1, 6.2.8)
+- ZUC-256 KSG Interface Implementation (clause 6.3)
+- 256-NEA4/5/6 Confidentiality Algorithms (clause 7.1)
+- 256-NIA4/5/6 Integrity Algorithms (clause 7.2)
+- 256-NCA4/5/6 Combined Algorithms (clause 7.3)
+- C/C++ Reference Code (Annex A)
+
+## Scope and Document Set
+
+- Algorithm specification for the encryption and integrity function 256-NEA6, 256-NIA6 and the combined authenticated encryption 256-NCA6 for 3GPP systems (clause 1).
+- One of three documents: TS 35.246 (algorithms), TS 35.247 (implementation test data), TS 35.248 (design conformance test data) (Introduction).
+- Key references: TS 35.240 (Snow 5G set), TS 35.243 (AES set), TS 35.221 and the ZUC-128 specification (reference [19]), the ZUC-256 design papers (references [20], [21]), and ZUC-256 initialisation attacks (references [22], [23]).
+
+## Algorithm Family Overview (4.1)
+
+- Three key
+
+##### 35.247 (1 files, 3142 bytes)
+
+# 3GPP TS 35.247 V20.0.0 (2026-03)
+**Technical Specification**
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Specification of the ZUC based 256-bits algorithm set: 256-NEA6 encryption, 256-NIA6 integrity and 256-NCA6 authenticated encryption algorithm for 5G; Document 2: Implementation test data (Release 20)
+---
+Note: large parameter/reference tables summarised from captions, headers and sample rows. The test vectors are hexadecimal data and are not transcribed here.
+
+## Document Overview
+TS 35.247 is the second of three documents defining the ZUC-based 256-bit algorithm set for 5G. It supplies implementers' test data for the 256-NEA6 encryption algorithm, the 256-NIA6 integrity algorithm and the combined 256-NCA6 authenticated encryption algorithm. The other two documents are TS 35.246 (Document 1: algorithm specification) and TS 35.248 (Document 3: design conformance test data) (Introduction, clauses 2 and 4.1).
+
+## Scope and Applicability (clause 1)
+The document contains implementers' test data for 256-NEA6, 256-NIA6 and 256-NCA6 for 3GPP systems. For algorithm details it refers to TS 35.246 [3], and for design conformance test data to TS 35.248 [4] (clause 4.1).
+
+## Definitions and Abbreviations (clause 3)
+- Terms follow TR 21.905 [1] (clause 3.1).
+- Symbols (clause 3.2) and abbreviations (clause 3.3) are void.
+
+## Features and Functional Capabilities
+
+### 1. Test-data conventions (clause 5.1)
+- Values are written in arrays
+
+##### 35.248 (1 files, 3248 bytes)
+
+# 3GPP TS 35.248 V20.0.0 (2026-03) - ZUC based 256-bit algorithm set, Document 3: Design Conformance Test Data (Release 20)
+
+Note: large test-vector listings summarised from headings, field names and sample vectors; hex values are not transcribed.
+
+## Feature Index
+
+- ZUC 256-bit Algorithm Set Document Structure (Introduction, clauses 2 and 4)
+- Design Conformance Test Data Scope (clause 1)
+- Test Data Notation (clause 5.1)
+- 256-NEA6 Encryption Test Data (clause 5.2)
+- 256-NIA6 Integrity Test Data (clause 5.3)
+- 256-NCA6 Authenticated Encryption Test Data (clause 5.4)
+
+## ZUC 256-bit Algorithm Set Document Structure
+
+The Introduction says this is one of three documents that together form the specification set of the ZUC based 256-bit encryption and integrity protection algorithms:
+
+- TS 35.246, Document 1: Algorithm Specification
+- TS 35.247, Document 2: Implementation Test Data
+- TS 35.248 (this document), Document 3: Design Conformance Test Data
+
+Clause 4.1 points to TS 35.246 [3] for the algorithm details and to TS 35.247 [4] for implementers' test data. Terms, symbols and abbreviations add nothing beyond TR 21.905 (clause 3).
+
+## Design Conformance Test Data Scope
+
+Clause 1 states that the document contains design conformance test data for the encryption function 256-NEA6, the integrity protection function 256-NIA6 and the combined authenticated encryption function 256-NCA6 of 3GPP systems.
+
+## Test Data Notation (clause 5.1)
+
+Values are written in arrays as 8, 16 or 32-
+
+##### 33.771 (1 files, 18048 bytes)
+
+# 3GPP TR 33.771 V20.0.0 (2026-09) - Study on supporting Authenticated Encryption with Associated Data (AEAD) algorithms (Release 20)
+
+## Feature Index
+
+- Study Scope and Terminology (clauses 1, 3, 4)
+- KI#1 Algorithm Selection and Negotiation (clauses 5.1, 6.1 to 6.6, 6.13, 6.14, 6.20, 6.22, 6.25 to 6.27, 7.1)
+- KI#2 AEAD Algorithm Interface (clauses 5.2, 6.7 to 6.10, 6.15 to 6.21, 6.23, 6.24, 7.2)
+- KI#3 AEAD Keys and Key Derivation (clauses 5.3, 6.11, 6.12.2.4, 6.22, 7.3)
+- KI#4 Authenticated Encryption and Integrity Protection of User Plane (clauses 5.4, 7.4)
+- Operating Modes of 256-bit NEA/NIA/NCA Algorithms (clauses 6.16 to 6.19, 6.26, 6.27, Annex A)
+- NAS and PDCP Usage of AEAD (clauses 6.21.2.3, 6.21.2.4, 6.23)
+
+## Study Scope and Terminology
+
+Scope (clause 1): identifies challenges and requirements for supporting the AEAD algorithms of TS 35.240, TS 35.243 and TS 35.246 for NAS and AS security (control and user plane) in the 6G System. Covered topics:
+
+- Impact on AS and NAS security
+- Key hierarchy and management for AEAD (procedural aspects such as AKA are not covered)
+- Negotiation of encryption and/or integrity protection when AEAD is used
+- Creation and handling of AEAD inputs such as nonce and associated data
+- Co-existence of AEAD-compatible systems and legacy deployments (AEAD only, or AEAD plus standalone algorithms)
+
+Overview (clause 4): architecture-dependent procedures (e.g. Xn handover) are out of scope; architecture-independent procedures (NAS SMC, AS 
+
+##### 33.703 (1 files, 18955 bytes)
+
+# 3GPP TR 33.703 V20.1.0 (2026-09) - Study on transitioning to Post Quantum Cryptography (PQC) in 3GPP
+
+## Feature Index
+
+- Study Scope and Transition Background (clauses 1, 4)
+- PQC Security Levels, Hybrid/Standalone Schemes, Agility and Diversity (clause 5)
+- PQC Status of Protocols Updated by Other SDOs: COSE, IKEv2, JOSE, PKI, TLS 1.2, TLS 1.3 (clause 6)
+- 3GPP Considerations for IETF Protocols (clauses 6.7.3, 6.8)
+- Threats to 3GPP-specified Protocols: SUCI and MIKEY-SAKKE (clause 7.1)
+- SUCI Calculation Solutions #1 to #23 (clause 7.2.1)
+- MIKEY-SAKKE Mitigation (clause 7.2.2)
+- Overall Evaluation of SUCI Solution Groups A to F (clause 7.3)
+- Conclusions (clause 8)
+
+## Scope and Background
+
+**Clause 1, 4**
+
+The study covers introducing standalone and hybrid PQC in 5G security protocols listed in TR 33.938 (3GPP Cryptographic Inventory). Scope items:
+
+- PQC principles and attributes for 3GPP procedures.
+- Impact of hybrid and standalone PQC, including the larger keys, signatures and messages.
+- Security levels (I to V) aligned to existing assurance levels.
+- Suitability of signature classes (lattice-based, hash-based).
+- Asymmetric-crypto protocols not expected to be updated by other SDOs (MIKEY-SAKKE, SUCI calculation).
+- Timelines for protocols defined elsewhere, and solutions for 3GPP-defined protocols.
+- The study is generation agnostic.
+
+Background (clause 4.1):
+
+- All traditional asymmetric protocols are vulnerable to a Cryptographically Relevant Quantum Computer (
+
+##### 33.785 (1 files, 11684 bytes)
+
+# 3GPP TR 33.785 V20.0.1 (2026-04) - Study on security for core network enhanced support for AI/ML phase 2 (Release 20)
+
+## Feature Index
+
+- Study Scope: Security and Privacy of UE Data Collection for AI/ML (clauses 1, 4)
+- Key Issue #1: Security of UE Connection Setup with Data Collection NF (clause 5.1)
+- Key Issue #2: Security and Authorization for Exposure of UE Data towards OTT Servers (clause 5.2)
+- UE-to-DCF Connection Security Solutions (clauses 6.2 to 6.6, 6.12)
+- UE Data Exposure Security Solutions (clauses 6.7 to 6.11)
+- Conclusions (clause 7)
+
+## Study Scope
+
+The report investigates security and privacy for transfer, collection and exposure of UE-level data to support AIML Enhancement Phase 2, based on TR 23.700-04 (clause 1). It covers standardized transfer of standardized data over the user plane (UP) for UE data collection, for AI/ML for NR air interface operation with UE-side model training. Architecture assumptions and requirements of TR 23.700-04 apply, and security impacts are documented here (clause 4). Referenced security tools include TS 33.501, AKMA (TS 33.535), NDS/IP (TS 33.210), GBA (TS 33.220), TLS PSK (RFC 4279) and TLS 1.3 (RFC 8446) (clause 2).
+
+## Key Issue #1: Security of UE Connection Setup with Data Collection NF
+
+Clause 5.1. The MNO has full controllability and visibility of standardized data. A UP path over a PDU session carries the data between the UE and a data collection network function (naming and role of the function is subject to TR 
+
+##### 33.786 (1 files, 13869 bytes)
+
+# 3GPP TR 33.786 V20.0.1 (2026-07) - Study on Artificial Intelligence Machine Learning (AIML) enablement service security
+
+## Feature Index
+
+- Study Scope and Security Baseline (clauses 1, 4)
+- Key Issue #1: Authorization for AIMLE Service Security for AIML members (clause 5.1)
+- Key Issue #2: Secure AIMLE ML Model Access (clause 5.2)
+- Solution #1: Token-based authorization for AIMLE services (clause 6.1)
+- Solution #2: Authorization of AIMLE clients acting as FL members (clause 6.2)
+- Solution #3: Re-using existing SEAL security mechanisms (clause 6.3)
+- Solution #4: Authorization for secure AIMLE-based ML model access (clause 6.4)
+- Solution #5: FL member authorization re-using TS 33.434 and TS 33.122 (clause 6.5)
+- Conclusions (clause 7)
+
+## Study Scope and Security Baseline
+
+- **Objectives (clause 1)**: Identify authentication and authorization aspects for AIMLE services specified in TS 23.482, and study solutions to support AIMLE service security. Existing SEAL security aspects (TS 33.434) are taken into account because SEAL architecture is the baseline for AIMLE. Progress of the SA6 AIMLE phase 2 study (TR 23.700-83) can be considered once stable.
+- **Security assumptions (clause 4)**: AIMLE security uses the authorization aspects in TS 33.434 as baseline. The AIMLE server is deployed as a SEAL server, so the SEAL architecture is enhanced to include AIMLE (Figure 4-1, service-based representation per TS 23.482 clause 5.2.1.1).
+- **Abbreviations (clause 3.3)**: include 
+
+##### 33.778 (1 files, 6533 bytes)
+
+# 3GPP TR 33.778 V20.0.1 (2026-07)
+
+**Technical Report**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Study on providing Pre-Shared Key (PSK) for Multipath Extension for QUIC (MPQUIC) / Transport Layer Security (TLS) (Release 20)
+
+---
+
+## Document Overview
+
+This study report covers support of the PSK mode for MPQUIC/TLS between a UE and the UPF in the 5G System. It defines one key issue, six candidate solutions and a conclusion. The report is informative only and says it shall not be implemented. The starting point is Annex AA of TS 33.501, which specifies server authentication for MPQUIC/TLS (clause 4).
+
+## Scope (clause 1)
+
+The scope is the key issue, solutions and conclusion for supporting PSK mode for MPQUIC/TLS, in particular the study of key derivation and delivery for the UPF.
+
+## Key References (clause 2)
+
+- TS 33.501: Security architecture and procedures for 5G system
+- RFC 9000 (QUIC), RFC 9001 (Using TLS to Secure QUIC), RFC 8446 (TLS 1.3), draft-ietf-quic-multipath
+- TS 33.210: Network Domain Security (NDS); IP network layer security
+- TS 23.501 / TS 23.502: 5GS architecture and procedures (MA PDU session, ATSSS)
+- TS 33.535: Authentication and key management for applications based on 3GPP credentials
+
+## Key Issue
+
+### Key Issue #1: PSK support for MPQUIC TLS (clause 5.1)
+
+- Annex AA.2 of TS 33.501 covers server authentication for MPQUIC/TLS. This key issue covers the PSK-based option.
+- The PSK option is TLS 1.3
+
+##### 33.724 (1 files, 8273 bytes)
+
+# 3GPP TR 33.724 V20.0.1 (2026-07) - Study on security aspects of Wireless Access Backhaul (WAB) nodes for NR
+
+## Feature Index
+
+- Study Scope and Security Architecture (clauses 1, 4)
+- KI#1: Security of the link between WAB-gNB and OAM (clause 5.1)
+- KI#2: Security protection against compromised WAB nodes (clause 5.2)
+- KI#3: Secure N2, N3 and Xn interfaces for MWAB nodes (clause 5.3)
+- KI#4: Protection of MWAB-gNB control plane over BH PDU sessions (clause 5.4)
+- Solutions #1 to #5 and mapping to key issues (clause 6)
+- Conclusions for KI#1 to KI#4 (clause 7)
+
+## Study Scope and Security Architecture
+
+- Scope (clause 1): study the security architecture and requirements for WAB nodes, the security impact of potentially compromised WAB nodes, and requirements for countermeasures, taking relevant existing 5G security features (for example N2 security) into account.
+- Architecture (clause 4): the MWAB architecture in TS 23.501 has two components, MWAB-gNB and MWAB-UE. The WAB-node integration procedure is in TS 38.401. From a security viewpoint the MWAB architecture relies on the 5G security framework of TS 33.501 for key management and authorization.
+
+## KI#1: Security of the link between WAB-gNB and OAM (clause 5.1)
+
+- Details: in the WAB-node integration procedure the WAB-gNB reaches the OAM through the WAB-MT's network, so the link needs sufficient protection for configuration data.
+- Threat: unprotected link allows tampering with or disclosure of configuration data.
+- Pote
+
+##### 33.545 (1 files, 16015 bytes)
+
+# 3GPP TS 33.545 V20.1.0 (2026-09) - Security aspects of NR Femto
+
+## Feature Index
+
+- NR Femto Security Architecture and Functional Entities (clauses 4.1, 4.2.1)
+- Reuse of TS 33.320 H(e)NB Security Framework (clauses 4.1, 4.2.3.1, 5.1)
+- SeGW Security Requirements for N2/N3/N4/N9 and NR Femto MS Link (clause 4.2.3.2)
+- Locally Deployed UPF Security (clause 4.2.1.7)
+- Device Authentication with IKEv2 Certificates (clause 5.2)
+- NR Femto Hosting Party Authentication with EAP-AKA' via NRFAP (clauses 5.3.1, 5.3.2)
+- Location Security and Verification (clauses 5.4.1 to 5.4.4)
+- Backhaul Link Protection (clause 5.5)
+- Access Control Mechanisms (clause 5.6)
+- Topology Hiding (clause 5.7)
+- CAG ID Verification (clause 5.8)
+- Signaling Message Filtration (clause 5.9)
+- Abnormal Traffic Filtration (clause 5.10)
+- Configuration Information Reporting (clause 5.11)
+- NR Femto Tampering Detection and Reporting (clause 5.12)
+- QoS Attack Mitigation (clause 5.13)
+- Hardening Requirements (Annex A)
+
+## Scope and Terminology
+
+The specification defines the security architecture of the NR Femto subsystem, including requirements on the NR Femto and associated nodes (e.g. SeGW, NR Femto MS), plus the procedures and features that meet them (clause 1).
+
+Key terms (clause 3.1):
+- **NR Femto**: customer-premises equipment connecting 3GPP UEs over 5G NR to the operator network via broadband IP backhaul.
+- **NR Femto Gateway (GW)**: operator equipment through which the NR Femto accesses the core netwo
+
+##### 33.746 (1 files, 11714 bytes)
+
+# 3GPP TR 33.746 V20.1.0 (2026-09) - Study on security aspects for NR Femto phase 2
+
+## Feature Index
+
+- Study Scope, Architecture and Assumptions (clauses 1, 4)
+- Detection of Misconfigured or Compromised NR Femto Devices, KI#1 (clauses 5.1, 6.2, 6.3, 6.8, 6.9, 6.10, 7.1)
+- Security and Privacy for Local Access and Local UPF, KI#2 (clauses 5.2, 6.4, 6.5, 6.10, 7.2)
+- Security Protection for the NR Femto MS, KI#3 (clauses 5.3, 6.6, 7.3)
+- Mitigation of QoS-based Attacks in Edge Computing, KI#4 (clauses 5.4, 6.7, 6.11, 7.4)
+- Hardening Requirements for NR Femto, KI#5 (clauses 5.5, 6.12, 7.5)
+
+## Study Scope, Architecture and Assumptions
+
+The study covers security enhancements for 5G NR Femto (clause 1). It looks at enhancing the security of NR Femto devices, detecting misconfigured or compromised devices, eliminating their impact, and the security and privacy of local access. The architecture is the NR Femto option with a local UPF from TS 23.501 Annex V. The security architecture and requirements of TS 33.545 are the basis (clause 4). Terms and abbreviations come from TR 21.905 and TS 33.545 (clause 3).
+
+Table 6-1 maps solutions to key issues: KI#1 gets Solutions 1, 2, 7, 8, 9; KI#2 gets 3, 4, 9; KI#3 gets 5; KI#4 gets 6, 10; KI#5 gets 11. Solution #1 also addresses KI#5 (clause 6.2.1).
+
+## Detection of Misconfigured or Compromised NR Femto Devices (KI#1)
+
+**Key issue (5.1)**: NR Femto devices sit outside the operator domain in untrusted environments. A misconfigured or compr

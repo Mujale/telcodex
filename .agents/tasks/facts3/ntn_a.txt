@@ -1,0 +1,204 @@
+======== 22.887 42335
+# 3GPP TR 22.887 V20.0.0 (2025-06) - Study on satellite access - Phase 4 (Release 20)
+
+## Feature Index
+
+- IMS Voice Call Using GEO Access (clause 5.1, 6.2)
+- Resilient Notification Service (clause 5.2, 6.3)
+- Resilient Satellite Communication for Public Safety (clause 5.3, 6.8)
+- Service Continuity through Multi-Orbit Satellite Access (clause 5.4)
+- Mobile Base Station Relay (MBSR) over Multi-Orbit Satellite Networks (clauses 5.5, 5.10, 5.20, 5.21, 6.5.3)
+- Switching Between Multi-Orbit Networks in Remote Areas (clause 5.6)
+- Assisting Vehicular Communications via Multi-Orbit Access (clause 5.7)
+- Traffic Distribution over Different Orbit Satellites (clause 5.8)
+- Public Warning Service via Satellite Access (clause 5.9)
+- Mission Critical Services using Satellite Access with MBSR (clause 5.10)
+- Emergency Communication using Satellite Access (clause 5.11, 6.4)
+- Service Hosting Environment on Multi-Orbit Satellites (clause 5.12)
+- Wide-Area Disaster Control using Multi-Orbit Networks (clause 5.13)
+- Broadband Services through Multi-Orbit Access (clause 5.14)
+- Multi-Orbit Access for Cross-Hybrid Service (clause 5.15)
+- GEO for Initial Network Entry and Service Initialization (clause 5.16)
+- Resource and Energy Efficiency in Multi-Orbit Systems (clause 5.17)
+- GEO to Land Data in a Desirable Geographical Location (clause 5.18)
+- GEO for Sleep/Power Management (clause 5.19)
+- Combined Terrestrial and Multi-Orbit Satellite Access for MBSR (clause 5.21)
+- Aircraft Communication in Joint TN/NTN and Multi-Orbit Deployments (clause 5.22)
+- Connectivity Served by Multiple Satellite Operators (clause 5.23)
+- Broadcast Services with Satellite Access for Unregistered UEs (clause 5.24, 6.7)
+- Consolidated Requirements (clause 6)
+- Conclusions and Mapping of Use Cases (clause 7, Annex A)
+
+## Document Overview
+
+This is a Technical Report (study, not normative) from 3GPP TSG SA (SA1) on enhancements of the 5G system over satellite access (clause 1). It describes use cases, potential requirements (PR) and KPIs, then consolidates them in clause 6 as the baseline for later normative work (clause 7). Scope covers:
+
+- Multi-orbit satellite access for multiple services
+- Resilient notification
+- Emergency communications and mission critical services using satellite access
+- IMS voice calls using GEO satellite access
+- Broadcast services with satellite access for unregistered UEs
+
+GEO (geostationary) and GSO (geosynchronous) are treated as equivalent unless stated otherwise (clause 1).
+
+### Terms and Abbreviations (clause 3)
+
+- **Resilient Notification**: highly reliable mechanism delivering notifications directly to user devices (e.g., smartphones) in poor satellite access conditions.
+- **Satellite access**: direct connectivity between the UE and the satellite (taken from TS 22.261).
+- **VSAT (Very Small Aperture Terminal)**: small earth station for data, voice and video over satellite, excluding broadcast television.
+- Abbreviations: GEO, GSO, LEO, MEO, NGSO (Non-Geostationary Satellite Orbit), VSAT.
+
+### Overview (clause 4)
+
+Captures use cases and potential service requirements for 5G with satellite access, with new capabilities of multi-orbit satellite access for multiple services and a resilient notification service. Further use cases cover emergency/mission critical services, IMS voice over GEO and broadcast for unregistered UEs.
+
+### Key References (clause 2)
+
+TS 22.261 (5G service requirements), TS 22.228 (IMS service requirements), TS 22.268 (PWS requirements), TS 23.041 (Cell Broadcast Service), TS 22.137 (Integrated Sensing and Communication), TS 22.280 (MCCoRe), ITU-T E.800, G.114, G.107, EECC Directive (EU) 2018/1972, 5GAA C-V2X material, Seamless Air Alliance NTN white paper.
+
+---
+
+## IMS Voice Call Using GEO Access (clause 5.1)
+
+### Description (5.1.1)
+
+Voice over regular phones via satellite is increasingly popular for rural/remote coverage. GEO access has been part of 5G since Release 17 but has a 35,786 km distance, around 285 ms delay and atmospheric attenuation, so services supported by NGSO may not be supported by GEO. IMS voice (since Release 5) integrated with GEO is affected by three aspects:
+
+- **One-way (mouth-to-ear) delay**: affects the R score in the E-model; ITU-T recommends a maximum of 400 ms for planning, while GEO propagation alone is about 285 ms, so the delay budget needs careful calculation.
+- **Codec bitrate**: AMR (4.75 to 12.2 kbps) and EVS (5.9 to 128 kbps) exceed the much lower data rates GEO typically offers in 3GPP.
+- **Call setup time**: GEO latency and limited data rate lengthen setup.
+
+### Pre-conditions and Service Flow (5.1.2, 5.1.3)
+
+MNO-A offers IMS voice via its own or partner GEO satellites; the phone supports both terrestrial and GEO access with codecs for low-rate transmission. Tom (fisherman) subscribes, registers to the IMS platform (which records device capabilities and access info), and then:
+
+- **Satellite MO to terrestrial**: IMS transcodes between a low-bit-rate satellite-side codec and the terrestrial codec.
+- **Satellite MT from terrestrial (other MNO)**: MNO-B IMS contacts MNO-A IMS, MNO-A pages the UE; same transcoding.
+- **Satellite MO to satellite MT**: no transcoding needed, both use the same low-bit-rate codec.
+
+### Existing Features (5.1.5)
+
+- TS 22.261: GEO support with up to 285 ms end-to-end latency (5 ms network latency added to one-way delay); low power MIoT communications; propagation delay table 7.4.1-1 (LEO 3-15 ms UE to satellite and 30 ms to ground; MEO 27-43 and 90 ms; GEO 120-140 and 280 ms).
+- TS 22.228: IMS transcoding for voice when UEs lack a common codec, codec negotiation across interconnects to minimise transcoding, support for varied media types.
+
+### Potential Requirements (5.1.6.1)
+
+- **PR 5.1.6-001**: 5G with GEO satellite access shall support IMS voice as defined in TS 22.228.
+- **PR 5.1.6-002**: shall provide mechanisms to optimize IMS voice (e.g., call setup, transmission overhead) considering data rate, latency and packet size.
+- **PR 5.1.6-003**: shall support a voice codec suitable for the data rate and latency of GEO access.
+
+### Potential KPIs (5.1.6.2, Table 5.1.6.2-1)
+
+Handheld UE, IMS voice call using GEO: UL and DL data rate [1-3] kbit/s; call setup time [4-30] s (lower bound from terrestrial VoNR/VoLTE experience, upper bound from user patience of 30 s).
+
+---
+
+## Resilient Notification Service (clause 5.2)
+
+### Description (5.2.1)
+
+Satellite-to-smartphone links have little power margin and typically need line of sight. For mobile originated communication the user can adjust position, but for mobile terminated the user cannot know channel conditions and may miss calls/messages. The system should notify the user about missed MT MMTel calls/messages when the user is unreachable in satellite access.
+
+### Service Flow (5.2.2, 5.2.3)
+
+The operator deploys the Resilient Notification Service and the user (Alice) has it on her account. A beep lasting a specified period alerts her; incoming se
+--- more headings:
+### Existing Features (5.2.5)
+### Potential Requirement (5.2.6)
+## Resilient Satellite Communication for Public Safety (clause 5.3)
+### Description (5.3.1 to 5.3.3)
+### Existing Features (5.3.5)
+### Potential Requirement (5.3.6)
+## Service Continuity through Multi-Orbit Satellite Access (clause 5.4)
+### Description (5.4.1 to 5.4.3)
+### Existing Features (5.4.5)
+### Potential Requirements (5.4.6)
+## Mobile Base Station Relay over Multi-Orbit Satellite (clauses 5.5, 5.10, 5.20, 5.21)
+### MBSR Support through Multi-Orbit Networks (5.5)
+### Mission Critical Services using Satellite Access with MBSR (5.10)
+### Multi-Orbit Connectivity to MBSR (5.20)
+### Combined Terrestrial and Multi-Orbit Satellite Access for MBSR (5.21)
+## Switching Between Multi-Orbit Networks in Remote Areas (clause 5.6)
+## Assisting Vehicular Communications via Multi-Orbit Access (clause 5.7)
+## Traffic Distribution over Different Orbit Satellites (clause 5.8)
+## Public Warning Service via Satellite Access (clause 5.9)
+## Emergency Communication using Satellite Access (clause 5.11)
+## Service Hosting Environment on Multi-Orbit Satellites (clause 5.12)
+## Wide-Area Disaster Control using Multi-Orbit Networks (clause 5.13)
+## Broadband Services through Multi-Orbit Satellite Access (clause 5.14)
+## Multi-Orbit Access for Cross-Hybrid Service (clause 5.15)
+## GEO for Initial Network Entry and Service Initialization (clause 5.16)
+## Resource and Energy Efficiency in Multi-Orbit Systems (clause 5.17)
+## GEO to Land Data in a Desirable Geographical Location (clause 5.18)
+## GEO for Sleep/Power Management (clause 5.19)
+## Aircraft Communication in Joint TN/NTN and Multi-Orbit Deployments (clause 5.22)
+### Description and Flow (5.22.1 to 5.22.3)
+### Existing Features (5.22.5)
+### Potential Service Requirements (5.22.6.1)
+### Potential KPIs (5.22.6.2)
+## Connectivity Served by Multiple Satellite Operators (clause 5.23)
+## Broadcast Services with Satellite Access for Unregistered UEs (clause 5.24)
+## Consolidated Requirements (clause 6)
+### IMS Voice over GEO (6.2)
+### Resilient Notification (6.3)
+### Emergency Service (6.4.1)
+### Multi-Orbit General Aspects (6.5.1)
+======== 38.742 15707
+# 3GPP TR 38.742 V20.0.0 (2026-06) - Study on GNSS resilient NR-NTN operation (Release 20)
+
+## Feature Index
+
+- Study scope, objectives and GNSS unavailability scenarios (clauses 1, 4, 5)
+- Impact evaluation methodology: differential delay and Doppler (clause 6.1.1, 6.1.2)
+- PRACH tolerance limits and performance evaluation (clauses 6.1.3 to 6.1.5)
+- Connected mode impact evaluation (clause 6.2)
+- Initial access solutions 1A to 1G (clause 7.1)
+- Initial access solutions 2A to 2F and 3 (clause 7.1)
+- Connected mode solutions: open-loop pre-compensation, TA control, explicit FAC, overhead optimization, reference location update (clause 7.2)
+- Backward compatibility assessment (clause 7.3)
+- RRM, RF and demodulation impacts (clause 7.4)
+- Conclusions and recommendations (clause 8)
+
+## Study Scope and Motivation (1, 4, 5)
+
+- The report studies NR-NTN operation when GNSS is temporarily unavailable (clause 1). It examines the impact on initial access and connected mode, with minimal physical layer change, no new physical channels or signals, and backward compatibility with legacy NTN UEs.
+- Coverage: NGSO and GSO, bands below and above 10 GHz, transparent and regenerative payloads.
+- Background (4.1): Rel-17/18/19 NTN UEs must have GNSS and shall not transmit in the uplink (PRACH, PUSCH) without a valid GNSS position (TS 38.300). They set gnss-Location-r16 to "supported" when supporting nonTerrestrialNetwork-r17. Earlier studies (TR 38.811 clause 7.3.4.1.3 and TR 38.821 clause 7.2) addressed TA inadequacies for UEs with and without location information.
+- Motivation (4.2): UEs use their own location plus satellite position to pre-compensate timing advance and frequency offset. GNSS can be jammed, spoofed, degraded by geometry, blockage or ionospheric activity, or have insufficient link margin. Rel-20 aims to reduce GNSS dependence, which can also save UE power.
+- Objectives (4.3): the SID lists three GNSS cases (temporarily unavailable, degraded accuracy, increased measurement period for power saving). The study focuses on the first, and identifies implications for RAN4 RRM specifications.
+- Assumptions (5):
+  - Scenario 1: the UE cannot use GNSS for service link uplink timing and frequency compensation.
+  - Scenario 2: the UE has an earlier GNSS position but no update for a duration T (value and accuracy degradation FFS).
+  - Location uncertainty: Case A is the whole cell or beam area, and Case B is a circle of radius X km (X = 1, 5, 10 or 25 km).
+  - Orbits: GSO at 35786 km, LEO at 1200 km and 600 km, with minimum elevation 30° (LEO) and 12.5° (GSO). Bands: FR1 NTN (2 GHz, Ku 14 GHz) and FR2 NTN (30 GHz). UE types: handheld and VSAT. UE speeds: 3, 120 and 1500 km/h (aircraft at 10 km). Cells: (quasi-)Earth-fixed and Earth-moving. Beam footprint cases: within the orbital plane (Case 1) and at 90° to it (Case 2).
+  - The UE pre-compensates RTT and Doppler using network assistance (Scenario 1) or its last known location (Scenario 2).
+
+## Impact on Initial Access (6.1)
+
+- Methodology (6.1.1): an analytical method compares scenario-specific differential delay and Doppler against PRACH tolerance, giving pass/fail results without simulation. Metrics are differential one-way delay (DOWD, doubled for round trip) and differential one-way Doppler/frequency offset (DOWFO, scaled for the UL). The UL scaling factor is 2 times the ratio of uplink to downlink carrier frequency (6.1.2.2.2).
+- Calculation results (6.1.2): tables give DOWD, differential round-trip delay and Doppler for Set1 and Set2 satellite parameters, Cases A and B, and along-orbit and cross-orbit footprints. Trends: high differential delay at low elevation (30° LEO, 12.5° GEO) with low Doppler, and the reverse at nadir. Example summary (Table 6.1.2.3-1, Set1): LEO600 S-band 50 km UA has 286.6 µs round-trip delay and 1.484 kHz UL Doppler at 30° (along-orbit), and 3.8 µs and 8.448 kHz at nadir. Results assume UE altitude of 0 km.
+- PRACH tolerance limits (6.1.3, 6.1.4): the RTD tolerance is exceeded when the differential RTD reaches min(cyclic prefix-related term, sequence duration), using Ncp, Ncs, Te (TS 38.133 Table 7.1.2-1) and L. Tables list limits for long formats 0 to 3 (unrestricted, Type A, Type B) and short formats A1 to C2 across SCS. Examples: format 0 limit is 102.34 µs, format 1 unrestricted is 683.59 µs, format C2 at 15 kHz is 65.89 µs. The Doppler tolerance uses γ (2 for restricted set A, 4 for set B, 0 unrestricted), frequency error fe of 0.1 ppm and fc. Examples: formats 0,1,2 unrestricted 0.85 kHz, and short formats at 15 kHz 14.6 kHz.
+- Performance evaluation (6.1.5): tables show gap or margin per format, with negative values meaning the tolerance is met. A format is workable only if both timing and frequency have margin at all elevation angles.
+  - Scenario 1: no single long or short PRACH preamble tolerates both delay and Doppler across all elevation angles in LEO-600 S-band, LEO-1200 S-band and GEO S-band for Case A (short formats also for Ku/Ka).
+  - Scenario 2: a subset works for small X. LEO 600 S-band, X=1 km works for all long formats, and X=25 km for none. GEO X=25 km only works with format 1 unrestricted. For short formats in S-band, X=1 km works with A2-15, A3-15/30, B3-15, B4-15/30, C0-15/30 and C2-15/30, X=5 km works with C2-15 only, and larger X has none. In Ku/Ka, X=1 km works with Ku formats and Ka C2-60 only.
+  - Caveats: altitude 0 km, no altitude uncertainty, nadir beam size. Elongated edge beams can have larger gaps.
+
+## Impact on Connected Mode (6.2)
+
+- Methodology and assumptions (6.2.1, 6.2.2, Table 6.2.2-1): closed-loop timing and frequency adjustments and their signalling overhead are studied for quasi-Earth-fixed cells. Baselines: continuous UL every slot, UE speed 3 km/h, zero initial errors, elevation from 90° to minimum. Timing and frequency tolerances are company-reported. Metrics include min and max period between adjustment commands, average adjustment commands per second, and average tolerance-exceed rate for timing and frequency.
+- Results (6.2.3): Ncmd (commands per second) tables for timing control and frequency control, Cases A and B, depend heavily on pre-compensation (none, Case 1 network assistance, Case 2 UE location), thresholds, UE speed, initial errors and candidate solution. Illustrative values: timing control in LEO with pre-compensation is roughly 0.2 to 9.6 commands per second, and without pre-compensation up to tens or hundreds per second. Frequency control with Ftol of 0.1 ppm is generally below 1 command per second. Ideal estimation is assumed, and clock drift, beamforming errors and inter-UE interference are not modelled.
+
+## Initial Access Candidate Solutions (7.1)
+
+The solutions are not mutually exclusive. Each is assessed on description, relevant scenario, performance, specification impact, signalling overhead and complexity.
+
+### Group 1: PRACH-based enhancements
+
+- Solution 1A (7.1.1): multiple PRACH transmissions in one random access attempt. Va
+--- more headings:
+### Group 2: Reducing uncertainty and pre-compensation
+### Group 3: Implementation-based
+## Connected Mode Candidate Solutions (7.2)
+## Backward Compatibility (7.3)
+## RRM, RF and Demodulation Impacts (7.4)
+## Conclusions and Recommendations (8)

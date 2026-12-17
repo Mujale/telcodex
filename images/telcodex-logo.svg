@@ -1,36 +1,23 @@
-<svg viewBox="0 0 1000 200" xmlns="http://www.w3.org/2000/svg">
-  <!-- White background -->
+<svg role="img" viewBox="0 0 1000 200" xmlns="http://www.w3.org/2000/svg">
+  <title>telcodex.io logo</title>
+  <desc>Logo for telcodex.io: a radio mast with signal arcs on a blue-to-purple tile, next to the wordmark.</desc>
   <rect width="1000" height="200" fill="white"/>
-  
-  <!-- Gradient definitions -->
   <defs>
     <linearGradient id="blueToPurple" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#2563eb;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#7c3aed;stop-opacity:1" />
+      <stop offset="0%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#7c3aed"/>
     </linearGradient>
   </defs>
-  
-  <!-- LEFT SIDE: Antenna tower logo -->
-  <!-- Vertical center pole -->
-  <line x1="60" y1="50" x2="60" y2="150" stroke="#2563eb" stroke-width="8" stroke-linecap="round"/>
-  
-  <!-- Horizontal crossbars (antenna elements) -->
-  <!-- Crossbar 1 - top (Blue) -->
-  <line x1="48" y1="70" x2="72" y2="70" stroke="#2563eb" stroke-width="6" stroke-linecap="round" opacity="0.8"/>
-  
-  <!-- Crossbar 2 (Purple) -->
-  <line x1="46" y1="90" x2="74" y2="90" stroke="#7c3aed" stroke-width="6" stroke-linecap="round" opacity="0.65"/>
-  
-  <!-- Crossbar 3 (Blue) -->
-  <line x1="44" y1="110" x2="76" y2="110" stroke="#2563eb" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
-  
-  <!-- Crossbar 4 - bottom (Purple) -->
-  <line x1="42" y1="130" x2="78" y2="130" stroke="#7c3aed" stroke-width="6" stroke-linecap="round" opacity="0.35"/>
-  
-  <!-- RIGHT SIDE: Text branding -->
-  <!-- "telcodex.io" main text -->
-  <text x="140" y="110" font-size="70" font-weight="bold" fill="#2563eb" font-family="Arial, Helvetica, sans-serif">telcodex.io</text>
-  
-  <!-- Tagline -->
-  <text x="140" y="160" font-size="18" fill="#9ca3af" font-family="Arial, Helvetica, sans-serif">The 6G Standards &amp; Architecture Codex</text>
+  <g transform="translate(36 36) scale(2)">
+    <rect width="64" height="64" rx="14" fill="url(#blueToPurple)"/>
+    <g fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round">
+      <path d="M23.6 16A13 13 0 0 0 23.6 36"/><path d="M40.4 16A13 13 0 0 1 40.4 36"/>
+      <path d="M18.5 10A21 21 0 0 0 18.5 42" opacity=".7"/><path d="M45.5 10A21 21 0 0 1 45.5 42" opacity=".7"/>
+    </g>
+    <circle cx="32" cy="26" r="5" fill="#fff"/>
+    <path d="M32 31L24.5 54H39.5Z" fill="#fff"/>
+    <path d="M28 46H36" stroke="url(#blueToPurple)" stroke-width="2.4" stroke-linecap="round"/>
+  </g>
+  <text x="190" y="110" font-size="70" font-weight="bold" fill="#2563eb" font-family="Arial, Helvetica, sans-serif">telcodex.io</text>
+  <text x="190" y="160" font-size="18" fill="#6b7280" font-family="Arial, Helvetica, sans-serif">The 6G Standards &amp; Architecture Codex</text>
 </svg>

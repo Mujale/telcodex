@@ -1,0 +1,103 @@
+##### 23.247 (1 files, 29961 bytes)
+
+# 3GPP TS 23.247 V20.0.0 (2026-09) - Architectural enhancements for 5G multicast-broadcast services; Stage 2
+
+Note: Tables (MBS Session Context, subscription data) are summarised from captions, headers and their listed parameters. The Annex D change history was read only for its first rows and is not summarised.
+
+## Feature Index
+
+- MBS Service Concept and Delivery Methods (clauses 4.1, 4.2)
+- Multicast MBS Session State Model (clause 4.3)
+- MBS Architecture, Reference Points and Functional Entities (clauses 5.1 to 5.3)
+- Interworking with EPS eMBMS (clauses 5.2, 6.8, 7.4)
+- UE and AF Authorization and MBS Subscription Data (clauses 6.1, 6.4, 7.2.9)
+- Local MBS and Location Dependent MBS Services (clauses 6.2, 7.2.4, 7.3.4)
+- MBS Identifiers: MBS Session ID, TMGI, SSM, FSA ID, Associated Session ID (clause 6.5)
+- QoS Handling and Policy Control (clauses 6.6, 6.10)
+- User Plane Management (clause 6.7)
+- MBS Session Context (clause 6.9)
+- Service Announcement (clause 6.11)
+- Paging Strategy and MBS Security (clauses 6.12, 6.13)
+- MBS Service Information (clause 6.14)
+- Group Message Delivery (clauses 6.15, 7.5)
+- Power Saving UE Support (clauses 6.16, 7.2.10, 7.3.8)
+- Multicast Reception in RRC_INACTIVE (clauses 6.17, 7.2.3.8)
+- Resource Sharing during Network Sharing (clauses 6.18, 7.3.1a, 7.3.2a, 7.3.7)
+- Broadcast for NR (e)RedCap UEs (clause 6.19)
+- QoE Measurement Collection for MBS (clause 6.20)
+- Broadcast over NR NTN (clause 6.21)
+- Roaming Access to VPLMN MBS (clauses 
+
+##### 23.700-52 (1 files, 19761 bytes)
+
+# 3GPP TR 23.700-52 V20.0.0 (2025-12) - Study on SEAL data delivery Phase 3 (Release 20)
+
+## Feature Index
+
+- Study Scope and Motivation (Introduction, clause 1)
+- Multicast/Broadcast Data Delivery Requirement (clause 4.1)
+- Key Issue #1: Unified Multicast/Broadcast Delivery over 4G eMBMS and 5G MBS (clause 5.1)
+- Key Issue #2: SEALDD-S and SEALDD-UU User Plane (clause 5.2)
+- Key Issue #3: Traffic Pattern Awareness and Delivery Optimization (clause 5.3)
+- Solution #1: SEALDD User Plane/Control Plane Protocol Stacks and Functional Entity Updates (clause 6.1)
+- Solution #2: SEALDD Multicast Data Delivery Service (clause 6.2)
+- Solution #3: SEALDD Broadcast Data Delivery Service (clause 6.3)
+- Solution #4: SEALDD Multicast/Broadcast Delivery via NRM Server (clause 6.4)
+- Solution #5: Converged Broadcast/Multicast Data Delivery Service (clause 6.5)
+- Overall Evaluation and Conclusions (clauses 7 and 8)
+
+## Study Scope and Motivation
+
+SEALDD (defined in TS 23.433) provides data delivery services to application service providers based on 3GPP network capabilities. The study addresses further evolution of SEALDD (Introduction, clause 1). It covers three areas:
+
+- Data delivery using network multicast/broadcast capability of both 4G and 5G.
+- SEALDD-UU and SEALDD-S user plane aspects, such as protocol stack(s) and user plane functionality description.
+- Data delivery for new application traffic patterns where application layer interactions are non-continuous and may be independent of
+
+##### 33.700-23 (1 files, 12246 bytes)
+
+# 3GPP TR 33.700-23 V20.0.0 (2026-09) - Study on security aspects of Common API Framework (CAPIF) phase 4
+
+## Feature Index
+
+- Study Scope and Baseline (clauses 1, 4)
+- Group Authorization for UE-deployed API Invoker, KI#1 (clauses 5.1, 6.1-6.5, 7.1)
+- Security for Open Discover Service API, KI#2 (clauses 5.2, 6.6-6.8, 7.2)
+- Purpose-based Authorization, KI#3 (clauses 5.3, 6.9-6.11, 7.3)
+- API Invoker Certificate Unavailability, KI#4 (clauses 5.4, 6.12-6.14, 7.4)
+- Location Security for CAPIF, KI#5 (clauses 5.5, 6.15-6.16, 7.5)
+- Certificate Related Issues, KI#6 (clauses 5.6, 6.17, 7.6)
+
+## Study Scope and Baseline
+
+The study covers new security requirements for functionality introduced in TR 23.700-43 (CAPIF phase 4), and open security issues in TS 23.222 from Rel-19 that TS 33.122 has not yet analysed (clause 1). These are group ID authorization limited to a UE-deployed API invoker accessing other UEs' resources of a group, the Open Discover Service APIs procedure, and authorization based on purpose information.
+
+The TS 33.122 security architecture is the baseline. TS 23.222 clauses 8.34 and 8.38 are the basis for the solutions. TR 23.700-43 functionality (certificate unavailability, serving area considerations for service API invocation, open discovery policies) is treated as baseline (clause 4).
+
+## Group Authorization for UE-deployed API Invoker (KI#1)
+
+**Key issue (5.1)**: TS 23.222 clause 8.34 lets a UE-hosted API invoker access network-hosted resources of other UEs in
+
+##### 28.888 (1 files, 9019 bytes)
+
+# 3GPP TR 28.888 V20.0.0 (2026-06) - Management and orchestration; Study on Enhanced exposure of management services (Release 20)
+
+## Feature Index
+
+- Exposure of management services to external MnS consumers: concepts and background (clause 4)
+- Authorization of external MnS consumers using CAPIF (clauses 4.2, 5.1)
+- Access control on notifications (clauses 4.3, 5.2)
+- Transformation of MnS information for external MnS consumers (clause 5.3)
+- Conclusions and recommendations (clause 6)
+
+## Scope
+
+The study covers use cases, requirements and solutions enabling enhanced exposure of management services to external MnS consumers (clause 1). The terms MnS, external MnS consumer and internal MnS consumer are defined in TS 28.533 (clause 3.1).
+
+## Concepts and Background (Clause 4)
+
+The study builds on the exposure scenarios in clause 5.6 of TS 28.533 and the optional CAPIF-based approach in TS 28.579 (clause 4.1).
+
+- Enhanced exposure includes abstracting sensitive internal identifiers, enforcing data sharing permissions and aligning with industry exposure frameworks.
+- Motivations: cross-domain integration with external entities, security and privacy for sensitive data that should not be exposed as-is, and notification-level access control beyond TS 28.319.
+- Exposure without CAPIF (clause 4.2.1): an external consumer (Y1) uses existing MnS interfaces and the same discovery (TS 28.537, TS 28.622) and access control (clause 4.9 of TS 28.533) as an internal consumer. Authentication

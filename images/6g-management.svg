@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="Arial, Helvetica, sans-serif">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" font-family="Arial, Helvetica, sans-serif">
+  <title>6G management overview</title>
+  <desc>Original diagram of management and orchestration layers around the 6G system.</desc>
   <defs>
     <style>
       .nf   { fill:#151d30; stroke:#06b6d4; stroke-width:1.6; }

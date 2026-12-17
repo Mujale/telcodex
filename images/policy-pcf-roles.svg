@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">What the policy function decides</title>
+<desc id="d">Three boxes: access and mobility policy for the access function, session policy for the session function and device policy for the device.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="300" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">What the policy function decides</text>
+<text x="24" y="54" class="s" text-anchor="start">Three kinds of policy for three receivers</text>
+<rect x="24.0" y="72" width="294.6666666666667" height="100" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="171" y="120" class="l" text-anchor="middle">Access and mobility policy</text>
+<text x="171" y="136" class="s" text-anchor="middle">Goes to the AMF.</text>
+<rect x="332.6666666666667" y="72" width="294.6666666666667" height="100" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="480" y="112" class="l" text-anchor="middle">Session and charging policy</text>
+<text x="480" y="128" class="s" text-anchor="middle">Goes to the SMF: rules, quality, gating,</text>
+<text x="480" y="142" class="s" text-anchor="middle">usage monitoring.</text>
+<rect x="641.3333333333334" y="72" width="294.6666666666667" height="100" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="789" y="112" class="l" text-anchor="middle">Device policy</text>
+<text x="789" y="128" class="s" text-anchor="middle">Goes to the device: route selection and</text>
+<text x="789" y="142" class="s" text-anchor="middle">network selection rules.</text>
+<text x="480" y="288" class="s" text-anchor="middle">Inputs can include subscription data, analytics, spending limits and energy information.</text>
+</svg>

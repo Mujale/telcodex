@@ -1,0 +1,350 @@
+======== 29.228 17211
+# 3GPP TS 29.228 V20.0.0 (2026-09) - IP Multimedia (IM) Subsystem Cx and Dx interfaces; Signalling flows and message contents
+
+## Feature Index
+
+- Cx/Dx Interface Architecture and Functional Classification (clauses 4, 5)
+- User Registration Status Query, UAR/UAA (clause 6.1.1)
+- S-CSCF Registration/Deregistration Notification, SAR/SAA (clause 6.1.2)
+- Network Initiated De-registration by the HSS, RTR/RTA (clause 6.1.3)
+- User Location Query, LIR/LIA (clause 6.1.4)
+- User Data Handling: Profile Download and HSS Initiated Update, PPR/PPA (clause 6.2)
+- Authentication Procedures, MAR/MAA (clause 6.3)
+- User Identity to HSS Resolution (clause 6.4)
+- Implicit Registration (clause 6.5)
+- Download of User Profile, Charging Information and Allowed WAF/WWSF Identities (clause 6.6)
+- S-CSCF Assignment and Capabilities (clause 6.7)
+- Information Element Contents (clause 7)
+- Error Handling Procedures (clause 8)
+- Protocol Version Identification (clause 9)
+- Mapping of Cx Operations to Diameter, Message Flows (Annex A)
+- User Profile Model, XML Schema and Service Point Trigger Matching (Annexes B to F)
+- Emergency Registrations (Annex G)
+- Diameter Overload Control and Registration Timer Extension (Annex H)
+- Diameter Message Priority Mechanism (Annex J)
+- Diameter Load Control Mechanism (Annex K)
+
+## Cx/Dx Interface Architecture and Functional Classification
+
+The specification defines the signalling flows and message contents of the Cx reference point between the HSS and the I-CSCF/S-CSCF, and the Dx reference point towards the SLF. The Px reference point between the Presentity Presence Proxy and the HSS reuses the Cx mechanisms (clause 5.1.6). The actual protocol (Diameter application) is defined in TS 29.229. This document gives the functional level operations and the information elements.
+
+### Functional Requirements of Network Entities (clause 5.1)
+
+- **P-CSCF**: No interaction with the HSS.
+- **I-CSCF**: Communicates with the HSS over Cx.
+- **S-CSCF**: Communicates with the HSS over Cx.
+- **HSS**: Communicates with the I-CSCF and S-CSCF over Cx.
+
+### Functional Classification of Cx Procedures (clause 5.1.5)
+
+1. **Location management**: registration and de-registration, location retrieval.
+2. **User data handling**: download of user information during registration, a
+--- more headings:
+## Information Element Conventions (clause 6)
+## Location Management Procedures
+### User Registration Status Query (clause 6.1.1)
+### S-CSCF Registration/Deregistration Notification (clause 6.1.2)
+### Network Initiated De-registration by the HSS (clause 6.1.3)
+### User Location Query (clause 6.1.4)
+## User Data Handling Procedures
+### User Profile Download (clause 6.2.1)
+### HSS Initiated Update of User Information (clause 6.2.2)
+## Authentication Procedures (clause 6.3)
+## User Identity to HSS Resolution (clause 6.4)
+## Implicit Registration (clause 6.5)
+## Download of User Profile, Charging Information and Allowed WAF/WWSF Identities (clause 6.6)
+## S-CSCF Assignment (clause 6.7)
+## Information Element Contents (clause 7)
+## Error Handling Procedures (clause 8)
+## Protocol Version Identification and Operational Aspects (clauses 9, 10)
+## Annexes
+### Annex A (normative): Mapping of Cx Operations to Diameter
+### Annex B (informative): User Profile UML Model
+### Annexes C, D, E, F
+### Annex G (normative): Emergency Registrations
+### Annex H (normative): Diameter Overload Control
+### Annex I (informative): Overload Node Behaviour
+### Annex J (normative): Diameter Message Priority Mechanism
+### Annex K (normative): Diameter Load Control
+======== 29.328 13754
+# 3GPP TS 29.328 V20.0.0 (2026-09) - IP Multimedia (IM) Subsystem Sh interface; Signalling flows and message contents
+
+## Feature Index
+
+- Sh/Ph Interface Architecture and Entity Requirements (clause 5)
+- Sh-Pull: Data Read (clause 6.1.1)
+- Sh-Update: Data Update (clause 6.1.2)
+- Sh-Subs-Notif: Subscription to Notifications (clause 6.1.3)
+- Sh-Notif: Notifications (clause 6.1.4)
+- AS Permissions List (clause 6.2)
+- User Identity to HSS Resolution via SLF / Diameter Proxy Agent (clause 6.5)
+- Sh-ee IMS Events Subscription and Notification (clause 6.6)
+- Information Element Contents (clause 7)
+- Protocol Version Identification and Operational Aspects (clauses 8, 9)
+- Mapping of Sh and Sh-ee Operations to Diameter (Annex A)
+- Message Flow Example (Annex B)
+- UML Model and XML Schema of Sh User Data (Annexes C, D)
+- T-ADS Request Handling in the HSS (Annex E)
+- Diameter Overload Control (Annex F, G)
+- Data Shared Among Multiple Subscribers (Annex H)
+- Diameter Message Priority (Annex I)
+- Diameter Load Control (Annex J)
+
+## Scope and Main Concept
+
+TS 29.328 specifies the functional requirements, procedures and message contents of the Sh reference point between an IMS Application Server (AS) and the HSS. It also covers the Ph reference point (Presence Network Agent to HSS), whose functionality is identical to Sh, and the Sh-ee application used by the HSS to subscribe to IMS events at an AS. The Diameter protocol realisation is in TS 29.329; this specification defines the abstract operations, information elements and detailed behaviour. It builds on TS 23.228, TS 23.218 and TS 23.141.
+
+## Architecture and Functional Requirements (clause 5)
+
+### Entity Requirements
+
+- **Application Server**: may communicate with the HSS over Sh (see TS 23.002, 23.228, 23.218).
+- **HSS**: communicates with ASs over Sh and with the Presence Network Agent over Ph.
+- **Presence Network Agent**: communicates with the HSS over Ph; all AS references in the specification also apply to it.
+
+### Functional Classification of Sh Procedures
+
+- **Data handling**: download of data from the HSS to the AS and update of data in the HSS.
+- **Subscription/notification**: the AS subscribes to data changes and the HSS notifies the AS.
+
+### Functional Classification of Sh-ee Procedures
+
+- **IMS event subsc
+--- more headings:
+## Procedure Conventions (clause 6)
+## Sh-Pull: Data Read (clause 6.1.1)
+### Request Information Elements
+### Response
+## Sh-Update: Data Update (clause 6.1.2)
+## Sh-Subs-Notif: Subscription to Notifications (clause 6.1.3)
+## Sh-Notif: Notifications (clause 6.1.4)
+## AS Permissions List (clause 6.2)
+## User Identity to HSS Resolution (clause 6.5)
+## Sh-ee IMS Events Subscription/Notification (clause 6.6)
+### Sh-Event-Subs (clause 6.6.1)
+### Sh-Event-Notif (clause 6.6.2)
+## Information Element Contents (clause 7)
+### Identities and Request Parameters
+### Data Element Types (clause 7.6)
+### Sh-ee Information Elements
+## Protocol Version Identification and Operational Aspects (clauses 8, 9)
+## Mapping to Diameter (Annex A, normative)
+## Message Flow (Annex B, informative)
+## UML Model and XML Schema (Annexes C, D)
+## T-ADS Request Handling in the HSS (Annex E, informative)
+## Diameter Overload Control (Annexes F, G)
+## Data Shared Among Multiple Subscribers (Annex H, informative)
+## Diameter Message Priority (Annex I, normative)
+## Diameter Load Control (Annex J, normative)
+## Document Change History (Annex K)
+======== 29.165 55518
+# 3GPP TS 29.165 V20.0.0 (2026-09)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Core Network and Terminals
+
+Inter-IMS Network to Network Interface (II-NNI)
+
+Release 20
+
+---
+
+## Feature Index
+
+- [Foreword](#foreword)
+- [1 Scope](#1-scope)
+- [2 References](#2-references)
+- [3 Definitions, Symbols and Abbreviations](#3-definitions-symbols-and-abbreviations)
+- [4 Overview](#4-overview)
+- [5 Reference Model for Interconnection Between IM CN Subsystems](#5-reference-model-for-interconnection-between-im-cn-subsystems)
+- [6 Control Plane Interconnection](#6-control-plane-interconnection)
+- [7 User Plane Interconnection](#7-user-plane-interconnection)
+- [8 Numbering, Naming and Addressing](#8-numbering-naming-and-addressing)
+- [9 IP Version](#9-ip-version)
+- [10 Security](#10-security)
+- [11 Charging](#11-charging)
+- [12 Supplementary Services Associated with IMS Multimedia Telephony](#12-supplementary-services-associated-with-ims-multimedia-telephony)
+- [13 Interoperability of IMS Centralized Services (ICS) over II-NNI](#13-interoperability-of-ims-centralized-services-ics-over-ii-nni)
+- [14 Interoperability of IMS Service Continuity over II-NNI](#14-interoperability-of-ims-service-continuity-over-ii-nni)
+- [15 Presence Service](#15-presence-service)
+- [16 Messaging Service](#16-messaging-service)
+- [17 Optimal Media Routeing](#17-optimal-media-routeing)
+- [18 Inter-UE Transfer (IUT)](#18-inter-ue-transfer-iut)
+- [19 Roaming Architecture for Voice over IMS with Local Breakout](#19-roaming-architecture-for-voice-over-ims-with-local-breakout)
+- [20 Delivery of Media Resource Broker Address Information](#20-delivery-of-media-resource-broker-address-information)
+- [21 Overload Control](#21-overload-control)
+- [22 Delivery of Original Destination Identity](#22-delivery-of-original-destination-identity)
+- [23 Telepresence using IMS](#23-telepresence-using-ims)
+- [24 Barring of Premium Rate Numbers](#24-barring-of-premium-rate-numbers)
+- [25 P-CSCF Restoration](#25-p-cscf-restoration)
+- [26 Resource Sharing](#26-resource-sharing)
+- [27 Service Access Number Translation](#27-service-access-number-translation)
+- [28 Mission Critical Services](#28-mission-critical-services)
+- [29 Calling Number Verification using Signature Verif
+--- more headings:
+## Foreword
+## 1 Scope
+## 2 References
+## 3 Definitions, Symbols and Abbreviations
+### 3.1 Definitions
+### 3.2 Symbols
+### 3.3 Abbreviations
+## 4 Overview
+## 5 Reference Model for Interconnection Between IM CN Subsystems
+### 5.1 General (clause 5.1)
+### 5.2 Functionalities Performed by Entities at the Edge of the Network
+#### 5.2.1 Interconnection Border Control Function (IBCF) (clause 5.2.1)
+#### 5.2.2 Transition Gateway (TrGW) (clause 5.2.2)
+### 5.3 Identifying II-NNI Traversal Scenario
+#### 5.3.1 General (clause 5.3.1)
+#### 5.3.2 Mapping of the "iotl" SIP URI Parameter to II-NNI Traversal Scenario (clause 5.3.2)
+## 6 Control Plane Interconnection (clause 6)
+### 6.1 Definition of Inter-IMS Network to Network Interconnection
+#### 6.1.1 SIP Methods and Header Fields
+##### 6.1.1.1 General (clause 6.1.1.1)
+##### 6.1.1.2 SIP Methods (clause 6.1.1.2)
+##### 6.1.1.3 SIP Header Fields (clause 6.1.1.3)
+###### 6.1.1.3.0 General (clause 6.1.1.3.0)
+###### 6.1.1.3.1 Trust and No Trust Relationship (clause 6.1.1.3.1)
+###### 6.1.1.3.2 Derivation of Applicable SIP Header Fields from 3GPP TS 24.229 [5] (clause 6.1.1.3.2)
+###### 6.1.1.3.3 Applicability of SIP Header Fields on a Roaming II-NNI (clause 6.1.1.3.3)
+###### 6.1.1.3.4 Applicability of SIP Header Fields on a Non-Roaming II-NNI (clause 6.1.1.3.4)
+##### 6.1.1.4 Notations of the Codes (clause 6.1.1.4)
+##### 6.1.1.5 Modes of Signalling (clause 6.1.1.5)
+#### 6.1.2 SDP Protocol
+##### 6.1.2.1 General (clause 6.1.2.1)
+#### 6.1.3 Major Capabilities (clause 6.1.3)
+#### 6.1.4 SIP Message Bodies (clause 6.1.4)
+### 6.2 Control Plane Transport
+#### 6.2.1 General (clause 6.2.1)
+### 6.3 SIP Timers (clause 6.3)
+## 7 User Plane Interconnection (clause 7)
+### 7.1 Media and Codec (clause 7.1)
+### 7.2 User Plane Transport (clause 7.2)
+## 8 Numbering, Naming and Addressing (clause 8)
+======== 33.203 36767
+# 3GPP TS 33.203 V20.0.0 (2026-06) - 3G security; Access security for IP-based services
+
+Scope (clause 1): security features and mechanisms for secure access to the IP Multimedia Subsystem (IMS). The document covers how SIP signalling is protected between subscriber and IMS, how the subscriber is authenticated and how the subscriber authenticates the IMS. Annex L (fixed broadband) and Annex S (3GPP2) describe how the main body applies to those networks.
+
+Note: the change history in Annex Y is a table of CR entries and is not summarised.
+
+## Feature Index
+
+- IMS Security Architecture and Five Security Associations (clause 4)
+- Secure Access to IMS: Authentication, Re-authentication, Confidentiality, Integrity (clause 5.1)
+- Network Topology Hiding (clauses 5.2, 6.4)
+- SIP Privacy Handling in IMS and with Non-IMS Networks (clauses 5.3, 5.4)
+- IMS AKA Authentication and Key Agreement (clause 6.1)
+- Authentication Failure, Synchronization Failure and Network-Initiated Authentication (clauses 6.1.2 to 6.1.4)
+- Integrity Protection Indicator (clause 6.1.5)
+- IPsec ESP Confidentiality and Integrity Between UE and P-CSCF (clauses 6.2, 6.3)
+- TLS Interoperation with Non-IMS Proxies (clause 6.5)
+- Security Association Parameters and Set-up (clauses 7.1 to 7.3)
+- Security Association Management at Re-registration and IP Address Change (clauses 7.4, 7.5)
+- ISIM and IMC Requirements (clauses 8, 9)
+- Signing and Verification of Third Party User Identity Information (clause 10)
+- Security Mechanism Agreement Syntax and Key Expansion (Annexes H, I)
+- Sequence Number Management and Protection Against PCSCF Bypass (Annexes G, J)
+- Fixed Broadband Access (Annex L)
+- NAT Traversal for Protected Signalling (Annex M)
+- SIP Digest Authentication (Annex N)
+- TLS Access Security (Annex O)
+- Co-existence of Authentication Schemes (Annex P)
+- Non-registration Message Authentication Guidance (Annex Q)
+- NASS-IMS-Bundled Authentication (Annex R)
+- Application to 3GPP2 Access (Annex S)
+- GPRS-IMS-Bundled Authentication, GIBA (Annexes T, V)
+- Trusted Node Authentication, TNA (Annex U)
+- Tunnelling of IMS Services over Restrictive Access Networks (Annex W)
+- Security for WebRTC IMS Client Access (Annex X)
+
+## IMS Security Architecture (clause 4)
+
+- IMS is an overlay to the PS domain. A separ
+--- more headings:
+## Secure Access to IMS (clause 5.1)
+### Authentication of the subscriber and network (5.1.1)
+### Re-authentication (5.1.2)
+### Confidentiality protection (5.1.3)
+### Integrity protection (5.1.4)
+## Network Topology Hiding (clauses 5.2, 6.4)
+## SIP Privacy Handling (clauses 5.3, 5.4)
+## IMS AKA Authentication and Key Agreement (clause 6.1)
+### General (6.1.0)
+### Authentication of an IM-subscriber (6.1.1)
+### Authentication failures (6.1.2)
+### Synchronization failure (6.1.3)
+### Network-initiated authentication (6.1.4)
+### Integrity protection indicator (6.1.5)
+## IPsec ESP Protection UE to P-CSCF (clauses 6.2, 6.3)
+## CSCF Interoperating with Non-IMS Proxy (clause 6.5)
+## Security Association Set-up (clause 7)
+### Parameters (7.1)
+### Successful set-up (7.2)
+### Error cases (7.3)
+## Authenticated Re-registration and SA Handling (clause 7.4, 7.5)
+## ISIM and IMC (clauses 8, 9)
+## Third Party User Identity Information (clause 10)
+## Mechanism Syntax and Key Expansion (Annexes H, I)
+## Informative Annexes G and J
+## Fixed Broadband Access (Annex L)
+## NAT Traversal for Protected Signalling (Annex M)
+## SIP Digest Authentication (Annex N)
+## TLS Access Security (Annex O)
+## Co-existence of Authentication Schemes (Annex P)
+## Non-registration Message Authentication Guidance (Annex Q, informative)
+## NASS-IMS-Bundled Authentication (Annex R)
+## Application to 3GPP2 Access (Annex S)
+## GPRS-IMS-Bundled Authentication, GIBA (Annexes T, V)
+## Trusted Node Authentication, TNA (Annex U)
+## Tunnelling of IMS Services over Restrictive Access Networks (Annex W)
+## Security for WebRTC IMS Client Access (Annex X)
+======== 33.328 15155
+# 3GPP TS 33.328 V20.1.0 (2026-09) - IP Multimedia Subsystem (IMS) media plane security
+
+## Feature Index
+
+- Scope and objectives of IMS media plane security (clause 1)
+- Key management solutions overview: SDES, KMS, certificate fingerprints (4.1)
+- Security architecture: e2ae, e2e with SDES, e2e with KMS, e2DCe, e2e for data channels (4.2)
+- Support requirements, integrity and confidentiality (5.1 to 5.3)
+- Authentication, authorization and security properties per mode (5.4, 5.5)
+- Media security mechanisms: SRTP, TLS for MSRP, DTLS for data channels (6.1)
+- Key management mechanisms: e2ae, SDES, KMS, e2DCe (6.2)
+- Registration, originating and terminating procedures, DC application proxy (7.1 to 7.3)
+- Session update and emergency calls (7.4, 7.5)
+- HTTP and KMS key management (Annexes A, B)
+- SRTP, MIKEY-TICKET and SDES profiles (Annexes C, D, E)
+- Immediate messaging and conferencing (Annexes F, G)
+- TLS-PSK via MIKEY-TICKET, pre-shared key MIME protection, IANA, proof-of-origin (Annexes H to K)
+- T.38 fax, TLS/DTLS profile, WebRTC and data channel interworking, DTLS-SRTP profile (Annexes L to O)
+- SBA in IMS media control interface, capability exposure, avatar communication (Annexes P, Q, R)
+
+## Scope and Objectives (clauses Introduction, 1)
+
+- Provides uniform protection of IMS media against eavesdropping and undetected modification across access networks, and end-to-end protection between terminals.
+- Covers RTP media (SRTP), MSRP session-based messaging (TLS), BFCP in conferencing (TLS) and IMS data channels (SCTP over DTLS).
+- Three objectives: security usable across all access networks, an e2e solution for RTP and data channel media, and e2e security for groups such as enterprises and NSPS organisations that may want their own key management.
+- Definitions: end-to-access edge security, end-to-end security, IMS User Equipment, and KMS user identity (the NAI part of a public SIP URI) (3.1).
+
+## Key Management Solutions Overview (clause 4.1)
+
+- SDES (4.1.2.1): an SDP crypto attribute (RFC 4568) carries SRTP keys inside SIP signalling, relying on SIP signalling security. It runs in e2ae mode (UE to P-CSCF IMS-ALG and IMS Access GW) or e2e mode (UE to UE).
+- KMS based (4.1.2.2): an e2e solution built on MIKEY-TICKET with a ticket concept and GBA for user 
+--- more headings:
+## Security Architecture (clause 4.2)
+## Support, Integrity and Confidentiality (clauses 5.1 to 5.3)
+## Authentication, Authorization and Security Properties (clauses 5.4, 5.5)
+## Media Security Mechanisms (clause 6.1)
+## Key Management Mechanisms (clause 6.2)
+## Procedures (clause 7)
+## HTTP and KMS Key Management (Annexes A, B)
+## Profiles (Annexes C, D, E, O, M)
+## Messaging and Conferencing (Annexes F, G)
+## TLS-PSK, MIME Protection, IANA, Proof-of-origin (Annexes H to K)
+## T.38 Fax (Annex L)
+## WebRTC and Data Channels (Annex N)
+## SBA, Capability Exposure and Avatar Communication (Annexes P, Q, R)
+## Change History (Annex S)

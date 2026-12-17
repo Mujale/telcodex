@@ -1,0 +1,121 @@
+======== 26.804 236504
+# 3GPP TR 26.804 V20.1.0 (2026-09)
+
+**Technical Report**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects  
+Study on 5G media streaming extensions (Release 20)
+
+---
+
+## Document Overview
+
+This Technical Report identifies and evaluates potential improvements and extensions to 5G Media Streaming (5GMS), called key topics (clause 1). It builds on the 5GMS architecture in TS 26.501, the protocols and APIs in TS 26.512, the generalized media session handling in TS 26.510 and the profiles, codecs and formats in TS 26.511 (clause 4). Each key issue in clause 5 follows a common pattern: description, collaboration scenarios, deployment architectures, mapping to high-level call flows, open issues or gap analysis, candidate solutions and conclusions. Clause 6 consolidates conclusions per key issue and clause 7 turns them into recommendations for stage 2 and stage 3 normative work. The report is a study and is not normative: it states in the foreword that it has not been subject to approval by the 3GPP Organizational Partners and shall not be implemented. Table policy: tables that list many numeric or per-key values (for example the CMCD key catalogue in Table 5.16.6B-1 and Table B-1) are summarised by what they define rather than transcribed.
+
+## Scope and Applicability (clause 1)
+
+The report studies an initial set of key topics (content preparation, traffic identification, HTTP/3, additional transport protocols, uplink media streaming, background traffic, content-aware streaming, network event usage, per-application authorization, encrypted and high-value content, scalable distribution of unicast live services, network slicing extensions, 3GPP service handler and URLs, 5GMS Application Server configuration and management) and an extension set (media delivery specification, common client metadata, common server- and network-assisted streaming, multi-access media delivery, delivery from multiple service endpoints/locations, modem usage optimised streaming, DASH/HLS interoperability, harmonization of RTC and streaming, improved QoS support, QUIC-based segmented delivery, in-band signalling of QoS, dynamic content generation from multiple sources). Objectives for each topic (clause 1):
+
+1. Document the topic in more detail, especially in relation to the 5GMS architecture and protocols.
+2. Study collaboration scenarios between the 5G System and the Application Provider.
+3. Develop one or more deployment architectures addressing the topic and collaboration models.
+4. Map the topic to basic functions and develop high-level call flows.
+5. Identify the issues to be solved.
+6. Provide candidate solutions (including call flows).
+7. Coordinate with other 3GPP groups (SA2, SA3, SA5 and others).
+8. Coordinate with external organizations such as SVTA (DASH-IF WG), CTA WAVE, ISO/IEC JTC29 WG3 (MPEG Systems) and IETF.
+9. Identify gaps and recommend normative work for stage 2 call flows and possibly stage 3.
+
+## Key Definitions and Abbreviations (clause 3)
+
+- Terms (3.1): the terms of TR 21.905 apply, with terms defined in the present document taking precedence. No new terms are listed. Symbols (3.2): void.
+- Abbreviations (3.3): the TR 21.905 abbreviations plus a long list used throughout, including ABR (Adaptive Bit Rate), ATSSS (Access Traffic Steering, Switching, and Splitting), BDT (Background Data Transfer), CMAF (Common Media Application Format), CMSD (Common Media Server Data), CMMF (Coded Multisource Media Format), CPIX (Content Protection Information Exchange), CPT (Content Preparation Template), DASH, DRM, ECN, EEA/EEC/EES (Edge Enablement Architecture, Client, Server), EVEX (Event Exposure), FLUS (Framework for Live Uplink Streaming), HLOS (High-Level Operating System), HLS, L4S-related terms (ECN, ECT, CWR), MPQUIC/MPTCP (multipath QUIC and TCP), MoQ (Media over QUIC), NBMP (Network-Based Media Processing), PDU Set terms (PSDB, PSER, PSIHI), PFD, PMF (Performance Measurement Functionality), QLOG, REaP (Redundant Encoding and Packaging), SCONE and SCONE-PRO, SAND, URSP, WDD (Workflow Description Document).
+
+## References (clause 2)
+
+The reference list (about 200 entries across 3GPP specifications, IETF RFCs, ISO/IEC and ETSI documents and industry material) supports the studies. Key anchors:
+- 3GPP TS 26.501 (5GMS general description and architecture), TS 26.512 (5GMS protocols), TS 26.510 (media session handling), TS 26.511 (profiles, codecs and formats), TS 26.247 (3GP-DASH), TS 26.531 and TS 26.532 (data collection and reporting), TS 23.501, 23.502, 23.503, 29.514, 29.517, 29.522, 29.244 (5GS architecture, procedures, PCC and APIs), TS 23.558 (edge enabling), TS 38.300 and 38.331 (NG-RAN), TS 24.193 (PMF).
+- IETF RFC 9112, 9113, 9114 (HTTP/1.1, HTTP/2, HTTP/3), RFC 9000/9001/9002 (QUIC), RFC 9204 (QPACK), RFC 9218 (prioritization), RFC 9330/9331/9332 (L4S), RFC 8684 (MPTCP) and the SCONE and QUIC multipath drafts.
+- ISO/IEC 23009-1 and Part 9 (REaP), ISO/IEC 23000-19 (CMAF), ISO/IEC 23090-8 (NBMP), ETSI TS 103 799 (CPIX), ETSI TS 103 973 (CMMF), ETSI TS 103 998 (content steering), CTA-5004 (CMCD), CTA-5005 and CTA WAVE, DASH-IF guidelines, VSF RIST and the SRT protocol.
+
+## Feature Index
+
+- Key topic scope and objectives (clause 1)
+- Content Preparation (5.2)
+- Traffic Identification (5.3)
+- HTTP/3 in the Media Delivery System (5.4)
+- Uplink Media Streaming (5.5)
+- Background Traffic (5.6)
+- Content-aware Streaming (5.7)
+- Network Event Usage (5.8)
+- Per-application Authorization (5.9)
+- DRM-protected, Encrypted and High-value Content (5.10)
+- TV-grade Mass Distribution of Unicast Live Services (5.11)
+- Network Slicing Extensions (5.12)
+- 3GPP Service Handler and URLs (5.13)
+- 5GMS Application Server Configuration and Management (5.14)
+- Media Delivery Specification (5.15)
+- Common Media Client Data, CMCD (5.16)
+- Common Server and Network-assisted Streaming (5.17)
+- Multi-access Media Delivery using ATSSS (5.18)
+- Media Delivery from Multiple Service Endpoints/Locations (5.19)
+- Optimising Modem Usage (5.20)
+- DASH/HLS Interoperability (5.21)
+- RTC and 5GMS Harmonization (5.22)
+- Improved QoS Support: L4S, PDU Sets, QoS Monitoring (5.23)
+- QUIC-based Segmented Media Delivery (5.24)
+- In-band Signalling of Rate Limits: SCONE and CMSD (5.25)
+- Dynamic Content Generation from Multiple Sources (5.26)
+- 5G System-independent Media Streaming (5.27)
+- Latency Measurement and Control (5.28)
+- Multi-access Streaming with Application-driven Multipath (5.29)
+- Conclusions (clause 6) and Recommendations (clause 7)
+- Annexes A to D (web protocol usage, CMCD comparison, CMSD and SCONE, change history)
+
+## 5G Media Streaming Baseline (clause 4) and Key Topics Introduction (clause 5.1)
+
+The 5G Media Streaming architecture is defined in TS 26.501; protocols and APIs in TS 26.512 with generalised media session handling in TS 26.510; profiles, codecs and formats in TS 26.511. Clause 5 introduces the key topics below.
+
+
+## Key Issue: Content Preparation 
+--- more headings:
+### Overview and gap analysis (5.2.1, 5.2.2)
+### Use case 5.2.3.1: multi-rate live streaming of user-generated content
+### Collaboration scenarios (5.2.4)
+### High-level call flows (5.2.6)
+### Open issues (5.2.7)
+### Candidate solutions (5.2.8)
+### Conclusion (5.2.9)
+## Key Issue: Traffic Identification (clause 5.3)
+### Description (5.3.1)
+### Collaboration scenarios (5.3.2)
+### Mapping to 5GMS (5.3.4)
+### Open issues (5.3.5)
+### Candidate solutions (5.3.6)
+### Conclusions (5.3.7)
+## Key Issue: HTTP/3 in the Media Delivery System (clause 5.4)
+### Description (5.4.1)
+### Collaboration scenarios and deployment (5.4.2, 5.4.3)
+### Potential open issues (5.4.5)
+### Conclusions and recommendations (5.4.7)
+## Key Issue: Uplink Media Streaming (clause 5.5)
+### Description and gap analysis (5.5.1)
+### Collaboration scenarios (5.5.2)
+### High-level call flows (5.5.4)
+### Potential open issues (5.5.5)
+### Candidate solutions (5.5.6; illustrative, mirroring downlink features)
+### Conclusion (5.5.7)
+## Key Issue: Background Traffic (clause 5.6)
+## Key Issue: Content-aware Streaming (clause 5.7)
+## Key Issue: Network Event Usage (clause 5.8)
+## Key Issue: Per-application Authorization (clause 5.9)
+## Key Issue: DRM-protected, Encrypted and High-value Content (clause 5.10)
+## Key Issue: TV-grade Mass Distribution of Unicast Live Services (clause 5.11)
+### Description (5.11.1)
+### Deployment, scenarios, call flows (5.11.2 to 5.11.4)
+### Open issues and candidate solutions (5.11.5, 5.11.6)
+### Conclusions (5.11.7)
+## Key Issue: Network Slicing Extensions (clause 5.12)
+## Key Issue: 3GPP Service Handler and URLs (clause 5.13)
+### Description and scenarios (5.13.1 to 5.13.3)
+### Open issues and options (5.13.4)

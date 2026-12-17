@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 326" width="960" height="326" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Spec number decoder</title>
+<desc id="d">A grid of twelve series numbers with a one-line meaning each, such as 22 service aspects and 38 New Radio.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="326" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Spec number decoder</text>
+<text x="24" y="54" class="s" text-anchor="start">What the series number in TS aa.bbb tells you</text>
+<rect x="24.0" y="72" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="133" y="98" class="l" text-anchor="middle">21</text>
+<text x="133" y="114" class="s" text-anchor="middle">Requirements</text>
+<rect x="255.5" y="72" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="364" y="98" class="l" text-anchor="middle">22</text>
+<text x="364" y="114" class="s" text-anchor="middle">Service aspects, stage 1</text>
+<rect x="487.0" y="72" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="596" y="98" class="l" text-anchor="middle">23</text>
+<text x="596" y="114" class="s" text-anchor="middle">Technical realization, stage 2</text>
+<rect x="718.5" y="72" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="827" y="98" class="l" text-anchor="middle">24</text>
+<text x="827" y="114" class="s" text-anchor="middle">UE to core signalling</text>
+<rect x="24.0" y="144" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="133" y="170" class="l" text-anchor="middle">26</text>
+<text x="133" y="186" class="s" text-anchor="middle">Codecs</text>
+<rect x="255.5" y="144" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="364" y="170" class="l" text-anchor="middle">28</text>
+<text x="364" y="186" class="s" text-anchor="middle">Management</text>
+<rect x="487.0" y="144" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="596" y="170" class="l" text-anchor="middle">29</text>
+<text x="596" y="186" class="s" text-anchor="middle">Core network signalling</text>
+<rect x="718.5" y="144" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="827" y="170" class="l" text-anchor="middle">32</text>
+<text x="827" y="186" class="s" text-anchor="middle">Charging</text>
+<rect x="24.0" y="216" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="133" y="242" class="l" text-anchor="middle">33</text>
+<text x="133" y="258" class="s" text-anchor="middle">Security</text>
+<rect x="255.5" y="216" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="364" y="242" class="l" text-anchor="middle">36</text>
+<text x="364" y="258" class="s" text-anchor="middle">LTE radio (E-UTRA)</text>
+<rect x="487.0" y="216" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="596" y="242" class="l" text-anchor="middle">37</text>
+<text x="596" y="258" class="s" text-anchor="middle">Multi-RAT aspects</text>
+<rect x="718.5" y="216" width="217.5" height="58" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="827" y="242" class="l" text-anchor="middle">38</text>
+<text x="827" y="258" class="s" text-anchor="middle">5G New Radio</text>
+<text x="480" y="314" class="s" text-anchor="middle">The bbb part ranges as guidance: 800s are working reports, 900s are published reports.</text>
+</svg>

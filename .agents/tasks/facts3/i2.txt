@@ -1,0 +1,104 @@
+======== 38.769 160824
+# 3GPP TR 38.769 V20.0.0 (2026-03)
+
+**Technical Report**
+
+3rd Generation Partnership Project; Technical Specification Group Radio Access Network; Study on solutions for Ambient IoT (Internet of Things) in NR (Release 20)
+
+---
+
+## Document Overview
+
+TR 38.769 reports the RAN-level study on solutions for Ambient IoT (A-IoT) in NR, building on the Rel-18 study in TR 38.848. It covers two phases: the Rel-19 study of a harmonized air interface for indoor scenarios (Device 1, 2a and 2b, Topology 1 and 2, DT and DO-DTT traffic) and the Rel-20 study of necessary and feasible changes for outdoor scenarios with active devices (Device 2b and Device C, Topology 1, DO-A traffic, device localization). It documents evaluation methodology, device architectures, physical layer options (R2D PRDCH and D2R PDRCH), device (un)availability, protocol stack and procedures, RAN architecture, CN-RAN impacts, NR/LTE co-existence, RF requirements, carrier-wave characteristics, evaluation results and recommendations. As a study report, it records company views and conclusions; it is not normative ("shall" is not used).
+
+## Feature Index
+
+- Scope: indoor and outdoor objectives (clause 1)
+- Evaluation methodology: distance targets, latency definition, scenarios, LLS assumptions, link budget templates, R2D waveform generation, energy harvesting assumptions (clause 4)
+- Ambient IoT device architectures: Device 1, 2a, 2b, C and clocks (clause 5)
+- Physical layer: common aspects, R2D, D2R, timing, random access, Topology 2 (clause 6.1)
+- Device (un)availability: Direction 1 and Direction 2 solutions (clause 6.2)
+- Protocol stack, paging, random access, data transmission, Topology 2 RRC aspects (clause 6.3)
+- RAN architecture and CN-RAN interface impacts for Topology 1 and 2 (clauses 6.4, 6.5)
+- Co-existence of A-IoT and NR/LTE, indoor (clause 6.6)
+- RF requirements: BS, intermediate UE, devices, testability, CW interference cancellation (clause 6.7)
+- Carrier-wave waveform characteristics (clause 6.8)
+- Locating A-IoT devices and proximity determination (clause 6.9)
+- DO-A assessment (clause 6.10)
+- Outdoor active-device solutions: R2D, D2R, L1 procedures, DO-A, timing, localization, co-existence (clause 6A)
+- Evaluations: coverage, latency, outdoor link budgets and LLS (clause 7)
+- Conclusions and recommendations (clause 8) and Annexes A and B
+## Scope (clause 1)
+
+### Indoor scenarios (clause 1.1)
+
+The study targets a harmonized air interface, with minimal differences where necessary, for two device classes:
+- ~1 µW peak power, with energy storage, initial SFO up to 10X ppm, no R2D or D2R amplification; D2R is backscattered on an externally provided carrier wave (Device 1).
+- ≤ a few hundred µW peak power, with energy storage, initial SFO up to 10X ppm, R2D and/or D2R amplification; D2R either generated internally or backscattered on an external carrier wave (Device 2).
+
+Context from TR 38.848 [2]: deployment scenario 1 (indoor-to-indoor) with Topology 1 and an indoor microcell base station, and deployment scenario 2 (indoor-to-outdoor) with Topology 2, an indoor UE as intermediate node under network control and an outdoor macrocell base station. Spectrum is FR1 licensed FDD, which may be in-band to NR, in guard-band to NR/LTE, or standalone. Traffic types are DO-DTT and DT, focusing on indoor inventory and indoor command use cases. The study also assesses whether the harmonized air interface can address DO-A. Design of an energy harvesting signal/waveform is out of scope in Rel-19.
+
+### Outdoor scenarios (clause 1.2)
+
+Objectives: (a) study the necessary and feasible changes to Ambient IoT in TS 38.291 [228] to support outdoor scenarios; (b) identify a D2R RSRP-like measurement and the involved signals/channels feasible for Device 2b/Device C, to localize devices more accurately than Reader-ID alone.
+
+Devices: ≤ a few hundred µW (Device 2b) and ≤ 1 mW to ≤ 10 mW (Device C), both with energy storage, IF envelope detector or ZIF receiver, initial SFO up to 10Y ppm, R2D and/or D2R amplification, and internally generated D2R transmission. Context is deployment scenario 4 (outdoor-to-outdoor) with Topology 1 and no external carrier wave. Spectrum is FR1 licensed FDD, in-band to NR and standalone, with R2D in DL spectrum and D2R in UL spectrum. Traffic types are DO-DTT, DT and DO-A (outdoor inventory, sensor and command). Ambient IoT BS readers are assumed co-sited with existing outdoor NR macro BSs, with the same air interface for both device types. Positioning for outdoor scenarios is also addressed.
+
+## References (clause 2)
+
+About 394 references. Key 3GPP items: TR 38.848 [2] (Study on Ambient IoT in RAN), RP-240826 [3] (revised SID), TR 38.869 [4] (low-power WUS/WUR), TS 38.212 [5], TR 23.700-13 [151] (architecture for ambient power-enabled IoT), TR 33.713 [152] (security of A-IoT), TS 38.300 [153], TS 22.369 [154], RP-252964 [227] (revised SID for outdoor/active devices), TS 38.291 [228] (A-IoT physical layer) and TS 38.391 [229] (A-IoT MAC). The EPC Gen2 UHF RFID protocol [6] is referenced. The rest are RAN1/RAN4 contributions grouped by topic: device architectures (RAN1#119), general physical layer, frame structure and timing, channel/signal aspects, evaluation assumptions and results, RAN4 co-existence results ([155], [157], [158], [393], [394]), R2D/D2R/other-procedure contributions for Device 2b/C (RAN1#123/124, [230]-[391]), and result spreadsheets ([189], [392]). Academic references cover wake-up receivers [216]-[225] and CRC error probability [75].
+
+## Definitions and Abbreviations (clause 3)
+
+### Terms (clause 3.1)
+
+- **Device 1**: ~1 µW peak, energy storage, SFO up to 10X ppm, no R2D/D2R amplification; D2R backscattered on an external carrier wave.
+- **Device 2a**: ≤ a few hundred µW, energy storage, SFO up to 10X ppm, R2D and/or D2R amplification; D2R backscattered on an external carrier wave.
+- **Device 2b**: same as 2a but D2R transmission generated internally by the device.
+- **Device C**: ≤ 1 mW to ≤ 10 mW, energy storage, IF-ED or ZIF receiver, SFO up to 10Y ppm, R2D and/or D2R amplification; D2R generated internally.
+- **D1T1 / D2T2 / D4T1**: deployment scenario and connectivity topology combinations per TR 38.848 (the TR text defines D4T1 with the same wording as D1T1; this is as printed).
+- **Inventory**: network service to discover and acquire identifiers of A-IoT devices.
+- **Command**: network service to send an operation instruction (e.g. read, write) to an A-IoT device.
+
+### Symbols (cla
+--- more headings:
+### Abbreviations (clause 3.3)
+## Evaluation Methodology (clause 4)
+### Remaining details of RAN design targets (clause 4.1)
+### Evaluation scenarios (clause 4.2.1, Table 4.2.1-1)
+### Evaluation assumptions (clause 4.2.2)
+### Link budget (clause 4.3)
+### R2D waveform generation (clause 4.4)
+### Energy harvesting/storage assumptions for outdoor scenarios (clause 4.5, Table 4.5-1)
+## Ambient IoT Device Architectures (clause 5)
+### Device 1 (clause 5.1)
+### Device 2a, external carrier wave (clause 5.2.1)
+### Device 2b, internally generated carrier wave (clause 5.2.2)
+### Device C (clause 5.2A)
+### Clocks (clause 5.3, Table 5.3-1)
+## Solutions for Ambient IoT (clause 6)
+### Physical layer (clause 6.1)
+#### Aspects common to R2D and D2R (clause 6.1.0)
+#### R2D (clause 6.1.1)
+#### D2R (clause 6.1.2)
+#### Timing relationships (clause 6.1.3)
+#### Random access (clause 6.1.4)
+#### Topology 2 (clause 6.1.5)
+### Device (un)availability (clause 6.2)
+#### Direction 1 solution details (clause 6.2.1)
+#### Direction 2 solution details (clause 6.2.2)
+### Protocol stack and signalling procedures (clause 6.3)
+#### General aspects and overall procedure (6.3.1)
+#### Protocol stack and functionality aspects (6.3.2)
+#### A-IoT paging (6.3.3)
+#### A-IoT random access procedure (6.3.4)
+#### A-IoT data transmission (6.3.5)
+#### Topology 2 aspects on the UE reader to RAN interface (6.3.6)
+### RAN architecture aspects (clause 6.4)
+#### Support of Topology 1 (6.4.1)
+#### Support of Topology 2 (6.4.2)
+#### Solutions for Topology 2 (6.4.2.1)
+### Impacts on CN-RAN interface (clause 6.5)
+#### Information exchanged between A-IoT CN and A-IoT RAN (6.5.1)
+#### Signalling and procedures for Topology 1 (6.5.2)
+#### Signalling and procedures for Topology 2 (6.5.3)

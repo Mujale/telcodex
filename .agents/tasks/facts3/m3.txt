@@ -1,0 +1,544 @@
+======== 23.255 18763
+# 3GPP TS 23.255 V20.1.0 (2026-09) - Application layer support for Uncrewed Aerial System (UAS); Functional architecture and information flows
+
+## Feature Index
+
+- UAS Application Enabler (UAE) Functional Architecture (clauses 4, 5)
+- Identities: UAV ID, UAS ID, UASS ID, UAE Server ID (clause 6)
+- Usage of SEAL Services (clause 7.1)
+- UAE Layer Registration (clause 7.1a)
+- Communications between UAVs using Unicast Uu (clause 7.2)
+- UAV and UAV-C Pairing and C2 QoS Provisioning using Group ID (clause 7.3)
+- C2 Communication Mode Selection and Switching (clause 7.4)
+- Real-Time UAV Connection Status Monitoring and Location Reporting (clause 7.5)
+- Change of USS during Flight (clause 7.6)
+- UAE Layer Support for Detect and Avoid (DAA), including Sensing-based DAA (clause 7.7)
+- Tracking Dynamic UAVs Relative to a Host UAV (clause 7.8)
+- Real-Time UAV Flight Path Monitoring Assistance (clause 7.9)
+- UAS Provided Flight Routes (clause 7.10)
+- UAE Layer Support for No-Transmit Zones (NTZ) (clause 7.11)
+- Sensing-based No Drone Zone Avoidance (clause 7.12)
+- UAE Server APIs (clause 8)
+- Edge and Deployment Models (Annexes A, B, C)
+
+## UAE Functional Architecture
+
+**Scope (clause 1)**: Functional architecture, procedures and information flows for the UAS application enabler (UAE) layer, applicable to both EPS and 5GS.
+
+**Architectural requirements (clause 4)**:
+- General: UAE layer supports one or more UAS applications and should expose capabilities as APIs (AR-4.1-a/b).
+- UAV-to-UAV communication in a geographical area over unicast Uu (4.2).
+- C2 QoS provisioning: C2 QoS parameter provisioning for network-assisted C2, QoS differentiation, collection of QoS fulfilment monitoring events from UAE clients, QoS modification for paired-Uu UAV and UE-based UAV-C (4.3).
+- C2 mode switching: configuration of C2 modes at UAE clients, primary/secondary link selection, link switching without UAE server for immediate changes, ProSe/PC5 availability monitoring and reporting (4.4).
+- UAV location deviation monitoring and reporting of 3GPP-related UAV events to USS/UTM via SEAL (4.5, 4.6).
+- Multi-USS: capability reporting, multi-USS policy configuration, change of USS including immediate change by the UAE client (4.7).
+- DAA: DAA assist capability reporting, DAA policy configuratio
+--- more headings:
+## Usage of SEAL Services
+## UAE Layer Registration
+## Communications between UAVs (Unicast Uu)
+## UAV and UAV-C Pairing and C2 QoS Provisioning (Group ID)
+## C2 Communication Mode Selection and Switching
+## Real-Time UAV Connection Status Monitoring and Location Reporting
+## Change of USS during Flight (Multi-USS)
+## DAA Support (UAE Layer)
+## Tracking Dynamic UAVs Relative to a Host UAV
+## Real-Time UAV Flight Path Monitoring Assistance
+## UAS Provided Flight Routes
+## No-Transmit Zone (NTZ) Support
+## Sensing-Based No Drone Zone Avoidance
+## UAE Server APIs
+## Deployment Models and Annexes
+======== 29.255 36751
+# 3GPP TS 29.255 - Uncrewed Aerial System Service Supplier (USS) Services - Stage 3
+
+**Document**: 3GPP TS 29.255 V20.0.0 (2026-06)  
+**Title**: 5G System; Uncrewed Aerial System Service Supplier (USS) Services; Stage 3  
+**Release**: 20
+
+---
+
+## Feature Index
+
+- [Document Overview](#document-overview)
+- [Naf_Authentication Service](#naf_authentication-service)
+- [Service Architecture and Network Functions](#service-architecture-and-network-functions)
+- [Service Operations](#service-operations)
+- [API Definitions and HTTP Usage](#api-definitions-and-http-usage)
+- [Custom Operations](#custom-operations)
+- [Notifications](#notifications)
+- [Data Model - Structured Types](#data-model---structured-types)
+- [Data Model - Enumerations](#data-model---enumerations)
+- [Error Handling](#error-handling)
+- [Security and Feature Negotiation](#security-and-feature-negotiation)
+- [Common API Framework (CAPIF) Integration](#common-api-framework-capif-integration)
+
+---
+
+## Document Overview
+
+### Scope (Clause 1)
+
+The present document specifies the stage 3 protocol and data model for the UAS-specific Naf Service Based Interface (clause 1). It provides stage 3 protocol definitions and message flows, and specifies the API for each service offered by the UAS-specific AF.
+
+The 5G System stage 2 architecture and procedures are specified in TS 23.501 [2], TS 23.502 [3], and TS 23.256 [14].
+
+The Technical Realization of the Service Based Architecture and the Principles and Guidelines for Services Definition are specified in TS 29.500 [4] and TS 29.122 [16].
+
+The UAS Service Supplier (USS) provides the UAS-specific AF services to NF service consumers (e.g. NEF (UAS-NF)). The USS is functionality within the AF.
+
+### Terminology and Abbreviations (Clause 3)
+
+Key terms and definitions derive from TR 21.905 [1] and TS 23.256 [14].
+
+**Key Abbreviations**:
+- AA: Authorization/Authentication
+- AF: Application Function
+- NEF: Network Exposure Function
+- UAS: Uncrewed Aerial System
+- UAS-NF: Uncrewed Aerial System Network Function
+- UAV: Uncrewed Aerial Vehicle
+- USS: UAS Service Supplier
+- UUAA: USS UAV Authorization/Authentication
+
+---
+
+## Naf_Authentication Service
+
+### Service Overview (Clause 4.2.1.1)
+
+The Naf_Authentication service as defined in TS 23.256 [14] is provided by the USS via t
+--- more headings:
+## Service Architecture and Network Functions
+### Service Architecture (Clause 4.2.1.2)
+### Network Functions (Clause 4.2.1.3)
+#### Uncrewed Aerial System Service Supplier (USS) (Clause 4.2.1.3.1)
+#### NF Service Consumers (Clause 4.2.1.3.2)
+## Service Operations
+### Service Operations Overview (Clause 4.2.2.1)
+### Naf_Authentication_AuthenticateAuthorize Operation
+#### General (Clause 4.2.2.2.1)
+#### Authentication and Authorization of the UAV (Clause 4.2.2.2.2)
+### Naf_Authentication_Notification Service Operation
+#### General (Clause 4.2.2.3.1)
+#### Notification for Reauthentication, Reauthorization or Revocation (Clause 4.2.2.3.2)
+## API Definitions and HTTP Usage
+### Introduction (Clause 5.1.1)
+### HTTP Usage (Clause 5.1.2)
+#### General (Clause 5.1.2.1)
+#### HTTP Standard Headers (Clause 5.1.2.2)
+##### General (Clause 5.1.2.2.1)
+##### Content Type (Clause 5.1.2.2.2)
+#### HTTP Custom Headers (Clause 5.1.2.3)
+## Custom Operations
+### Overview (Clause 5.1.4.1)
+### Operation: request-auth (Clause 5.1.4.2)
+#### Description (Clause 5.1.4.2.1)
+#### Operation Definition (Clause 5.1.4.2.2)
+## Notifications
+### General (Clause 5.1.5.1)
+### UAV Notification (Clause 5.1.5.2)
+#### Description (Clause 5.1.5.2.1)
+#### Target URI (Clause 5.1.5.2.2)
+#### Standard Methods - POST (Clause 5.1.5.2.3.1)
+## Data Model - Structured Types
+### General (Clause 5.1.6)
+### Type: UAVAuthInfo (Clause 5.1.6.2.2)
+### Type: ReauthRevokeNotify (Clause 5.1.6.2.3)
+### Type: UAVAuthResponse (Clause 5.1.6.2.4)
+### Type: AdditionInfoAuthenticateAuthorize (Clause 5.1.6.2.5)
+### Type: AuthContainer (Clause 5.1.6.2.6)
+### Type: UssInfo (Clause 5.1.6.2.7)
+======== 23.434 21247
+# 3GPP TS 23.434 V20.1.0 (2026-07) - Service Enabler Architecture Layer for Verticals (SEAL); Functional architecture and information flows
+
+## Feature Index
+
+- SEAL Architectural Requirements (clause 4)
+- Business Relationships for SEAL and VAL Services (clause 5)
+- Generic SEAL Functional Model: Entities, Signalling Plane and Reference Points (clause 6)
+- Identities (clause 7)
+- Deployment of SEAL Servers and Clients (clause 8)
+- Location Management (clause 9)
+- Group Management (clause 10)
+- Configuration Management (clause 11)
+- Identity Management (clause 12)
+- Key Management (clause 13)
+- Network Resource Management (clause 14)
+- Service-Based Interface Representation (clause 15)
+- Network Slice Capability Enablement (clause 16)
+- Notification Management (clause 17)
+- Data Delivery, Application Data Analytics Enablement, AIML Enablement (clauses 18 to 20)
+- SEAL Services over Satellite Access (clause 21)
+- Spatial Anchors, Spatial Map and Digital Asset Services (clauses 22 to 24)
+- Annexes A to F (network exposure integration, CFA mapping, CoAP as LWP, location profiles, Mobile Metaverse)
+
+## Scope and Purpose (clauses 1, Introduction)
+
+The specification defines the functional architecture of the Service Enabler Architecture Layer (SEAL) over 3GPP networks for vertical applications such as V2X. It covers procedures, information flows and APIs for each SEAL service, for E-UTRAN and NR access over EPS or 5GS. Services listed in the scope are group, configuration, location, identity, key and network resource management, notification management, network slice capability enablement, data delivery and application data analytics enablement. Common services are shared across vertical applications and SEAL takes into account mission critical capabilities.
+
+## SEAL Architectural Requirements (clause 4)
+
+- **General (4.1.2)**: SEAL supports one or more verticals and multiple applications of the same vertical. It offers SEAL services as APIs, supports a notification mechanism for service events, and requires API interactions between VAL servers and SEAL servers to conform to CAPIF (3GPP TS 23.222). It also requires SEAL to leverage satellite connectivity, support discontinuous satellite coverage and manage store-and-forward (S&F) operation in EPS.
+- **Deployment mod
+--- more headings:
+## Business Relationships (clause 5)
+## Generic Functional Model (clause 6)
+## Identities (clause 7)
+## Deployment (clause 8)
+## Location Management (clause 9)
+### Functional model (9.2)
+### Location reporting and retrieval procedures (9.3.3 to 9.3.9)
+### Monitoring and area services (9.3.10 to 9.3.13)
+### Other location procedures (9.3.14 to 9.3.26)
+### Location APIs (9.4)
+### Off-network location management (9.5)
+## Group Management (clause 10)
+## Configuration Management (clause 11)
+## Identity Management (clause 12)
+## Key Management (clause 13)
+## Network Resource Management (clause 14)
+### Functional model (14.2)
+### Unicast resource management and QoS monitoring (14.3.3)
+### Multicast resource management for EPS (14.3.4)
+### Multicast resource management for 5GS (14.3.4A)
+### Other NRM procedures (14.3.5 to 14.3.15)
+### NRM APIs (14.4)
+## Service-Based Interface Representation (clause 15)
+## Network Slice Capability Enablement (clause 16)
+## Notification Management (clause 17)
+## Data Delivery, ADAE and AIMLE (clauses 18 to 20)
+## SEAL Services over Satellite Access (clause 21)
+## Spatial Anchors, Spatial Map and Digital Asset (clauses 22 to 24)
+## Annexes
+======== 23.433 29748
+# 3GPP TS 23.433 V20.4.0 (2026-09) - Service Enabler Architecture Layer for Verticals (SEAL); Data Delivery enabler for vertical applications
+
+Note: information-flow and API tables were read in full; change-history table (Annex G) summarised only.
+
+## Feature Index
+
+- SEALDD Architecture, Entities and Reference Points (clauses 7, 8)
+- Business Relationship Options (clause 5)
+- Architectural Requirements (clause 6)
+- Data Delivery Modes: Downlink/Uplink Pull and Push (clause 9.1)
+- Regular Connection Management: Signalling and Data Transmission (clause 9.2)
+- Policy-Based Connection Establishment, Deletion and Geofence Control (clauses 9.2.2.3, 9.2.2.4)
+- Connection Status Event Exposure (clause 9.2.2.6)
+- E2E Redundant (URLLC) Transmission (clause 9.3)
+- SEALDD Server Discovery and Selection (clause 9.4)
+- Data Storage Services (clause 9.5)
+- SEALDD Server Relocation and Service Continuity (clause 9.6)
+- Data Transmission Quality Measurement (clause 9.7)
+- Rate and Bandwidth Control, Congestion Control (clause 9.8)
+- Data Transmission Quality Guarantee (clause 9.9)
+- SEALDD Policy Configuration and Enforcement Notification (clause 9.10)
+- Background Data Transfer (clause 9.11)
+- XR / Multi-modal Transmission (clause 9.12)
+- Adaptive Data Transmission with AIMLE (clause 9.13)
+- Broadcast/Multicast Data Delivery (clause 9.14)
+- SEALDD over Satellite Access (clause 10)
+- Annexes: MSGin5G, Lifecycle, Media Delivery, NRM Relationship, Protocol Stack Examples (Annexes A to F)
+
+## Overview and Scope (clauses 1, 4)
+
+SEALDD is the data delivery enabler of SEAL (3GPP TS 23.434). It defines the application enabling layer platform architecture, capabilities and services for storage and delivery of application content/data for vertical applications (clause 1). The overview (clause 4) lists these functional areas:
+
+- Application signalling and data transmission between VAL clients and VAL servers (4.2, 9.2), including E2E redundant transmission with packet duplication and elimination for URLLC (9.3)
+- Transmission quality measurement and optimization (4.3, 9.7, 9.9)
+- Data transmission rate control, using network conditions such as QoS monitoring and ECN marking for L4S (4.4, 9.8)
+- Service continuity for UE mobility or load balancing, using SEALDD context transfer and 5GC 
+--- more headings:
+## Business Relationships (clause 5)
+## Architectural Requirements (clause 6)
+## Architecture and Functional Model (clauses 7, 8)
+### Representations and deployments (7.2)
+### Functional entities (7.3)
+### Reference points (7.4) and cardinality (7.5)
+### Protocol stacks (7.6)
+### Identities (clause 8)
+## Data Delivery Modes (clause 9.1)
+## Regular Connection Management (clause 9.2)
+### Signalling transmission connection establishment (9.2.2.1)
+### Regular data transmission connection establishment (9.2.2.2)
+### Policy-based establishment and deletion (9.2.2.3, 9.2.2.4)
+### Client-initiated release (9.2.2.5) and client-initiated path establishment (9.2.2.7)
+### Connection status procedure (9.2.2.6)
+### Information flows and APIs (9.2.3, 9.2.4)
+## E2E Redundant (URLLC) Transmission (clause 9.3)
+## SEALDD Server Discovery and Selection (clause 9.4)
+## Data Storage Services (clause 9.5)
+## SEALDD Server Relocation and Service Continuity (clause 9.6)
+## Data Transmission Quality Measurement (clause 9.7)
+## Rate Control, Bandwidth Control and Congestion Control (clause 9.8)
+## Data Transmission Quality Guarantee (clause 9.9)
+## SEALDD Policy Configuration and Enforcement Notification (clause 9.10)
+## Background Data Transfer (clause 9.11)
+## XR and Multi-modal Transmission (clause 9.12)
+### Multi-modal data transmission (9.12.2.1)
+### Multi-modal flow synchronization (9.12.2.2)
+### Tethering link measurement and provisioning (9.12.2.3)
+### UE-to-UE communication based on policy (9.12.2.4)
+### Multiplexed XR transmission (9.12.2.5)
+### Quality guarantee by traffic characteristics (9.12.2.7)
+### Dynamically changing traffic and expedited data transfer (9.12.2.8)
+### Information flows and APIs (9.12.3, 9.12.4)
+## Adaptive Data Transmission with AIMLE (clause 9.13)
+## Broadcast/Multicast Data Delivery (clause 9.14)
+## SEALDD over Satellite Access (clause 10)
+## Annexes
+======== 23.437 19804
+# 3GPP TS 23.437 V20.4.0 (2026-09) - Service Enabler Architecture Layer for Verticals (SEAL); Spatial map and Spatial anchors
+
+## Feature Index
+
+- Architectural Requirements for Spatial Anchors and Spatial Map (clause 4)
+- Identities and Common Values (clause 7)
+- Spatial Anchors (SAn) Service Functional Model and Service Based Architecture (clause 8.2)
+- Spatial Anchor Creation, Update, Deletion and Retrieve (clauses 8.3.1 to 8.3.3, 8.3.6)
+- Spatial Anchor Discovery (clause 8.3.4)
+- Spatial Anchor Subscription and Notification (clause 8.3.5)
+- Spatial Anchor Group Management (clause 8.3.7)
+- Spatial Anchor Usage Information and Reporting (clause 8.4)
+- SEAL APIs for Spatial Anchors and Groups (clauses 8.5, 8.6)
+- Spatial Map (SM) Functional Model and Service Based Architecture (clause 9.2)
+- Create, Discover, Get, Update and Delete Spatial Map (clauses 9.3.1 to 9.3.5)
+- Sensing Service Support for Spatial Maps (clauses 4.3, 9.3.1, 9.3.4)
+- Spatial Map Subscription and Event Notification (clause 9.3.6)
+- Spatial Localization Service (clause 9.4)
+- SM Data Source Registration, Discovery, Subscription and Triggering (clause 9.5)
+- SM Service Capable Application Server (SMAS) Registration (clause 9.6)
+- SEAL APIs for Spatial Map Management (clause 9.7)
+
+## Overview
+
+The specification defines the application layer architecture, procedures and information flows for spatial anchors management and spatial map management in support of mobile metaverse services (clause 1). It builds on the requirements in TS 22.156 and the use cases in TR 22.856. A spatial anchor associates a place (3D location) with service information so that metaverse services can be discovered and accessed by authorized users. A spatial map is created from processed sensor data and makes localization and spatial anchor assignment possible (Introduction).
+
+Both services are SEAL services. The business relationships and deployment model of TS 23.434 apply, with VAL user as metaverse service user and VAL service provider as metaverse service provider (clauses 5 and 6). The SEAL-S interface provides multiple service APIs towards the metaverse application server.
+
+## Architectural Requirements (clause 4)
+
+### Spatial anchors management (clause 4.2)
+
+- AR-4.2-a: manage (create, get, update, delete), disc
+--- more headings:
+### Spatial map management (clause 4.3)
+## Identities and Common Values (clause 7)
+## Spatial Anchors (SAn) Service Functional Model (clause 8.2)
+## Spatial Anchor Management Procedures
+### Spatial anchor creation (clause 8.3.1)
+### Spatial anchor update (clause 8.3.2)
+### Spatial anchor deletion (clause 8.3.3)
+### Spatial anchor retrieve (clause 8.3.6)
+### Spatial anchor discovery (clause 8.3.4)
+### Spatial anchor subscription (clause 8.3.5)
+### Spatial anchor group management (clause 8.3.7)
+## Spatial Anchor Usage Information (clause 8.4)
+## SEAL APIs for Spatial Anchors (clauses 8.5, 8.6)
+## Spatial Map (SM) Functional Model (clause 9.2)
+## Spatial Map Management Procedures
+### Create spatial map (clause 9.3.1)
+### Sensing service support (clauses 9.3.1, 9.3.4, 4.3)
+### Discover spatial map (clause 9.3.2)
+### Get spatial map information (clause 9.3.3)
+### Update spatial map (clause 9.3.4)
+### Delete spatial map (clause 9.3.5)
+### Spatial map subscription (clause 9.3.6)
+## Spatial Localization Service (clause 9.4)
+## SM Data Source (clause 9.5)
+## SM Service Capable Application Server (SMAS) (clause 9.6)
+## SEAL APIs for Spatial Map Management (clause 9.7)
+## Change History (Annex A)
+======== 23.700-35 20430
+# 3GPP TR 23.700-35 V20.2.0 (2026-03) - Study on Service Enabler Architecture Layer (SEAL) Phase 4 (Release 20)
+
+## Feature Index
+
+- Study scope and objectives (clause 1)
+- SEAL technical gaps #1 to #8 (clause 4)
+- SEAL adoption gaps (clause 5)
+- Architecture requirement on API design guidance (clause 7.1)
+- Technical solution #1: New SEALDD services and regular connection management (clause 8.1.1)
+- Technical solution #2: SEAL service and API design guidelines (clause 8.1.2)
+- Technical solution #3: SEAL service design guidance framework (clause 8.1.3)
+- Technical solution #4: Direct interaction between LMS and GMLC/LMF, and location monitoring (clause 8.1.4)
+- Technical solution #5: Security Credential alignment with TS 33.434 (clause 8.1.5)
+- Technical solution #6: Multiple NRM QoS services (clause 8.1.6)
+- Technical solution #7: Multi-modal enhancement of NRM network resource adaptation (clause 8.1.7)
+- Technical solution #8: Representation of SEAL service consumers (clause 8.1.8)
+- Technical solution #9: NRM service for IoT power saving (clause 8.1.9)
+- Technical solution #10: Single NRM QoS control service (clause 8.1.10)
+- Technical solution #11: SEAL power saving assist service for IoT devices (clause 8.1.11)
+- Technical solution #12: Stage 2 service design in SEAL specifications (clause 8.1.12)
+- Technical solution #13: Service design guidelines for common functionalities (clause 8.1.13)
+- Adoption solutions #1 to #6 (clause 8.2)
+- Overall evaluation and conclusions (clauses 9 and 10)
+
+## Study Scope
+
+This is a Technical Report (no normative provisions). It studies enhancements to SEAL so that it can be used by third-party applications (clause 1). Aspects covered:
+
+- Representation of SEAL within the 3GPP ecosystem and the customer's ecosystem
+- Additional deployment options that consider SEAL client(s)
+- Use cases and advantages of adopting SEAL services
+- Design guidelines for developing new SEAL services
+- Improving existing SEAL services so they are easier to consume
+
+The report targets TS 23.433 (SEALDD), 23.434 (SEAL), 23.435 (NSCE), 23.436 (ADAE), 23.437 (spatial mapping/anchors), 23.438 (digital asset), 23.482 (AIML enablement), 33.434 (SEAL security) and 23.222 (CAPIF), as listed in clause 2.
+
+## Technical Gap Analysis (Clause 4)
+
+Eight techn
+--- more headings:
+## Adoption Gap Analysis (Clause 5)
+## Architecture Requirement (Clause 7)
+## Solutions for Technical Gaps (Clause 8.1)
+### Solution #1: SEALDD APIs improvement (8.1.1, Gap #2)
+### Solution #2: SEAL service and API design guidelines (8.1.2, Gap #8)
+### Solution #3: SEAL service design guidance framework (8.1.3, Gap #8)
+### Solution #4: Direct interaction between LMS and GMLC/LMF (8.1.4, Gap #3)
+### Solution #5: Security Credential alignment (8.1.5, Gap #5)
+### Solution #6: Multiple NRM services for network service QoS control (8.1.6, Gap #1)
+### Solution #7: Enhanced NRM network resource adaptation for multi-modal traffic (8.1.7, Gap #1)
+### Solution #8: Representation of SEAL service consumers (8.1.8, Gap #6)
+### Solution #9: NRM service for IoT power saving (8.1.9, Gap #4)
+### Solution #10: Single NRM service for QoS control (8.1.10, Gap #1)
+### Solution #11: SEAL power saving assist service for IoT devices (8.1.11, Gap #4)
+### Solution #12: Stage 2 service design in SEAL specifications (8.1.12, Gap #7)
+### Solution #13: Service design guidelines for common functionalities (8.1.13, Gap #8)
+## Solutions for Adoption Gaps (Clause 8.2)
+## Overall Evaluation and Conclusions (Clauses 9 and 10)
+======== 23.949 24480
+# 3GPP TR 23.949 V20.2.0 (2026-09) - SEAL services usage guidance
+
+## Feature Index
+
+- SEAL layer role and interaction with the 3GPP system (clause 4.1)
+- Network Resource Management, NRM (clauses 4.2.2, 5.3)
+- SEAL Data Delivery, SEALDD (clauses 4.2.3, 5.2)
+- Network Slice Capability Exposure, NSCE (clauses 4.2.4, 5.4)
+- Location Management, LM/LMS (clauses 4.2.5, 5.8)
+- AI/ML Enabler, AIMLE (clauses 4.2.6, 5.6)
+- Spatial Anchor service (clauses 4.2.7, 5.5.1, 5.5.2)
+- Spatial Map service (clauses 4.2.8, 5.5.4)
+- Digital Assets service (clauses 4.2.9, 5.5.3)
+- Group Management service (clauses 4.2.10, 5.7)
+- Summary of SEAL service values (clause 5.1)
+- Deployment alternatives and stakeholders (clause 6)
+- Relationship with external organizations (Annex A)
+
+## Purpose and Scope (clauses Introduction, 1)
+
+This TR gives guidance on using SEAL (Service Enabler Architecture Layer) services. Its audience is application providers (developers, application service providers) and ecosystem partners such as third party application platform providers. It covers:
+
+- Roles and responsibilities of SEAL within the 3GPP exposure system.
+- Relationship between SEAL and external SDOs.
+- Use cases showing SEAL applicability, advantages and added value.
+- Deployment models for SEAL entities and business relationships among stakeholders.
+
+## SEAL Layer Role and Interaction with the 3GPP System (clause 4.1)
+
+### General description (4.1.1)
+
+- SEAL sits on the 3GPP services layer and gives the application layer value-added services that use 3GPP network and UE capabilities in an easy-to-use way. The services are generic and serve different applications.
+- Services are built from network connection layer capabilities of one or more Network Functions, and can also use resources on the SEAL client in the UE.
+- SEAL services have larger granularity than single NF services. Using them reduces implementation complexity compared with invoking network APIs one by one.
+- SEAL server(s): implemented in the network by the MNO or a third party. They provide services to applications and SEAL clients, and consume 3GPP network services through network APIs.
+- SEAL client(s): implemented in the UE, by the same organization as the server or another (e.g., UE vendor/OS). They provide services through
+--- more headings:
+### Interaction with the rest of the 3GPP system (4.1.2)
+## SEAL Entities (clause 4.2)
+## Network Resource Management, NRM (clauses 4.2.2, 5.3)
+### Capability
+### Example APIs (Table 4.2.2-1)
+### NRM client roles
+### Use case and advantages (5.3)
+## SEAL Data Delivery, SEALDD (clauses 4.2.3, 5.2)
+### Capability
+### Example APIs (Table 4.2.3-1)
+### Use case and advantages (5.2)
+## Network Slice Capability Exposure, NSCE (clauses 4.2.4, 5.4)
+### Capability
+### Example APIs (Table 4.2.4-1)
+### NSCE client roles
+### Use case and advantages (5.4)
+## Location Management, LM/LMS (clauses 4.2.5, 5.8)
+### Capability
+### Example APIs (Table 4.2.5-1)
+### LM client roles
+### Use case and advantages (5.8)
+## AI/ML Enabler, AIMLE (clauses 4.2.6, 5.6)
+### Capability
+### Example APIs (Table 4.2.6-1)
+### AIMLE client roles
+### Use case and advantages (5.6)
+## Spatial Anchor Service (clauses 4.2.7, 5.5.1, 5.5.2)
+### Capability
+### Example APIs (Table 4.2.7-1)
+### Use case (5.5.1, 5.5.2)
+## Spatial Map Service (clauses 4.2.8, 5.5.4)
+### Capability
+### Example APIs (Table 4.2.8-1)
+### Use case (5.5.4)
+## Digital Assets Service (clauses 4.2.9, 5.5.1, 5.5.3)
+### Capability
+### Example APIs (Table 4.2.9-1)
+### Use case and advantages (5.5.1, 5.5.3)
+## Group Management Service (clauses 4.2.10, 5.7)
+### Capability
+======== 23.947 20310
+# 3GPP TR 23.947 V20.1.0 (2026-09) - Guidelines for 3GPP Application Enablement usage
+
+## Feature Index
+
+- Purpose and scope: developer guidance on combining CAPIF, EDGEAPP and SEAL (Introduction, clause 1)
+- Common API Framework (CAPIF) overview and API lifecycle (clause 4.2)
+- Edge Application Enablement (EDGEAPP) overview (clause 4.3)
+- Service Enabler Architecture Layer (SEAL) overview (clause 4.4)
+- Inter-framework relationships (clause 4.5)
+- Use case: Crowd Counting Video Analytics (clause 5.1)
+- Use case: Edge-assisted Enterprise Operations (clause 5.2)
+- CAPIF role mapping for EDGEAPP and SEAL entities (clause 6.2)
+- Example application flows: CAPIF+EDGEAPP, CAPIF+SEAL, CAPIF+EDGEAPP+SEAL (clause 6.3)
+- Multi-CAPIF domain considerations (clause 6.4)
+- Security considerations (clause 7)
+- Infrastructure topology examples (Annex A)
+
+## Purpose and Scope
+
+This Technical Report is informative. It states it has not been subject to approval as a normative document and shall not be implemented. It explains how developers can use CAPIF (TS 23.222), EDGEAPP (TS 23.558) and SEAL (TS 23.434) to build software (clause 1). It presents representative deployment options as examples that do not limit what the frameworks allow. It also links the available services to vertical use cases (clause 1). Security references are TS 33.122 (CAPIF), TS 33.558 (EDGEAPP) and TS 33.434 (SEAL) (clause 2).
+
+Key terms defined in clause 3.1: Application Client (AC), Application Context, CAPIF API Invoker, CAPIF API Provider, CAPIF, EAS, EEC, EES, ECSP, SEAL and SEAL Server. Abbreviations (clause 3.3) include AEF, AMF, APF, CCF, ECS and VAL-related terms.
+
+## Common API Framework (CAPIF) Overview (clause 4.2)
+
+CAPIF gives a common, secure way to expose, discover and consume service APIs across domains. It avoids fragmentation by giving developers one approach rather than per-API interfaces. It is agnostic to API content and focuses on the exposure mechanism.
+
+### CAPIF entities
+
+- **CAPIF Core Function (CCF)**: onboards API invokers, registers API provider domain functions, keeps the service API registry, and provides authentication, authorization token issuance and logging.
+- **API Exposing Function (AEF)**: hosts service APIs and is the entry point for invokers. It enforces access po
+--- more headings:
+### CAPIF lifecycle (five steps)
+## Edge Application Enablement (EDGEAPP) Overview (clause 4.3)
+### EDGEAPP entities
+### Typical EDGEAPP sequence (four steps)
+## Service Enabler Architecture Layer (SEAL) Overview (clause 4.4)
+### SEAL entities
+### Operational sequence (five phases, Figure 4.4-2)
+## Inter-framework Relationships (clause 4.5)
+## Use Case: Crowd Counting Video Analytics (clause 5.1)
+### Flow steps (5.1.4)
+## Use Case: Edge-assisted Enterprise Operations (clause 5.2)
+### Flow steps (5.2.4)
+## Developer Guidelines (clause 6)
+### CAPIF roles of EDGEAPP entities (clause 6.2.2)
+### CAPIF roles of SEAL entities (clause 6.2.3)
+### Example application flows (clause 6.3)
+### Multi-CAPIF considerations (clause 6.4)
+## Security Considerations (clause 7)
+## Annex A: Infrastructure Topology Examples
+### A.1 CAPIF plus EDGEAPP Topology
+### A.2 CAPIF plus SEAL Topology
+### A.3 CAPIF+EDGEAPP+SEAL Topology
+## Change History (Annex B)

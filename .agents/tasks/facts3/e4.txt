@@ -1,0 +1,12 @@
+22.870_feature | - Immersive communication and XR (clause 9, CPR 14.1.5)
+22.870_feature | - Immersive Communication (expands eMBB)
+22.870_feature | **Document layout**: clause 5 System and Operational Aspects, 6 AI (62 use cases), 7 ISAC (27 use cases), 8 Ubiquitous Connectivity (21), 9 Immersive Communication (19), 10 Massive Communication (3), 11 Industry and Verticals (30), 12 Other
+22.870_feature | - Energy-related aspects (5.8): nine use cases, including end-to-end energy efficiency, TN/NTN energy efficiency, slice-level energy control, joint network and UE energy saving, XR/AI offload, industry-park saving, NDT green computing, coop
+22.870_feature | - Coordinated exposure of sensing results with audio, video and haptics.
+22.870_feature | Clause 7 covers 27 sensing use cases (headings only): pedestrian safety, topographic maps, UAV supervision, object reconstruction, road digitalisation, ship detection, XR navigation, collaborative robots, infrastructure collapse, UAV takeof
+22.870_feature | ### Immersive Communication (14.1.5)
+22.870_feature | - Dynamic XR QoS adaptation at granularities from media stream to burst.
+22.870_feature | - Placement of XR content relative to the real environment.
+22.870_feature | - Consistent QoS for interactive holographic media.
+22.870_feature | - **IMS related (Table 14.1.5-2)**: the NOTE says whether IMS involvement is needed is to be clarified at the normative stage. Contents: synchronisation of flows to multiple devices, AI-based immersive calls across smart wearables and phone
+22.870_feature | Clause 9 use cases (headings only): immersive gaming, UE-network-cloud collaborative multimedia, XR rendering offload, immersive education, multi-site collaboration, media synchronisation, holographic telepresence, mixed reality gaming, agi

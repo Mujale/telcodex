@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" width="960" height="300" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Which model covers what</title>
+<desc id="d">A matrix of model families against radio, core, slices and generic scope.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="300" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Which model covers what</text>
+<text x="24" y="54" class="s" text-anchor="start">Specification families</text>
+<text x="352" y="90" class="l" text-anchor="middle">Radio</text>
+<text x="518" y="90" class="l" text-anchor="middle">Core</text>
+<text x="682" y="90" class="l" text-anchor="middle">Slices</text>
+<text x="848" y="90" class="l" text-anchor="middle">Common</text>
+<rect x="30" y="102" width="900" height="30" rx="6" fill="#0e1526" stroke="#223049"/>
+<text x="40" y="120" class="l" text-anchor="start">Generic model</text>
+<text x="352" y="120" class="l" text-anchor="middle"></text>
+<text x="518" y="120" class="l" text-anchor="middle"></text>
+<text x="682" y="120" class="l" text-anchor="middle"></text>
+<text x="848" y="120" class="l" text-anchor="middle">✓</text>
+<rect x="30" y="136" width="900" height="30" rx="6" fill="#0a0e1a" stroke="#223049"/>
+<text x="40" y="154" class="l" text-anchor="start">5G model</text>
+<text x="352" y="154" class="l" text-anchor="middle">✓</text>
+<text x="518" y="154" class="l" text-anchor="middle">✓</text>
+<text x="682" y="154" class="l" text-anchor="middle">✓</text>
+<text x="848" y="154" class="l" text-anchor="middle"></text>
+<rect x="30" y="170" width="900" height="30" rx="6" fill="#0e1526" stroke="#223049"/>
+<text x="40" y="188" class="l" text-anchor="start">4G radio model</text>
+<text x="352" y="188" class="l" text-anchor="middle">✓</text>
+<text x="518" y="188" class="l" text-anchor="middle"></text>
+<text x="682" y="188" class="l" text-anchor="middle"></text>
+<text x="848" y="188" class="l" text-anchor="middle"></text>
+<rect x="30" y="204" width="900" height="30" rx="6" fill="#0a0e1a" stroke="#223049"/>
+<text x="40" y="222" class="l" text-anchor="start">Modelling rules</text>
+<text x="352" y="222" class="l" text-anchor="middle"></text>
+<text x="518" y="222" class="l" text-anchor="middle"></text>
+<text x="682" y="222" class="l" text-anchor="middle"></text>
+<text x="848" y="222" class="l" text-anchor="middle">✓</text>
+</svg>

@@ -1,0 +1,427 @@
+======== 24.572 81174
+# 3GPP TS 24.572 - User Plane Location Services (LCS) Protocols And Procedures - Stage 3
+
+**Title:** User Plane Location Services (LCS) Protocols And Procedures; Stage 3  
+**Specification:** 3GPP TS 24.572 V20.0.0 (2026-06)  
+**Release:** 20  
+**Version:** 20.0.0  
+**Date:** 2026-06  
+**Type:** Technical Specification  
+**Scope:** 5G System (5GS) user plane positioning protocols between UE and LMF
+
+---
+
+## Feature Index
+
+1. [Scope and References](#scope-and-references)
+2. [Core Definitions and Abbreviations](#core-definitions-and-abbreviations)
+3. [General Architecture and Overview](#general-architecture-and-overview)
+4. [Protocol Overview - LCS-UPP and UPP-CM](#protocol-overview---lcs-upp-and-upp-cm)
+5. [Co-existence with Other User Plane Location Solutions](#co-existence-with-other-user-plane-location-solutions)
+6. [LCS-UP Positioning Management](#lcs-up-positioning-management)
+7. [Security - TLS Based Connection](#security---tls-based-connection)
+8. [User Plane Positioning Connection Management (UPP-CM)](#user-plane-positioning-connection-management-upp-cm)
+9. [Elementary Procedures for UPP-CM](#elementary-procedures-for-upp-cm)
+10. [Elementary Procedures for LCS-UPP](#elementary-procedures-for-lcs-upp)
+11. [LCS-UPP Message Transport](#lcs-upp-message-transport)
+12. [Error Handling and Protocol Data Management](#error-handling-and-protocol-data-management)
+13. [Message Functional Definitions and Contents](#message-functional-definitions-and-contents)
+14. [Information Elements Coding](#information-elements-coding)
+15. [System Parameters and Timers](#system-parameters-and-timers)
+
+---
+
+## Scope and References
+
+### Scope (Clause 1)
+
+The present document specifies the LCS user plane protocol (LCS-UPP) to support the Location Services in the 5G System (5GS) as specified in 3GPP TS 23.273 [2] for user plane positioning between the UE and the LMF.
+
+The present document also specifies the user plane positioning connection management (UPP-CM) protocol to support the LCS secured user plane connection between the UE and the LMF.
+
+The present document also specifies the LCS user plane protocol (LCS-UPP) to support location event reporting over an LCS secured user plane connection between the UE and the LCS client or the AF.
+
+The present document also defines the message format, message contents, error handling and system parameters applied by the LCS-UPP and the UPP-CM protocol for supporting Location Services in 5GS.
+
+### Normative References (Clause 2)
+
+The following documents contain provisions which constitute provisions of the present document:
+
+- 3GPP TR 21.905: Vocabulary for 3GPP Specifications
+- 3GPP TS 23.273: 5G System (5GS) Location Services (LCS); Stage 2
+- 3GPP TS 24.571: 5G System (5GS) Control plane Location Services (LCS) procedures; Stage 3
+- 3GPP TS 24.501: Non-Access-Stratum (NAS) protocol for 5G System (5GS); Stage 3
+- 3GPP TS 23.271: Functional stage 2 description of Location Services (LCS)
+- 3GPP TS 38.305: Stage 2 functional specification of User Equipment (UE) positioning in NG-RAN
+- 3GPP TS 24.007: Mobile radio interface signalling layer 3; General aspects
+- 3GPP TS 33.501: Security architecture and procedures for 5G System
+- 3GPP TS 24.526: UE policies for 5G System (5GS); Stage 3
+- 3GPP TS 23.003: Numbering, addressing and identification
+- 3GPP TS 24.080: Mobile radio interface layer 3 supplementary services specification; Formats and coding
+- 3GPP TS 23.501: System Architecture for the 5G System; Stage 2
+- 3GPP TS 37.355: LTE Positioning Protocol (LPP)
+- 3GPP TS 24.008: Mobile Radio Interface Layer 3 specification; Core Network Protocols; Stage 3
+- 3GPP TS 29.641: 3GPP registry for Service Names and Port Numbers
+- 3GPP TS 29.572: 5G System; Location Management Services; Stage 3
+
+---
+
+## Core Definitions and Abbreviations
+
+### Definitions (Clause 3.1)
+
+**LCS secured user plane connection:** A connection used for LCS signaling message transport via user plane between the UE and the LMF. The LCS secured user plane connection is achieved by a TLS connection between the UE and the LMF established over PDU connectivity service provided by a PDU session, and a successful binding procedure performed via the TLS
+--- more headings:
+### Abbreviations (Clause 3.2)
+## General Architecture and Overview
+### Overview (Clause 4.1)
+## Protocol Overview - LCS-UPP and UPP-CM
+### LCS-UP Positioning Management (Clause 4.2.1)
+### Standard L3 Protocol Model
+## Co-existence with Other User Plane Location Solutions
+### General (Clause 5.1)
+### User Plane Location Solution Selection (Clause 5.2)
+## LCS-UP Positioning Management
+### PDU Session Management (Clause 4.2.2)
+### User Plane Positioning Connection Management (Clause 4.2.3)
+## Security - TLS Based Connection
+### TLS Based Security (Clause 4.3)
+## User Plane Positioning Connection Management (UPP-CM)
+### Overview (Clause 6.1.1)
+### Types of UPP-CM Procedures (Clause 6.1.2)
+## Elementary Procedures for UPP-CM
+### Network Initiated User Plane Connection Establishment Procedure (Clause 6.2.1.1)
+#### General (6.2.1.1.1)
+#### Network Initiated User Plane Connection Establishment Procedure Initiation by the Network (6.2.1.1.2)
+#### Network Initiated User Plane Connection Establishment Procedure Accepted by the UE (6.2.1.1.3)
+#### Network Initiated User Plane Connection Establishment Procedure Completion by the Network (6.2.1.1.4)
+#### Network Initiated User Plane Connection Establishment Procedure Not Accepted by the UE (6.2.1.1.5)
+#### Abnormal Cases on the Network Side (6.2.1.1.6)
+#### Abnormal Cases in the UE (6.2.1.1.7)
+### Network Initiated User Plane Connection Release Procedure (Clause 6.2.1.2)
+#### General (6.2.1.2.1)
+#### Network Initiated User Plane Connection Release Procedure Initiation by LMF (6.2.1.2.2)
+#### Network Initiated User Plane Connection Release Procedure Accepted by UE (6.2.1.2.3)
+#### Abnormal Cases on the Network Side (6.2.1.2.4)
+### Network Initiated User Plane Connection Modification Procedure (Clause 6.2.1.3)
+#### General (6.2.1.3.1)
+#### Network Initiated User Plane Connection Modification Procedure Initiation by LMF (6.2.1.3.2)
+#### Network Initiated User Plane Connection Modification Procedure Accepted by UE (6.2.1.3.3)
+#### Network Initiated User Plane Connection Modification Procedure Not Accepted by UE (6.2.1.3.4)
+#### Abnormal Cases on the Network Side (6.2.1.3.5)
+### UE Initiated User Plane Connection Establishment Procedure (Clause 6.2.2.1)
+#### General (6.2.2.1.1)
+#### UE Requested User Plane Connection Establishment Procedure Initiation (6.2.2.1.2)
+======== 24.283 214767
+| 3GPP TS 24.283 V20.0.0 (2026-09) |  |
+| --- | --- |
+| Technical Specification |  |
+| 3rd Generation Partnership Project;<br>Technical Specification Group Core Network and Terminals;<br>Mission Critical Location Management (MCLoc);<br>Protocol specification<br>(Release 20) |  |
+|  |  |
+|  |  |
+|  |  |
+| The present document has been developed within the 3rd Generation Partnership Project (3GPP TM) and may be further elaborated for the purposes of 3GPP.<br>The present document has not been subject to any approval process by the 3GPP Organizational Partners and shall not be implemented.<br>This Specification is provided for future development work within 3GPP only. The Organizational Partners accept no liability for any use of this Specification.<br>Specifications and Reports for implementation of the 3GPP TM system should be obtained via the 3GPP Organizational Partners' Publications Offices. |  |
+
+|  |
+| --- |
+| 3GPP<br>Postal address<br>3GPP support office address<br>650 Route des Lucioles - Sophia Antipolis<br>Valbonne - FRANCE<br>Tel.: +33 4 92 94 42 00 Fax: +33 4 93 65 47 16<br>Internet<br>http://www.3gpp.org |
+| Copyright Notification<br>No part may be reproduced except as authorized by written permission.<br>The copyright and the foregoing restriction extend to reproduction in all media.<br>© 2026, 3GPP Organizational Partners (ARIB, ATIS, CCSA, ETSI, TSDSI, TTA, TTC).<br>All rights reserved.<br>UMTS™ is a Trade Mark of ETSI registered for the benefit of its members<br>3GPP™ is a Trade Mark of ETSI registered for the benefit of its Members and of the 3GPP Organizational Partners<br>LTE™ is a Trade Mark of ETSI registered for the benefit of its Members and of the 3GPP Organizational Partners<br>GSM® and the GSM logo are registered and owned by the GSM Association |
+
+## Feature Index
+
+- 3.1 Terms
+- 3.2 Symbols
+- 3.3 Abbreviations
+- 4.1 Overview
+- 4.2 LMS Registration
+- 4.3 Identities
+- 5.1 Introduction
+- 5.2 Location management service functional architecture
+- 5.3 Functional entities
+- 5.4 Reference points
+- 6.1 Introduction
+- 6.2 LMS_Reporting service
+- 6.3 LMS_Information service
+- 7.1 LMS_Reporting API
+- 7.2 LMS_Information API
+
+Contents
+
+Foreword	8
+
+1	Scope	10
+
+2	References	10
+
+3	Definitions of terms, symbols and abbreviations	11
+
+3.1	Terms	11
+
+3.2	Symbols	11
+
+3.3	Abbreviations	11
+
+4	General	11
+
+4.1	Overview	11
+
+4.2	LMS Registration	12
+
+4.3	Identities	12
+
+4.3.1	General	12
+
+4.3.2	MCLOC client ID	13
+
+5	Functional entities and reference points	13
+
+5.1	Introduction	13
+
+5.2	Location management service functional architecture	13
+
+5.3	Functional entities	14
+
+5.3.1	MCLoc client (LMC)	14
+
+5.3.2	MCLoc server (LMS)	14
+
+5.3.3	void	15
+
+5.3.4	Configuration management server (CMS)	15
+
+5.4	Reference points	15
+
+5.4.1	void	15
+
+5.4.2	Reference point CSC-14 (between the LMS and the LMC)	15
+
+5.4.3	Reference point CSC-15 (between the LMS and the MC service server)	15
+
+5.4.4	Reference point CSC-22 (between the LMS and another LMS)	15
+
+5.4.5	Reference point CSC-24 (between the LMS and the configuration management server)	15
+
+5.4.6	Reference point IWF-4 (between the LMS and the IWF)	15
+
+5.4.7	Reference points HTTP-1, HTTP-2 and HTTP-3	15
+
+6	Services offered by the location management server	16
+
+6.1	Introduction	16
+
+6.2	LMS_Reporting service	16
+
+6.2.1	Service description	16
+
+6.2.2	Service operations	17
+
+6.2.2.1	Introduction	17
+
+6.2.2.2	RegistrationRequest	17
+
+6.2.2.2.1	General	17
+
+6.2.2.2.2	LMC register to LMS using RegistrationRequest operation	17
+
+6.2.2.3	RegistrationUpdate	18
+
+6.2.2.3.1	General	18
+
+6.2.2.3.2	LMC updating registration using RegistrationUpdate operation	18
+
+6.2.2.4	RegistrationDelete	19
+
+6.2.2.4.1	General	19
+
+6.2.2.4.2	LMC deregistering using RegistrationDelete operation	19
+
+6.2.2.5	ConfigurationNotify	20
+
+6.2.2.5.1	General	20
+
+6.2.2.5.2	LMS send configuration using ConfigurationNotify operation	20
+
+6.2.2.6	ConfigurationRequest	20
+
+6.2.2.6.1	General	20
+
+6.2.2.6.2	LMC request the location configuration using ConfigurationRequest operation	21
+
+6.2.2.7	LocationReport	21
+
+6.2.2.7.1	General	21
+
+6.2.2.7.2	LMS send location request using LocationReportRequest	21
+
+6.2.2.8	LocationReportPublish	22
+
+6.2.2.8.1	General	22
+
+6.2.2.8.2
+--- more headings:
+# Foreword
+# 1 Scope
+# 2 References
+# 3 Definitions of terms, symbols and abbreviations
+## 3.1 Terms
+## 3.2 Symbols
+## 3.3 Abbreviations
+# 4 General
+## 4.1 Overview
+## 4.2 LMS Registration
+## 4.3 Identities
+### 4.3.1 General
+### 4.3.2 MCLOC client ID
+# 5 Functional entities and reference points
+## 5.1 Introduction
+## 5.2 Location management service functional architecture
+## 5.3 Functional entities
+### 5.3.1 MCLoc client (LMC)
+### 5.3.2 MCLoc server (LMS)
+### 5.3.3 void
+### 5.3.4 Configuration management server (CMS)
+## 5.4 Reference points
+### 5.4.1 void
+### 5.4.2 Reference point CSC-14 (between the LMS and the LMC)
+### 5.4.3 Reference point CSC-15 (between the LMS and the MC service server)
+### 5.4.4 Reference point CSC-22 (between the LMS and another LMS)
+### 5.4.5 Reference point CSC-24 (between the LMS and the configuration management server)
+### 5.4.6 Reference point IWF-4 (between the LMS and the IWF)
+### 5.4.7 Reference points HTTP-1, HTTP-2 and HTTP-3
+# 6 Services offered by the location management server
+## 6.1 Introduction
+## 6.2 LMS_Reporting service
+### 6.2.1 Service description
+### 6.2.2 Service operations
+#### 6.2.2.1 Introduction
+#### 6.2.2.2 RegistrationRequest
+##### 6.2.2.2.1 General
+##### 6.2.2.2.2 LMC register to LMS using RegistrationRequest operation
+#### 6.2.2.3 RegistrationUpdate
+##### 6.2.2.3.1 General
+======== 29.586 7314
+# 3GPP TS 29.586 V20.0.0 (2026-06): SideLink Positioning Key Management Services
+
+**Technical Specification**: 5G System; SideLink Positioning Key Management Services; Stage 3  
+**Release**: 20 (2026-06)
+
+---
+
+## Overview
+
+This specification specifies the stage 3 protocol and data model for the Nslpkmf Service Based Interface to support ranging based service and sidelink positioning in 5G system. It provides stage 3 protocol definitions, message flows, and specifies the API for each service offered by the SLPKMF as specified in TS 33.533.
+
+**Scope**: 
+- Ranging based service and sidelink positioning in 5G system (TS 23.586)
+- Service Based Architecture technical realization (TS 29.500, TS 29.501)
+- Sidelink Positioning Key Management Function (SLPKMF) services
+
+---
+
+## Services Offered by SLPKMF
+
+### Nslpkmf_Discovery Service
+
+**Service Description**: Provides discovery-related services for sidelink positioning key management, enabling authorization and key derivation for discovery procedures.
+
+**Service Operations**:
+
+1. **AnnouncementAuthorization**: Authorization for announcement procedures in sidelink discovery
+   - Enables UEs to authorize announcement of sidelink positioning information
+   - Manages authorization credentials for announcement
+
+2. **MonitorAuthorization**: Authorization for monitoring procedures in sidelink discovery
+   - Enables UEs to monitor sidelink discovery signals
+   - Provides authorization for monitoring operations
+
+3. **DiscoveryAuthorization**: Authorization for discovery procedures
+   - Authorizes discovery-related operations
+   - Manages discovery-specific credentials
+
+### Nslpkmf_SLPKMFKeyRequest Service
+
+**Service Description**: Provides key request services for sidelink positioning operations.
+
+**Service Operations**:
+
+1. **UnicastKey**: Unicast key request operation
+   - Enables UEs to request encryption/integrity keys for sidelink positioning
+   - Supports unicast key exchange mechanisms
+
+---
+
+## API Definitions
+
+### Nslpkmf_Discovery Service API
+
+**Introduction**:
+- Uses Nslpkmf_Discovery service API
+- URI structure: `{apiRoot}/<apiName>/<apiVersion>`
+
+**HTTP Usage**:
+- HTTP/2 (IETF RFC 9113) as specified in TS 29.500 clause 5
+- JSON (IETF RFC 8259) content type: "application/json"
+- Problem Details with "application/problem+json" content type
+
+### Resources Overview
+
+**Discovery Service Resources**:
+
+| Resource name | Resource URI | HTTP method | Description |
+| --- | --- | --- | --- |
+| AnnouncementAuthorization | /discovery/announcement-auth/{ueId} | POST | Request authorization for announcement |
+| MonitorAuthorization | /discovery/monitor-auth/{ueId} | POST | Request authorization for monitoring |
+| DiscoveryAuthorization | /discovery/discovery-auth/{ueId} | POST | Request authorization for discovery |
+
+**AnnouncementAuthorization Resource**:
+- Description: Represents authorization for announcement procedures
+- Resource Definition: `{apiRoot}/nslpkmf-discovery/<apiVersion>/discovery/announcement-auth/{ueId}`
+- URI Variables: apiRoot (string), ueId (UeIdentifier)
+- POST Method: Request announcement authorization
+- Request Body: AnnounceAuthData
+- Response: 201 Created with Location header; 400/404 errors
+
+**MonitorAuthorization Resource**:
+- Description: Represents authorization for monitoring procedures
+- Resource Definition: `{apiRoot}/nslpkmf-discovery/<apiVersion>/discovery/monitor-auth/{ueId}`
+- URI Variables: apiRoot (string), ueId (UeIdentifier)
+- POST Method: Request monitor authorization
+- Request Body: MonitorAuthReqData
+- Response Body: MonitorAuthRespData
+- Response: 200 OK; 400/404 errors
+
+**DiscoveryAuthorization Resource**:
+- Description: Represents authorization for discovery procedures
+- Resource Definition: `{apiRoot}/nslpkmf-discovery/<apiVersion>/discovery/discovery-auth/{ueId}`
+- URI Variables: apiRoot (string), ueId (UeIdentifier)
+- POST Method: Request discovery authorization
+- Request Body: DiscoveryAuthReqData
+- Response Body: DiscoveryAuthRespData
+- Response: 200 OK; 400/404 errors
+
+---
+
+## Data Model
+
+### Structured Data Types
+
+**Type: AnnounceAuthData**
+- Represents authorization data for announcement procedures
+- Contains announcement-related credenti
+--- more headings:
+### Simple Data Types and Enumerations
+## Error Handling
+## Key Features
+### Sidelink Discovery Authorization
+### Positioning Key Management
+### UE Role Support
+## OpenAPI Specification
+## References
+38.914_feature | Scenarios are described by carrier frequency, aggregated bandwidth, layout/ISD/orbit, BS and UE antenna elements, UE distribution/speed and service profile. Detailed simulation parameters (channel model, Tx power, ports) belong in another T
+38.914_feature | - Used for reliability, positioning and sensing KPI evaluation.
+38.914_feature | ### Positioning Accuracy (clause 5.1.14, Table 5.1.14-1)
+38.914_feature | ### Sensing-related Requirement (clause 5.1.17, Table 5.1.17-1)
+38.914_feature | - Detection probability and false alarm probability, horizontal/vertical localisation accuracy and velocity accuracy (90% confidence) for passive sensing targets.
+38.914_feature | - Standardised measurement data collection (AI/ML and sensing data) under operator control, preserving user privacy, anonymity and consent.
+38.914_feature | - Sensing (5.4.4): at least detection/tracking of passive objects (UAVs, humans, vehicles, AGVs) and communication assistance; a common sensing framework is recommended.
+38.914_feature | - Positioning (5.4.12): RAT-dependent and RAT-independent techniques (e.g. ECID, A-GNSS) meeting clause 5.1.14.

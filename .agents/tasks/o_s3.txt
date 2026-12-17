@@ -1,0 +1,111 @@
+##### 33.730 (1 files, 10103 bytes)
+
+# 3GPP TR 33.730 V20.0.0 (2026-09)
+
+**Technical Report**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Study on Security Assurance Specification (SCAS) for container-based products (Release 20)
+
+---
+
+## Document Overview
+
+TR 33.730 studies how the GNP threats and assets in TR 33.926, the GVNP threats and assets in TR 33.927, and the general SCAS test cases in TS 33.117 apply to generic 3GPP container-based network products (GCNPs). It identifies critical assets and threats for GCNPs, the applicability of existing SCAS test cases, and new or modified test cases. The study focuses on GCNPs where the container orchestration platform (for example Kubernetes) and container runtime are inside the evaluated product boundary (clause 1).
+
+Note: large parameter/reference tables summarised from captions, headers and sample rows. This applies to the TS 33.117 applicability table in clause 6.1.0.
+
+## GCNP Model and Assumptions (clause 4)
+
+### Minimal GCNP and packaging classes (clause 4.0)
+- A GCNP is a minimal container product: container image(s) with the NF implementation, an image registry reference with metadata, basic configuration parameters, and minimal deployment descriptors.
+- Vendor offerings may be packaged at increasing sophistication: Templated Package Product (Helm charts, Kustomize overlays), Enhanced Container Product (CRDs, install scripts, automation), and Platform-ready Product (monitoring, observability, backup/restore, documentation).
+- The orchestration environment is either inside the product boundary or assumed to have had equivalent security assurance.
+- The vendor defines the product boundary following SECAM principles (TR 33.916 clause 4.2). Host OS and hardware are out of scope unless included in the boun
+
+##### 33.926 (1 files, 21083 bytes)
+
+# 3GPP TR 33.926 V20.2.0 (2026-09) - Security Assurance Specification (SCAS) threats and critical assets in 3GPP network product classes
+
+## Feature Index
+
+- Generic Network Product (GNP) class model (clause 4)
+- Generic critical assets (clause 5.2)
+- Generic threat catalogue, STRIDE-based (clause 5.3)
+- Generic assets and threats for SBA network functions (clause 6)
+- Per-class annexes for EPC/RAN: MME (A), PGW (B), eNB (C)
+- Per-class annexes for 5G RAN: gNB (D), gNB-CU (R), gNB-CU-CP (S), gNB-CU-UP (T), gNB-DU (U), NR Femto (Z), NR Femto SeGW (AA)
+- Per-class annexes for 5GC: UDM (E), AUSF (F), SEPP (G), NRF (H), NEF (I), SMF (J), AMF (K), UPF (L), N3IWF (M), NWDAF (N), NSSAAF (P), SCP (Q), AAnF (W), PCF (X), SMSF (Y)
+- IMS network product classes (Annex O)
+- Management Function MnF (Annex V)
+- CAPIF Core Function (Annex AB)
+
+## Purpose and Scope (clauses 1, 3)
+
+The report captures network product class descriptions, threats and critical assets identified while developing 3GPP security assurance specifications. The main body holds aspects common to more than one class. Each annex holds the aspects of one class. Related requirements and test cases are in the class-specific SCAS (e.g. TS 33.116 MME, 33.250 PGW, 33.216 eNB, 33.511 gNB, 33.514 UDM, 33.516 AUSF, 33.517 SEPP, 33.518 NRF, 33.519 NEF, 33.512 AMF, 33.513 UPF, 33.520 N3IWF, 33.521 NWDAF, 33.522 SCP, 33.523 split gNB, 33.526 MnF, 33.537 AAnF, 33.326 NSSAAF, 33.528 PCF, 33.546 NR Femto, 33.547 SeGW, 33.226 IMS, 33.117 generic SBA requirements).
+
+A GNP Class is a class of network products implementing a common set of 3GPP-defined functionality (clause 3.1). Abbreviations introduced include GNP, SCAS, SECAM, MnF, OAM, NP, BSS, AAA, TN and CCF (clause 3.2).
+
+## Generic Network Product (GNP) Class Model (clause 4)
+
+
+
+##### 33.777 (1 files, 11067 bytes)
+
+# 3GPP TR 33.777 V20.0.0 (2026-09) - Study on security and privacy aspects of integrated sensing and communication (Release 20)
+
+## Feature Index
+
+- Study Scope: security and privacy of gNB-based sensing for aerial objects (clauses 1, 4)
+- KI#1: Security of sensing service authorization and sensing result exposure (clause 5.1)
+- KI#2: Security protection for sensing service operations (clause 5.2)
+- KI#3: Privacy for sensing (clause 5.3)
+- KI#4: Active attacks in sensing (clause 5.4)
+- KI#5: Unauthorized passive sensing (clause 5.5)
+- Solutions to KI#1: sensing service authorization (clauses 6.1.1 to 6.1.7)
+- Solutions to KI#2: sensing entity to Sensing Function protection (clauses 6.2.1 to 6.2.5)
+- Solutions to KI#3: privacy by data minimization and avoidance (clauses 6.3.1, 6.3.2)
+- Conclusions per key issue (clause 7)
+
+## Study Scope and Assumptions
+
+- The report studies threats, requirements and solutions for Integrated Sensing and Communication (ISAC), building on the architecture in TR 23.700-14 (clause 1).
+- Focus is gNB-based sensing of aerial objects (e.g. drones), for public safety or on request of a management entity (UAV management, USS, UTM), without needing to identify the object (clause 1).
+- Two areas are covered: security of service operations and procedures, and privacy for sensing data collection, processing and exposure (clause 1).
+- Assumptions: TR 23.700-14 architecture; TS 33.501 5GS security is the baseline (clause 4).
+
+## Key Issues
+
+### KI#1: Sensing Service Authorization and Result Exposure (5.1)
+
+- Covers invocation, revocation and result exposure between the network and the sensing service consumer (related to KI#2 and KI#5 of TR 23.700-14).
+- Threats: unauthorized access to sensing service; tampering, injection, sniffing or replay on the co
+
+##### 33.714 (1 files, 18004 bytes)
+
+# 3GPP TR 33.714 V20.0.1 (2026-07) - Study on security aspect of support for ambient power-enabled internet of things phase 2
+
+## Feature Index
+
+- Study Scope: Topology 2 Intermediate UE, DO-A Capable AIoT Devices, Public Network AIoT (clause 1)
+- KI#1 Authorization of Intermediate UE (clauses 4.1, 5.21, 5.22, 6.1)
+- KI#2 Authentication for DO-A Capable AIoT Devices (clauses 4.2, 5.9 to 5.15, 6.2)
+- KI#3 Protection of Information During AIoT Service Communication (clauses 4.3, 5.1 to 5.3, 5.11, 5.16, 5.17, 6.3)
+- KI#4 DO-A Capable AIoT Device ID Protection (clauses 4.4, 5.4 to 5.8, 5.15, 5.18 to 5.20, 5.23, 6.4)
+- KI#5 Amplification of Resource Exhaustion via AIoT Paging (clauses 4.5, 5.24, 6.5)
+- Solution to Key Issue Mapping (Table 5.0-1)
+- Conclusions (clause 6)
+
+## Scope (clause 1)
+
+The report identifies threats and security requirements for additional AIoT features:
+- authorization of the intermediate UE for AIoT services in Topology 2 (Topology 2 applies to Device Type 1 and DO-A devices; Type 1 is restricted to isolated private networks)
+- security for DO-A Capable AIoT Devices, including new requirements and mechanisms for DO-A communications
+- security of AIoT systems in public networks, including re-assessment of the TS 33.369 requirements for isolated private networks. If AIoT is defined as a PLMN, device credentials are stored in a UICC. SNPN follows TS 33.369 for credential storage and processing.
+
+New abbreviation: ADM (Ambient IoT Data Management).
+
+## Key Issues
+
+### KI#1: Authorization of intermediate UE (clause 4.1)
+- In Topology 2 (TR 38.848) a UE acts as intermediate node (AIoT reader) between the AIoT device and 5GS.
+- Threat: without authorization, an attacker UE can impersonate an authorised intermediate node, misuse AIoT services, or deny service

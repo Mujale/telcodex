@@ -1,0 +1,252 @@
+======== 23.700-19 20647
+# 3GPP TR 23.700-19 V20.0.0 (2026-06) - Study on Integration of satellite components in the 5G architecture; Phase 4 (Release 20)
+
+Note: large SIP header-mapping and call-setup size tables (clauses 6.20.2.x) summarised from captions, headers and sample rows.
+
+## Feature Index
+
+- Study scope and architectural assumptions (clauses 1, 4)
+- Key Issues KI#1 to KI#5 (clause 5)
+- KI#1: IMS voice over NB-IoT NTN (GEO) connected to EPC, Solutions #1 to #11, #27 to #29 (clauses 6.1 to 6.11, 6.27 to 6.29)
+- KI#2: IMS enhancement for GEO NB-IoT access, Solutions #12 to #20 (clauses 6.12 to 6.20)
+- KI#3: IMS emergency call over NB-IoT NTN, Solutions #21 to #25 (clauses 6.21 to 6.25)
+- KI#4: Location service for emergency and regulatory services, Solutions #25 and #26 (clauses 6.25, 6.26)
+- KI#5: UE-SAT-UE communication via UPF only onboard satellite (clauses 5.5, 7.1, 8.6)
+- Conclusions per Key Issue (clause 8)
+- Call setup time estimation methodology (Annex A)
+- Mandatory SIP/SDP parameters (Annex B)
+
+## Scope and Architectural Assumptions
+
+The study covers support of IMS voice over NB-IoT NTN via a GEO satellite connected to EPC, and enhancements for UE-Satellite-UE communication in 5GS with NR NTN NGSO constellations with feeder link available (clause 1). Defined terms include Serving satellite, UE-Satellite-UE Communication (user traffic does not transit the ground segment) and NTN Gateway (clause 3.1).
+
+IMS voice over NB-IoT (GEO) assumptions (clause 4):
+- EPC architecture with GEO access for NB-IoT per TS 23.401 is the baseline; CP CIoT, UP CIoT and S1-U based solutions are studied.
+- CP CIoT data is NAS signalling with higher default priority than UP data.
+- No mobility enhancements; enhancements to NB-IoT, EPC and IMS shall be minimized.
+- Only data via SGi is considered (not SCEF/T8).
+- IMS reference architecture of TS 23.228 (non-emergency) and TS 23.167 (emergency) is the baseline; LCS enhancements are out of scope.
+
+UE-Satellite-UE assumptions (clause 4):
+- 5GS NR satellite access per TS 23.501 is the baseline.
+- ISL and feeder link are transport links only, always available.
+- Non-IMS case assumes gNB and UPF onboard the satellite; NGSO serving satellites; same satellite or same-PLMN satellites; no UE impact.
+
+## Key Issues
+
+- **KI#1 (5.1)**: system enhancements for IMS voice over NB-IoT NTN via GEO satellite connecting to EPC, and whether and how to support QoS.
+- **KI#2 (5.2)**: IMS enhancements for GEO NB-IoT NTN to meet data rate and call setup time requirements of TS 22.261; use of NB-IoT as IP-CAN and IMS optimisation.
+- **KI#3 (5.3)**: IMS emergency call over NB-IoT NTN via GEO to meet TS 22.261 and TS 22.101.
+- **KI#4 (5.4)**: whether existing location services can meet regulatory location requirements for IMS emergency calls and regulatory services over NB-IoT NTN.
+- **KI#5 (5.5)**: UE-SAT-UE communication via UPF only onboard satellite for non-IMS services (e.g. 5G-LAN with IP and Ethernet PDU Session types).
+
+Table 6.0-1 maps solutions to KIs: #1 to #11 to KI#1 (#1, #4, #7 also KI#2); #12 to #20 to KI#2; #21 to #24 to KI#3; #25 to KI#3 and KI#4; #26 to KI#4; #27 to KI#1 and KI#2; #28 and #29 to KI#1.
+
+## KI#1 Solutions: IMS Voice over NB-IoT (GEO)
+
+### Voice capability negotiation and default bearer reuse (Solutions #1, #7; clauses 6.1, 6.7)
+- UE negotiates voice-over-NB-IoT capability with MME in Attach/TAU, sets Voice domain preference to "IMS PS Voice only" and usage setting to voice-centric, and uses a well-known IMS APN (6.1.2.1, 6.7.2.1).
+- Because dedicated and GBR bearers are not used on NB-IoT, the default EPS bearer carries both IMS signalling and voice (6.1.2.2).
+- P-GW skips GBR resource reservation or performs a non-GBR QoS upgrade of the default bearer, optionally before call setup (6.1.2.2, 6.1.3).
+- Solution #7 applies CP CIoT: signalling over an SRB, with optional switch to S1-U data transfer via Control Plane Service Request with active flag for voice (6.7.2.3).
+
+### UP IMS PDN with dedicated voice bearer (Solution #2; clause 6.2)
+- IP-type IMS PDN connection over user plane; signalling on default bearer, voice on a dedicated bearer, possibly established together with the default bearer (6.2.0).
+- MME verifies subscription and indicates IMS voice over PS supported in Attach Accept (6.2.2.1).
+- Three TFT alternatives for pre-established dedicated bearer: no UL filter (UE filters by SDP port), blocking UL filter updated at call setup, or pre-configured TFT (Alt#1 to Alt#3) (6.2.2.1).
+- RRC establishment cause "MO Voice Call" or Bearer Resource Allocation can trigger pre-establishment (6.2.2.2).
+- Impacts on PGW, MME, UE, RAN, HSS (6.2.3).
+
+### NIDD voice with IP signalling (Solutions #3, #28; clauses 6.3, 6.28)
+- Solution #3: single IP-type IMS PDN with two bearers; signalling as IP on default bearer, voice as non-IP (NIDD) on a dedicated bearer; PGW converts between NIDD voice (e.g. 1-byte SN) and IP/UDP/RTP (6.3.0, 6.3.2).
+- Overhead rationale: at about 1 kbps and 0.7 kbps codec rate, each voice packet tolerates about 3 bytes of header (6.3.1 NOTE 1).
+- UE signals "IP and non-IP Hybrid Transfer" support; a new packet filter component type (e.g. "(IMS) voice traffic type") steers NIDD voice to the dedicated bearer (6.3.2.1, 6.3.2.2.1.1).
+- Solution #28: voice media without IP/UDP header on a dedicated bearer of an IP PDN; UE indicates capability in PCO; PGW adds or removes IP/UDP using the PCC rule flow description; RTP header carried transparently; MME indicates non-IP bearer type to eNB (6.28.2).
+
+### UP NIDD with I1 protocol and SCC-AS interworking (Solution #4; clause 6.4)
+- Separate default DRBs for signalling and media using User Plane NIDD; overhead comparison table shows UP NIDD lowest (5 bytes versus 46 for IPv4, 9 for IP with RoHC, 18 for CP NIDD) (6.4.1.2).
+- I1 protocol (TS 24.294) over UDP via SGi PtP tunnel to an Interworking Function (SCC-AS, MGW, MSC-server/VLR-like functions) that translates I1 to SIP as B2BUA, and avoids end-to-end codec nego
+--- more headings:
+### CP CIoT with new SRBs and overhead analysis (Solutions #5, #6; clauses 6.5, 6.6)
+### Combined CP/UP bearers and idle-mode optimisation (Solutions #8, #9; clauses 6.8, 6.9)
+### Pair of PDN connections and non-IP seen as IP (Solutions #10, #11; clauses 6.10, 6.11)
+### P-CSCF reselection between GEO and other access (Solution #27; clause 6.27)
+### Reduced RTP header with non-IP transfer (Solution #29; clause 6.29)
+## KI#2 Solutions: IMS Enhancement for GEO NB-IoT
+### SIP size and number reduction with B2BUA (Solutions #12, #13, #14; clauses 6.12 to 6.14)
+### Header and SDP simplification (Solution #15; clause 6.15)
+### SDP pre-configuration (Solution #16; clause 6.16)
+### SigComp with AS B2BUA and transcoding (Solution #17; clause 6.17)
+### Extended I1 over IP/UDP (Solution #18; clause 6.18)
+### Gm* binary encoded signalling (Solutions #19, #20; clauses 6.19, 6.20)
+## KI#3 and KI#4 Solutions: Emergency Services and Location
+### Emergency support over NB-IoT NTN (Solutions #21, #24; clauses 6.21, 6.24)
+### Skipping emergency registration and non-UE-detectable calls (Solutions #22, #23; clauses 6.22, 6.23)
+### Emergency numbers by location (Solution #25; clause 6.25)
+### Location service for emergency calls (Solution #26; clause 6.26)
+## KI#5: UE-SAT-UE Communication (Interim Agreements and Conclusions)
+## Conclusions for KI#1 to KI#4
+### KI#1 (clauses 8.1, 8.2)
+### KI#2 (clause 8.3)
+### KI#3 (clause 8.4)
+### KI#4 (clause 8.5)
+## Annexes
+### Annex A: Methodology for Estimating Call Setup Time
+### Annex B: Mandatory Parameters for SIP and SDP
+### Annex C: Change History
+======== 33.700-30 14788
+# 3GPP TR 33.700-30 V20.0.1 (2026-06) - Study on security aspects of satellite access in 5G phase 4 (Release 20)
+
+## Feature Index
+
+- Study scope: NAS security with multiple satellites in Store and Forward (S&F) operation (clause 1)
+- Architecture assumption: split-MME architecture (clause 4)
+- Key Issue #1: authenticated UE exchanging NAS messages with multiple satellites (clause 5.1)
+- Solution #1: satellite-specific NAS keys derived from KASME (clause 6.1)
+- Solution #2: satellite-specific NAS COUNT construction (clause 6.2)
+- Solution #3: security token carrying UE context between satellites (clause 6.3)
+- Solution #4: separate NAS COUNT pair per SatelliteID (clause 6.4)
+- Solution #5: DL NAS COUNT supplied by MME-ground, UL Satellite ID check (clause 6.5)
+- Solution #6: per-satellite KASME* and NAS keys (clause 6.6)
+- Solution #7: NAS COUNT verification between MME-onboard and MME-ground (clause 6.7)
+- Solution #8: NAS counter synchronization relaxation (NAS OC overflow handling) (clause 6.8)
+- Solution #9: UE provides latest NAS COUNTs to MME-onboard (clause 6.9)
+- Solution #10: NAS key isolation using a UE/network shared secret (clause 6.10)
+- Solution #11: Satellite ID in COUNT plus single-pair COUNT synchronization (clause 6.11)
+- Conclusions for Key Issue #1 (clause 7.1)
+
+## Study Scope and Architecture
+
+- Clause 1: the report studies mechanisms that let an authenticated UE exchange NAS messages with multiple satellites without UE authentication or key negotiation (NAS SMC) between the UE and each satellite, in the split-MME architecture for Store and Forward Satellite operation. The study applies to NB-IoT NTN only.
+- Clause 4: the assumptions are the general features and Split MME architecture of S&F Satellite operation in Annex O.2 of TS 23.401.
+- Clause 3.2 defines one new abbreviation: S&F (Store and Forward).
+
+## Key Issue #1: Authenticated UE with Multiple Satellites in Split-MME (clause 5.1)
+
+- Context (5.1.1): with the service link available there is no feeder link or inter-satellite link. S&F operation may involve multiple satellites listed in an S&F Monitoring List. Per Annex N of TS 33.401, regular LTE procedures apply, so the UE context in a satellite must be synchronized to other satellites before they can serve the UE, which lowers data exchange efficiency. Synchronization of UE context between MME-ground and MME-onboard is out of 3GPP scope.
+- Target conditions: the UE context has been provided to the satellites in the S&F Monitoring List; the UE can do MO or MT data transmission with satellites holding the context; no UE context synchronization across satellites is needed for MO/MT data (it may still be needed for other changes).
+- Threats (5.1.2): unsynchronized NAS COUNTs let an attacker replay earlier NAS messages that other satellites accept as outdated COUNT values, bypassing replay protection. Poorly managed security contexts across satellites may cause key stream reuse.
+- Potential requirement (5.1.3): the 3GPP system shall support means to secure NAS message exchange in S&F satellite operations.
+
+## Key and COUNT Separation Solutions
+
+### Solution #1: Satellite-Specific NAS Keys (clause 6.1)
+
+- KNASint and KNASenc for satellite n are derived from the root KASME using the KDF of TS 33.220, with the Satellite ID as an extra input (P2/L2) alongside algorithm type distinguisher and algorithm identity.
+- Satellite ID uniquely identifies an MME-onboard. It is broadcast by the eNB in SIB31, and the IDs of candidate satellites are in the S&F Monitoring List (TS 23.401 clause 4.13.9.1).
+- Each satellite and the UE keep independent NAS COUNT pairs. The MME-onboard may send an indicator that separate NAS keys are implemented, together with the monitoring list. The UE derives keys on receiving the list or on first use of a satellite.
+- When a COUNT is about to wrap, MME-ground runs AKA via any MME-onboard, distributes the new KASME to all MME-onboards in the list, and all derive new keys and reset COUNTs.
+- Impacts (6.1.3): new KDF; storage of multiple keys and COUNTs at the UE and MME-ground; multiple NAS security contexts; not backward compatible with pre-Rel-19 UEs.
+
+### Solution #2: Satellite-Specific NAS COUNT (clause 6.2)
+
+- Algorithms of TS 33.401 are reused. Only the 32-bit COUNT input changes: COUNT = Satellite ID n || NAS OVERFLOW || NAS SQN.
+- Satellite ID is 8 bits (0 to 255, TS 24.301), NAS OVERFLOW is 16 bits and NAS SQN is 8 bits, maintained per satellite connection.
+- Optional indicator tells the UE that separate NAS COUNTs are used. On COUNT wrap, AKA is run, the new KASME is distributed, and new keys are derived through NAS SMC.
+- Impacts: new COUNT construction, management of satellite-specific COUNTs, multiple security contexts, not backward compatible with pre-Rel-19 UEs. No change to NAS keys.
+
+### Solution #4: Separate NAS COUNT Pair per SatelliteID (clause 6.4)
+
+- The UE uses separate UL_NAS_Count and DL_NAS_Count per SatelliteID inside one EPS security context. Each MME-onboard keeps its own pair, no longer synchronized with other onboard instances of the same logical MME.
+- Optional capability: the UE indicates support ("Separate NAS counters supported") and the network indicates whether the option is activated. If the network lacks support, the UE assumes counters are synchronized.
+- SatelliteID fills the padding bits of the 32-bit NAS COUNT (Figure 6.4.2-2), so messages cannot be replayed to another satellite.
+- Security context activation uses the legacy Annex N procedures of TS 33.401, then the context is propagated to the other MME-onboards. COUNTs start at zero in each. MME triggers EPS AKA before any pair wraps.
+- Illustrative sequence (Figure 6.4.2-3, two satellites, CP CIoT): Attach Reject with cause #83 and an S&F Monitoring List and S&F Timer (W0); ground MME retrieves AVs (AIR/AIA) and does a provisional ULR/ULA; context upload; successful attach with Monitoring List {SAT#A, SAT#B} and Timer W1; context synced to SAT#B with COU
+--- more headings:
+### Solution #6: Per-Satellite KASME* (clause 6.6)
+### Solution #10: NAS Key Isolation with Shared Secret (clause 6.10)
+## UE Context Transfer Solution
+### Solution #3: Security Token for UE Context Management (clause 6.3)
+## COUNT Synchronization and Replay Protection Solutions
+### Solution #5: Protection of NAS Messages with MME-ground-Managed COUNT (clause 6.5)
+### Solution #7: NAS COUNT Verification with MME-ground (clause 6.7)
+### Solution #8: NAS Counter Synchronization Relaxation (clause 6.8)
+### Solution #9: UE Provides Latest NAS COUNTs (clause 6.9)
+### Solution #11: Satellite ID in COUNT with Single COUNT Pair (clause 6.11)
+## Conclusions (clause 7.1)
+## Mapping of Solutions to Key Issues (clause 6.0)
+## Change History (Annex A)
+======== 26.940 17382
+# 3GPP TR 26.940 V20.1.0 (2026-09) - Study on Ultra Low Bit rate Speech Codecs (Release 20)
+
+Note: large parameter/result tables and figures summarised from captions, headers and sample rows.
+
+## Feature Index
+
+- Study Objective: ULBC for IMS Voice over GEO (clause 1)
+- Application Scenarios 1 to 4 (clause 4)
+- Mouth-to-Ear Delay Estimation for GEO (clause 5.1)
+- NB-IoT NTN System Parameters for Voice (clause 5.2)
+- RAN Simulation for Feasible Bitrates (clause 5.3)
+- ULBC Design Constraints (clause 6.1)
+- Complexity and Memory Considerations (clauses 6.2, 6.4.2, 7.6)
+- DTX/CNG Support (clause 6.3, 6.4.3)
+- Codec Parameter Configuration (clause 6.4.1)
+- Survey of Existing Codec Technologies (clause 7.1)
+- Packet Loss Concealment Experiments (clause 7.1.5)
+- Listening Test Results (clauses 7.2, 7.3)
+- Noise Suppression with AI Codecs (clause 7.4)
+- Lyra V2 Analysis (clause 7.5)
+- DAC Complexity Experiments (clause 7.6)
+- Performance Requirements (clause 8)
+- Test Methodologies (clause 9)
+- Deliverables and Model Format (clause 10)
+- Conclusions and Recommendation (clause 11)
+- Annex A: Electro-acoustic Frequency Response
+
+## Study Objective (clause 1, 3)
+
+- Develops recommendations for potential normative work on an ultra-low bit rate codec (ULBC) for IMS voice services over Geostationary Orbit (GEO) access.
+- Defined terms (clause 3.1): bundling period, mouth-to-ear delay, algorithmic codec delay, conventional ULBC codecs, AI-based postprocessor, AI-based encoder and decoder, causal and non-causal systems.
+
+## Application Scenarios (clause 4)
+
+- Scenario 1, IMS voice call over GEO (4.2): motivated by satellite data rates of about 1-3 kbps (TS 22.261 Table 7.4.2-1, working assumption). Covers regular and emergency calls, and handhelds and vehicles. IMS voice over NB-IoT NTN needs DTMF support, including in the non-IP RTP header mechanism.
+  - 1a (4.2.2.2): UE1 on GEO only, UE2 on terrestrial or fixed. Transcoding in the core network if UE2 lacks ULBC; transcoder-free if UE2 supports ULBC. The IMS AS knows the access via the PANI header.
+  - 1b (4.2.2.3): both UEs on GEO. Transparent payload sends packets via ground, so ULBC end-to-end is possible. Table 4.2.2.3-1 lists tandem codecs for transcoding (EVS, AMR-WB, G.722, G.711.1, G.711, AMR) per audio bandwidth.
+- Scenario 2, multi-party voice (4.3): ULBC under poor networks such as WLAN or congestion. Transcoding at the core network when peers differ; forwarding without transcoding when both use ULBC.
+- Scenario 3, ULBC on non-GEO access (4.4): both UEs support ULBC on LTE, NR or WLAN. Motivations are robustness, lower bit rates for coverage or capacity, and less transcoding.
+- Scenario 4, vehicle emergency call (4.5): automatic or manual call over GEO to an emergency centre, with MSD (location, VIN, direction, time). Vehicle noise should reach the centre with fidelity; the reverse direction may not need it.
+
+## Mouth-to-Ear Delay Estimation (clause 5.1)
+
+- Two signal flows: GEO to terrestrial (1a) and GEO to GEO (1b). Jitter-free, no congestion assumed.
+- UE delay (5.1.2.2): based on TS 26.131 (frame size, algorithmic delay, 40 ms JBM, vendor budget). For ULBC the air-interface delay equals the voice bundling period (80, 160 or 320 ms). Table 5.1.2-2 gives UE delay bounds, e.g. 268-355 ms for 80 ms bundling with 20 ms frames.
+- Core network delay (5.1.2.3): ground station to core 5-20 ms (up to 200 ms in remote deployments), eNodeB to core 5-20 ms, transcoding 7 ms (AMR/AMR-WB) or 14 ms (EVS).
+- GEO propagation (5.1.2.4): 248 ms minimum and 280 ms maximum (KPI of 280 ms in TS 22.261, 32 ms one-way spread from TR 36.763).
+- ULBC delay components (5.1.2.5) are for further study. Table 5.1.3-1 gives totals, e.g. 548+X to 872+X ms for 80 ms bundling and 20 ms frame (GEO-TN). X is solution-specific and FFS.
+
+## NB-IoT NTN System Parameters (clause 5.2)
+
+- Architecture (5.2.1): per TR 23.700-19, voice uses user plane on a single PDN connection. Control plane transport of voice is excluded, and IMS signalling uses the same user plane. Two layer-3 transports: IP (with RoHC recommended) and an optional non-IP mechanism where UE and PGW remove and restore RTP/UDP/IP headers.
+- RAN parameters (5.2.2): NPUSCH Format 1 uses Turbo code, NPDSCH uses TBCC. Modulations pi/2 BPSK, pi/4 QPSK, QPSK and 16QAM. NPUSCH SCS is 3.75 or 15 kHz. TBS values come from TS 36.213.
+- Protocol overhead (5.2.3): 8 bytes for IP transport (3 RoHC, 1 PDCP, 1 RLC, 3 MAC).
+- QoS (5.2.4): QCI based, with the same PELR in UL and DL. The QCI for GEO voice is to be confirmed.
+- UE capabilities (5.2.5): power classes PC3 (23 dBm), PC1 (31 dBm), PC2 (26 dBm), with PC1.5 (29 dBm) and PC0.5 (34 dBm) being specified for handhelds. Single Rx port assumed for voice.
+- Scheduling (5.2.6): SPS example frame structures with 80 and 160 ms bundling. The Cell_specific_Koffset scheme is used. Conditions: max differential delay 10 ms, X+Y at most 68 ms (80 ms bundling) or 148 ms (160 ms bundling).
+- Multi-user (5.2.7): capability-aware allocation, multi-tone NPUSCH for higher-power UEs, dynamic load balancing, and service-level differentiation (baseline, intermediate, enhanced GBR/MBR). Figure 5.2.5-1 shows a multi-user SPS example.
+
+## RAN Simulation (clause 5.3)
+
+- Channel models (5.3.1): NTN-TDL-C at 50 degrees and at 10 degrees elevation (Table 5.3.1-1).
+- Link budget (5.3.2): UL SNR 2.6 dB (3.75 kHz, 1 tone, PC3), DL SNR -3.3 dB; formulae with bandwidth B, power P, antenna gain G (-5.5 to 0 dBi) and margins X and Y.
+- Methodology (5.3.3): six steps to find the configuration (NSF, NRU, ITBS, Nrep) that maximises system capacity per bundling time and power class at sampled BLER values.
+- Simulated TBS (5.3.4): 80 ms bundling uses TBS 144 to 440 (codec bitrate 1.0 to 4.7 kbps). 160 ms bundling uses TBS 208 to 808 (0.9 to 4.65 kbps).
+- Results (5.3.5): 13 test cases. The default 50-degree case with 3 dB loss and -5.5 dBi does not give feasible capacity. 160 ms bundling gives higher capacity and 
+--- more headings:
+## ULBC Design Constraints (clause 6.1, Table 6.1-1)
+## Complexity and Memory Considerations (clauses 6.2, 6.4.2)
+## DTX/CNG Support (clause 6.3, 6.4.3)
+## Codec Parameter Configuration (clause 6.4.1)
+## Existing Codec Technologies (clause 7.1)
+## Packet Loss Concealment Experiments (clause 7.1.5)
+## Listening Test Results (clauses 7.2, 7.3)
+## Noise Suppression with AI Codecs (clause 7.4)
+## Lyra V2 Analysis (clause 7.5)
+## DAC Complexity Experiments (clause 7.6)
+## Performance Requirements (clause 8)
+## Test Methodologies (clause 9)
+## Deliverables and Model Format (clause 10)
+## Conclusions and Recommendation (clause 11)
+## Annex A: Typical Electro-acoustic Frequency Response
+## Change History Highlights (Annex B)

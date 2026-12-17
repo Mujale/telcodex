@@ -1,0 +1,191 @@
+======== 26.966 20005
+# 3GPP TR 26.966 V20.0.0 (2026-09) - Evaluation of new HEVC coding tools
+
+Note: large profile-combination tables (Tables 6.10.2.4-x, 6.13.2.4-x, 6.16.2.4-1) are summarised from captions, headers and sample rows.
+
+## Feature Index
+
+- Scope and conformance-oriented scenario definition (clauses 1, 4)
+- Scenario #1.1/#1.2: Stereoscopic 3D streaming and low-delay (clauses 5.1, 5.2)
+- Scenario #2: High quality photography (clause 5.3)
+- Scenario #3: Optimising multi-bitrate delivery (clause 5.4)
+- Scenario #4: Pose correction optimisation (clause 5.5)
+- Scenario #5: Video with changeable background (alpha) (clause 5.6)
+- Scenario #6: Refocusable video (depth) (clause 5.7)
+- Scenario #7: Semantic segmentation maps (clause 5.8)
+- UE-generated video signal framework, HOS (clause 5A)
+- Video signal capture capabilities and processing functions (clause 5B)
+- Solutions #1.1 to #1.3: Simulcast, frame packing, MV-HEVC (clauses 6.1 to 6.3)
+- Solutions #2.1 to #2.4: 4:2:0, 4:2:2, native and derived 4:4:4 (clauses 6.4 to 6.7)
+- Solution #3.1: Scalable HEVC (clause 6.8)
+- Solution #4.1: MV-HEVC with auxiliary depth/alpha (clause 6.9)
+- Solutions #5.1a, #5.1b, #5.2: Alpha carriage (clauses 6.10 to 6.12)
+- Solutions #6.1a, #6.1b, #6.2: Depth carriage (clauses 6.13 to 6.15)
+- Solution #7: Auxiliary segmentation layer (clause 6.16)
+- Conclusions and candidate operation points (clause 7)
+- Bitstream validator tooling (Annex A)
+
+## Scope and Study Framework (clauses 1, 4)
+
+- The TR gathers opportunities for improving HEVC-based services: compression for stereoscopic 3D, network performance for adaptive streaming, and very high quality image applications (clause 1).
+- Candidate solution families: HEVC Multiview profiles, HEVC Scalable profiles, and HEVC 4:4:4 (up to 10 bits) profiles. It documents methodologies for pros and cons and concludes on whether normative work is needed (clause 1).
+- Builds on TR 26.955 (video codec characteristics for 5G), which recommended considering upgrades for XR/AR, low and very low latency, 3D movie streaming and scalability (clause 4.1).
+- Conformance model (clause 4.2.1, copied from TS 26.265 Figure B.1-1):
+  - Video signals in representation formats (TS 26.265 clause 4.4.3) with consistent annotation.
+  - Reference software encoders and workflows to create conforming bitstreams.
+  - A conformance validator for operation points.
+  - Optionally a conforming decoder with output information such as MD5.
+  - Validated conformance bitstreams delivered with signal, encoder configuration and validator report.
+- Recommendations for defining a scenario (clauses 4.2.2 to 4.2.5): motivate with end-to-end signal workflow, define representation format (resolution, framerate, bitdepth), provide licensed test sequences, provide reference software and configuration, and extend the TS 26.265 validator.
+
+## Scenarios (clause 5)
+
+### Scenario #1.1: Streaming of stereoscopic 3D content (clause 5.1)
+
+- Renewed interest in 3D movie distribution and AR products. AVC-based stereoscopic 3D was studied in TR 26.905 and supported in 3GPP DASH, 3GPP file format, IMS, VR profiles and MBMS. Simulcast and frame-packed HEVC exist in TS 26.118. Assessment needed to upgrade to MV-HEVC (clauses 5.1.1, 5.1.2).
+- Evaluation criteria: hardware impact (existing product-grade support or justified discussion) and codec performance (PSNR-based RD with fixed QP, subjective) (clause 5.1.3).
+- Objective method: representative test content, reference software with fixed QP, curves or Bjontegaard Delta bitrate (clause 5.1.4.1).
+- Subjective method: ITU-R BT.2095-1 Expert
+--- more headings:
+### Scenario #1.2: Low delay applications of stereoscopic 3D video (clause 5.2)
+### Scenario #2: High quality photography (clause 5.3)
+### Scenario #3: Optimising multi-bitrate delivery (clause 5.4)
+### Scenario #4: Pose correction optimisation (clause 5.5)
+### Scenario #5: Video with changeable background (clause 5.6)
+### Scenario #6: Refocusable video (clause 5.7)
+### Scenario #7: Video with semantic segmentation maps (clause 5.8)
+## UE-generated Video Signal Framework (clause 5A)
+## Capture Capabilities and Processing Functions (clause 5B)
+## Solutions for Stereoscopic 3D (clauses 6.1 to 6.3)
+## Solutions for High Quality Still Images (clauses 6.4 to 6.7)
+## Solution #3.1: Scalable HEVC Coding (clause 6.8)
+## Solution #4.1: MV-HEVC with Auxiliary Depth/Alpha Channels (clause 6.9)
+## Solutions for Alpha Carriage, Scenario #5 (clauses 6.10 to 6.12)
+## Solutions for Depth Carriage, Scenario #6 (clauses 6.13 to 6.15)
+## Solution #7: Auxiliary Semantic Segmentation Layer (clause 6.16)
+## Conclusions and Proposed Next Steps (clause 7)
+## Annexes
+======== 26.813 21268
+# 3GPP TR 26.813 V20.0.0 (2026-09) - Avatar Representation and Communication (Release 20)
+
+## Feature Index
+
+- Avatar use cases and potential requirements (clause 5)
+- Avatar representation formats: MPEG Reference Avatar, glTF 2.0, MPEG-I SD, MPEG ARF, Metahuman, VRM (clause 6.3)
+- Advanced avatars: 3D Gaussian Splat and mesh-bound ML avatars (clause 6.3A)
+- Animation approaches: morph target, blend shape, linear blend skinning (clause 6.4)
+- 2D avatar representation, generation and animation (clause 6.5)
+- ARF interoperability and animation-framework mapping (clause 6A)
+- Compression methods for avatars (clause 6B)
+- Reference architecture and scene management (clause 7.1, 7.2)
+- Multiparty interactive avatar communication, IMS and non-IMS (clause 7.3)
+- Transport of animation streams: data channel envelope and RTP (clause 8.2)
+- IMS-based avatar services: architecture mapping, call flows, re-negotiation (clause 8.3.1 - 8.3.2)
+- Base Avatar Repository (BAR) API (clause 8.3.3)
+- Security for IMS avatar calls: authentication and content protection (clause 8.3.4)
+- Mapping to non-IMS (RTC) services (clause 8.4)
+- Security and privacy techniques: watermarking, feature verification (clause 9)
+- Evaluation framework and objective metrics (clause 9A)
+- QoS and QoE for avatar communication (clauses 9B, 9C)
+- Conclusions, gap analysis and recommendations (clause 10)
+- Annexes: examples (A), ARF-based avatar creation (B)
+
+Note: this is a Technical Report (study). It documents options and recommendations and is not normative. Clause 3.1 defines Base Avatar (personalised avatar representation), Reference Avatar (template used to generate the base avatar), Animated Avatar, Avatar Representation Format, 3D Avatar Representation Format and Animation Data.
+
+## Scope and Overview (clauses 1, 4)
+
+The TR documents formats for representing and animating avatars and recommends how to integrate avatars into 3GPP services and enablers for immersive communication and the Metaverse. It derives use cases from TR 22.856, lists requirements, analyses enablers, defines objective metrics and a QoE framework, addresses interoperability between animation streams and avatar representations, and covers security and authentication against misuse of avatars.
+
+## Use Cases and Potential Requirements (clause 5)
+
+- **UC1 Avatar Communication (5.1)**: one-to-one and multi-party calls with spatial audio, avatars driven by device sensors, voice-driven facial and body animation (including lip movement), avatar sharing and real-time composition (e.g. dress try-on) during a call. Requirements include an interoperable avatar and animation format, real-time transfer of animation and speech, on-UE generation/encode/decode for confidentiality, audio synchronisation, partial/alternative representations, dynamic updates, scalability for bandwidth and multiparty, bidirectional video-to-avatar transition, transcoding between avatar and other media (text, speech) and ASR/NLP-based expression extraction.
+- **UC2 Multi-party shared experiences (5.2)**: avatars in shared virtual workspaces (co-creation, training, classroom, social gatherings). Requirements include a shared virtual environment, identity management and data security, loading pre-generated representations, uplink pose/motion, synchronising multiple data flows, QoS for QoE, and filtering or replacing facial/body expressions per audience.
+- **UC3 Multi-user Gaming (5.3)**: avatars as player representations with haptics, role-based rights, age-appropriate access control, low latency, and cross-modal synchronisation thresholds (a
+--- more headings:
+## Avatar Representation Formats (clause 6.3)
+### MPEG Reference Avatar (6.3.1)
+### glTF 2.0 and MPEG-I Scene Description (6.3.2, 6.3.3)
+### MPEG Avatar Representation Format, ARF (6.3.4)
+### Metahuman (6.3.5) and VRM (6.3.6)
+## Advanced Avatar Formats (clause 6.3A)
+## Animation Approaches (clause 6.4)
+## 2D Avatars (clause 6.5)
+## ARF Interoperability (clause 6A)
+## Compression (clause 6B)
+## Reference Architecture and Scene Management (clauses 7.1, 7.2)
+## Multiparty Interactive Avatar Communication (clause 7.3)
+## Transport of Animation Streams (clause 8.2)
+## IMS-based Services (clause 8.3)
+### Architecture mapping (8.3.1)
+### Call flow (8.3.2)
+### Base Avatar Repository API (8.3.3)
+### Security for IMS avatar calls (8.3.4)
+## Non-IMS (RTC) Services (clause 8.4)
+## Security and Privacy Techniques (clause 9)
+## Evaluation Framework (clause 9A)
+## QoS and QoE (clauses 9B, 9C)
+## Conclusions, Gap Analysis and Recommendations (clause 10)
+## Annexes
+======== 26.858 11357
+# 3GPP TR 26.858 V20.0.0 (2026-06)
+
+**Technical Report**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Study on APIs for 3GPP Speech and Audio Codecs (Release 20)
+
+---
+
+## Document Overview
+
+TR 26.858 studies APIs that support the 3GPP speech and audio codecs of TS 26.114 and TS 26.117 in enhanced web-based applications over 3GPP networks. It describes how codec APIs map to web technologies, outlines integration requirements, and summarises the current support for audio formats and associated metadata (clause 1).
+
+Note: large parameter/reference tables summarised from captions, headers and sample rows. Annex A holds long C header listings. Only the clause headings, introductory text and the start of each listing were read, and none of the code is transcribed.
+
+## Scope and Abbreviations (clauses 1 and 3)
+
+- Scope covers codec APIs, mapping to web technologies, integration requirements and audio format and metadata support (clause 1).
+- Terms and symbols are void. Abbreviations include AMR, AMR-WB, AMR-WB+, EVS, eAAC+, IVAS, WebRTC, WASM, MASA, ISM, SBA, OMASA, OSBA, FOA, HOA2, HOA3, HRTF, DTX, ICE and DTLS (clause 3.3).
+- References include the TS 26.073, 26.104, 26.173, 26.204, 26.442, 26.443, 26.452, 26.410, 26.273, 26.304, 26.252 and 26.258 codec C-code specs, W3C WebCodecs and Codec Registry drafts, the WebRTC RTP Transport draft, and nine WebRTC library projects (clause 2).
+
+## Common Audio Codec API Primitives (clause 4)
+
+### Primitive families (clause 4.1)
+Across AMR, AMR-WB, EVS, eAAC+, AMR-WB+ and IVAS, the C APIs share:
+- State management: create, initialise, reset, free.
+- Configuration: sample rate, channels, bitrate, bandwidth and codec-specific options.
+- Processing: encode and decode.
+- Specific features: DTX, error concealment, metadata handling, version query.
+
+### Generic API (clause 4.2)
+An abstract C API is proposed: an opaque CodecState, a CodecConfig structure (sample rate, channels, bitrate, bandwidth, DTX), and codec_init, codec_reset, codec_close, codec_encode, codec_decode, plus optional codec_conceal and codec_version. Codec-specific extensions are noted: DTX for AMR and AMR-WB, partial copy, FEC indicator, adaptive bandwidth and DTX intervals for EVS, and input and output format selection, immersive metadata and dynamic updates for IVAS.
+
+### Mapping to codec APIs (clause 4.3)
+Tables 4.3-1 to 4.3-7 map each primitive to the real function names per codec, covering fixed-point and floating-point implementations:
+- init, e.g. cod_amr_init, EVS_cod_open, AacEncOpen, E_IF_init_fx
+- reset
+- close
+- encode
+- decode
+- error concealment (only EVS has EVS_dec_conceal)
+- version query (only EVS)
+
+IVAS entries are TBD.
+
+### Extensibility (clause 4.4)
+The common API enables unified integration of multiple codecs and extension through configuration structures or key-value pairs. It can sit under higher-level APIs such as WebCodecs, WebRTC or platform media frameworks.
+
+## Web Interfaces (clause 5)
+
+### WebCodecs API (clause 5.2)
+- Overview (5.2.1): the WebCodecs API gives low-level access to media. It has AudioEncoder, AudioDecoder, EncodedAudioChunk and AudioData. It uses an asynchronous queue model, where configure, encode, decode and flush are queued and reset and close act synchronously.
+- Codec registration (5.2.2): registration follows the W3C Codec Registry process. The request defines the EncodedAudioChunk format and the AudioDecoderConfig data, and is sent to the WebCodecs GitHub issue tracker.
+- Encoder configuration (5.2.3.2, Table 5.2.3.2-1): properties per co
+--- more headings:
+### WebRTC (clause 5.3)
+### Audio format support (clause 5.4)
+## Common APIs (clause 6)
+## Recommendations (clauses 7 and 8)
+## Annex A: C APIs of 3GPP Codecs
+## Annex B: WebCodecs Registrations
+## Annex C: W3C Response
+## Change History Highlights (Annex D, informative)

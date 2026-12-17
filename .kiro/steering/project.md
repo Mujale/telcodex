@@ -48,22 +48,25 @@ Google AdSense.
 - **Static site, no server-side build on Netlify.** Everything is committed as static files.
 - **Shared engine:** `assets/page.css` (all styling) and `assets/page.js` (markdown renderer,
   TOC, related-topics, consent/CMP logic). Editing these propagates to all pages.
-- **Content lives in Markdown.** Topic pages load `*.md` at the root; articles load
-  `articles/*.md`.
+- **Content lives in Markdown** under `content/` (plus the policy `.md` files and `glossary.md` at the root).
 - **Pre-render step:** `python tools/build.py` bakes the Markdown into each page's HTML (for SEO,
   content works without JS). **Always run it after editing any `.md`.**
-- **Articles are generated:** add `articles/<slug>.md`, add an entry to the manifest in
-  `tools/articles.py`, run `python tools/articles.py` then `python tools/build.py`. This also
-  updates `articles.html`.
-- **New pages must also be added to** the home page grid (`index.html`) and `sitemap.xml`.
-- **ISAC PDF:** regenerate with `python tools/make_isac_pdf.py` after editing `ISAC_6G_Analysis.md`.
+- **Pages are generated from the manifest.** Add `content/<slug>.md` and a record in
+  `tools/manifest/batchN.py` (reference pages: `tools/manifest/refpages.py`), then run
+  `python tools/make_all.py`. It regenerates the HTML shells, nav, home grid, footer, search
+  index, `sitemap.xml` (with lastmod), prerenders markdown and checks links. Do not hand-edit
+  generated `*.html`. See `.agents/tasks/engine-notes.md`.
+- There is no ISAC PDF or PDF tooling; the ISAC content lives on the `isac` page only.
+- AdSense readiness notes: `tools/ADSENSE_CHECKLIST.md` (not in sitemap).
 
 ## Pages
 
-Topic pages: standardization, features, architecture, ran, core, management (+ isac spotlight).
-Articles: sub-thz-6g, 5g-core-vs-6g-core, ambient-iot, isac-explained, ai-native-6g, 6g-timeline,
-ntn-3gpp, tn-ntn-integration, intent-management, autonomous-networks.
-Support: about, contact, glossary, articles (index), policy (privacy/cookie/terms via `?doc=`).
+Pages are grouped (learning-path order): Start here, 6G Foundations, System Architecture, Radio
+Access Network, Core Network & Exposure, AI & Analytics, Management & Automation, Energy &
+Sustainability, Security & Privacy, Charging, Satellite & NTN, Sensing & Positioning (isac),
+IoT & Ambient IoT, IMS Voice & Messaging, Verticals & Public Safety, Media XR & Codecs.
+Reference: topics, a-z-index, spec-lookup, glossary, whats-new, site-map, search, articles.
+Support: about, editorial-policy, contact, policy (privacy/cookie/terms via `?doc=`), 404.
 
 ## Consent / AdSense status
 

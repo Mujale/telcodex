@@ -1,0 +1,662 @@
+##### 23.503 (1 files, 151387 bytes)
+
+# 3GPP TS 23.503 V20.3.0 (2026-09)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Policy and charging control framework for the 5G System (5GS); Stage 2 (Release 20)
+
+---
+
+## Document Overview
+
+TS 23.503 specifies the Stage 2 Policy and Charging Control (PCC) framework for the 5G System. The Policy Control Function (PCF) provides access and mobility policy to the AMF, UE policy (URSP, ANDSP and related policies) to the UE, and session management policy and charging control (PCC rules, QoS, gating, usage monitoring, traffic steering) to the SMF. It also handles network slice and 5G VN group data rate limits and policy driven energy saving. The PCF works with the SMF, UPF, AMF, NEF, NWDAF, CHF, AF, UDR, BSF, TSCTSF and EIF. This document summarises every clause of the specification, with clause numbers cited.
+
+## Feature Index
+
+- Scope and Applicability (clause 1)
+- Mapping to TS 23.203 (Introduction)
+- Key Definitions and Abbreviations (clause 3)
+- High Level Architectural Requirements (clause 4)
+- Architecture Model and Reference Points (clause 5)
+- PCF Discovery, Selection and Binding via the BSF (clause 6.1.1.1 to 6.1.1.2a)
+- Policy Decisions Based on Network Analytics (clause 6.1.1.3)
+- Policy Decisions Based on Spending Limits (clauses 6.1.1.4, 6.1.3.17)
+- Policy Control Based on Awareness of URSP Rule Enforcement (clause 6.1.1.5)
+- Policy Decisions Based on Energy Consumption Information (clause 6.1.1.6)
+- Access and Mobility Related Policy Control (clause 6.1.2.1)
+- UE Policy Control and URSP Distribution (clause 6.1.2.2)
+- Management of Packet Flow Descriptions (clause 6.1.2.3)
+- Future Background Data Transfer Negotiation (clause 6.1.2.4)
+- Policy Control Request Triggers Relevant for AMF (clause 6.1.2.5)
+- AF Influence on Access and Mobility Policy Control (clause 6.1.2.6)
+- Planned Data Transfer with QoS Negotiation (clause 6.1.2.7)
+- Binding Mechanism: Session Binding, PCC Rule Authorization, QoS Flow Binding (clause 6.1.3.2)
+- Reporting and Credit Management (clauses 6.1.3.3, 6.1.3.4)
+- Policy Control Request Triggers Relevant for SMF (clause 6.1.3.5)
+- QoS Policy Control, Prioritization, Termination Action and Packet Filter Handling (clauses 6.1.3.6 to 6.1.3.9)
+- IMS Emergency, MPS and Mission Critical Support (clauses 6.1.3.10, 6.1.3.11, 6.1.3.19)
+- Redirection, Resource Sharing, Traffic Steering, Shared Priority, 3GPP PS Data Off (clauses 6.1.3.12 to 6.1.3.16)
+- Event Reporting from the PCF (clause 6.1.3.18)
+- Access Traffic Steering, Switching and Splitting (cla
+
+##### 23.203 (1 files, 110459 bytes)
+
+# 3GPP TS 23.203 V20.1.0 (2026-09) - Policy and charging control architecture
+
+## Feature Index
+
+- Scope and PCC architecture principles (clauses 1, 4.1)
+- Charging requirements and models (clauses 4.2, 6.1.2, 6.1.3, 6.1.8)
+- Policy control: gating, QoS control, APN-AMBR, conflict handling (clauses 4.3, 6.1.5, 6.1.6)
+- Subscriber spending limits over Sy (clauses 4.3.4, 5.2.9, 6.9, 7.9)
+- Usage monitoring control (clauses 4.4, 6.6)
+- Application detection and control, solicited and unsolicited (clauses 4.5, 6.1.12, 6.1.13, 6.8)
+- RAN user plane congestion reporting over Np (clauses 4.6, 6.1.15, 7.10)
+- Service capability exposure, background data transfer negotiation over Nt (clauses 4.7, 6.1.16, 7.11)
+- Traffic steering control (clauses 4.8, 6.1.17, 6.11)
+- Packet Flow Description management via PFDF (clauses 4.9, 6.1.20, 7.12)
+- Reference architecture and reference points (clauses 5.1, 5.2)
+- Binding mechanism: session binding, PCC rule authorization, bearer binding (clause 6.1.1)
+- Event triggers and Presence Reporting Area reporting (clause 6.1.4)
+- Standardized QCI and ARP characteristics (clause 6.1.7)
+- IMS emergency sessions and Restricted Local Operator Services (clauses 6.1.10, 6.1.10a)
+- Multimedia Priority Service support (clause 6.1.11)
+- Resource sharing and priority sharing between AF sessions (clauses 6.1.14, 6.1.19)
+- NBIFOM support in PCC (clauses 6.1.18, 6.12)
+- 3GPP PS Data Off (clause 6.1.21)
+- Functional entities: PCRF, V-PCRF, H-PCRF, PCEF, and others (clause 6.2)
+- Policy rules and information: PCC rule, QoS rule, session information (clauses 6.3 to 6.12)
+- PCC procedures and flows (clause 7)
+- Access-specific annexes and Fixed Broadband interworking (Annexes A, D, H, P, S)
+
+Note: table-heavy content (QCI tables, event/credit trigger tables) is summarised from captions and representative rows.
+
+## Scope and general PCC principles
+
+- Clause 1: stage 2 functionality for Policy and Charging Control (PCC) for IP-CANs (GPRS, Fixed Broadband, EPC). Covers flow-based charging (charging control, online credit control) and policy control (gating, QoS control, QoS signalling) for unicast bearers; broadcast/multicast bearers (e.g. MBMS) are out of scope. Applies to 3GPP (GERAN/UTRAN/E-UTRAN) and non-3GPP accesses per TS 23.401 and TS 23.402.
+- The main body is generic; Annexes realise the specifics per IP-CAN and are not stand-alone specifications (Introduction).
+- General requirements (clause 4.1):
+  - Decisions can be based on subscription information and IP-CAN type; PCC applies in roaming and local breakout.
+  - Packets not matching any s
+
+##### 24.526 (1 files, 212216 bytes)
+
+# 3GPP TS 24.526: User Equipment (UE) policies for 5G System (5GS)
+
+**Version**: V20.0.0 (2026-09)
+**Release**: 20
+**Stage**: Stage 3  
+**Type**: Technical Specification
+**TSG**: 3GPP TSG-CT (Core Network and Terminals)
+
+---
+
+## Foreword
+
+## Feature Index
+
+- Foreword
+- 1 Scope
+- 2 References
+- 3.1 Definitions
+- 3.2 Abbreviations
+- 4.1 Overview
+- 4.2 UE route selection policy (URSP)
+- 4.2.1 General
+- 4.2.2 Association between an application, an AUN3 device, a connectivity group or a PIN and a PDU session, non-seamless non-3GPP offload or 5G ProSe layer-3 UE-to-network relay offload
+- 4.2.3 Unknown or unexpected URSP rules
+- 4.2.4 Reporting of URSP rule enforcement
+- 4.3 Access network discovery and selection policy (ANDSP)
+- 4.3.1 Overview
+- 4.3.1A General
+- 4.3.2 WLAN selection policy (WLANSP)
+- 4.3.3 N3AN node configuration information
+- 4.3.4 Precedence of ANDSP parameters
+- 4.4 Interworking with EPC
+- 4.4.1 Precedence between URSP, ANDSP, ANDSF and RAN rules
+- 4.4.2 Use of URSP in EPS
+- 4.4.3 Reporting of URSP rule enforcement in EPS
+- 5.1 Overview
+- 5.2 Encoding of UE policy part type URSP
+- 5.3 Encoding of UE policy part type ANDSP
+- 5.3.1 General
+- 5.3.2 Encoding of WLANSP
+- 5.3.3 Encoding of N3AN node configuration information
+
+# Foreword
+
+This Technical Specification has been produced by the 3rd Generation Partnership Project (3GPP).
+
+The contents of the present document are subject to continuing work within the TSG and may change following formal TSG approval. Should the TSG modify the contents of the present document, it will be re-released by the TSG with an identifying change of release date and an increase in version number as follows:
+
+Version x.y.z
+
+where:
+
+x	the first digit:
+
+1	presented to TSG for information;
+
+2	presented to TSG for approval;
+
+3	or greater indicates TSG approved document under change control.
+
+y	the second digit is incremented for all changes of substance, i.e. technical enhancements, corrections, updates, etc.
+
+z	the third digit is incremented when editorial only changes have been incorporated in the document.
+## 1 Scope
+
+# 1 Scope
+
+The present document defines UE policies for 5G System (5GS) as specified in 3GPP TS 23.503 [2] including:
+
+-	UE route selection policy; and
+
+-	Access network discovery and selection policy.
+## 2 References
+
+# 2 References
+
+The following documents contain provisions which, through reference in this text, constitute provisions of the present document.
+
+-	References are either specific (identified by date of publication, edition number, version number, etc.) or nonspecific.
+
+-	For a specific 
+
+##### 24.368 (1 files, 58646 bytes)
+
+# 3GPP TS 24.368 V20.0.0 (2026-09)
+
+**Technical Specification - Non-Access Stratum (NAS) configuration Management Object (MO)**
+
+**Release 20**
+
+## Feature Index
+
+- NAS Configuration Management Object Overview
+- Scope and Compatibility
+- References and Standards
+- Definitions, Symbols and Abbreviations
+- NAS Signalling Priority Configuration
+- IMSI Attach Configuration
+- Periodic PLMN Search Configuration
+- Network Mode of Operation (NMO) I Behaviour
+- Timer T3245 Behaviour Configuration
+- Extended Access Barring Configuration
+- NAS Signalling and Access Barring Override Configuration
+- Fast Higher Priority PLMN Search
+- E-UTRA Disabling for EMM Cause #15
+- Session Management Retry Configuration
+- DCN-ID Configuration
+- 3GPP PS Data Off Configuration
+- Exempted Services for PS Data Off
+- Exempted Services for Roaming PS Data Off
+- Exempted Services for Non-Subscribed SNPN PS Data Off
+- EARFCN Configuration for MTC/NB-IoT Initial Cell Search
+- Geographical Area Configuration for EARFCN
+- RLOS Preferred PLMN List Configuration
+- RLOS Allowed MCC Configuration
+- Manufacturer-Assigned UE Radio Capability ID Configuration
+- SNPN Configuration
+- SNPN-Specific 3GPP PS Data Off Configuration
+- SNPN Session Management Retry Configuration
+- E-UTRA Disabling in 5GS Configuration
+- N1 Mode Re-enabling upon Re-attach Configuration
+- Custom Lower Layer Failure Retry Configuration
+- Signal-level Enhanced Network Selection (SENSE) Configuration
+- Default NSSAI Inclusion Mode Configuration
+- MPS NAI Decoration Configuration
+- HPA NAI Decoration Configuration
+- Satellite Access Disabling Configuration
+- Custom 5G Lower Layer Failure Retry Configuration
+- Faster Service Recovery Configuration
+- Operator-Controlled Lower Selection-Priority PLMN Configuration
+- Periodic Search Timer for Non-LSP Configuration
+- Non-GPRS MS Configuration
+- Vendor Extension Configuration
+
+## NAS Configuration Management Object Overview
+
+The NAS configuration Management Object (MO) is defined in 3GPP TS 24.368 for managing configuration parameters related to Non-Access Stratum (NAS) functionality for User Equipment (UE) supporting provisioning of such information (clause 4).
+
+**Management Object Identifier:** urn:oma:mo:ext-3gpp-nas-config:1.0
+
+**Key Features:**
+- Used to manage configuration parameters related to NAS functionality for UE supporting provisioning
+- Presence and format of non-access stratum configuration file on USIM is specified in 3GPP TS 31.102 [6] (clause 4)
+- OMA Device Management (DM) Access Control List (ACL) property mechanism as specified in OMA-ERELD-DM-V1_2 [2] may be u
+
+##### 23.435 (1 files, 13384 bytes)
+
+# 3GPP TS 23.435 V20.0.0 (2026-07)
+
+**Technical Specification**
+
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects
+Procedures for Network Slice Capability Exposure for Application Layer Enablement Service (Release 20)
+
+---
+
+Note: large parameter/reference tables summarised from captions, headers and sample rows. Overview, requirements, architecture, identities and the General and procedure introductions of each feature in clause 9 were read. Individual information element tables and API operation tables were summarised from captions and headers.
+
+## Document Overview
+
+Network slice capability enablement (NSCE) is a service that exposes network-slice related capabilities to third parties, built on the SEAL framework of Release 17. NSCE adds functionality and exposes slice capabilities drawn from 5GS management services (MnS) and 5GS network services such as NEF, NWDAF and NSACF APIs (Introduction). The specification gives the architecture, procedures, information flows and APIs for the NSCE service.
+
+## Scope and Applicability (clause 1)
+
+- Procedures and information flows for Network Slice Capability Exposure for Application Layer Enablement, based on SEAL (TS 23.434).
+- Interacts with CAPIF (TS 23.222), OAM management services (TS 28.5xx series) and 5GC (TS 23.501, TS 23.502, TS 23.503).
+
+## Key Definitions (clause 3)
+
+- **VAL server policy**: a slice management policy from the VAL provider, slice customer or ASP, made of a trigger event and an expected action. The NSCE server performs the action when the trigger occurs.
+- **MNO policy**: the slice management policy between the VAL and the MNO, such as slice SLA ranges that can be adapted.
+- **NSCE service provider policy (NSPP)**: the NSCE service level agreement between the VAL and the NSCE provider.
+- **Policy harmonization**: aligning VAL server policy parameters with the MNO and NSPP policies.
+- **Requirement alignment**: aligning network slice performance with the VAL service requirement.
+
+## Business Models (clause 5)
+
+- The NSCE server belongs to the SEAL provider, which may be the MNO or NOP, an edge or cloud provider acting as an authorized AF/AS, or the vertical industry customer.
+- Possible agreements: an enablement service agreement between the VAL/ASP and the NSCE provider, and a service agreement between the MNO and the NSCE provider. In the NSaaS model the second can be a slice SLA.
+- Shared RAN and national roaming allow one NSCE provider to offer slices using resources of several operators.
+
+## Architectural Requirements (clause 6)
+
+- General
+
+##### 26.941 (1 files, 25674 bytes)
+
+# 3GPP TR 26.941 V20.0.0 (2026-09) - Network Slicing Extensions for 5G media services
+## Feature Index
+- Study Scope and Objectives (clause 1)
+- Network Slicing Architecture and URSP-based Slice Selection (clause 4.2.1, 4.2.2.1)
+- Network-initiated Slice Replacement without Application Influence (clause 4.2.2.2)
+- AF-requested Slice Replacement via PCF API (clause 4.2.2.3.2)
+- AF-requested Slice Replacement via NEF API (clause 4.2.2.3.3)
+- Service Continuity for Flows Migrated between Slices (clause 4.2.3)
+- Slice Orchestration, Management and Capability Exposure (clauses 4.3, 4.4)
+- Operator-managed and Third-party-managed Slicing (clause 5.2)
+- Use Cases: Uplink/Downlink Slices and Premium Gaming (clause 5.3)
+- Collaboration Scenarios for Network Slicing (clause 5.4)
+- KI#1 Service Provisioning: Policy Template for Multiple Slices/DNNs (clause 6.1)
+- KI#2 to KI#6 (Dynamic Policy Slice Selection, Flow Migration, AF Discovery, Interoperability, Slice Resource Resolution) (clauses 6.2 to 6.6)
+- KI#7 Bootstrapping Application Invocation on a Network Slice (clause 6.7)
+- KI#8 AF-requested Slice Change for a UE ("temporary upsell") (clause 6.8)
+- Conclusions and Normative Work Recommendations (clauses 7, 8)
+
+## Study Scope and Objectives
+TR 26.941 identifies standardization needs and gaps for media streaming (5GMS) using 5G network slicing (clause 1). Aspects covered:
+- Relevant use cases, collaboration scenarios and deployment architectures for slicing of media services.
+- Missing provisioning aspects for configuring media services with one or more slices (QoS configuration, reporting, dynamic policy).
+- Impact of slicing on dynamic policy invocation APIs: slice selection for policy requests, migration of UE flows between slices, discovery of the dynamic policy AF, routing considerations.
+- Need for AF-to-AF communication for interoperability when 5GMS AFs from different vendors are deployed together.
+- Deploying, supporting and resolving slice-specific 5GMS AS instances.
+- Identifying normative work and aligning with SA2 and other groups (SA5, SA6).
+
+Assumptions (clause 4.0): slicing is one possible solution (not the only one) for use cases needing differentiated QoS; slicing service requirements in TS 22.261 and TR 23.700-99 are considered.
+
+## Network Slicing Architecture and URSP-based Slice Selection
+Clause 4.2.1 summarises the 5GS slicing concepts used by the study:
+- A Network Slice is a logical network with specific capabilities; a slice instance is a set of NF instances and resources including control and user plane functions.
+- A UE can access mul
+
+##### 23.548 (1 files, 27721 bytes)
+
+# 3GPP TS 23.548 V20.0.0 (2026-06) - 5G System Enhancements for Edge Computing; Stage 2
+
+## Feature Index
+
+- Edge Computing Reference Architecture and Connectivity Models (clause 4)
+- EASDF (Edge Application Server Discovery Function) (clause 5.1)
+- Edge DNS Client (EDC) Functionality in the UE (clauses 5.2, 6.2.4)
+- EAS Discovery and Re-discovery, Distributed Anchor Model (clause 6.2.2)
+- EAS Discovery with Dynamic PSA Distribution (clause 6.2.2.4)
+- EAS Discovery over Session Breakout with EASDF (clause 6.2.3.2.2)
+- EAS Discovery with Local DNS Server/Resolver (clause 6.2.3.2.3)
+- Common DNAI / Common EAS for a Set of UEs (clauses 6.2.3.2.4 to 6.2.3.2.7)
+- EAS Re-discovery at Edge Relocation (clause 6.2.3.3)
+- EAS Deployment Information and BaselineDNSPattern Management (clause 6.2.3.4)
+- Edge Relocation: AF Change, EAS IP Replacement, Simultaneous Connectivity, Packet Buffering, Latency, AF Trigger (clause 6.3)
+- Network Exposure to Edge Application Server (QoS monitoring, Local NEF) (clause 6.4)
+- ECS Address Provisioning (3GPP Application Layer Architecture support) (clause 6.5)
+- AF Guidance to PCF for URSP Rules (clause 6.6)
+- Home Routed Session Breakout (HR-SBO) in VPLMN (clause 6.7)
+- EAS Address to DNAI Mapping (clause 6.8)
+- N6 Delay Measurement (clause 6.9)
+- Local Offloading Management with I-SMF (clause 6.10)
+- EASDF Network Function Services (clause 7)
+- Informative Annexes A to F
+
+## Scope and Basis
+
+The specification defines Stage 2 enhancements of the 5G System to support Edge Computing (clause 1). It builds on the edge computing enablers of TS 23.501 clause 5.13 (local routing, traffic steering, session and service continuity, AF influenced traffic routing) and applies to PLMNs and SNPNs (clause 4.1). Edge Computing in the serving network is supported for LBO roaming and Home Routed with Session Breakout (HR-SBO) roaming (clause 4.1).
+
+Key terms (clause 3): Central DNS (C-DNS) resolver/server, Local DNS (L-DNS) resolver/server, Edge Application Server (EAS), Edge Hosting Environment (EHE), Local part of DN (L-DN). Abbreviations include EASDF, ECS, EDC, EEC, EES, HR-SBO, L-PSA UPF, C-PSA UPF.
+
+## Reference Architecture and Connectivity Models (clause 4)
+
+- Reference architectures for non-roaming (with and without UL CL/BP), LBO roaming (with and without UL CL/BP) and HR-SBO roaming (with UL CL/BP) are given in clause 4.2 (Figures 4.2-1 to 4.2-5).
+- The Local Offloading Management scenario uses the non-roaming architecture with I-SMF insertion and a new reference point N88a between I-SMF and EASDF; the I-SMF selects and configures the E
+
+##### 23.558 (1 files, 47564 bytes)
+
+# 3GPP TS 23.558 V20.3.0 (2026-09) - Architecture for enabling Edge Applications
+
+Note: large IE tables summarised from captions, headers and sample rows.
+
+## Feature Index
+
+- Edge Enabler Layer Architecture and Functional Entities (clauses 6.1-6.4)
+- Reference Points EDGE-1..10, ECI-1..4, CLOUD-1..4 and Cardinality (clauses 6.5, 6.6)
+- Capability Exposure APIs of ECS, EES, CAS, EEC, CES (clauses 6.7-6.9)
+- Roaming, Federation and Cloud-Interworking Architectures (clauses 6.2a-6.2d)
+- Identities and Service Areas (clause 7)
+- Common Information Elements: AC, EAS, EES, ECS profiles, EEC Context (clause 8.2)
+- ECS Discovery and Service Provisioning (clause 8.3)
+- EEC, EAS and EES Registration (clause 8.4)
+- EAS Discovery (clause 8.5)
+- EES Capability Exposure: UE location, ACR management events, AC information, UE Identifier, Session with QoS, traffic influence (clause 8.6)
+- Network Capability Exposure to EAS (clause 8.7)
+- Service Continuity: ACR scenarios, procedures, information flows and APIs (clause 8.8)
+- EEC Context Relocation (clause 8.9)
+- Core Network Capability Use, Authorization, Dynamic EAS Instantiation, Charging (clauses 8.10-8.13)
+- EDGE-5 APIs (clause 8.14)
+- EAS Information Provisioning (clause 8.15)
+- EEC Triggering Service (clause 8.16)
+- Roaming and Federation (clause 8.17)
+- Edge Node Sharing (clause 8.18)
+- Common EAS Announcement and ECS Repository Interaction (clauses 8.19, 8.20)
+- SEAL Notification Management, Edge Service Reliability, Satellite Access (clauses 9-11)
+- Annexes A-E (deployment models, relationships, common EAS support)
+
+## Edge Computing Overview and Architectural Requirements (clauses 4, 5)
+
+The edge enabler layer (EEL) provides application-layer support for edge applications over PLMN and SNPN. Features listed in clause 4: service provisioning (4.2), registration (4.3), EAS discovery (4.4), capability exposure to EAS and EEC (4.5), service continuity (4.6), security (4.7), dynamic EAS instantiation triggering (4.8), charging (4.9), common EAS discovery (4.10), bundle EAS (4.11), federation and roaming (4.12), EAS content synchronization (4.13).
+
+- **EAS bundle (4.11)**: Direct bundle (AC interacts with several EASs and combines results) and proxy bundle (AC interacts with a main EAS that coordinates other EASs). The AC profile and EAS profile carry bundle type, bundle ID and EAS ID list or main EAS ID.
+- **Federation and roaming (4.12)**: UE consumes edge service involving two or more ECSPs; partner ECS discovery (8.17.2.3) and service provisioning information retrieval (8.17.2.4).
+- **Architectural requirements
+
+##### 23.222 (1 files, 26735 bytes)
+
+# 3GPP TS 23.222 V20.1.0 (2026-09) - Functional architecture and information flows to support Common API Framework for 3GPP Northbound APIs (Stage 2, Release 20)
+
+## Feature Index
+
+- CAPIF Scope and Concept (Introduction, clause 1)
+- Architectural Requirements (clause 4)
+- Business Relationships, Including RNAA (clause 5)
+- Functional Model, Entities and Reference Points (clause 6)
+- Deployment Models (clause 7)
+- API Invoker Onboarding, Offboarding and API List Update (clauses 8.1, 8.2, 8.26, 8.39)
+- Service API Publish, Unpublish, Retrieve, Update and Discover (clauses 8.3 to 8.7)
+- Open Discovery Before Onboarding (clause 8.38)
+- CAPIF Event Subscription, Notification and Revocation (clauses 8.8, 8.9)
+- Authentication, Security Method and Authorization (clauses 8.10, 8.10A, 8.11, 8.14 to 8.16)
+- Access Control, Exposure Policy and Roaming Policy (clauses 8.12, 8.17, 8.18, 8.42)
+- Topology Hiding and Dynamic Routing (clauses 8.13, 8.24, 8.27)
+- Logging, Charging, Monitoring, Auditing and Analytics (clauses 8.19 to 8.22, 8.40, 8.41)
+- Authorization Revocation (clause 8.23)
+- CAPIF Interconnection (clause 8.25)
+- API Provider Domain Function Registration (clauses 8.28 to 8.30)
+- Resource Owner-Aware Northbound API Access, RNAA (clauses 8.31 to 8.37)
+- API Consistency Guidelines (clause 9)
+- CAPIF Core Function and AEF APIs (clauses 10, 11)
+- Relationship with EPS/5GS Exposure, Charging, External Frameworks (Annexes B, C, D)
+- CAPIF Configuration Data (Annex E)
+- API Invoker Roles, Frontend/Backend Split and AEF Instantiation (Annexes F, G, H)
+
+## CAPIF Scope and Concept
+
+The Common API Framework (CAPIF) collects the common aspects of northbound service APIs so that individual API specifications do not duplicate them (Introduction). The TS specifies the functional model, procedures and information flows for CAPIF, plus guidelines for consistent northbound API development (service APIs and CAPIF APIs).
+
+Clause 1 scope:
+- Architecture, procedures and information flows for CAPIF, covering registration, discovery and identity management for service APIs used by northbound entities.
+- Interactions between CAPIF and the service APIs themselves.
+- Applies to EPS and 5GS, can be hosted in a PLMN or SNPN, and is independent of the underlying 3GPP access (E-UTRA, NR).
+
+Key definitions (clause 3.1) include API invoker, API exposing function (AEF), API publishing function (APF), API management function (AMF), authorization function, CAPIF core function (CCF), resource owner, resource owner function (ROF), RNAA (resource owner-aware northbound API access), CAPIF provi
+
+##### 23.700-43 (1 files, 9277 bytes)
+
+# 3GPP TR 23.700-43 V20.1.0 (2026-07)
+**Technical Report**
+3rd Generation Partnership Project; Technical Specification Group Services and System Aspects; Study on CAPIF Phase 4 (Release 20)
+---
+
+## Document Overview
+This study looks at enhancements to CAPIF (TS 23.222) for a fourth phase. Rel-19 had already added authentication and authorization between Resource Owner and authorization functionality, UE-deployed API invokers accessing resources not owned by the UE, finer-grained access control and AEF status enhancements. Security is covered in TS 33.122. The report defines seven key issues and fourteen solutions.
+
+## Scope (clause 1)
+Potential CAPIF enhancements for handling AEF unavailability, location granularity, CAPIF administrator use cases from field experience (such as managing API provider domain functions), enhancements identified from MSED support, charging, and exposure framework requirements from bodies such as GSMA and ETSI OpenCAPIF.
+
+## Key Issues (clause 4)
+- KI#1, API invoker status change (4.1): after an invoker unsubscribes, is blocked as rogue, or has unpaid bills, the API provider domain needs a way to stop its access. TS 23.222 clause 8.23.3 has no provision for this.
+- KI#2, API administration (4.2): the API provider administrator and CAPIF administrator have limited support (only monitoring and log query). Analytics types include usage metrics, error tracking, user behaviour, security monitoring, performance optimisation, business insights, and compliance and auditing. It also covers analytics aggregated over invocation logs of multiple API provider domains, subject to permissions (4.2.2).
+- KI#3, certificate unavailability (4.3): invokers or providers whose certificate has expired or been lost cannot manage resources at the CCF, for example cannot update or delete AEFs, APFs or AMFs, or request security context. Coordination with SA3 is needed.
+- KI#4, Service API and AEF operational status (4.4): the CCF may not know whether an AEF is up when the CCF-to-provider connection is disrupted, and AEF registration has no time-to-live. It also covers routing an invocation to a working AEF under dynamic routing and topology hiding. Heartbeat approaches from SA5 and EAS availability reporting are cited as precedents.
+- KI#5, roaming (4.5): controlling service API invocations when the UE roams, for example no exposure roaming agreement or an application preference that depends on roaming. The invoker and service API should not need to know the serving PLMN, and CAPIF should stay access-network agnostic.
+- KI#6, serving area (4.6): ensurin
+
+##### 23.947 (1 files, 20310 bytes)
+
+# 3GPP TR 23.947 V20.1.0 (2026-09) - Guidelines for 3GPP Application Enablement usage
+
+## Feature Index
+
+- Purpose and scope: developer guidance on combining CAPIF, EDGEAPP and SEAL (Introduction, clause 1)
+- Common API Framework (CAPIF) overview and API lifecycle (clause 4.2)
+- Edge Application Enablement (EDGEAPP) overview (clause 4.3)
+- Service Enabler Architecture Layer (SEAL) overview (clause 4.4)
+- Inter-framework relationships (clause 4.5)
+- Use case: Crowd Counting Video Analytics (clause 5.1)
+- Use case: Edge-assisted Enterprise Operations (clause 5.2)
+- CAPIF role mapping for EDGEAPP and SEAL entities (clause 6.2)
+- Example application flows: CAPIF+EDGEAPP, CAPIF+SEAL, CAPIF+EDGEAPP+SEAL (clause 6.3)
+- Multi-CAPIF domain considerations (clause 6.4)
+- Security considerations (clause 7)
+- Infrastructure topology examples (Annex A)
+
+## Purpose and Scope
+
+This Technical Report is informative. It states it has not been subject to approval as a normative document and shall not be implemented. It explains how developers can use CAPIF (TS 23.222), EDGEAPP (TS 23.558) and SEAL (TS 23.434) to build software (clause 1). It presents representative deployment options as examples that do not limit what the frameworks allow. It also links the available services to vertical use cases (clause 1). Security references are TS 33.122 (CAPIF), TS 33.558 (EDGEAPP) and TS 33.434 (SEAL) (clause 2).
+
+Key terms defined in clause 3.1: Application Client (AC), Application Context, CAPIF API Invoker, CAPIF API Provider, CAPIF, EAS, EEC, EES, ECSP, SEAL and SEAL Server. Abbreviations (clause 3.3) include AEF, AMF, APF, CCF, ECS and VAL-related terms.
+
+## Common API Framework (CAPIF) Overview (clause 4.2)
+
+CAPIF gives a common, secure way to expose, discover and consume service APIs across domains. It avoids fragmentation by giving developers one approach rather than per-API interfaces. It is agnostic to API content and focuses on the exposure mechanism.
+
+### CAPIF entities
+
+- **CAPIF Core Function (CCF)**: onboards API invokers, registers API provider domain functions, keeps the service API registry, and provides authentication, authorization token issuance and logging.
+- **API Exposing Function (AEF)**: hosts service APIs and is the entry point for invokers. It enforces access policies and handles runtime calls (e.g. rate limiting).
+- **API Publishing Function (APF)**: publishes AEF API information and endpoints to the CCF (name, version, resource paths, operations).
+- **API Management Function (AMF)**: lets the provider administer and monitor APIs. It reports and retrieves
+
+##### 33.531 (1 files, 11431 bytes)
+
+# 3GPP TS 33.531 V20.0.0 (2026-09) - Security Assurance Specification (SCAS) for the Common API Framework (CAPIF) core function
+
+## Feature Index
+
+- SCAS Scope and Relationship to TS 33.117 (clauses 1, 4.1)
+- Authorization for Nested API Invocation (clause 4.2.2.1)
+- AEF_PSK Computation Verification (clause 4.2.2.2)
+- Validation of Onboarding Credentials (clause 4.2.2.3)
+- Validation of resOwnerId Claim in RNAA (clause 4.2.2.4)
+- Revocation of RNAA Access Token (clause 4.2.2.5)
+- Offboarding Removes Security Parameters (clause 4.2.2.6)
+- API Discovery Authorization (clause 4.2.2.7)
+- Topology Hiding Enforcement (clause 4.2.2.8)
+- Finer Level Authorization for RNAA (clause 4.2.2.9)
+- Security Method Negotiation for CCF Interconnection (clause 4.2.2.10)
+- Authentication and Authorization for CCF Interconnection (clause 4.2.2.11)
+- Data Protection in Transfer on CAPIF-6/6e (clause 4.2.2.12)
+- Technical Baseline, Hardening and Vulnerability Testing Adaptations (clauses 4.2.3 to 4.4)
+
+## Scope and Structure
+
+The specification defines security requirements and test cases specific to the CAPIF Core Function (CCF) network product class (clause 1). It adapts the general requirements and test cases of TS 33.117 and adds CCF-unique ones. Requirements derive from CAPIF security in TS 33.122 and from threats in TR 33.926 (clause 4.1). Generic requirements from TS 33.117 are not repeated.
+
+Each CCF-specific requirement in clause 4.2.2 follows one template: Requirement Name, Requirement Reference (TS 33.122 clause), Requirement Description, Threat Reference (TR 33.926), and a Test Case with Purpose, Pre-Conditions, Execution Steps, Expected Results and Expected format of evidence (logs and/or packet traces).
+
+Clause 4.2.1 groups requirements into two sets: those derived from TS 33.122, and general requirements forming a common security baseline (clause 4.2.3).
+
+## Nested API Invocation Authorization
+
+**Clause 4.2.2.1, test TC_CCF_AUTHZ_NESTED_API_INVOCATION** (ref TS 33.122 clause 6.14 step 3b)
+
+- During nested API invocation the CCF validates that the requesting AEF may access the requested service API. It also validates the invoker's access token before generating a new token.
+- Test setup: AEF-1 and AEF-2 registered in the same API provider domain. The invoker holds a valid token for AEF-1. AEF-1 is not authorized for at least one service API of AEF-2. Non-RNAA scenario.
+- AEF-1 sends a token exchange request to the CCF with the invoker's token as subject token, targeting an AEF-2 API.
+- Expected: no new access token is generated, and the CCF returns an error respon
+
+##### 33.700-23 (1 files, 12246 bytes)
+
+# 3GPP TR 33.700-23 V20.0.0 (2026-09) - Study on security aspects of Common API Framework (CAPIF) phase 4
+
+## Feature Index
+
+- Study Scope and Baseline (clauses 1, 4)
+- Group Authorization for UE-deployed API Invoker, KI#1 (clauses 5.1, 6.1-6.5, 7.1)
+- Security for Open Discover Service API, KI#2 (clauses 5.2, 6.6-6.8, 7.2)
+- Purpose-based Authorization, KI#3 (clauses 5.3, 6.9-6.11, 7.3)
+- API Invoker Certificate Unavailability, KI#4 (clauses 5.4, 6.12-6.14, 7.4)
+- Location Security for CAPIF, KI#5 (clauses 5.5, 6.15-6.16, 7.5)
+- Certificate Related Issues, KI#6 (clauses 5.6, 6.17, 7.6)
+
+## Study Scope and Baseline
+
+The study covers new security requirements for functionality introduced in TR 23.700-43 (CAPIF phase 4), and open security issues in TS 23.222 from Rel-19 that TS 33.122 has not yet analysed (clause 1). These are group ID authorization limited to a UE-deployed API invoker accessing other UEs' resources of a group, the Open Discover Service APIs procedure, and authorization based on purpose information.
+
+The TS 33.122 security architecture is the baseline. TS 23.222 clauses 8.34 and 8.38 are the basis for the solutions. TR 23.700-43 functionality (certificate unavailability, serving area considerations for service API invocation, open discovery policies) is treated as baseline (clause 4).
+
+## Group Authorization for UE-deployed API Invoker (KI#1)
+
+**Key issue (5.1)**: TS 23.222 clause 8.34 lets a UE-hosted API invoker access network-hosted resources of other UEs in the same group, but leaves security to TS 33.122. Threat: without authorization, an invoker can claim membership of a privileged group and read or modify other UEs' resources. Requirement: the CCF should authorize a UE-hosted API invoker accessing resources of other UEs in the same group.
+
+**Solutions (clause 6)**:
+- Solution #1 (6.1): adds a requirement to step 2 of TS 23.222 clause 8.34.3. The CCF obtains the GPSI of UE2 (the API invoker) in an authenticated way and uses it in step 3. How the GPSI is obtained is left to implementation. It assumes authorization data from the GRO is already at the CCF.
+- Solution #2 (6.2): reuses clause 8.34.3 with extra CCF checks and no change to the RNAA token structure. The request is an OAuth 2.0 token request, and the CCF authenticates the invoker and checks that the target UE belongs to the group. The token carries the API invoker ID, resource owner ID and authorized scope. The AEF checks token integrity and that the resource matches the resOwnerId claim.
+- Solution #3 (6.3): client credentials flow with group authorization information provis
+
+##### 28.888 (1 files, 9019 bytes)
+
+# 3GPP TR 28.888 V20.0.0 (2026-06) - Management and orchestration; Study on Enhanced exposure of management services (Release 20)
+
+## Feature Index
+
+- Exposure of management services to external MnS consumers: concepts and background (clause 4)
+- Authorization of external MnS consumers using CAPIF (clauses 4.2, 5.1)
+- Access control on notifications (clauses 4.3, 5.2)
+- Transformation of MnS information for external MnS consumers (clause 5.3)
+- Conclusions and recommendations (clause 6)
+
+## Scope
+
+The study covers use cases, requirements and solutions enabling enhanced exposure of management services to external MnS consumers (clause 1). The terms MnS, external MnS consumer and internal MnS consumer are defined in TS 28.533 (clause 3.1).
+
+## Concepts and Background (Clause 4)
+
+The study builds on the exposure scenarios in clause 5.6 of TS 28.533 and the optional CAPIF-based approach in TS 28.579 (clause 4.1).
+
+- Enhanced exposure includes abstracting sensitive internal identifiers, enforcing data sharing permissions and aligning with industry exposure frameworks.
+- Motivations: cross-domain integration with external entities, security and privacy for sensitive data that should not be exposed as-is, and notification-level access control beyond TS 28.319.
+- Exposure without CAPIF (clause 4.2.1): an external consumer (Y1) uses existing MnS interfaces and the same discovery (TS 28.537, TS 28.622) and access control (clause 4.9 of TS 28.533) as an internal consumer. Authentication and authorization service producers apply operator-configured information, which the operator can set through the MSAC framework in TS 28.319.
+- Exposure with CAPIF (consumer Y2): the management system registers as a CAPIF API provider domain and supplies the AMF, APF and AEF functions in a Management Service Exposure Domain (MSED), per TS 28.579.
+- CAPIF authorization (clause 4.2.2): TS 33.122 specifies security. Three formats exist for the access token scope in AccessTokenReq and AccessTokenRsp (TS 29.222 clauses 8.5.4.2.6 and 8.5.4.2.7).
+- Existing notification subscription (clause 4.3): the NtfSubscriptionControl IOC (TS 28.622 clause 4.3.22) has notificationRecipientAddress (mandatory), notificationTypes, scope, notificationFilter, lastSequenceNo, operationalState and availabilityStatus (Table 4.3-1). The TS 28.319 AccessRule class has ruleName, dataNodeSelector, operations (mandatory), actions and componentCData (optional) (Table 4.3-2).
+
+## Use Case 1: Authorization of Service API Invocation from External MnS Consumers Using CAPIF (Clause 5.1)
+
+An external MnS consumer (API i
+
+##### 23.247 (1 files, 29961 bytes)
+
+# 3GPP TS 23.247 V20.0.0 (2026-09) - Architectural enhancements for 5G multicast-broadcast services; Stage 2
+
+Note: Tables (MBS Session Context, subscription data) are summarised from captions, headers and their listed parameters. The Annex D change history was read only for its first rows and is not summarised.
+
+## Feature Index
+
+- MBS Service Concept and Delivery Methods (clauses 4.1, 4.2)
+- Multicast MBS Session State Model (clause 4.3)
+- MBS Architecture, Reference Points and Functional Entities (clauses 5.1 to 5.3)
+- Interworking with EPS eMBMS (clauses 5.2, 6.8, 7.4)
+- UE and AF Authorization and MBS Subscription Data (clauses 6.1, 6.4, 7.2.9)
+- Local MBS and Location Dependent MBS Services (clauses 6.2, 7.2.4, 7.3.4)
+- MBS Identifiers: MBS Session ID, TMGI, SSM, FSA ID, Associated Session ID (clause 6.5)
+- QoS Handling and Policy Control (clauses 6.6, 6.10)
+- User Plane Management (clause 6.7)
+- MBS Session Context (clause 6.9)
+- Service Announcement (clause 6.11)
+- Paging Strategy and MBS Security (clauses 6.12, 6.13)
+- MBS Service Information (clause 6.14)
+- Group Message Delivery (clauses 6.15, 7.5)
+- Power Saving UE Support (clauses 6.16, 7.2.10, 7.3.8)
+- Multicast Reception in RRC_INACTIVE (clauses 6.17, 7.2.3.8)
+- Resource Sharing during Network Sharing (clauses 6.18, 7.3.1a, 7.3.2a, 7.3.7)
+- Broadcast for NR (e)RedCap UEs (clause 6.19)
+- QoE Measurement Collection for MBS (clause 6.20)
+- Broadcast over NR NTN (clause 6.21)
+- Roaming Access to VPLMN MBS (clauses 6.22, 6.23)
+- MBS Session Management Procedures (clause 7.1)
+- Multicast Join, Leave and Shared Delivery Procedures (clauses 7.2.1, 7.2.2)
+- MBS Mobility Procedures (clause 7.2.3)
+- Multicast Session Activation, Deactivation, Update and Service Request (clauses 7.2.5 to 7.2.8)
+- Broadcast Session Procedures (clause 7.3)
+- Protocol Stacks (clause 8)
+- Network Function Services (clause 9)
+- Configuration Options, Service Levels and MB2/xMB Interworking (Annexes A, B, C)
+
+## MBS Service Concept and Delivery Methods
+
+MBS is a point-to-multipoint service sending data from one source to all users in a broadcast area or to a multicast group (clause 4.1). Two session types exist: Broadcast MBS session and Multicast MBS session. The architecture aims at efficient use of RAN and CN resources and supports a variety of multicast and broadcast services.
+
+### Delivery methods (clause 4.1)
+
+- **5GC Individual MBS traffic delivery**: multicast only. 5GC receives one copy and delivers separate copies through per-UE PDU sessions. Needed for mobility with non-homogeneous NG-RAN MBS support.
+- **5GC Sha
+
+##### 23.700-52 (1 files, 19761 bytes)
+
+# 3GPP TR 23.700-52 V20.0.0 (2025-12) - Study on SEAL data delivery Phase 3 (Release 20)
+
+## Feature Index
+
+- Study Scope and Motivation (Introduction, clause 1)
+- Multicast/Broadcast Data Delivery Requirement (clause 4.1)
+- Key Issue #1: Unified Multicast/Broadcast Delivery over 4G eMBMS and 5G MBS (clause 5.1)
+- Key Issue #2: SEALDD-S and SEALDD-UU User Plane (clause 5.2)
+- Key Issue #3: Traffic Pattern Awareness and Delivery Optimization (clause 5.3)
+- Solution #1: SEALDD User Plane/Control Plane Protocol Stacks and Functional Entity Updates (clause 6.1)
+- Solution #2: SEALDD Multicast Data Delivery Service (clause 6.2)
+- Solution #3: SEALDD Broadcast Data Delivery Service (clause 6.3)
+- Solution #4: SEALDD Multicast/Broadcast Delivery via NRM Server (clause 6.4)
+- Solution #5: Converged Broadcast/Multicast Data Delivery Service (clause 6.5)
+- Overall Evaluation and Conclusions (clauses 7 and 8)
+
+## Study Scope and Motivation
+
+SEALDD (defined in TS 23.433) provides data delivery services to application service providers based on 3GPP network capabilities. The study addresses further evolution of SEALDD (Introduction, clause 1). It covers three areas:
+
+- Data delivery using network multicast/broadcast capability of both 4G and 5G.
+- SEALDD-UU and SEALDD-S user plane aspects, such as protocol stack(s) and user plane functionality description.
+- Data delivery for new application traffic patterns where application layer interactions are non-continuous and may be independent of each other.
+
+Referenced specs include TS 23.433 (SEALDD), TS 23.247 (5MBS), TS 23.434 (SEAL functional architecture, NRM), TS 23.468 (GCSE_LTE) and TS 26.502 (5MBS user service architecture) (clause 2).
+
+## Multicast/Broadcast Data Delivery Requirement
+
+Clause 4.1.2 contains one architecture requirement, [AR-4.1.2-a]. The SEALDD service shall provide a mechanism to efficiently deliver a single copy of content to multiple recipients by using 3GPP multicast/broadcast.
+
+## Key Issue #1: Unified Multicast/Broadcast Delivery over 4G eMBMS and 5G MBS
+
+Clause 5.1 describes why using existing multicast/broadcast mechanisms is hard for a VAL service provider:
+
+- **Too many configuration options and interfaces**: The provider must know the optional NEF and MBSF/MBSTF configurations of TS 23.247 Annex A. It must also tell Transport Only Mode from Service Mode and choose among interfaces such as N33, N5, Nmb13, Nmb10, xMB-C and MB2-C.
+- **Separate handling of 4G eMBMS and 5G MBS**: The VAL server must create two user services (with service-layer interworking per TS 26.502 clause 4.9). Otherwise

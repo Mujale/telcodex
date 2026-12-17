@@ -1,0 +1,526 @@
+======== 23.286 25731
+# 3GPP TS 23.286 V20.1.0 (2026-09) - Application layer support for Vehicle-to-Everything (V2X) services; Functional architecture and information flows
+
+## Feature Index
+
+- V2X Application Enabler (VAE) Architecture and Requirements (clauses 4, 6)
+- Business Relationships and Deployment Models (clauses 5, 7)
+- Identities: V2X user, UE, service, group and GEO ID (clause 8)
+- Usage of SEAL Services (clause 9.1)
+- V2X UE Registration (clause 9.2)
+- Application Level Location Tracking (clause 9.3)
+- V2X Message Delivery: downlink, group, uplink, subscription (clause 9.4)
+- File Distribution over MBMS/xMB (clause 9.5)
+- Provisioning of 3GPP System Information: V2X USD and PC5 parameters (clause 9.6)
+- Network Monitoring by the V2X UE (clause 9.7)
+- Switching Modes of Operation for V2V Communications (clause 9.8)
+- V2X Service Discovery, including multiple V2X service providers (clause 9.9)
+- V2X Service Continuity and Dynamic Local Service Information (clause 9.10)
+- V2X Application Resource Management (clause 9.11)
+- Dynamic Group Management (clause 9.12)
+- Network Situation and QoS Monitoring and Reporting (clause 9.13)
+- Service Negotiation with the Underlying 3GPP Network (clause 9.14)
+- PC5 Provisioning in Multi-operator V2X Scenarios (clause 9.15)
+- HD Map Dynamic Information Support, including sensing results (clause 9.16)
+- V2X Groupcast/Broadcast Configuration by the VAE Layer (clause 9.17)
+- Local MBMS Support (clause 9.18)
+- Session-oriented Services (clause 9.19)
+- Monitoring and Control of QoS for eV2X Communications (clause 9.20)
+- VRU Zone Configuration and Operation (clause 9.21)
+- VAE Support for Energy Efficient V2P Communications (clause 9.22)
+- VAE Layer APIs (clause 10)
+- Configuration Data and Edge Computing Utilization (Annexes C, D)
+
+## Scope and Purpose (clause 1, Introduction)
+
+The specification defines the functional architecture, procedures and information flows of the V2X application enabler (VAE) layer. It covers the application layer capabilities needed for efficient use and deployment of V2X services over 3GPP systems, and applies to both EPS and 5GS. It builds on TR 23.795, TS 22.185, TS 22.186 and TS 23.285, and on V2X application standards outside 3GPP (e.g. ETSI, SAE).
+
+Definitions (clause 3.1): a V2X group is a defined set of V2X
+--- more headings:
+## Architectural Requirements (clause 4)
+## Functional Model and Business Relationships (clauses 5, 6)
+## Deployment Models (clause 7)
+## Identities (clause 8)
+## Usage of SEAL Services (clause 9.1)
+## V2X UE Registration (clause 9.2)
+## Application Level Location Tracking (clause 9.3)
+## V2X Message Delivery (clause 9.4)
+## File Distribution (clause 9.5)
+## Provisioning 3GPP System Information (clause 9.6)
+## Network Monitoring by the V2X UE (clause 9.7)
+## Switching Modes of Operation for V2V (clause 9.8)
+## V2X Service Discovery (clause 9.9)
+## V2X Service Continuity (clause 9.10)
+## V2X Application Resource Management (clause 9.11)
+## Dynamic Group Management (clause 9.12)
+## Network Situation and QoS Monitoring (clause 9.13) and Service Negotiation (clause 9.14)
+## PC5 Provisioning in Multi-operator V2X Scenarios (clause 9.15)
+## HD Map Dynamic Information (clause 9.16)
+## V2X Groupcast/Broadcast Configuration by the VAE Layer (clause 9.17)
+## Local MBMS Support (clause 9.18)
+## Session-oriented Services (clause 9.19)
+## Monitoring and Control of QoS for eV2X (clause 9.20)
+## VRU Zone Configuration and Operation (clause 9.21)
+## VAE Support for Energy Efficient V2P Communications (clause 9.22)
+## VAE Layer APIs (clause 10)
+## Annexes
+======== 23.287 19887
+# 3GPP TS 23.287 V20.0.0 (2026-09) - Architecture enhancements for 5G System (5GS) to support Vehicle-to-Everything (V2X) services (Release 20)
+
+## Feature Index
+
+- V2X architecture over PC5 and Uu, roaming and inter-PLMN (clause 4)
+- Functional entity roles for V2X (clause 4.4)
+- Authorization and provisioning of V2X policy/parameters (clauses 5.1, 6.2)
+- V2X communication over PC5: broadcast, groupcast and unicast (clauses 5.2.1, 6.3)
+- V2X communication over Uu: unicast and MBS (clauses 5.2.2, 6.4)
+- V2X Application Server discovery and localized servers (clause 5.3)
+- QoS handling over PC5 (PQI, PFI, PC5 QoS rules, Range, AMBR) (clauses 5.4.1 to 5.4.4)
+- QoS handling over Uu, QoS Sustainability Analytics, alternative service requirements (clause 5.4.5)
+- Subscription to V2X services (clause 5.5)
+- Identifiers and privacy (clause 5.6)
+- V2X in limited service state (clause 5.7)
+- EPS and 5GS V2X interworking (clauses 4.3, 5.8)
+- PC5 DRX power efficiency for pedestrian UEs (clause 5.9)
+- MBS service description for V2X (clause 5.10)
+- NR PC5 Carrier Aggregation (clause 5.11)
+- User plane and control plane stacks for NR PC5 (clause 6.1)
+- Service authorization to NG-RAN (clause 6.5)
+- Edge computing and RSU implementation options (Annexes A, B)
+
+## Scope (clause 1)
+
+Architecture enhancements to 5GS for V2X services over the PC5 reference point (NR PC5 RAT and LTE PC5 RAT) and the Uu reference point (NR and E-UTRA), based on TS 22.185 and TS 22.186, plus interworking with EPS.
+
+Key definitions (clause 3.1): Application Layer ID, Application Layer managed group and connection-less group, groupcast mode, Member ID, mode of communication (broadcast, groupcast, unicast), NR Tx Profile and NR eTx Profile (opaque to the V2X layer), V2X application, communication, message, service and service type (identified by ITS-AID, PSID or AID).
+
+## Architecture Model and Concepts (clause 4)
+
+- General concept (4.1): two operation modes, V2X over PC5 and V2X over Uu, usable independently for Tx and Rx. PC5 is LTE and/or NR. Uu over E-UTRA connected to 5GC is unicast only, over NR it can be unicast and/or multicast/broadcast (TS 23.247). An RSU is an implementation option, not an architectural entity.
+- Reference models (4.2.1): non-roaming, roaming (local breakout and home rout
+--- more headings:
+### Functional Entities (clause 4.4)
+## Authorization and Provisioning (clause 5.1)
+## V2X Communication over PC5 (clauses 5.2.1, 6.3)
+## V2X Communication over Uu (clauses 5.2.2, 5.2.3, 6.4)
+## V2X Application Server Discovery (clause 5.3)
+## QoS Handling for V2X Communication (clause 5.4)
+### PC5 QoS model (5.4.1)
+### PC5 QoS parameters and characteristics (5.4.2, 5.4.3)
+### Standardized PQI table (5.4.4, Table 5.4.4-1)
+### Uu QoS (5.4.5)
+## Subscription (clause 5.5)
+## Identifiers and Privacy (clause 5.6)
+## Limited Service State (clause 5.7)
+## EPS and 5GS Interworking (clauses 4.3, 5.8)
+## PC5 DRX Power Efficiency for Pedestrian UEs (clause 5.9)
+## MBS Service Description for V2X (clause 5.10)
+## NR PC5 Carrier Aggregation (clause 5.11)
+## Stacks (clause 6.1)
+## Service Authorization and Provisioning Procedures (clause 6.2)
+## Service Authorization to NG-RAN (clause 6.5)
+## Annexes
+======== 23.304 24111
+# 3GPP TS 23.304 V20.1.0 (2026-06) - Proximity based Services (ProSe) in the 5G System (5GS)
+
+Note: Stage 2 specification (Release 20). Chapter 2 (references), the Annex A change history table and the cover/foreword boilerplate were not mined for features.
+
+## Feature Index
+
+- 5G ProSe Direct Discovery (clauses 5.2, 6.3.1, 6.3.2.1, 6.3.2.2)
+- 5G ProSe Direct Communication: broadcast, groupcast, unicast (clauses 5.3, 6.4)
+- 5G ProSe UE-to-Network Relay, Layer-2 and Layer-3 (clauses 5.4, 6.5)
+- 5G ProSe Multi-hop UE-to-Network Relay and Intermediate Relay (clauses 4.3.13, 5.4.5, 6.3.2.5, 6.4.3.8, 6.4.3.9)
+- 5G ProSe UE-to-UE Relay, single-hop and Layer-3 Multi-hop (clauses 4.3.12, 5.14, 6.3.2.4, 6.3.2.6, 6.7)
+- 5G ProSe UE-to-UE Relay Communication with integrated Discovery (clause 6.7.3)
+- Service authorization and policy/parameter provisioning (clauses 5.1, 6.2)
+- Subscription to 5G ProSe and authorization towards NG-RAN (clauses 5.7, 6.6)
+- Identifiers (clause 5.8)
+- IP address allocation (clause 5.5)
+- QoS handling and PQI values (clause 5.6)
+- Emergency service via UE-to-Network Relay (clause 5.4.4)
+- Mobility restrictions and limited service state (clauses 5.4.3, 5.9)
+- Communication path selection and switching between PC5 and Uu (clauses 5.11, 5.16, 6.8)
+- Multi-path communication via Uu and UE-to-Network Relay (clauses 5.17, 6.9)
+- Path switching and reselection between relays (clauses 5.15, 6.5.3, 6.5.5, 6.7.4)
+- PC5 DRX operations (clause 5.13)
+- NAS congestion control for UE-to-Network Relay (clause 5.12)
+- Public Warning Notification Relaying (clause 5.18)
+- ProSe in NPNs: SNPN and CAG (clause 4.2.9)
+- Architecture, reference points and functional entities (clauses 4, 6.1)
+- Network function services: N5g-ddnmf and Naf_ProSe (clause 7)
+
+## Scope and Concepts (clauses 1, 3, 4.1)
+
+The specification defines Stage 2 for ProSe in 5GS. The five enablers are 5G ProSe Direct Discovery, Direct Communication, UE-to-Network Relay, UE-to-UE Relay and Intermediate UE-to-Network Relay.
+
+- Direct Discovery identifies 5G ProSe-enabled UEs in proximity over NR.
+- Direct Communication sets up paths between UEs in direct range over NR, bypassing network nodes.
+- UE-to-Network Relay gives Layer-2 and Layer-3 single-hop and multi-hop indirect connectivity to the 5G netw
+--- more headings:
+## Architecture, Reference Points and Functional Entities (clauses 4.2, 4.3)
+## 5G ProSe Direct Discovery (clauses 5.2, 6.3.1, 6.3.2.1, 6.3.2.2)
+## 5G ProSe Direct Communication (clauses 5.3, 6.4)
+## 5G ProSe UE-to-Network Relay (clauses 4.3.9, 5.4, 6.5)
+## Multi-hop UE-to-Network Relay and Intermediate Relay (clauses 4.3.13, 5.4.5, 5.8.3.1, 6.3.2.5, 6.4.3.8, 6.4.3.9, 6.5.1.4, 6.5.1.5)
+## 5G ProSe UE-to-UE Relay (clauses 4.3.12, 5.14, 6.3.2.4, 6.4.3.7, 6.7)
+## Layer-3 Multi-hop UE-to-UE Relay (clauses 4.2.8A, 5.1.5.1a, 5.8.6, 5.14.3, 6.3.2.6, 6.4.3.10, 6.7.5)
+## UE-to-UE Relay Communication with Integrated Discovery (clauses 5.8.5, 6.4.3.7.4, 6.7.3)
+## Service Authorization and Provisioning (clauses 5.1, 6.2)
+## Subscription and NG-RAN Authorization (clauses 5.7, 6.6)
+## Identifiers (clause 5.8)
+## IP Address Allocation (clause 5.5)
+## QoS Handling (clause 5.6)
+## Emergency Service via Relay (clause 5.4.4)
+## Mobility Restrictions and Limited Service State (clauses 5.4.3, 5.9)
+## Communication Path Selection and Switching between PC5 and Uu (clauses 5.11, 5.16, 6.8)
+## Multi-path via Uu and UE-to-Network Relay (clauses 5.17, 6.9)
+## Path Switching and Reselection between UE-to-Network Relays (clauses 5.15, 6.5.5)
+## PC5 DRX (clause 5.13)
+## NAS Congestion Control for Relays (clause 5.12)
+## Public Warning Notification Relaying (clause 5.18)
+## ProSe in NPNs (clause 4.2.9)
+## Control and User Plane Stacks (clause 6.1)
+## Network Function Services (clause 7)
+## Other
+======== 24.555 25408
+# 3GPP TS 24.555 V20.1.0 - Proximity Services (ProSe) in 5G System UE Policies
+
+**Document:** 3GPP TS 24.555 V20.1.0 (2026-09)  
+**Title:** Proximity-services (ProSe) in 5G System (5GS); User Equipment (UE) policies; Stage 3  
+**Release:** Release 20  
+**Status:** Technical Specification Group Core Network and Terminals
+
+---
+
+## Feature Index
+
+1. [Scope and References](#scope-and-references)
+2. [Definitions, Terms, and Abbreviations](#definitions-terms-and-abbreviations)
+3. [5G ProSe Policy Overview](#5g-prose-policy-overview)
+4. [UE Policy Encoding Framework](#ue-policy-encoding-framework)
+5. [5G ProSe Direct Discovery Policies](#5g-prose-direct-discovery-policies)
+6. [5G ProSe Direct Communications Policies](#5g-prose-direct-communications-policies)
+7. [5G ProSe UE-to-Network Relay Policies](#5g-prose-ue-to-network-relay-policies)
+8. [5G ProSe UE-to-UE Relay Policies](#5g-prose-ue-to-ue-relay-policies)
+9. [5G ProSe Usage Information Reporting](#5g-prose-usage-information-reporting)
+10. [5G ProSe Multi-Hop Relay Policies](#5g-prose-multi-hop-relay-policies)
+11. [Change History](#change-history)
+
+---
+
+## Scope and References
+
+### Clause 1: Scope
+
+This document defines User Equipment (UE) policies used to configure the UE for Proximity-based Services (ProSe) in the 5G System (5GS) based on the architectural requirements defined in 3GPP TS 23.304 [2].
+
+The protocol aspects for 5G ProSe are described in 3GPP TS 24.554 [3]. This specification focuses on Stage 3 protocol aspects, specifically the encoding of UE policy information elements (IEs).
+
+### Clause 2: References
+
+**Normative References:**
+- 3GPP TR 21.905: Vocabulary for 3GPP Specifications
+- 3GPP TS 23.304: Proximity based Services (ProSe) in the 5G System (5GS); Stage 2
+- 3GPP TS 24.554: Proximity-services (ProSe) in 5G System (5GS) protocol aspects; Stage 3
+- 3GPP TS 24.501: Non-Access-Stratum (NAS) protocol for 5G System (5GS); Stage 3
+- ITU-T Recommendation E.212: The international identification plan for public networks and subscriptions (2016-09-23)
+- 3GPP TS 23.032: Universal Geographical Area Description (GAD)
+- 3GPP TS 38.331: NR; Radio Resource Control (RRC) protocol specification
+- 3GPP TS 38.101-1: NR; User Equipment (UE) radio transmission and reception; Part 1: Range 1 Standalone
+- 3GPP TS 3
+--- more headings:
+## Definitions, Terms, and Abbreviations
+### Clause 3.1: Terms
+### Clause 3.2: Abbreviations
+## 5G ProSe Policy Overview
+### Clause 4: Descriptions of UE Policies for 5G ProSe
+#### Clause 4.1: Overview
+#### Clause 4.2: UE Policies for 5G ProSe Direct Discovery
+#### Clause 4.3: UE Policies for 5G ProSe Direct Communications
+#### Clause 4.4: UE Policies for 5G ProSe UE-to-Network Relay
+#### Clause 4.5: UE Policies for 5G ProSe Usage Information Reporting
+#### Clause 4.6: UE Policies for 5G ProSe UE-to-UE Relay
+#### Clause 4.7: UE Policies for 5G ProSe Multi-Hop UE-to-Network Relay
+#### Clause 4.8: UE Policies for 5G ProSe Multi-Hop UE-to-UE Relay
+## UE Policy Encoding Framework
+### Clause 5: Encoding of UE Policies for 5G ProSe
+#### Clause 5.1: Overview
+#### Clause 5.2: Encoding of 5G ProSe Policy UE Policy Part
+## 5G ProSe Direct Discovery Policies
+### Clause 5.3: Encoding of UE Policies for 5G ProSe Direct Discovery
+#### Clause 5.3.1: General
+#### Clause 5.3.2: Information Elements Coding
+## 5G ProSe Direct Communications Policies
+### Clause 5.4: Encoding of UE Policies for 5G ProSe Direct Communications
+#### Clause 5.4.1: General
+#### Clause 5.4.2: Information Elements Coding
+## 5G ProSe UE-to-Network Relay Policies
+### Clause 5.5: Encoding of UE Policies for 5G ProSe UE-to-Network Relay UE
+### Clause 5.6: Encoding of UE Policies for 5G ProSe Remote UE
+## 5G ProSe UE-to-UE Relay Policies
+### Clause 5.8: Encoding of UE Policies for 5G ProSe UE-to-UE Relay UE
+### Clause 5.9: Encoding of UE Policies for 5G ProSe End UE
+## 5G ProSe Usage Information Reporting
+### Clause 5.7: Encoding of UE Policies for 5G ProSe Usage Information Reporting
+## 5G ProSe Multi-Hop Relay Policies
+### Clause 5.10: Encoding of UE Policies for 5G ProSe Multi-Hop UE-to-Network Relay UE
+### Clause 5.11: Encoding of UE Policies for 5G ProSe Intermediate UE-to-Network Relay UE
+### Clause 5.12: Encoding of UE Policies for 5G ProSe Multi-Hop Remote UE
+### Clause 5.13: Encoding of UE Policies for 5G ProSe Multi-Hop UE-to-UE Relay UE
+### Clause 5.14: Encoding of UE Policies for 5G ProSe Multi-Hop End UE
+## Change History
+======== 29.553 5395
+# 3GPP TS 29.553 V20.0.0 (2026-06) - 5G System; 5G ProSe Anchor Services; Stage 3
+
+## Feature Index
+
+- ProSe Anchor Function (PAnF) Overview (clause 4)
+- Npanf_ProseKey Service: Register and Retrieve (clauses 5.2, 6.1)
+- Npanf_ResolveRemoteUserId Service (clauses 5.3, 6.2)
+- HTTP/2 and JSON Usage, URI Structure (clauses 6.1.1-6.1.2, 6.2.1-6.2.2)
+- Data Models (clauses 6.1.6, 6.2.6)
+- Error Handling (clauses 6.1.7, 6.2.7)
+- OAuth2 Security and Scopes (clauses 6.1.9, 6.2.9)
+- OpenAPI Specification (Annex A)
+
+## ProSe Anchor Function (PAnF)
+
+The PAnF is the 5GC network entity supporting security procedures over the Control Plane for 5G ProSe UE-to-Network Relay and 5G ProSe UE-to-UE Relay, for single-hop and multi-hop scenarios (TS 33.503). It offers services to the AUSF and SMF over the Npanf service based interface.
+
+Functionalities:
+- Store and retrieve ProSe context information of the 5G ProSe Remote UE, End UE and Intermediate UE-to-Network Relay
+- Check whether a Remote UE is authorized to use the UE-to-Network Relay service, and whether an End UE is authorized to use the UE-to-UE Relay service
+- Resolve the ProSe Remote User ID to a SUPI
+
+### Services Overview (Table 5.1-1 / 5.1-2)
+
+| Service | Operations | Semantics | Consumer | apiName | OpenAPI file |
+| --- | --- | --- | --- | --- | --- |
+| Npanf_ProseKey | Register, Retrieve | Request/Response | AUSF | npanf-prosekey | TS29553_Npanf_ProseKey.yaml |
+| Npanf_ResolveRemoteUserId | Get | Request/Response | SMF | npanf-userid | TS29553_Npanf_ResolveRemoteUserId.yaml |
+
+## Npanf_ProseKey Service
+
+Lets an NF store ProSe context information for a Remote UE, End UE or Intermediate UE-to-Network Relay, and request the CP-PRUK (control plane ProSe Remote User Key) from the PAnF.
+
+### Register Operation (clause 5.2.2.2)
+
+- Invoked by the AUSF during PC5 security establishment for 5G ProSe UE-to-Network relay communication over Control Plane (TS 33.503 clause 6.3.3.3.2)
+- AUSF sends POST to the Prose Keys resource (custom operation `register`, `/prose-keys/register`) with ProseContextInfo
+- Success: 204 No Content (empty body)
+- Failure: 404 Not Found with ProblemDetails (cause USER_NOT_FOUND); other mandatory POST error codes from TS 29.500 also apply
+
+### Retrieve Operation (clause 5.2.2.3)
+
+- AUSF requests the C
+--- more headings:
+### Resource and URI Structure (clause 6.1.3)
+### Data Model (clause 6.1.6)
+### Error Handling and Security (clauses 6.1.7-6.1.9)
+## Npanf_ResolveRemoteUserId Service
+### ResolveRemoteUserId Operation (clause 5.3.2.2)
+### Resource and URI Structure (clause 6.2.3)
+### Data Model (clause 6.2.6)
+### Error Handling and Security (clauses 6.2.7-6.2.9)
+## Common HTTP Usage (clauses 6.1.2, 6.2.2)
+## Annex A: OpenAPI Specification
+## Annex B: Change History
+======== 29.555 23460
+# 3GPP TS 29.555 V20.0.0 - 5G Direct Discovery Name Management Services (Release 20)
+
+## Document Title
+5G System; 5G Direct Discovery Name Management Services; Stage 3
+
+## Scope
+This specification (TS 29.555) specifies the stage 3 protocol and data model for the N5g-ddnmf Service Based Interface. It provides stage 3 protocol definitions and message flows, and specifies the API for each service offered by the 5G DDNMF as specified in TS 23.304. The 5G System stage 2 architecture and procedures are specified in TS 23.501 and TS 23.502. The Technical Realization of the Service Based Architecture and the Principles and Guidelines for Services Definition are specified in TS 29.500 and TS 29.501.
+
+---
+
+## Definitions and Key Terms
+
+### 5G DDNMF (5G Direct Discovery Name Management Function)
+The 5G DDNMF is the logical function handling network related actions required for dynamic ProSe Direct Discovery. The 5G DDNMF in the HPLMN may interact with the 5G DDNMF in a VPLMN or Local PLMN in order to manage the ProSe Direct Discovery service.
+
+### ProSe Direct Discovery
+A procedure employed by a ProSe-enabled UE to discover other ProSe-enabled UEs in its vicinity based on direct radio transmissions between the two UEs with NR technology.
+
+### Key Abbreviations
+- **5G DDNMF**: 5G Direct Discovery Name Management Function
+- **5G ProSe**: 5G Proximity-based Services
+- **RPAUID**: Restricted ProSe Application User ID
+- **PDUID**: ProSe Discovery UE ID
+- **SUPI**: Subscription Permanent Identifier
+- **GPSI**: Generic Public Subscription Identifier
+
+---
+
+## Service Architecture
+
+### Reference Model
+The 5G DDNMF is the network entity in the 5G Core Network (5GC) supporting Direct Discovery Services. Within the 5GC, the 5G DDNMF in HPLMN invokes services provided by the 5G DDNMF in Local PLMN and/or in VPLMN via the N5g-ddnmf service based interface.
+
+**Note**: Only service based interfaces between 5G DDNMFs are covered in this specification. Other interfaces are not covered at this time.
+
+---
+
+## N5g-ddnmf_Discovery Service API
+
+### Service Overview
+
+The N5g-ddnmf_Discovery service enables an NF or SCP to manage inter-PLMN ProSe Direct Discovery operations for a target UE. The service includes the following key functionalities:
+
+- Authorization management for announcing in the
+--- more headings:
+### API URI Structure
+### HTTP Protocol
+## Service Operations
+### 1. AnnounceAuthorize Operation
+### 2. AnnounceUpdate Operation
+### 3. MonitorAuthorize Operation
+### 4. MonitorUpdate Operation
+### 5. MonitorUpdateResult Notification
+### 6. DiscoveryAuthorize Operation
+### 7. MatchReport Operation
+### 8. MatchInformation Notification
+## Resource Definitions
+### Resource: AnnounceData
+### Resource: MonitorData
+### Resource: DiscoveryData
+### Resource: UeData
+## Data Types
+### Simple Data Types (Clause 6.1.6.3.2)
+### Enumerations
+#### DiscoveryType (Clause 6.1.6.3.3)
+#### RevocationResult (Clause 6.1.6.3.5)
+## Error Handling
+### Protocol Error Handling
+### Application Errors (Clause 6.1.7.3)
+### Error Response Format
+## Security
+### OAuth 2.0 Authorization
+## Feature Negotiation (Clause 6.1.8)
+### Supported Features
+## HTTP Redirection (Clause 6.1.10)
+## OpenAPI Specification
+### Specification Files
+### OpenAPI Repository
+## References
+## Document Properties
+======== 29.559 7231
+# 3GPP TS 29.559 V20.0.0 - 5G System; 5G ProSe Key Management Services; Stage 3
+
+## Feature Index
+
+- 5G PKMF Overview (clause 4)
+- Npkmf_PKMFKeyRequest Service: ProseKey operation (clauses 5.2, 6.1)
+- Npkmf_ResolveRemoteUserId Service: Retrieve operation (clauses 5.3, 6.2)
+- Npkmf_Discovery Service: AnnounceAuthorize, MonitorKey, DiscoveryKey operations (clauses 5.4, 6.3)
+- Common HTTP, Error Handling, Security and Redirection Behaviour (clauses 6.x.2, 6.x.7 to 6.x.10)
+- OpenAPI Specifications (Annex A)
+
+## 5G PKMF Overview
+
+The 5G ProSe Key Management Function (5G PKMF) handles network side key management and security material for 5G ProSe, as specified in TS 33.503. Covered use cases:
+- Discovery of a 5G ProSe UE-to-Network Relay by a Remote UE.
+- Establishing a secure PC5 link between a Remote UE and a UE-to-Network Relay.
+- Discovery of a UE-to-UE Relay by an End UE.
+- Establishing a secure PC5 link between an End UE and a UE-to-UE Relay.
+- Multi-hop UE-to-Network Relay and multi-hop UE-to-UE Relay procedures.
+
+This document is the stage 3 definition of the Npkmf service based interface. It uses HTTP/2 with JSON per TS 29.500 and TS 29.501.
+
+### Services Offered (Table 5.1-1 and 5.1-2)
+
+| Service | Operations | API name | OpenAPI file | Example consumers |
+| --- | --- | --- | --- | --- |
+| Npkmf_PKMFKeyRequest | ProseKey | npkmf-keyrequest | TS29559_Npkmf_PKMFKeyRequest.yaml | 5G PKMF (other PLMN) |
+| Npkmf_ResolveRemoteUserId | Retrieve | npkmf-userid | TS29559_Npkmf_UserId.yaml | SMF, 5G PKMF |
+| Npkmf_Discovery | AnnounceAuthorize, MonitorKey, DiscoveryKey | npkmf-disc | TS29559_Npkmf_Discovery.yaml | 5G PKMF (other PLMN) |
+
+All operations are request/response.
+
+## Npkmf_PKMFKeyRequest Service
+
+### Service Description
+
+Lets another 5G PKMF in a different PLMN request 5G ProSe keying material.
+
+### ProseKey Service Operation (clause 5.2.2.2)
+
+Used during PC5 security establishment for 5G ProSe UE-to-Network relay communication over the user plane (TS 33.503 clause 6.3.3.2.2). For multi-hop relay scenarios, the intermediate relay or End UE acts as the Remote UE.
+
+**Flow**:
+1. The consumer sends an HTTP POST on the "request" custom operation of the ProSe Keys Collection resource (`/prose-keys/request`). The body is ProseKeyReqData with Relay Service Code, 
+--- more headings:
+### API Definition (clause 6.1)
+## Npkmf_ResolveRemoteUserId Service
+### Service Description
+### Retrieve Service Operation (clause 5.3.2.2)
+### API Definition (clause 6.2)
+## Npkmf_Discovery Service
+### Service Description
+### Service Operations (clause 5.4.2)
+### API Definition (clause 6.3)
+## Common API Behaviour
+## OpenAPI Specification (Annex A)
+======== 33.503 20681
+# 3GPP TS 33.503 V20.0.0 (2026-06) - Security aspects of Proximity based Services (ProSe) in the 5G System (5GS)
+
+## Feature Index
+
+- 5G ProSe Security Architecture: 5G PKMF and PAnF (clause 4)
+- PC5/PC3a/PC8 and Network Domain Security (clause 5)
+- Open 5G ProSe Direct Discovery Security (clause 6.1.3.1)
+- Restricted 5G ProSe Direct Discovery Security, Model A and Model B (clause 6.1.3.2)
+- Protection of Discovery Messages over PC5 (clause 6.1.3.2.3)
+- 5G ProSe UE-to-UE Relay Discovery Security (clause 6.1.3.3)
+- Multi-hop UE-to-Network Relay Discovery Security (clause 6.1.3.4)
+- Layer-3 Multi-hop UE-to-UE Relay Discovery Security (clause 6.1.3.5)
+- Unicast Direct Communication Security (clause 6.2)
+- UE-to-Network Relay Security over User Plane (clause 6.3.3.2)
+- UE-to-Network Relay Security over Control Plane (clause 6.3.3.3)
+- Direct Communication Request Protection (clause 6.3.5)
+- Emergency Service via UE-to-Network Relay (clause 6.3.6)
+- Path Switching and Multi-hop UE-to-Network Relay Communication (clauses 6.3.7, 6.3.8)
+- Broadcast and Groupcast Mode Security (clauses 6.4, 6.5)
+- UE-to-UE Relay Communication Security (clause 6.6)
+- 5G ProSe Service-Based Services (clause 7)
+- Key Derivation Functions (Annex A)
+- Source Authenticity of Discovery Messages (Annex B)
+
+## Scope and Overview
+
+The specification covers the security and privacy aspects of 5G ProSe: Direct Discovery security, Direct Communication security, UE-to-Network Relay security (single-hop and multi-hop, Layer-2 and Layer-3), UE-to-UE Relay security (single-hop Layer-2/Layer-3 and Layer-3 multi-hop) and emergency service security for Remote UEs via a UE-to-Network Relay (clause 1). 5G ProSe features can be deployed independently, so there is no overall security architecture and each feature describes its own (clause 4.1). Architecture is based on TS 23.304 (clause 4.2.1.1).
+
+## 5G ProSe Key Management Function (5G PKMF)
+
+The 5G PKMF is a logical function that handles network-side key management and security material (clause 4.2.1.2) for:
+
+- UE-to-Network Relay: discovery by a Remote UE; secure PC5 link establishment between Remote UE and Relay.
+- Multi-hop UE-to-Network Relay: discovery and secure PC5 links among Remote UE, Intermediate Relays and the UE-to-Network Relay.
+- UE-to-UE Rela
+--- more headings:
+## ProSe Anchor Function (PAnF)
+## Reference Points
+## Network Domain and Interface Security (Clause 5)
+## Open 5G ProSe Direct Discovery (Clause 6.1.3.1)
+## Restricted 5G ProSe Direct Discovery (Clause 6.1.3.2)
+## Protection of Discovery Messages over PC5 (Clause 6.1.3.2.3)
+## 5G ProSe UE-to-UE Relay Discovery (Clause 6.1.3.3)
+## Multi-hop UE-to-Network Relay Discovery (Clause 6.1.3.4)
+## Layer-3 Multi-hop UE-to-UE Relay Discovery (Clause 6.1.3.5)
+## Unicast Mode Direct Communication (Clause 6.2)
+## UE-to-Network Relay Communication (Clause 6.3)
+### User Plane Procedure (6.3.3.2)
+### Control Plane Procedure (6.3.3.3)
+### Other Relay Variants
+## Direct Communication Request Protection (Clause 6.3.5)
+## Emergency Service via UE-to-Network Relay (Clause 6.3.6)
+## Path Switching (Clause 6.3.7)
+## Multi-hop UE-to-Network Relay Communication (Clause 6.3.8)
+## Broadcast and Groupcast Mode (Clauses 6.4, 6.5)
+## UE-to-UE Relay Communication (Clause 6.6)
+## 5G ProSe Services (Clause 7)
+## Key Derivation Functions (Annex A)
+## Source Authenticity of Discovery Messages (Annex B, informative)

@@ -3,93 +3,82 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>ISAC Explained - Sensing and Communication Together | telcodex.io</title>
-<meta name="description" content="Integrated Sensing and Communication (ISAC) explained: how a 6G network senses the environment using its own radios, the Sensing Function, service categories and KPIs." />
-<meta name="keywords" content="ISAC, integrated sensing and communication, 6G sensing, SenF, 3GPP, joint sensing communication" />
+<title>ISAC explained in plain language | telcodex.io</title>
+<meta name="description" content="A short, plain-language guide to sensing with mobile radio: monostatic, bistatic and multistatic modes, the sensing function and what Release 20 covers." />
+<meta name="keywords" content="ISAC explained, sensing modes, monostatic, bistatic, multistatic, SenF" />
 <meta name="robots" content="index, follow" />
 <link rel="canonical" href="https://telcodex.io/isac-explained.html" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <link rel="apple-touch-icon" href="favicon.svg" />
 <meta property="og:type" content="article" />
 <meta property="og:site_name" content="telcodex.io" />
-<meta property="og:title" content="ISAC Explained - Sensing and Communication Together" />
-<meta property="og:description" content="Integrated Sensing and Communication (ISAC) explained: how a 6G network senses the environment using its own radios, the Sensing Function, service categories and KPIs." />
+<meta property="og:title" content="ISAC explained in plain language" />
+<meta property="og:description" content="A short, plain-language guide to sensing with mobile radio: monostatic, bistatic and multistatic modes, the sensing function and what Release 20 covers." />
 <meta property="og:url" content="https://telcodex.io/isac-explained.html" />
 <meta property="og:image" content="https://telcodex.io/images/og-image.svg" />
 <meta property="og:image:type" content="image/svg+xml" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
-<meta name="twitter:card" content="summary" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="ISAC explained in plain language" />
+<meta name="twitter:description" content="A short, plain-language guide to sensing with mobile radio: monostatic, bistatic and multistatic modes, the sensing function and what Release 20 covers." />
 <meta name="twitter:image" content="https://telcodex.io/images/og-image.svg" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Article","headline":"ISAC Explained - Sensing and Communication Together","description":"Integrated Sensing and Communication (ISAC) explained: how a 6G network senses the environment using its own radios, the Sensing Function, service categories and KPIs.","author":{"@type":"Organization","name":"telcodex.io"},"publisher":{"@type":"Organization","name":"telcodex.io"},"mainEntityOfPage":"https://telcodex.io/isac-explained.html","inLanguage":"en"}
+{"@context":"https://schema.org","@graph":[{"@type":"Article","headline":"ISAC explained","description":"A short, plain-language guide to sensing with mobile radio: monostatic, bistatic and multistatic modes, the sensing function and what Release 20 covers.","inLanguage":"en","datePublished":"2026-12-17","dateModified":"2026-12-17","author":{"@type":"Organization","name":"telcodex.io","url":"https://telcodex.io/"},"publisher":{"@type":"Organization","name":"telcodex.io","url":"https://telcodex.io/"},"mainEntityOfPage":"https://telcodex.io/isac-explained.html"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://telcodex.io/"},{"@type":"ListItem","position":2,"name":"Sensing & Positioning","item":"https://telcodex.io/isac.html"},{"@type":"ListItem","position":3,"name":"ISAC explained","item":"https://telcodex.io/isac-explained.html"}]}]}
 </script>
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1740697015974190" crossorigin="anonymous"></script>
 <!-- STEP 2: Google Funding Choices (CMP) snippet -- paste here -->
 <link rel="stylesheet" href="assets/page.css" />
 </head>
-<body>
-<div class="topbar"><div class="inner"><nav><a href="/">Home</a><a href="articles.html">Articles</a><a href="glossary.html">Glossary</a><a href="about.html">About</a></nav></div></div>
-<header class="site"><div class="inner">
-  <a class="brandlink" href="/"><div class="brand"><span class="logo">6G</span><div><h1>6G Network Evolution</h1><div class="sub">The 6G Standards &amp; Architecture Codex</div></div></div></a>
-</div></header>
-<nav class="topics"><div class="inner">
-  <a href="/" data-key="home">Home</a>
-  <a href="standardization.html" data-key="standardization">Standardization &amp; Timeline</a>
-  <a href="features.html" data-key="features">Features</a>
-  <a href="architecture.html" data-key="architecture">Network Architecture</a>
-  <a href="ran.html" data-key="ran">RAN</a>
-  <a href="core.html" data-key="core">Core</a>
-  <a href="management.html" data-key="management">Network Management</a>
-</div></nav>
-
+<body data-group="sensing">
+<a class="skip-link" href="#doc">Skip to content</a>
+<div class="topbar"><div class="inner"><nav aria-label="Utility"><a href="/">Home</a><a href="start-here.html">Start here</a><a href="topics.html">Browse topics</a><a href="glossary.html">Glossary</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><form class="tsearch" role="search" action="search.html" method="get"><label class="sr-only" for="siteSearch">Search the site</label><input id="siteSearch" type="search" name="q" placeholder="Search topics, terms, specs" autocomplete="off" aria-autocomplete="list" aria-controls="siteSugg" aria-expanded="false" /><div class="sugg" id="siteSugg" role="listbox" aria-label="Search suggestions" hidden></div></form></div></div>
+<header class="site"><div class="inner"><a class="brandlink" href="/"><div class="brand"><div class="logo"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><linearGradient id="hdrLogo" x1="0%" y1="0%" x2="100%" y2="100%"><stop offset="0%" stop-color="#2563eb"/><stop offset="100%" stop-color="#7c3aed"/></linearGradient></defs><rect width="64" height="64" rx="14" fill="#fff"/><g fill="none" stroke="url(#hdrLogo)" stroke-width="3.6" stroke-linecap="round"><path d="M23.6 16A13 13 0 0 0 23.6 36"/><path d="M40.4 16A13 13 0 0 1 40.4 36"/><path d="M18.5 10A21 21 0 0 0 18.5 42" opacity=".65"/><path d="M45.5 10A21 21 0 0 1 45.5 42" opacity=".65"/></g><circle cx="32" cy="26" r="5" fill="url(#hdrLogo)"/><path d="M32 31L24.5 54H39.5Z" fill="url(#hdrLogo)"/><path d="M28 46H36" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg></div><div><span class="bname">telcodex.io</span><div class="sub">The 6G Standards &amp; Architecture Codex</div></div></div></a></div></header>
+<nav class="topics" aria-label="Main"><div class="inner"><div class="nav-d"><a href="start-here.html" data-group="start">Start here</a><a href="foundations.html" data-group="foundations">Foundations</a><a href="architecture.html" data-group="architecture">Architecture</a><a href="ran.html" data-group="ran">RAN</a><a href="core.html" data-group="core">Core</a><a href="ai-and-analytics.html" data-group="ai">AI &amp; Analytics</a><a href="management.html" data-group="management">Management</a><a href="security.html" data-group="security">Security</a><details class="dd"><summary class="active">Specialised</summary><ul><li><a href="topics.html#grp-ntn" class="dd-first">All specialised topics</a></li><li><a href="ntn-3gpp.html" data-group="ntn">Satellite &amp; NTN</a></li><li><a href="isac.html" data-group="sensing">Sensing &amp; Positioning</a></li><li><a href="ambient-iot.html" data-group="iot">IoT &amp; Ambient IoT</a></li><li><a href="ims-voice-messaging.html" data-group="voice">IMS, Voice &amp; Messaging</a></li><li><a href="verticals.html" data-group="verticals">Verticals &amp; Public Safety</a></li><li><a href="media-and-xr.html" data-group="media">Media, XR &amp; Codecs</a></li></ul></details><details class="dd"><summary class="">More</summary><ul><li><a href="topics.html#grp-energy" class="dd-first">Energy and charging</a></li><li><a href="energy-and-sustainability.html" data-group="energy">Energy &amp; Sustainability</a></li><li><a href="charging-architecture.html" data-group="charging">Charging</a></li></ul></details><details class="dd"><summary class="">Reference</summary><ul><li><a href="topics.html">Browse by topic</a></li><li><a href="a-z-index.html">A-Z index</a></li><li><a href="spec-lookup.html">Spec lookup</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="whats-new.html">What&#x27;s new</a></li><li><a href="site-map.html">Site map</a></li></ul></details></div><details class="nav-m"><summary>Browse by topic</summary><div class="nav-m-body"><div class="nm-stage"><h2>A. Basics</h2><ul><li><a href="start-here.html" data-group="start">Start here</a></li><li><a href="foundations.html" data-group="foundations">6G Foundations</a></li></ul></div><div class="nm-stage"><h2>B. System</h2><ul><li><a href="architecture.html" data-group="architecture">System Architecture</a></li><li><a href="ran.html" data-group="ran">Radio Access Network</a></li><li><a href="core.html" data-group="core">Core Network &amp; Exposure</a></li></ul></div><div class="nm-stage"><h2>C. Intelligence and operations</h2><ul><li><a href="ai-and-analytics.html" data-group="ai">AI &amp; Analytics</a></li><li><a href="management.html" data-group="management">Management &amp; Automation</a></li><li><a href="energy-and-sustainability.html" data-group="energy">Energy &amp; Sustainability</a></li><li><a href="security.html" data-group="security">Security &amp; Privacy</a></li><li><a href="charging-architecture.html" data-group="charging">Charging</a></li></ul></div><div class="nm-stage"><h2>D. Specialised features</h2><ul><li><a href="ntn-3gpp.html" data-group="ntn">Satellite &amp; NTN</a></li><li><a href="isac.html" data-group="sensing">Sensing &amp; Positioning</a></li><li><a href="ambient-iot.html" data-group="iot">IoT &amp; Ambient IoT</a></li><li><a href="ims-voice-messaging.html" data-group="voice">IMS, Voice &amp; Messaging</a></li><li><a href="verticals.html" data-group="verticals">Verticals &amp; Public Safety</a></li><li><a href="media-and-xr.html" data-group="media">Media, XR &amp; Codecs</a></li></ul></div><div class="nm-stage"><h2>E. Reference</h2><ul><li><a href="topics.html" data-group="reference">Reference</a></li></ul></div><div class="nm-stage"><h2>Tools</h2><ul><li><a href="topics.html">Browse by topic</a></li><li><a href="a-z-index.html">A-Z index</a></li><li><a href="spec-lookup.html">Spec lookup</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="whats-new.html">What&#x27;s new</a></li><li><a href="site-map.html">Site map</a></li></ul></div></div></details></div></nav>
 <div class="layout">
-  <main>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="isac.html">Sensing &amp; Positioning</a></li><li aria-current="page">ISAC explained</li></ol></nav>
+    <div class="meta-bar"><a class="chip chip-group" href="isac.html">Sensing &amp; Positioning</a><span class="chip chip-normative">Normative</span><span class="chip chip-stage1">Stage 1 requirements</span><span class="chip chip-rel21">Release 21 stamp</span><span class="mb-item">4 min read</span><span class="mb-item">Updated December 2026</span><span class="mb-item"><a href="start-here.html">Step 69 of 94 in the learning path</a></span></div>
+    <aside class="pathbox" aria-label="Before you read"><strong>Before you read</strong><span class="pb-links"><a href="isac.html">Integrated sensing and communication (ISAC)</a></span></aside>
+    <details class="toc-m"><summary>On this page</summary><nav class="toc" id="toc-m"><a href="#sec-0">The idea</a><a href="#sec-1">Three arrangements</a><a href="#sec-2">What the network does</a><a href="#sec-3">What can be sensed</a><a href="#sec-4">What is limited today</a><a href="#sec-5">Why it matters for 6G</a><a href="#sec-6">In short</a><a href="#sec-7">Where to look in the specifications</a></nav></details>
     <article class="doc" id="doc">
 <!-- prerendered -->
-<h1>ISAC Explained — Sensing and Communication Together</h1>
-<p>Integrated Sensing and Communication (ISAC) is one of the defining ideas of 6G: letting a mobile network <strong>sense the physical world</strong> at the same time as it carries data, using the same radios and spectrum. This page explains the concept, how 3GPP structures it, and why it matters.</p>
-<blockquote><p><strong>Status:</strong> ISAC has normative service requirements (Stage 1) and architecture (Stage 2) work in 3GPP, with the first deployments focused on network-based sensing. It is a central 6G theme.</p></blockquote>
-<h2 id="sec-0">The core idea</h2>
-<p>Normally, sensing the environment (radar, cameras, lidar) needs dedicated hardware separate from the communication network. ISAC collapses that: the cellular network <strong>reuses its own radio transmissions</strong> to detect, locate, track, and characterise objects — turning base stations into a distributed sensing system. No extra sensor infrastructure required.</p>
-<h2 id="sec-1">How 3GPP structures it</h2>
-<p>ISAC is defined across two layers:</p>
-<ul><li><strong>Service requirements (Stage 1)</strong> set out what the system must achieve — the use cases, accuracy targets, and constraints.</li><li><strong>Architecture (Stage 2)</strong> adds the machinery: a new core function, the <strong>Sensing Function (SenF)</strong>, which authorises sensing requests, selects which base stations will sense, gathers their measurements, processes them into results, and returns those results to the requesting application through the network's exposure function.</li></ul>
-<p>The base station (gNB) acts as the <strong>sensing entity</strong> — it transmits and receives the radio signals used for sensing alongside its normal communication duties.</p>
-<h2 id="sec-2">Service categories</h2>
-<p>3GPP frames a range of sensing service categories, including:</p>
-<ul><li><strong>Outdoor object detection and tracking</strong> — for example, drones and other aerial objects (the first focus area).</li><li><strong>Indoor object detection</strong> — intruders, assets.</li><li><strong>Environmental monitoring</strong> — conditions and structures.</li><li><strong>Public-safety sensing</strong> — crowds, search and rescue.</li><li><strong>Vehicle detection and tracking</strong> — traffic, collision avoidance.</li><li><strong>Motion monitoring</strong> — healthcare and sports (breathing, movement).</li><li><strong>Fine-grained sensing</strong> — gestures, industrial automation (the most demanding).</li></ul>
-<p>Each category has its own targets for positioning accuracy, resolution, latency, refresh rate, and detection reliability.</p>
-<h2 id="sec-3">Key performance targets</h2>
-<p>ISAC KPIs include horizontal and vertical positioning accuracy, velocity accuracy, range and velocity resolution, sensing latency, refresh rate, and the probabilities of missed detection and false alarm. The most demanding categories (fine-grained sensing) call for the finest resolution and therefore the most radio resources.</p>
-<h2 id="sec-4">Security, privacy, and energy</h2>
-<p>Because sensing observes the physical world, 3GPP treats <strong>authorisation, data confidentiality, data integrity, and user privacy</strong> as first-class concerns — including user consent before using non-3GPP sensor data and regulatory compliance before sensing in an area. <strong>Energy efficiency</strong> is also built in: sensing transmitters and receivers can be disabled when idle and tuned to minimise energy use.</p>
+<h1>ISAC explained</h1>
+<p>This is the five-minute version of integrated sensing and communication. If you only want to know what the idea is, how it works in a network and why anyone cares, read this page and stop. If you want the full requirements and architecture, the <a href="isac.html">ISAC hub</a> lists the deeper pages.</p>
+<blockquote><p><strong>Status:</strong> The service requirements (TS 22.137, stamped Release 21) and the architecture (TS 23.137, Release 20) are normative texts. The first architecture covers only gNB-based sensing of aerial objects. The supplied sources do not give a deployment date for any of it.</p></blockquote>
+<h2 id="sec-0">The idea</h2>
+<p>A radio signal that leaves an antenna does not stop at the receiver. It bounces off buildings, vehicles, people and drones. A network that listens to those echoes can estimate where things are, how fast they move and, in some cases, what shape they have. <a href="glossary.html#g-isac">ISAC</a> is the name for doing this with the same kind of radios that carry data, rather than with a separate radar. In the requirements document the object being sensed does not need to be a subscriber.</p>
+<figure class="fig"><img alt="Three ways of arranging the sending and receiving nodes: one node doing both, two separate nodes and several nodes together. This is an original telcodex.io diagram." src="images/sensing-modes.svg" loading="lazy" decoding="async" /><figcaption>Monostatic, bistatic and multistatic sensing</figcaption></figure>
+<h2 id="sec-1">Three arrangements</h2>
+<p>The requirements describe how the transmitter and receiver may be arranged:</p>
+<ul><li id="g-monostatic-glossary-html-g-monostatic"><strong><a href="glossary.html#g-monostatic">Monostatic</a>.</strong> The same node sends the signal and receives the echo.</li><li id="g-bistatic-glossary-html-g-bistatic"><strong><a href="glossary.html#g-bistatic">Bistatic</a>.</strong> One node sends and a different node receives.</li><li id="g-multistatic-glossary-html-g-multistatic"><strong><a href="glossary.html#g-multistatic">Multistatic</a>.</strong> Several transmitters or receivers cooperate, which gives several views of the same object.</li></ul>
+<p>The transmitter and receiver can be a radio node or a device, and the requirements allow them to be at the same place or apart.</p>
+<h2 id="sec-2">What the network does</h2>
+<figure class="fig"><img alt="A simple flow from an application request through the network to a sensing radio node and back as a result. This is an original telcodex.io diagram." src="images/isac-how-it-works.svg" loading="lazy" decoding="async" /><figcaption>From request to result</figcaption></figure>
+<ol><li>An application asks the network for sensing in an area for a period of time. It may state accuracy targets.</li><li>A new core function, the <a href="glossary.html#g-senf">sensing function</a> (SenF), checks that the request is allowed.</li><li>The sensing function picks one or more gNBs that will take part as sensing entities.</li><li>Those gNBs gather sensing data and send it to the sensing function.</li><li>The sensing function processes the data into a result, for example the position and speed of a drone, and delivers it once, at intervals, or when an event occurs, such as an object entering an area.</li></ol>
+<p>The detailed procedure and the interfaces are on <a href="isac-architecture.html">ISAC architecture</a>.</p>
+<h2 id="sec-3">What can be sensed</h2>
+<p>The requirements define KPIs and seven service categories grouped into object detection and tracking, environment monitoring and motion monitoring. Examples named in the source include detecting people, animals, drones and vehicles, rainfall and flooding monitoring, human activity and hand gestures. The target figures differ by category, and they are explained on <a href="isac-service-requirements.html">ISAC service requirements</a>.</p>
+<h2 id="sec-4">What is limited today</h2>
+<p>The first architecture handles only aerial objects, only 3GPP access and only <a href="glossary.html#g-gnb">gNB</a>-based sensing. Several details, such as the interface to the gNB, are marked as still to be aligned with the radio working groups in the supplied text. Questions about privacy, active attacks and unauthorised listening are studied separately on <a href="isac-security-privacy-charging.html">security, privacy and charging for sensing</a>.</p>
 <h2 id="sec-5">Why it matters for 6G</h2>
-<p>ISAC converges with other 6G directions: sub-THz spectrum gives finer sensing resolution, AI-native processing interprets the sensing data, digital-twin networks consume it as live input, and extreme positioning shares the same waveforms and infrastructure. It turns the network into an awareness layer for the physical world.</p>
-<h2 id="sec-6">Want the full detail?</h2>
-<p>For the complete technical analysis — roadmap, architecture, procedures, KPI tables, and open issues — see the <strong>ISAC deep-dive page</strong>, which includes a downloadable PDF.</p>
-<h2 id="sec-7">Reference points (3GPP)</h2>
-<ul><li><strong>TS 22.137</strong> — ISAC service requirements (Stage 1).</li><li><strong>TS 23.137</strong> — ISAC architecture (Stage 2), including the Sensing Function.</li></ul>
+<p>The 6G radio study lists sensing as a requirement area and the Release 21 requirements text states that sensing applies to 6G. The 6G study calls for a common sensing framework. See <a href="6g-usage-scenarios.html">6G usage scenarios</a> for how it fits the wider scenario list.</p>
+<h2 id="sec-6">In short</h2>
+<ul><li>ISAC uses radio echoes to learn about objects while the network keeps carrying data.</li><li>A sensing function in the core coordinates gNBs and delivers results to applications.</li><li>Release 20 covers only aerial object detection and tracking by gNBs.</li></ul>
+<h2 id="sec-7">Where to look in the specifications</h2>
+<ul><li>TS 22.137, clause 4: operation modes; clause 6: KPIs and categories.</li><li>TS 23.137: the stage 2 description of the function and procedures.</li><li>TR 38.914: sensing as a 6G requirement area.</li></ul>
 </article>
-    <div class="ad ad-inline"><span class="ad-label">Advertisement</span></div>
+    
+    
+    <section class="nextsteps" aria-label="Where to go next"><h2 class="blk">Where to go next</h2><div class="cards"><a href="isac-service-requirements.html"><strong>ISAC service requirements</strong><span>The stage 1 sensing requirements: terms, exposure, security, charging, KPIs, seven service categories and the...</span></a><a href="isac.html"><strong>Integrated sensing and communication (ISAC)</strong><span>Integrated sensing and communication in the supplied 3GPP set: stage 1 requirements, the sensing function...</span></a><a href="isac-architecture.html"><strong>ISAC architecture</strong><span>The stage 2 sensing architecture: sensing function, gNB sensing entities, authorisation, exposure and...</span></a></div></section>
+    <nav class="pathnav" aria-label="Learning path"><a class="pn pn-prev" rel="prev" href="isac.html"><span>Previous in path</span><strong>Integrated sensing and communication (ISAC)</strong></a><a class="pn pn-next" rel="next" href="isac-service-requirements.html"><span>Next in path</span><strong>ISAC service requirements</strong></a></nav>
+    <section class="related" aria-label="Related pages"><h2 class="blk">Related pages</h2><div class="cards"><a href="isac.html"><strong>Integrated sensing and communication (ISAC)</strong><span>Integrated sensing and communication in the supplied 3GPP set: stage 1 requirements, the sensing function...</span></a><a href="isac-service-requirements.html"><strong>ISAC service requirements</strong><span>The stage 1 sensing requirements: terms, exposure, security, charging, KPIs, seven service categories and the...</span></a><a href="isac-architecture.html"><strong>ISAC architecture</strong><span>The stage 2 sensing architecture: sensing function, gNB sensing entities, authorisation, exposure and...</span></a><a href="6g-usage-scenarios.html"><strong>6G usage scenarios and use cases</strong><span>The six 6G usage scenarios, use case counts per cluster, the new defined terms and how the service study...</span></a></div></section>
+    <div class="ad ad-inline" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>
   </main>
-  <aside>
-    <div class="side-card"><h4>On this page</h4><nav class="toc" id="toc"><a href="#sec-0">The core idea</a><a href="#sec-1">How 3GPP structures it</a><a href="#sec-2">Service categories</a><a href="#sec-3">Key performance targets</a><a href="#sec-4">Security, privacy, and energy</a><a href="#sec-5">Why it matters for 6G</a><a href="#sec-6">Want the full detail?</a><a href="#sec-7">Reference points (3GPP)</a></nav></div>
-    <div class="ad rail"><span class="ad-label">Advertisement</span></div>
-  </aside>
+  <aside aria-label="Page sidebar"><div class="side-card"><div class="side-sec toc-sec"><h4>On this page</h4><nav class="toc" id="toc"><a href="#sec-0">The idea</a><a href="#sec-1">Three arrangements</a><a href="#sec-2">What the network does</a><a href="#sec-3">What can be sensed</a><a href="#sec-4">What is limited today</a><a href="#sec-5">Why it matters for 6G</a><a href="#sec-6">In short</a><a href="#sec-7">Where to look in the specifications</a></nav></div><div class="side-sec"><h4>In this section</h4><nav class="sidelist" aria-label="Section pages"><a href="isac.html">Integrated sensing and communication (ISAC)</a><a href="isac-explained.html" aria-current="page" class="cur">ISAC explained</a><a href="isac-service-requirements.html">ISAC service requirements</a><a href="isac-architecture.html">ISAC architecture</a><a href="isac-security-privacy-charging.html">Security, privacy and charging for sensing</a><a href="positioning-and-location.html">Positioning and location</a></nav></div><div class="ad rail" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div></div></aside>
 </div>
 
-<footer class="site"><div class="inner">
-  <span>&copy; <span id="yr"></span> telcodex.io &middot; The 6G Standards &amp; Architecture Codex.</span>
-  <nav class="flinks">
-    <a href="articles.html">Articles</a><a href="about.html">About</a><a href="contact.html">Contact</a>
-    <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a>
-    <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>
-    <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>
-    <button type="button" id="ccSettings">Cookie settings</button>
-    <button type="button" id="ccDoNotSell">Do Not Sell or Share My Info</button>
-  </nav>
-</div></footer>
+<footer class="site"><div class="inner"><div class="fcol"><span>&copy; <span id="yr"></span> telcodex.io &middot; The 6G Standards &amp; Architecture Codex.</span><span class="fnote">3GPP is a trademark of its organizational partners. telcodex.io is independent and not endorsed by 3GPP.</span></div><nav class="flinks" aria-label="Footer"><a href="start-here.html">Start here</a><a href="topics.html">Topics</a><a href="a-z-index.html">A-Z</a><a href="spec-lookup.html">Spec lookup</a><a href="glossary.html">Glossary</a><a href="whats-new.html">What&#x27;s new</a><a href="about.html">About</a><a href="editorial-policy.html">Editorial policy</a><a href="contact.html">Contact</a><a href="policy.html?doc=privacy">Privacy Policy</a><a href="policy.html?doc=cookie">Cookie Policy</a><a href="policy.html?doc=terms">Terms &amp; Conditions</a><a href="site-map.html">Site map</a><button type="button" id="ccSettings">Cookie settings</button><button type="button" id="ccDoNotSell">Do Not Sell or Share My Info</button></nav></div></footer>
 
 <div class="cc-banner hidden" id="ccBanner" role="dialog" aria-live="polite" aria-label="Cookie consent"><div class="cc-inner">
   <div class="cc-text"><strong>We value your privacy</strong>We use strictly necessary cookies to make this site work. With your consent we would also use cookies for analytics and advertising (including Google AdSense). You can accept all, reject all non-essential cookies, or choose per category. See our <a href="policy.html?doc=cookie" target="_blank" rel="noopener">Cookie Policy</a>, <a href="policy.html?doc=privacy" target="_blank" rel="noopener">Privacy Policy</a> and <a href="policy.html?doc=terms" target="_blank" rel="noopener">Terms &amp; Conditions</a>.</div>
@@ -103,8 +92,7 @@
   <div class="cc-modal-actions"><button type="button" class="btn btn-outline" id="ccModalReject">Reject all</button><button type="button" class="btn btn-primary" id="ccModalSave">Save choices</button></div>
 </div></div>
 
-<script>window.PAGE={md:"articles/isac-explained.md"};</script>
+<script>window.PAGE={"md":"content/isac-explained.md","slug":"isac-explained","group":"sensing","kind":"explainer"};</script>
 <script src="assets/page.js"></script>
 </body>
 </html>
-

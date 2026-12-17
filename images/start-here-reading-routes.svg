@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 346" width="960" height="346" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Three ways to read this site</title>
+<desc id="d">Three horizontal routes through the site: a ten minute tour, a system engineer route and a reference route.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="346" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Three ways to read this site</text>
+<text x="24" y="54" class="s" text-anchor="start">Pick the route that matches the time you have</text>
+<rect x="24" y="78" width="170" height="62" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="109" y="114" class="l" text-anchor="middle">10-minute tour</text>
+<rect x="214.0" y="78" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="296" y="114" class="l" text-anchor="middle">What is 6G?</text>
+<line x1="378.0" y1="109" x2="400.0" y2="109" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="400.0" y="78" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="482" y="114" class="l" text-anchor="middle">KPIs and targets</text>
+<line x1="564.0" y1="109" x2="586.0" y2="109" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="586.0" y="78" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="668" y="114" class="l" text-anchor="middle">5G core vs 6G core</text>
+<line x1="750.0" y1="109" x2="772.0" y2="109" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="772.0" y="78" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="854" y="114" class="l" text-anchor="middle">AI-native 6G</text>
+<rect x="24" y="162" width="170" height="62" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="109" y="198" class="l" text-anchor="middle">System route</text>
+<rect x="214.0" y="162" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="296" y="198" class="l" text-anchor="middle">Foundations</text>
+<line x1="378.0" y1="193" x2="400.0" y2="193" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="400.0" y="162" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="482" y="198" class="l" text-anchor="middle">Architecture</text>
+<line x1="564.0" y1="193" x2="586.0" y2="193" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="586.0" y="162" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="668" y="198" class="l" text-anchor="middle">Radio access</text>
+<line x1="750.0" y1="193" x2="772.0" y2="193" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="772.0" y="162" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="854" y="198" class="l" text-anchor="middle">Core and AI</text>
+<rect x="24" y="246" width="170" height="62" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="109" y="282" class="l" text-anchor="middle">Look-up route</text>
+<rect x="214.0" y="246" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="296" y="282" class="l" text-anchor="middle">Search</text>
+<line x1="378.0" y1="277" x2="400.0" y2="277" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="400.0" y="246" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="482" y="282" class="l" text-anchor="middle">A-Z index</text>
+<line x1="564.0" y1="277" x2="586.0" y2="277" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="586.0" y="246" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="668" y="282" class="l" text-anchor="middle">Spec lookup</text>
+<line x1="750.0" y1="277" x2="772.0" y2="277" stroke="#9fb0c8" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="772.0" y="246" width="164.0" height="62" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="854" y="282" class="l" text-anchor="middle">Glossary</text>
+</svg>

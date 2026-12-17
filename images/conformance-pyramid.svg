@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 328" width="960" height="328" role="img" aria-labelledby="t d" font-family="Arial, Helvetica, sans-serif">
+<title id="t">Conformance building blocks</title>
+<desc id="d">Four stacked layers: applicability, test cases, test-point derivation and common test environment.</desc>
+<defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9fb0c8"/></marker><style>.t{font-size:16px;font-weight:700;fill:#e8edf5}.l{font-size:12px;font-weight:600;fill:#e8edf5}.lw{font-size:12px;font-weight:700;fill:#fff}.s{font-size:11px;fill:#9fb0c8}</style></defs>
+<rect width="960" height="328" fill="#0a0e1a"/>
+<rect x="0" y="0" width="960" height="4" fill="url(#gr)"/>
+<text x="24" y="34" class="t" text-anchor="start">Conformance building blocks</text>
+<text x="24" y="54" class="s" text-anchor="start">From shared set-up to individual tests</text>
+<rect x="60" y="72" width="840" height="52" rx="9" fill="#1a1430" stroke="#8b5cf6" stroke-width="1.4"/>
+<text x="480" y="96" class="l" text-anchor="middle">Applicability</text>
+<text x="480" y="112" class="s" text-anchor="middle">Which tests apply to a UE (TS 38.522)</text>
+<rect x="60" y="132" width="840" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="156" class="l" text-anchor="middle">Test cases</text>
+<text x="480" y="172" class="s" text-anchor="middle">RF tests (TS 38.521 series)</text>
+<rect x="60" y="192" width="840" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="216" class="l" text-anchor="middle">Test points</text>
+<text x="480" y="232" class="s" text-anchor="middle">How points were derived (TR 38.905)</text>
+<rect x="60" y="252" width="840" height="52" rx="9" fill="#151d30" stroke="#3b82f6" stroke-width="1.4"/>
+<text x="480" y="276" class="l" text-anchor="middle">Common environment</text>
+<text x="480" y="292" class="s" text-anchor="middle">Default settings and states (TS 38.508)</text>
+</svg>

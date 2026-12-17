@@ -1,0 +1,23 @@
+  5g-procedures.html: broken href -> capif-and-exposure.html
+  5g-procedures.html: broken href -> policy-control-and-ursp.html
+  5g-system-architecture.html: broken href -> network-slicing.html
+  5g-system-architecture.html: broken href -> edge-computing.html
+  6g-architecture-requirements.html: broken href -> aiml-enablement-layer.html
+  6g-migration-and-interworking.html: broken href -> ims-voice-messaging.html
+  6g-migration-and-interworking.html: broken href -> mission-critical-services.html
+  6g-migration-and-interworking.html: broken href -> positioning-and-location.html
+  6g-usage-scenarios.html: broken href -> media-and-xr.html
+  6g-usage-scenarios.html: broken href -> verticals.html
+  energy-and-sustainability.html: broken href -> charging-for-new-services.html
+  energy-saving-architecture.html: broken href -> performance-fault-and-trace.html
+  energy-saving-architecture.html: broken href -> edge-computing.html
+  epc-4g-baseline.html: broken href -> ims-voice-messaging.html
+  features.html: broken href -> media-and-xr.html
+  ltm-and-mobility.html: broken href -> aiml-enablement-layer.html
+  nr-radio-feature-families.html: broken href -> v2x-services.html
+  spectrum-bands-and-coexistence.html: broken href -> ntn-radio-requirements.html
+  standardization.html: broken href -> security.html
+  standardization.html: broken href -> security.html
+  what-is-6g.html: broken href -> security.html
+  206 catalogue specs not covered by any page: 23.038, 23.380, 23.540, 24.247, 24.283, 24.368, 24.390, 24.483, 24.526, 24.555, 24.572, 29.165, 29.228, 29.255, 29.309, 29.328, 29.506, 29.511, 29.524, 29.535, 29.538, 29.541, 29.542, 29.544, 29.550, 29.551, 29.553, 29.555, 29.559, 29.566, 29.577, 29.578, 29.579, 29.586, 29.594, 29.598, 29.673, 29.867, 36.102, 36.108 ...
+check_links: 58 html files, 22 problem(s) (strict)

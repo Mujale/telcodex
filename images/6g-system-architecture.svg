@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="Segoe UI, Arial, sans-serif">
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" font-family="Segoe UI, Arial, sans-serif">
+  <title>6G system architecture overview</title>
+  <desc>Original diagram of the 6G system showing devices, access network, core network and data networks.</desc>
   <defs>
     <linearGradient id="sba" x1="0" y1="0" x2="1" y2="0">
       <stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#8b5cf6"/>

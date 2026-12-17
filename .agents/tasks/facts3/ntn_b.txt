@@ -1,0 +1,513 @@
+======== 38.101-5 15452
+# 3GPP TS 38.101-5 V20.1.0 (2026-09) - NR; UE radio transmission and reception; Part 5: Satellite access RF and performance requirements
+
+## Feature Index
+
+- Scope, Applicability and Relationship to Conformance Specs (clauses 1, 4)
+- NTN Operating Bands and Frequency Ranges FR1-NTN / FR2-NTN (clause 5.1, 5.2)
+- UE Channel Bandwidth and Transmission Bandwidth Configuration (clause 5.3)
+- Channel Raster and Synchronization Raster (clause 5.4)
+- TX-RX Frequency Separation (clause 5.4.4)
+- Conducted Transmitter Characteristics for FR1-NTN (clause 6)
+- A-MPR and Network Signalling Values for NTN Bands (clause 6.2.3)
+- Conducted Receiver Characteristics (clause 7)
+- Conducted Demodulation Performance Requirements (clause 8)
+- NTN VSAT Types and Radiated Transmitter Characteristics (clause 9)
+- Off-axis EIRP Density Limits and Regional NS Values (clause 9.2.2)
+- Transmit ON/OFF Time Masks for NTN VSAT (clause 9.3.3)
+- Radiated Spectrum Emissions and Spurious Emissions (clause 9.5)
+- Antenna Pointing Accuracy and Antenna Performance (clause 9.6)
+- Power Flux Density Requirements (clause 9.7)
+- Radiated Receiver Characteristics (clause 10)
+- Radiated Demodulation Performance Requirements (clause 11)
+- Measurement Channels, Propagation Conditions and Test Conditions (Annexes A to E)
+- NGSO Doppler and Delay Modelling (Annex G)
+
+## Scope and General
+
+The specification establishes minimum RF and performance requirements for NR UEs supporting satellite access (Non-Terrestrial Network, NTN). Mobile VSAT communicating with non-GSO is not considered in this release.
+
+- It is a single-RAT specification for satellite NR UE. Conformance is demonstrated by the test requirements of TS 38.521-5.
+- Minimum requirements make no allowance for measurement uncertainty. Test tolerances are applied in TS 38.521-5, and the shared risk principle of ITU-R M.1545 is used.
+- Requirements are general (always mandatory) or additional (mandatory in specific scenarios, on top of the general ones).
+- Spurious emission requirements are long-term averages of power.
+- Requirement set applicability (Table 4.2-1): FR1-NTN bands below 10 GHz with an antenna connector use the conducted clauses 6, 7 and 8. FR2-NTN bands and FR1-NTN bands above 10 GHz use the radiated clauses 9, 10 and 11.
+- Radiated requirements apply for the manufacturer-declared polarization: RHCP, LHCP or linear.
+- Clause suffix "I" denotes (e)RedCap variants. Where general and additional requirements differ, the tighter one applies unless stated otherwise.
+- The document is used together with TS 38.108 (Satellite Access Node, SAN).
+
+## Operating Bands and Frequency Ranges
+
+- **FR1-NTN**: 410 MHz to 14500 MHz. **FR2-NTN**: 10700 MHz to 30000 MHz.
+- NTN bands are numbered in descending order from n256. Bands numbered up to 256 are treated as FR1 bands and bands 257 to 512 as FR2-1 bands when referenced from other specifications.
+- **FR1-NTN FDD bands (Table 5.2.2-1)**:
+  - n256: UL 1980-2010 MHz, DL 2170-2200 MHz
+  - n255: UL 1626.5-1660.5 MHz, DL 1525-1559 MHz
+  - n254: UL 1610-1626.5 MHz, DL 2483.5-2500 MHz
+  - n253: UL 1668-1675 MHz, DL 1518-1525 MHz
+  - n252: UL 2000-2020 MHz, DL 2180-2200 MHz
+  - n251: UL 1626.5-1660.5 MHz, DL 1518-1559 MHz
+  - n250: UL 1668-1675 MHz, DL 1518-1559 MHz
+  - n248: UL 14000-14500 MHz, DL 10700-12750 MHz
+  - n247: UL 13750-14000 MHz, DL 10700-12750 MHz
+- **FR2-NTN FDD bands (Table 5.2.3-1)**:
+  - n512: UL 27500-30000 MHz, DL 17300-20200 MHz (CEPT regions)
+  - n511: UL 28350-30000 
+--- more headings:
+## UE Channel Bandwidth
+## Channel Arrangement
+## Conducted Transmitter Characteristics (FR1-NTN)
+### Transmitter Power
+### Output Power Dynamics and Signal Quality
+### Output RF Spectrum Emissions
+## Conducted Receiver Characteristics
+## Conducted Performance Requirements
+## NTN VSAT Radiated Transmitter Characteristics
+### NTN VSAT Types (Table 9.2.1.0-1)
+### Transmitter Power
+### Output Power Dynamics
+### Output RF Spectrum Emissions
+### Antenna Pointing and Performance
+### Additional Regional Requirements
+## NTN VSAT Radiated Receiver Characteristics
+## Radiated Demodulation Performance Requirements
+## Annexes
+======== 38.108 301034
+# 38.108 - Features and Requirements
+
+**Document**: 3GPP TS 38.108 | **Version**: V20.0.0
+
+**Subject**: Satellite Access Node Radio Transmission and Reception (NR)
+
+## Feature Index
+
+- [Clause 1: Scope](#clause-1-scope)
+- [Clause 2: References](#clause-2-references)
+- [Clause 3: Definitions, symbols and abbreviations](#clause-3-definitions,-symbols-and-abbreviations)
+- [Clause 4: General](#clause-4-general)
+- [Clause 5: Operating bands and channel arrangement](#clause-5-operating-bands-and-channel-arrangement)
+- [Clause 6: Conducted transmitter characteristics](#clause-6-conducted-transmitter-characteristics)
+- [Clause 7: Conducted receiver characteristics](#clause-7-conducted-receiver-characteristics)
+- [Clause 8: Conducted performance requirements](#clause-8-conducted-performance-requirements)
+- [Clause 9: Radiated transmitter characteristics](#clause-9-radiated-transmitter-characteristics)
+- [Clause 10: Radiated receiver characteristics](#clause-10-radiated-receiver-characteristics)
+- [Clause 11: Radiated performance requirements](#clause-11-radiated-performance-requirements)
+
+## Clause 1: Scope
+
+
+## Clause 2: References
+
+
+## Clause 3: Definitions, symbols and abbreviations
+
+### 3.1 Definitions
+
+For the purposes of the present document, the terms given in 3GPP TR 21.905 [1] and the following apply. A term defined in the present document takes precedence over the definition of the same term, if any, in 3GPP TR 21.905 [1].
+
+basic limit: emissions limit relating to the power supplied by a single transmitter to a single antenna transmission line in ITU-R SM.329 [2] used for the formulation of unwanted emission requirements for FR1-NTN.
+
+beam: beam (of the antenna) is the main lobe of the radiation pattern of an antenna array.
+
+NOTE:	For certain antenna array, there may be more than one beam.
+
+beam centre direction: direction equal to the geometric centre of the half-power contour of the beam.
+
+beam direction pair: data set consisting of the beam centre direction and the related beam peak direction.
+
+beam peak direction: direction where the maximum EIRP is found.
+
+beamwidth: beam which has a half-power contour that is essentially elliptical, the half-power beamwidths in the two pattern cuts that respectively contain the major and minor axis of the ellipse.
+
+Channel edge: lowest or highest frequency of the NR carrier, separated by the SAN channel bandwidth.
+
+directional requirement: requirement which is applied in a specific direction within the OTA coverage range for the Tx and when the AoA of the incident wave of a received signal is within the OTA REFSENS RoAoA or the minSENS RoAoA as appropriate for the receiver.
+
+Enhanced channel raster: channel raster with a 10 kHz granularity in bands with a 100 kHz channel raster.
+
+equivalent isotropic radiated power: equivalent power radiated from an isotropic directivity device producing the same field intensity at a point of observation as the field intensity radiated in the direction of the same point of observation by the discussed device.
+
+NOTE:	Isotropic directivity is equal in all directions (i.e. 0 dBi).
+
+equivalent isotropic sensitivity: sensitivity for an isotropic directivity device equivalent to the sensitivity of the discussed device exposed to an incoming wave from a defined AoA.
+
+NOTE 1:	The sensitivity is the minimum received power level at which specific requirement is met.
+
+NOTE 2:	Isotropic directivity is equal in all directions (i.e. 0 dBi).
+
+feeder link: Wireless link between 
+--- more headings:
+### 3.2 Symbols
+### 3.3 Abbreviations
+## Clause 4: General
+### 4.1 Relationship with other core specifications
+### 4.2 Relationship between minimum requirements and test requirements
+### 4.3 Requirement reference points
+### 4.3.1 SAN type 1-H
+### 4.3.2 SAN type 1-O and SAN type 2-O
+### 4.4 Satellite Access Node classes
+### 4.5 Regional requirements
+### 4.6 Applicability of minimum requirements
+## Clause 5: Operating bands and channel arrangement
+### 5.1 General
+### 5.2 Operating bands
+### 5.3 Satellite Access Node channel bandwidth
+### 5.3.1 General
+### 5.3.2 Transmission bandwidth configuration
+### 5.3.3 Minimum guardband and transmission bandwidth configuration
+### 5.3.4 RB alignment
+### 5.3.5 SAN channel bandwidth per operating band
+### 5.4 Channel arrangement
+### 5.4.1 Channel spacing
+#### 5.4.1.1 Channel spacing for adjacent carriers
+### 5.4.2 Channel raster
+#### 5.4.2.1 NR-ARFCN and channel raster
+#### 5.4.2.1A NB-IoT carrier frequency numbering
+#### 5.4.2.2 Channel raster to resource element mapping
+#### 5.4.2.3 Channel raster entries for each operating band
+### 5.4.3 Synchronization raster
+#### 5.4.3.1 Synchronization raster and numbering
+#### 5.4.3.2 Synchronization raster to synchronization block resource element mapping
+#### 5.4.3.3 Synchronization raster entries for each operating band
+## Clause 6: Conducted transmitter characteristics
+### 6.1 General
+### 6.2 Satellite Access Node output power
+### 6.2.1 General
+### 6.2.2 Minimum requirement for SAN type 1-H
+### 6.3 Output power dynamics
+### 6.3.1 General
+### 6.3.2 RE power control dynamic range
+======== 36.102 10970
+# 3GPP TS 36.102 V20.0.0 (2026-09) - E-UTRA; User Equipment (UE) radio transmission and reception for satellite access
+
+## Feature Index
+
+- Scope and Applicability of Minimum Requirements (clauses 1, 4)
+- Satellite Operating Bands (clause 5.2)
+- Channel Bandwidth for Cat-M1, NB1/NB2 and BOG (clause 5.3)
+- Channel Arrangement, Raster and EARFCN (clause 5.4)
+- Transmit Power: Power Classes, MPR, A-MPR, Configured Power (clause 6.2)
+- Output Power Dynamics (clause 6.3)
+- Transmit Signal Quality and Doppler Pre-compensation (clause 6.4)
+- Output RF Spectrum Emissions (clause 6.5)
+- Transmit Intermodulation (clause 6.6)
+- Receiver Characteristics (clause 7)
+- Demodulation Performance Requirements (clause 8)
+- Measurement Channels, OCNG and Satellite Test Conditions (Annex A)
+- Downlink Physical Channel Set-up (Annex B)
+- Environmental Conditions (Annex C)
+- Propagation Conditions (Annex D)
+- Time-varying Doppler and Delay Modelling for NGSO (Annex E)
+
+## Scope and Applicability (clauses 1, 4)
+
+TS 36.102 sets the minimum RF characteristics and minimum performance requirements for E-UTRA UEs operating with satellite access (NTN). It is a single-RAT specification.
+
+### Relationship Between Minimum and Test Requirements (clause 4.1)
+
+- Minimum requirements make no allowance for measurement uncertainty.
+- Test results are compared unmodified against test requirements, following the shared risk principle of ITU-R M.1545.
+
+### Applicability of Minimum Requirements (clause 4.2)
+
+- Only requirements for UE categories **M1**, **NB1**, **NB2** and **UE BOG** are specified.
+- Suffix convention for clauses 5, 6 and 7:
+  - **A** = Cat-M1
+  - **B** = NB1 and NB2
+  - **C** = BOG
+- A suffixed subclause applies where it differs from the main subclause. Where no suffixed subclause exists, the main subclause applies, usually by reference to TS 36.101.
+- Spurious emission requirements are long-term average power.
+- Subslot and slot TTI requirements apply only to UEs supporting multiple TTI patterns.
+- TS 36.307 states which requirements apply to UEs conforming to earlier releases.
+
+## Operating Bands (clause 5.2)
+
+| E-UTRA band | UL (MHz) | DL (MHz) | Duplex |
+|---|---|---|---|
+| 256 | 1980-2010 | 2170-2200 | FDD |
+| 255 | 1626.5-1660.5 | 1525-1559 | FDD |
+| 254 | 1610-1626.5 | 2483.5-2500 | FDD |
+| 253 | 1668-1675 | 1518-1525 | FDD |
+| 252 | 2000-2020 | 2180-2200 | FDD |
+| 249 | 1616-1626.5 | 1616-1626.5 | TDD (NB-IoT only) |
+| 246 | N/A | 1467-1492 | SDO (LTE-based 5G Broadcast over GSO, region 3) |
+
+- Satellite bands are numbered in descending order from 256.
+- **Cat-M1** operates in half-duplex and full-duplex FDD.
+- **NB1/NB2** operates in HD-FDD, and in TDD for band 249. Guard-band rules limit usable channel positions in bands 255, 254, 252 and 256 when specific network signalling (NS_02N, NS_03N, NS_06N/07N/08N, NS_16N) is signalled.
+- **BOG** operates in SDO mode (receive-only broadcast, PMCH).
+
+## Channel Bandwidth (clause 5.3)
+
+- **Cat-M1**: 1.4 MHz, 6 resource blocks.
+- **NB1/NB2**: 200 kHz carrier; 12 tones at 15 kHz or 48 tones at 3.75 kHz.
+- **BOG**: PMCH bandwidths 3, 5 and 10 MHz (15, 25 and 50 resource blocks, 15 kHz SCS). Band 246 is the BOG band.
+
+## Channel Arrangement (clause 5.4)
+
+- Nominal channel spacing is (BW1 + BW2)/2 for adjacent carriers.
+- The global frequency raster is 100 kHz. Carriers are designated by EARFCN (0 to 262143) with the downlink and uplink formulas FDL = FDL_low + 0.1(NDL - NOffs-DL) and FUL = FUL_low + 0.1(NUL - NOff
+--- more headings:
+## Transmitter Characteristics (clause 6)
+### Transmit Power (clauses 6.2A, 6.2B)
+### Output Power Dynamics (clauses 6.3A, 6.3B)
+### Transmit Signal Quality (clauses 6.4A, 6.4B)
+### Output RF Spectrum Emissions (clauses 6.5A, 6.5B)
+### Transmit Intermodulation (clause 6.6)
+## Receiver Characteristics (clause 7)
+## Performance Requirements (clause 8)
+## Annexes
+======== 36.108 42564
+# 3GPP TS 36.108 V20.0.0 (2026-09) - Satellite Access Node Radio Transmission and Reception
+
+**Document Title:** Technical Specification  
+**Specification:** 3rd Generation Partnership Project (3GPP) TSG RAN  
+**Topic:** Evolved Universal Terrestrial Radio Access (E-UTRA); Satellite Access Node radio transmission and reception  
+**Release:** Release 20
+
+## Feature Index
+
+1. [SAN Types and Classes](#san-types-and-classes)
+2. [Operating Bands and Channel Arrangement](#operating-bands-and-channel-arrangement)
+3. [Conducted Transmitter Characteristics](#conducted-transmitter-characteristics)
+4. [Conducted Receiver Characteristics](#conducted-receiver-characteristics)
+5. [Conducted Performance Requirements](#conducted-performance-requirements)
+6. [Radiated Transmitter Characteristics](#radiated-transmitter-characteristics)
+7. [Radiated Receiver Characteristics](#radiated-receiver-characteristics)
+8. [Radiated Performance Requirements](#radiated-performance-requirements)
+
+---
+
+## SAN Types and Classes
+
+### 4.3.1 SAN Type 1-H
+
+SAN type 1-H operates at Frequency Range 1 (FR1) with requirements consisting of conducted requirements defined at individual Transceiver Array Boundary (TAB) connectors and OTA (Over-The-Air) requirements defined at the Radiated Interface Boundary (RIB).
+
+**Reference Points:**
+- **Radiated characteristics:** Defined over the air (OTA) at the RIB
+- **Conducted characteristics:** Defined at individual or groups of TAB connectors at the transceiver array boundary (between the transceiver unit array and the composite antenna)
+
+**Key Components:**
+- Transceiver unit array: Contains implementation-specific number of transmitter units and receiver units to ensure radio links with users
+- Composite antenna: Contains Radio Distribution Network (RDN) and antenna array
+- RDN: Linear passive network distributing RF power and signals between transceiver array and antenna array
+
+### 4.3.2 SAN Type 1-O
+
+SAN type 1-O operates at FR1 with requirements consisting only of OTA requirements defined at the RIB.
+
+**Reference Points:**
+- Operating band-specific radiated interface referred to as the Radiated Interface Boundary (RIB)
+- All radiated requirements are OTA requirements
+
+### 4.4 SAN Classes
+
+Two SAN classes are defined in Table 4.4-1:
+
+| SAN Class | Satellite Constellation |
+| --- | --- |
+| **GEO class** | Geostationary Earth Orbit satellite |
+| **LEO class** | Low Earth Orbit satellite (600 km or 1200 km altitude) |
+
+### 4.5 Regional Requirements
+
+Regional requirements vary by operating band. Clause 5.2 specifies operating bands that apply regionally. Out-of-band emissions and transmitter spurious emissions for bands 249, 252, and 255 operation in the US follow FCC Title 47 limits.
+
+---
+
+## Operating Bands and Channel Arrangement
+
+### 5.2 Operating Bands
+
+E-UTRA SAN operates in satellite-specific operating bands defined in Table 5.2-1.
+
+| Band | Uplink (SAN RX) | Downlink (SAN TX) | Duplex Mode | Notes |
+| --- | --- | --- | --- | --- |
+| **256** | 1980–2010 MHz | 2170–2200 MHz | FDD | GEO/LEO |
+| **255** | 1626.5–1660.5 MHz | 1525–1559 MHz | FDD | GEO/LEO |
+| **254** | 1610–1626.5 MHz | 2483.5–2500 MHz | FDD | GEO/LEO |
+| **253** | 1668–1675 MHz | 1518–1525 MHz | FDD | GEO/LEO |
+| **252** | 2000–2020 MHz | 2180–2200 MHz | FDD | GEO/LEO |
+| **249** | 1616–1626.5 MHz | 1616–1626.5 MHz | TDD | NB-IoT only |
+| **246** | N/A | 1467–1492 MHz | SDO | LTE-based 5G BOG (Region 3 only) |
+
+**Key definitions from Section 5.2:**
+- Satellite band
+--- more headings:
+### 5.2A Operating Bands for UE Category M1
+### 5.2B Operating Bands for Category NB1 and NB2
+### 5.2C Operating Bands for LTE-based 5G Broadcast over Geosynchronous Satellite
+### 5.3 SAN Channel Bandwidth
+#### 5.3A Channel Bandwidth for Category M1
+#### 5.3B Channel Bandwidth for Category NB1 and NB2
+#### 5.3C Channel Bandwidth for BOG
+### 5.4 Channel Arrangement
+#### 5.4A Channel Arrangement for Category M1
+#### 5.4B Channel Arrangement for NB1 and NB2
+#### 5.4C Channel Arrangement for BOG
+## Conducted Transmitter Characteristics
+### 6.1 General
+### 6.2 SAN Output Power
+### 6.3 Output Power Dynamics
+#### 6.3.1 General
+#### 6.3.2 RE Power Control Dynamic Range
+#### 6.3.3 Total Power Dynamic Range
+### 6.4 Transmit ON/OFF Power
+#### 6.4.1 Transmitter OFF Power
+#### 6.4.2 Transmitter Transient Period
+### 6.5 Transmitted Signal Quality
+#### 6.5.1 Frequency Error
+#### 6.5.2 Modulation Quality
+#### 6.5.3 Time Alignment Error
+#### 6.5.4 DL RS Power
+### 6.6 Unwanted Emissions
+#### 6.6.1 General
+#### 6.6.2 Occupied Bandwidth
+#### 6.6.3 Adjacent Channel Leakage Power Ratio (ACLR)
+#### 6.6.4 Out-of-Band Emissions (OOBE)
+#### 6.6.5 Transmitter Spurious Emissions
+### 6.7 Transmitter Intermodulation
+## Conducted Receiver Characteristics
+### 7.1 General
+### 7.2 Reference Sensitivity Level
+#### 7.2.1 General
+#### 7.2.2 Minimum Requirements for SAN type 1-H
+### 7.3 Dynamic Range
+#### 7.3.1 General
+======== 36.764 11576
+# 3GPP TR 36.764 V20.0.0 (2026-09) - LTE IoT NTN operating bands (Release 20)
+
+## Feature Index
+
+- IoT NTN Operating Bands and Channel Arrangements (clause 5)
+- Band B254 (L+S band) UE RF Requirements (clause 6)
+- Band B253 (Extended L-band) UE RF Requirements (clause 7)
+- Regulatory Emission Mask Evaluation for B253 (clause 7.3)
+- Band B252 (IoT-NTN FDD S-band) UE RF Requirements (clause 8)
+- Band B255 (L-band sub-range 1) Additional Emissions and A-MPR (clause 9)
+
+## Scope and Background
+
+Technical report on E-UTRA operating bands for LTE IoT NTN (eMTC Cat. M1 and NB-IoT Cat. NB1/NB2) satellite access, supporting UE requirements specified in TS 36.102 (satellite access) and TS 36.101. Background (clause 4): RAN#99 agreed a new IoT NTN band with downlink on S-band (2500 MHz) and uplink on L-band (1600 MHz), and a second spectrum WI for Extended L-band (DL 1518-1525 MHz, UL 1668-1675 MHz). More NTN IoT bands may be introduced on request. Companion work is TR 38.741 (NR NTN L-/S-band).
+
+## Common Band-Agnostic Aspects
+
+### Operating Bands (clause 5.1.1)
+
+Satellite bands are numbered in descending order from 256.
+
+- **Band 254**: UL 1610-1626.5 MHz, DL 2483.5-2500 MHz, FDD
+- **Band 253**: UL 1668-1675 MHz, DL 1518-1525 MHz, FDD
+- **Band 252**: UL 2000-2020 MHz, DL 2180-2200 MHz, FDD
+
+### Channel Arrangements for Category M1 (clause 5.1.2.1)
+
+- Channel raster 100 kHz for all three bands
+- EARFCN ranges: B254 DL 228571-228735, UL 261339-261503; B253 DL 228501-228570, UL 261269-261338; B252 DL 228301-228500, UL 261069-261268
+- Default UE TX-RX carrier centre frequency separation: B254 873.5 MHz, B253 -150 MHz (B252 defined in clause 8.2.1)
+- RAN4#108-bis identified a need for more flexible channel raster for IoT NTN LTE bands (guard bands, Doppler, co-deployment with NR NTN in the same SAN); captured as a note, with general applicability to all IoT NTN LTE bands
+- RAN4#108-bis operator desire for flexible TX-RX separation; RAN4#109 concluded to stop discussion in this WI
+
+## Band B254 (L+S band)
+
+### Regulation and UE Transmitter (clauses 6.1, 6.2.1)
+
+- Regulatory information is taken from clause 5 of TR 38.741
+- **Maximum output power**: Cat. M1 Power Class 3 (23 dBm, +/-2 dB) and Class 5 (20 dBm, +/-2 dB); Cat. NB1/NB2 Class 3 and Class 5 with the same values
+- **Spurious emission for UE co-existence (Cat. M1)**: -50 dBm / 1 MHz over protected E-UTRA and NR band DL ranges; NR n79 carries an exception allowing harmonic spurious levels from TS 36.102 Table 6.5A.4.2-2
+- Configured TX power, power control, frequency error and transmit modulation quality re-use TS 36.102 requirements
+
+### UE Receiver (clause 6.2.2)
+
+- **Reference sensitivity**: Cat. M1 FDD QPSK -102.2 dBm, HD-FDD -103.1 dBm, UL configuration NRB 61; Cat. NB1/NB2 -108.2 dBm
+- **Blocking**: out-of-band blocking re-uses the general NR band requirements for FDL_high < 2700 MHz and FUL_high < 2700 MHz
+
+### Evaluation and Simulation (clause 6.2.3)
+
+- **Cat. M1**: 1.4 MHz channel simulations at 1610.7, 1618.95 and 1625.8 MHz (PC3, QPSK DFT-s-OFDM) against ETSI and FCC masks. Back-off needed only for 5-6 RBs, at most 0.2-0.3 dB, within existing MPR; no additional MPR required
+- **Cat. NB1/NB2**: 1-, 3-, 6- and 12-tone simulations and measurements. No A-MPR for FCC (NS_03N). For ETSI, A-MPR tables are given for NS_04N (ETSI 1610-1618.25 MHz) and NS_05N (ETSI 1618.25-1626.5 MHz) for PC3, with edge-tone allocations needing up to about 0.7 dB (NS_04N) and 1.5 dB (NS_05N) in simulation
+- Me
+--- more headings:
+## Band B253 (Extended L-band)
+### Regulation (clause 7.1)
+### UE Transmitter (clause 7.2.1)
+### UE Receiver (clause 7.2.2)
+### Evaluation of Regulatory Spectrum Emission Masks (clause 7.3)
+## Band B252 (IoT-NTN FDD S-band)
+### Regulation (clause 8.1)
+### UE Requirements (clause 8.2)
+## Band B255 (L-band sub-range 1)
+### Regulation and NS Values (clause 9.1)
+### UE Transmitter (clause 9.2.1)
+## Change History (Annex A)
+======== 38.863 12098
+# 3GPP TR 38.863 - NR; Non-Terrestrial Networks (NTN) related RF and co-existence aspects
+
+## Feature Index
+
+- Regulatory Aspects for NTN Satellite Bands and HAPS (clause 5)
+- Co-existence Study at 2 GHz: NTN, HAPS and TN (clause 6)
+- Co-existence Study at 17/27 GHz (clause 6a)
+- Co-existence Study for NTN HPUE in FR1 (clause 6b)
+- Co-existence Study at 11/14 GHz (clause 6c)
+- SAN Reference Points and SAN Types (clause 7.1)
+- NTN Operating Bands, Channel Bandwidths, Channel Raster and Sync Raster (clause 7.2)
+- Satellite Access Node (SAN) Transmitter Requirements (clause 7.3.2)
+- Satellite Access Node (SAN) Receiver Requirements (clause 7.3.3)
+- NTN UE Transmitter, Receiver and Antenna Requirements (clause 7.4)
+- Calibration Results, Co-existence Summaries, Doppler/Delay Examples and Power Back-off Simulations (Annexes A to H)
+
+## Overview
+
+TR 38.863 is a technical report covering the RF and co-existence aspects of NR non-terrestrial networks (NTN). It studies how NTN satellite access nodes (SANs), NTN UEs, VSATs and high altitude platform stations (HAPS) can coexist with terrestrial networks (TN) in adjacent bands. It then derives the RF requirements recommended for the SAN and UE specifications (TS 38.108, TS 38.181, TS 38.101-5). Work item objectives are captured in a separate document. Clause 8 recommends that clauses 6 and 7 be taken into account when writing the RF specifications for SAN, HAPS and UE.
+
+## Regulatory Aspects
+
+- **ITU-R** allocations and regulatory frameworks for the bands used by NTN.
+- **NTN satellite bands** (by region and body: ITU-R, CEPT/ECC, ETSI, FCC):
+  - UL 1980-2010 MHz / DL 2170-2200 MHz
+  - UL 1626.5-1660.5 MHz / DL 1525-1559 MHz
+  - UL 27.5-30.0 GHz / DL 17.3-20.2 GHz
+  - UL 2000-2020 MHz / DL 2180-2200 MHz
+  - UL 1668-1675 MHz / DL 1518-1525 MHz. This band includes ECC Report 263 and ETSI EN 301 681 (in-band and out-of-band emission requirements, and extra measures to protect radio astronomy stations).
+  - UL 13.75-14.5 GHz / DL 10.7-12.75 GHz
+- **HAPS**: regulatory aspects for high altitude platform stations.
+
+## Co-existence Study at 2 GHz (clause 6)
+
+### Simulation Framework
+
+- **Scenarios and layouts**: NTN satellite and TN, HAPS and TN, HAPS and HAPS.
+- **System parameters**: satellite (GEO, LEO 600 km, LEO 1200 km), NTN UE, HAPS and TN.
+- **Antenna and beamforming models**: satellite and UE, TN BS/UE (AAS and non-AAS), and HAPS.
+- **Link models**: ACIR model, propagation models (NTN SAN to UE, TN BS to UE, NTN SAN to TN BS, HAPS), power control for TN UL, NTN UL/DL and HAPS UL/DL, received power model.
+- **Metrics**: throughput loss, with a 5% loss criterion on both average and 5%-tile throughput, and a throughput-to-SNR mapping.
+- **Method**: interpolate the ACIR each company needs to meet 5% loss, then average the 5%-tile values of the most stringent case.
+
+### Scenarios and Selected Worst Cases
+
+| Scenario | Interference direction | Worst case selected |
+| --- | --- | --- |
+| 1 | TN DL into NTN DL | Contributes NTN UE ACS |
+| 2 | TN UL into NTN UL | Contributes NTN SAN ACS |
+| 3 | NTN DL into TN DL | LEO and GEO classes evaluated separately; contributes SAN ACLR |
+| 4 | NTN UL into TN UL | NR-NTN GEO UL, urban; contributes UE ACLR |
+| 5 | NTN UL into TN DL | NR-NTN GEO UL, rural; propagation model between UEs left open |
+| 6 | TN DL into NTN UL | NR DL into NR-NTN LEO-600 UL, rural; further study on mixed urban and rural |
+| 7 | HAPS DL into TN DL | Contributes HAPS ACLR |
+| 8 | TN UL into HA
+--- more headings:
+### Averaged ACIR (TN BS with AAS)
+### Agreed ACLR and ACS at 2 GHz
+## Co-existence Study at 17/27 GHz (clause 6a)
+## Co-existence Study for NTN HPUE in FR1 (clause 6b)
+## Co-existence Study at 11/14 GHz (clause 6c)
+## RF Requirements (clause 7)
+### SAN Reference Points (7.1)
+### Operating Bands (7.2.2)
+### Channel Bandwidth, SCS and Asymmetric Operation (7.2.3)
+### Channel Raster and Sync Raster (7.2.4)
+### SAN Requirements (7.3)
+### NTN UE Requirements (7.4)
+## Annexes
