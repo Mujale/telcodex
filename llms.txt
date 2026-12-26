@@ -1,0 +1,171 @@
+# telcodex.io
+
+> The 6G Standards & Architecture Codex. telcodex.io is an independent informational website that explains 6G standardization in 3GPP in plain language. It covers the 6G timeline (Release 20 studies and the Release 21 normative work), use cases and requirements, system architecture, the radio access network, the core network and exposure, AI/ML, management and automation, energy, security, charging, satellite/NTN, sensing (ISAC), ambient IoT, IMS, verticals and media.
+
+Content is written from public 3GPP material only (plus ITU-R where 3GPP references it) and is paraphrased; it does not reproduce specification text. Every page labels its status: normative (in a published specification), study (technical report, not binding), Stage 1 requirements, or planned/unconfirmed. telcodex.io is not affiliated with or endorsed by 3GPP. When citing, link the page URL and check the 3GPP specification numbers listed on the page for the authoritative text.
+
+Home: https://telcodex.io/  
+Contact: contact@telcodex.io
+
+## Start here
+
+- [Start here](https://telcodex.io/start-here.html): How telcodex.io is organised: a five-stage learning path through 6G in 3GPP, what the status labels mean and three routes for different amounts of time.
+
+## 6G Foundations
+
+- [6G foundations](https://telcodex.io/foundations.html): Start of the 6G learning path: two anchor 3GPP studies, the usage scenarios, the targets, the timeline and the baseline service requirements.
+- [What is 6G?](https://telcodex.io/what-is-6g.html): A plain overview of 6G in 3GPP: the six usage scenarios, four design principles and the 6G radio naming, with honest limits on what the sources confirm.
+- [6G vs 5G](https://telcodex.io/6g-vs-5g.html): How 6G compares with 5G in 3GPP: normative 5G versus the Release 20 6G studies, covering service framing, radio, core, AI and satellite, with status labelled.
+- [3GPP releases and specifications](https://telcodex.io/3gpp-releases-and-specs.html): How to read a 3GPP document: groups, reports versus specifications, the three-stage method, series numbers, versions, releases and freezing.
+- [6G timeline](https://telcodex.io/6g-timeline.html): The 6G timeline as the supplied 3GPP documents show it: study milestones, version stamps and what freeze and closure mean, plus what is not confirmed.
+- [Standardization work](https://telcodex.io/standardization.html): Who studies what for 6G in 3GPP: the radio and service groups, how a study becomes a specification and how Release 20 studies relate to Release 21 texts.
+- [6G usage scenarios and use cases](https://telcodex.io/6g-usage-scenarios.html): The six 6G usage scenarios, use case counts per cluster, the new defined terms and how the service study consolidates roughly 470 requirements.
+- [6G KPIs and targets](https://telcodex.io/6g-kpis-and-targets.html): Each 6G radio KPI in plain words with its study target: peak and user rates, latency, reliability, density, mobility, bandwidth, positioning and coverage.
+- [6G deployment scenarios](https://telcodex.io/6g-deployment-scenarios.html): The fourteen 6G evaluation scenarios in the radio study, from indoor hotspot to non-terrestrial, with frequency proxies and user speeds explained.
+- [6G features under study](https://telcodex.io/features.html): A map of the feature areas in the 6G studies, with the page that explains each and a matrix showing what the supplied 3GPP sources contain for them.
+- [6G migration and interworking](https://telcodex.io/6g-migration-and-interworking.html): How the 6G studies treat migration: standalone radio, mobility with NR and LTE, no 2G or 3G interworking and which legacy services carry over.
+- [Service requirements baseline](https://telcodex.io/service-requirements-baseline.html): The stage 1 texts 6G builds on: 5G service requirements, service principles, PLMN selection and roaming, and public warning, with release stamps.
+
+## System Architecture
+
+- [Network architecture](https://telcodex.io/architecture.html): How network architecture relates to 6G in 3GPP: the 5G system as baseline, its procedures, the 4G system, and the requirements the 6G studies add.
+- [5G system architecture](https://telcodex.io/5g-system-architecture.html): The 5G system architecture that 6G starts from: principles, network function roles, access types, slicing, edge and the many features built on it.
+- [5G procedures](https://telcodex.io/5g-procedures.html): The families of 5G end-to-end procedures in TS 23.502: registration, sessions, interworking, exposure, policy, service framework, IoT, timing and energy.
+- [5G core vs 6G core](https://telcodex.io/5g-core-vs-6g-core.html): Compares the service-based 5G core with the requirements stated for a future 6G core, and what the supplied 3GPP material does and does not confirm.
+- [6G architecture requirements](https://telcodex.io/6g-architecture-requirements.html): The architecture-related requirements the 6G studies list: simplification, flexible routing, service awareness, open interfaces and data collection.
+- [EPC and the 4G baseline](https://telcodex.io/epc-4g-baseline.html): The legacy 4G core that 5G and 6G must interwork with: EPS architecture, CS fallback, subscription interworking, PDN interworking and DNS selection.
+- [Restoration and resilience](https://telcodex.io/restoration-and-resilience.html): How the 5G system detects and recovers from failures, and the ten resilience requirements the 6G use case study adds for outages and disasters.
+
+## Radio Access Network
+
+- [Radio access network](https://telcodex.io/ran.html): The radio side of 6G in 3GPP: what the radio study asks for, how it relates to the Release 20 NR and LTE radio specifications and where each topic is explained.
+- [Spectrum bands and coexistence](https://telcodex.io/spectrum-bands-and-coexistence.html): Spectrum in the supplied 3GPP radio documents: bandwidth targets, frequency proxies, coexistence studies and what is not confirmed, such as any terahertz range.
+- [NR UE radio requirements](https://telcodex.io/nr-ue-rf.html): How NR UE radio requirements are organised: FR1, FR2 and interworking specifications, bands, transmitter and receiver groups and release-independent bands.
+- [NR base station radio requirements](https://telcodex.io/nr-base-station-rf.html): Base station radio requirements in TS 38.104: the four requirement sets, conducted versus radiated testing, base station classes and test tolerances.
+- [NR radio resource management](https://telcodex.io/nr-rrm.html): TS 38.133 explained by connection state: idle, inactive and connected mobility, timing, link monitoring, measurement gaps and device-specific variants.
+- [LTM and mobility enhancements](https://telcodex.io/ltm-and-mobility.html): Mobility tools in NR radio resource management, including lower-layer triggered mobility, and a Release 20 study on AI/ML for multi-hop trajectory and LTM.
+- [NR radio feature families](https://telcodex.io/nr-radio-feature-families.html): A cross-reference of NR radio feature families such as carrier aggregation, dual connectivity, sidelink, RedCap and NTN across UE, RRM and base station texts.
+- [IAB and repeaters](https://telcodex.io/iab-and-repeaters.html): How integrated access and backhaul and repeaters work in NR: the IAB-MT and IAB-DU node model, requirement sets and radiated conformance tests.
+- [LTE radio baseline](https://telcodex.io/lte-radio-baseline.html): Why LTE radio specifications still matter in Release 20: the E-UTRA UE RF text, release-independent bands and links to 6G interworking and satellite IoT.
+- [UE conformance testing](https://telcodex.io/ue-conformance-testing.html): How NR UE conformance works: the common test environment, RF test specifications, applicability, test-point derivation and the tolerance principle.
+
+## Core Network & Exposure
+
+- [Core network and exposure](https://telcodex.io/core.html): The 5G service-based core that 6G studies start from: service catalogue, policy, slicing, edge, exposure and multicast, with study requirements flagged.
+- [NF service APIs](https://telcodex.io/nf-service-apis.html): A catalogue of stage 3 core services grouped by purpose: equipment identity, radio capability, roaming steering, data storage, spending limits and energy.
+- [Policy control and URSP](https://telcodex.io/policy-control-and-ursp.html): How the 5G policy function steers access, sessions and devices, how URSP route selection rules work and how 4G policy and charging control maps to 5G roles.
+- [Network slicing](https://telcodex.io/network-slicing.html): Network slicing in the supplied specifications: slices as a requirement, selection through policy, exposure to applications and slice replacement for media.
+- [Edge computing](https://telcodex.io/edge-computing.html): How 3GPP supports edge computing: discovering a nearby application server through the 5G system and the enabler layer that serves edge applications.
+- [CAPIF and exposure](https://telcodex.io/capif-and-exposure.html): The common API framework for exposing network capabilities: roles, the API lifecycle, the phase 4 study, security work and exposure of management services.
+- [Multicast and broadcast services](https://telcodex.io/multicast-broadcast-services.html): How 5G sends the same content to many devices: delivery modes, the multicast session model, identifiers, architecture features and an application-layer study.
+
+## AI & Analytics
+
+- [AI and analytics](https://telcodex.io/ai-and-analytics.html): Where AI appears in 3GPP: radio studies, core analytics, application enablement, management lifecycle and the 6G study ideas for AI services and agents.
+- [AI-native 6G](https://telcodex.io/ai-native-6g.html): What AI-native means in 3GPP studies, how it differs from AI already in 5G and what remains open, with unsupported architectural claims removed.
+- [NWDAF and network analytics](https://telcodex.io/nwdaf-network-analytics.html): How the 5G core produces analytics: the NWDAF architecture, accuracy and feedback, model lifecycle and a study on device data collection over the user plane.
+- [AI/ML enablement layer](https://telcodex.io/aiml-enablement-layer.html): The application-layer AIMLE and analytics enablement services: model handling, federated learning, split inference and a phase 2 study with key issues.
+- [AI/ML management](https://telcodex.io/ai-ml-management.html): How the 5G management system controls the AI/ML model lifecycle: training, testing, emulation and deployment, plus the phase 3 study topics.
+- [6G AI agents and services](https://telcodex.io/6g-ai-agents-and-services.html): The AI clause of the 6G use case study: AI and computing services, network and third-party AI agents, AI traffic and IMS AI features, as potential requirements.
+
+## Management & Automation
+
+- [Management and automation](https://telcodex.io/management.html): Network management in 3GPP: management services, intent, closed loops, digital twins, models, provisioning and measurements, with unsupported claims removed.
+- [Intent-driven management](https://telcodex.io/intent-management.html): How intents are expressed and handled in 3GPP management: the content model, translation, negotiation, lifecycle states and a phase 4 study of enhancements.
+- [Autonomous networks](https://telcodex.io/autonomous-networks.html): The automation building blocks in 3GPP: closed control loops, SON, analytics, intent and digital twins, and what the 6G use case study asks for in autonomy.
+- [Closed loops, SON and analytics](https://telcodex.io/closed-loops-sons-and-analytics.html): Closed control loops, self-organising network functions and management data analytics: how they work, how they combine and which studies extend them.
+- [Network digital twin](https://telcodex.io/network-digital-twin.html): How a network digital twin is managed in 3GPP: concept, jobs and states, what twins support and the phase 2 study, plus 6G twin requirements.
+- [SBMA management architecture](https://telcodex.io/sbma-management-architecture.html): The service-based management architecture: management services, producers and consumers, discovery, data and file handling, and related studies.
+- [Network resource models](https://telcodex.io/network-resource-models.html): A reference map of network resource models: information service versus solution sets, the generic, 5G and 4G radio models and modelling rules.
+- [Provisioning, slices and onboarding](https://telcodex.io/provisioning-slices-onboarding.html): Generic provisioning, the slice instance lifecycle, plug and connect for new network elements and role-based access control for management services.
+- [Performance, fault and trace](https://telcodex.io/performance-fault-and-trace.html): Performance assurance, 5G measurements and KPIs, fault management, alarms and subscriber trace as defined in the 3GPP management specifications, explained.
+
+## Energy & Sustainability
+
+- [Energy and sustainability](https://telcodex.io/energy-and-sustainability.html): Energy as a 6G service criterion in 3GPP: the service-criteria study, 6G energy requirements and the relative radio energy KPI, with pointers to saving tools.
+- [Energy saving architecture](https://telcodex.io/energy-saving-architecture.html): The energy-saving architecture in 3GPP: the service enabler, application energy reporting, energy-aware core policy, management KPIs and a media energy study.
+
+## Security & Privacy
+
+- [Security and privacy](https://telcodex.io/security.html): A map of the security material in the set: 5G security architecture, assurance testing, 256-bit algorithms, post-quantum study and new-service security.
+- [5G security architecture](https://telcodex.io/5g-security-architecture.html): The 5G security architecture: entities, authentication, key hierarchy, service-based core protection, network domain security and two study reports.
+- [Security assurance and SCAS](https://telcodex.io/security-assurance-scas.html): How network products are tested against security requirements: the SECAM scheme, SCAS structure, the general catalogue and a map of product classes.
+- [256-bit algorithms](https://telcodex.io/crypto-256bit-algorithms.html): The three 256-bit algorithm sets (Snow 5G, AES, ZUC based), their three-document structure and a study of authenticated encryption for a future system.
+- [Post-quantum and 6G security](https://telcodex.io/pqc-and-6g-security.html): The 3GPP post-quantum transition study and the security requirements of the 6G use case study: identifier privacy, agility and quantum protection.
+- [Security for new services](https://telcodex.io/security-for-new-services.html): Security study reports for AI/ML data collection, AI/ML enablement, multipath transport, wireless backhaul nodes and NR femto, with key issues summarised.
+
+## Charging
+
+- [Charging architecture](https://telcodex.io/charging-architecture.html): The common charging architecture: offline, online and converged modes, the charging function in the service-based core and the charging data record framework.
+- [5G converged charging](https://telcodex.io/5g-converged-charging.html): Converged charging in the 5G system: the data connectivity and connection and mobility domains, slice charging and the Nchf charging service.
+- [IMS and API charging](https://telcodex.io/ims-and-api-charging.html): Charging for IMS sessions and for exposure function northbound APIs, plus a short study on charging for the common API framework, explained for orientation.
+- [Charging for new services](https://telcodex.io/charging-for-new-services.html): Three Release 20 charging studies: integrated sensing and communication, satellite access phase 4 and roaming charging reliability, with their findings.
+
+## Satellite & NTN
+
+- [Non-terrestrial networks (NTN)](https://telcodex.io/ntn-3gpp.html): Satellite access in the supplied 3GPP set: payload styles, radio rules, service scenarios, GNSS-free operation and voice studies, with study status flagged.
+- [TN-NTN integration](https://telcodex.io/tn-ntn-integration.html): How ground and satellite access can act as one system: reselection, handover and multi-orbit continuity as covered by tests and studies, and what 6G asks.
+- [NTN radio requirements](https://telcodex.io/ntn-radio-requirements.html): A map of the NR and LTE satellite radio specifications: bands, device and satellite access node requirements, LTE IoT bands and coexistence studies.
+- [GNSS-resilient NTN operation](https://telcodex.io/gnss-resilient-ntn.html): What happens to satellite access when a device cannot use navigation positioning: the Release 20 study, its impact analysis and solution families.
+- [Satellite service scenarios](https://telcodex.io/satellite-service-scenarios.html): The phase 4 satellite study explained by theme: voice over geostationary access, resilient notification, public safety, multi-orbit access and relays.
+- [Voice, security and charging over satellite](https://telcodex.io/satellite-voice-security-charging.html): Studies for narrowband satellite devices: IMS voice over geostationary access, an ultra-low bit rate codec and NAS security with store-and-forward satellites.
+
+## Sensing & Positioning
+
+- [Integrated sensing and communication (ISAC)](https://telcodex.io/isac.html): Integrated sensing and communication in the supplied 3GPP set: stage 1 requirements, the sensing function, studies and security, with status labelled.
+- [ISAC explained](https://telcodex.io/isac-explained.html): A short, plain-language guide to sensing with mobile radio: monostatic, bistatic and multistatic modes, the sensing function and what Release 20 covers.
+- [ISAC service requirements](https://telcodex.io/isac-service-requirements.html): The stage 1 sensing requirements: terms, exposure, security, charging, KPIs, seven service categories and the 6G additions in the Release 21 text.
+- [ISAC architecture](https://telcodex.io/isac-architecture.html): The stage 2 sensing architecture: sensing function, gNB sensing entities, authorisation, exposure and procedures, plus studies on verticals.
+- [Security, privacy and charging for sensing](https://telcodex.io/isac-security-privacy-charging.html): The Release 20 security and charging studies for sensing: five key issues, authorisation solutions, privacy measures and five charging use cases explained.
+- [Positioning and location](https://telcodex.io/positioning-and-location.html): User plane location protocols, sidelink positioning key management and the mission-critical location protocol, with the 6G positioning study targets noted.
+
+## IoT & Ambient IoT
+
+- [Ambient IoT](https://telcodex.io/ambient-iot.html): Ambient IoT in the supplied set: devices without a regular battery, readers, inventory and command services, and the architecture, radio and security work.
+- [AIoT architecture](https://telcodex.io/aiot-architecture.html): How the 5G system supports ambient IoT: the AIoT function, readers, inventory and command, the enablement layer and phase 2 architecture studies.
+- [AIoT radio study](https://telcodex.io/aiot-radio-study.html): The RAN study for ambient IoT: device classes, reader-to-device and return links, availability, protocols, coexistence, RF and outdoor operation.
+- [AIoT security and data](https://telcodex.io/aiot-security-and-data.html): Security for ambient IoT phase 2: five key issues and 24 solutions, plus how device profiles and authorisation data are stored in the data repository.
+- [Small data and personal IoT](https://telcodex.io/small-data-and-personal-iot.html): Messaging for massive IoT, non-IP data delivery and personal IoT networks: the servers, gateways, elements and procedures in the supplied set.
+
+## IMS, Voice & Messaging
+
+- [IMS, voice and messaging](https://telcodex.io/ims-voice-messaging.html): IMS in plain words: how voice, video and messages ride on 4G and 5G, what the Release 21 requirements add and where the detail pages are in this section.
+- [IMS architecture and security](https://telcodex.io/ims-architecture-and-security.html): IMS functions and roles, naming, registration, emergency sessions, subscriber database interfaces, interconnection and signalling and media security.
+- [IMS restoration](https://telcodex.io/ims-restoration.html): How IMS recovers from failures of serving functions, proxies, application servers and policy functions, and a study on stopping registration storms.
+- [MMTel and media handling](https://telcodex.io/mmtel-and-media-handling.html): The IMS telephony service and its supplementary services, client media handling, the data channel enabler and two real-time communication studies.
+- [SMS and messaging](https://telcodex.io/sms-and-messaging.html): Short messages over the service-based core, character coding, IMS messaging and USSD over IMS, plus a study on messages to emergency centres.
+
+## Verticals & Public Safety
+
+- [Verticals and public safety](https://telcodex.io/verticals.html): How vertical services stack on the 3GPP system: common enablers, mission-critical services, vehicles, proximity, drones and what the 6G study keeps.
+- [Mission-critical services](https://telcodex.io/mission-critical-services.html): Mission-critical push-to-talk, video and data: requirements, the common architecture, radio-system interworking, 5G use, security and a recording study.
+- [V2X services](https://telcodex.io/v2x-services.html): Vehicle communication over direct and network paths: the 5G architecture for V2X, quality handling and the V2X application enabler layer, explained.
+- [Proximity services and relays](https://telcodex.io/prose-and-relays.html): 5G proximity services: direct discovery, direct communication, relays towards the network or between devices, device policy, core services and security.
+- [UAS and drones](https://telcodex.io/uas-and-drones.html): How 3GPP supports drones: the UAS application enabler, control link handling, monitoring and safety support and the supplier authorisation service.
+- [SEAL and application enablement](https://telcodex.io/seal-and-application-enablement.html): The common enabler layer for vertical applications: SEAL services, data delivery, spatial anchors and maps, and the usage guidance studies explained.
+
+## Media, XR & Codecs
+
+- [Media, XR and codecs](https://telcodex.io/media-and-xr.html): The media landscape in the supplied set: streaming, real-time communication, XR enablers, video coding, avatars and the 6G immersive requirement.
+- [5G media streaming](https://telcodex.io/5g-media-streaming.html): The 5GMS architecture, its provisioning, reporting and network cooperation features, the Release 20 extension study and multicast adaptive streaming.
+- [Real-time communication](https://telcodex.io/real-time-communication.html): The 5G real-time media architecture explained: endpoints, functions, generalised media delivery with streaming, reporting, policies and the edge extension.
+- [XR and immersive media](https://telcodex.io/xr-and-immersive-media.html): XR traffic, the XR application enabler study, video coding tool scenarios and the immersive communication requirement in the 6G studies, with status.
+- [Avatars and codecs](https://telcodex.io/avatars-and-codecs.html): The avatar representation study and the study of common programming interfaces for speech and audio codecs, with pointers to other codec topics.
+
+## Reference
+
+- [Glossary](https://telcodex.io/glossary.html): Plain-language definitions of 6G and 3GPP terms and abbreviations used across telcodex.io, such as IMT-2030, ISAC, NTN, AMF and NWDAF.
+- [Spec number lookup](https://telcodex.io/spec-lookup.html): Look up a 3GPP specification number and find the telcodex.io page that explains it, with release and specification type shown where known.
+- [A-Z index](https://telcodex.io/a-z-index.html): Alphabetical index of 6G terms, topics and 3GPP specification numbers, each pointing to the telcodex.io page that explains it in plain language.
+- [Browse by topic](https://telcodex.io/topics.html): Every page on telcodex.io grouped by topic in learning-path order, with a one-line summary of each page, from 6G foundations to specialised features.
+- [What's new](https://telcodex.io/whats-new.html): Recently added and recently updated pages on telcodex.io about 6G standardization in 3GPP, listed newest first so you can follow new coverage.
+- [Site map](https://telcodex.io/site-map.html): A plain list of every page on telcodex.io about 6G standardization in 3GPP, in learning-path order, from foundations to specialised features.
+- [Explainers](https://telcodex.io/articles.html): Plain-language explainers on 6G topics, built from public 3GPP material and listed in learning-path order, each with its status labelled honestly.
+
+## Optional
+
+- [About telcodex.io](https://telcodex.io/about.html): What telcodex.io is, who it is for, how its content is sourced from public 3GPP material, how status is flagged, and how to get in touch with us.
+- [Editorial policy and disclaimer](https://telcodex.io/editorial-policy.html): How telcodex.io chooses, paraphrases and checks 3GPP-based content, how status is flagged, and the trademark and independence notice.
+- [Contact](https://telcodex.io/contact.html): Contact telcodex.io with questions, corrections or feedback about 6G standardization content, by email at contact@telcodex.io or through the contact form.
+- [Sitemap](https://telcodex.io/sitemap.xml): XML sitemap of every indexable page with last-modified dates.
+- [Full page summaries](https://telcodex.io/llms-full.txt): every page with its status, update date and section headings.

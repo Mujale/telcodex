@@ -1,16 +1,18 @@
 # 6G timeline
 
+**Short answer:** 3GPP is handling 6G in two release steps. Release 20 holds the study phase, with the 6G radio study (TR 38.914) and the 6G use case and service requirements study (TR 22.870). Release 21 is where the first normative 6G specifications are planned, and several Release 21 stage 1 texts already carry a 21.0.0 stamp. The 3GPP documents behind this site give no confirmed freeze date and no launch date for 6G.
+
 People often ask when 6G arrives. The honest answer from the supplied 3GPP documents is narrower than most timelines on the web: they show which study documents exist, when each was stamped, and how the release system works, but they do not give a launch date. This page lays out exactly what the documents show and what they leave out.
 
 > **Status:** Study level. Dates below come from version stamps and change histories inside the documents. Nothing here is a schedule for commercial availability, and the sources do not confirm any freeze date for a 6G release.
 
-## What the documents stamp
+## When did the 3GPP 6G studies start, and what is approved?
 
 The radio study, [TR](glossary.html#g-tr-ts) 38.914, started life as a skeleton at the RAN plenary in June 2025. Contributions were folded in over the following meetings, version 1.0.0 was approved in June 2026 and published as 20.0.0, and an editorial update produced 20.1.0 after the September 2026 plenary. The use case study, TR 22.870, carries a Release 20 stamp at version 20.0.0 dated March 2026. Several [stage 1](glossary.html#g-stage-1-2-3) service specifications, namely the ones on service accessibility, service principles, public warnings, sensing and a few others, are stamped version 21.0.0 in September 2026, which marks them as Release 21 texts.
 
 ![Four milestones from June 2025 to September 2026 for the radio and service studies.](images/timeline-study-milestones.svg "Study milestones as stamped in the documents")
 
-## Version stamps in context
+## What do Release 20 and Release 21 mean for 6G?
 
 The version number is the quickest way to place a document on the release map. A leading 20 means [Release](glossary.html#g-release-rel-nn) 20, a leading 21 means Release 21. The working-methods report, TR 21.900, is itself stamped 20.0.0 in December 2025. Read together, the stamps show that Release 20 hosted the study phase for 6G and that Release 21 service text already refers to a 6G RAN as one of the access types.
 
@@ -18,11 +20,11 @@ The version number is the quickest way to place a document on the release map. A
 
 For how versions and releases are built, read [3GPP releases and specifications](3gpp-releases-and-specs.html). For who writes which document, see [standardization work](standardization.html).
 
-## Freeze and closure, defined
+## What does a release freeze mean?
 
 The working-methods report defines the words used when talking about schedules. A specification under change control is either not yet frozen or frozen. Frozen means only essential corrections are accepted. Closed means no change at all. These words describe the state of a document, and they are used for every release. The supplied set does not state a freeze date for a 6G release, so any date quoted elsewhere cannot be confirmed from it.
 
-## What this set does not tell us
+## What is still unknown about the 6G timeline?
 
 - A date when 6G specifications are finished or when networks launch.
 - Which release will carry the first complete 6G system specification. Release 21 stage 1 texts exist, but stage 2 and stage 3 material for a 6G system is not in the set.

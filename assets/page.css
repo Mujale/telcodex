@@ -93,7 +93,7 @@ main{min-width:0;padding:clamp(20px,2.5vw,32px) clamp(18px,2.5vw,36px);}
 aside{padding:clamp(22px,3vw,40px) var(--pad);}
 @media (max-width:1023px){aside{border-top:1px solid var(--line);}}
 .side-card{position:sticky;top:72px;}
-.side-card h4{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--ink-faint);margin-bottom:12px;}
+.side-card h4,.side-card .side-h{font-weight:700;line-height:1.2;font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--ink-faint);margin-bottom:12px;}
 .toc a{display:block;font-size:13.5px;color:var(--ink-soft);padding:6px 0 6px 12px;border-left:2px solid var(--line);}
 .toc a:hover{color:var(--brand);border-left-color:var(--brand);text-decoration:none;}
 
@@ -286,7 +286,7 @@ details.dd li a[aria-current="page"]{color:var(--brand);background:var(--accent-
 .nav-m summary::-webkit-details-marker{display:none;}
 .nav-m summary::before{content:"\2630  ";}
 .nav-m-body{max-height:70vh;overflow:auto;padding:4px 0 14px;border-top:1px solid var(--line);}
-.nm-stage h2{font-size:11.5px;text-transform:uppercase;letter-spacing:1px;color:var(--ink-faint);margin:12px 0 4px;}
+.nm-stage h2,.nm-stage .nm-h{font-weight:700;line-height:1.2;font-size:11.5px;text-transform:uppercase;letter-spacing:1px;color:var(--ink-faint);margin:12px 0 4px;}
 .nm-stage ul{list-style:none;}
 .nm-stage a{display:block;padding:9px 6px;font-size:14.5px;font-weight:600;color:var(--ink-soft);text-decoration:none;}
 .nm-stage a[aria-current="page"]{color:var(--brand);}
@@ -319,6 +319,10 @@ details.dd li a[aria-current="page"]{color:var(--brand);background:var(--accent-
 .pb-links a{font-weight:600;}
 .blk{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:var(--ink-faint);margin:0 0 12px;font-weight:700;}
 .nextsteps,.related,.hublist{max-width:none;margin:28px 0 0;border-top:1px solid var(--line);padding-top:18px;}
+.faq{margin:28px 0 0;border-top:1px solid var(--line);padding-top:18px;font-size:15.5px;}
+.faq h2{font-size:21px;font-weight:800;margin:0 0 10px;color:var(--ink);}
+.faq h3{font-size:16.5px;font-weight:700;margin:16px 0 6px;color:var(--ink);}
+.faq p{margin:0 0 10px;color:var(--ink-soft);}
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;}
 .nextsteps .cards a,.hublist .cards a{display:block;border:1px solid var(--line);border-radius:10px;padding:13px 16px;text-decoration:none;transition:border-color .15s,transform .15s;}
 .nextsteps .cards a:hover,.hublist .cards a:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none;}

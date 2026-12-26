@@ -33,7 +33,8 @@ CASE_SENSITIVE_ONLY = {"LG", "Apple", "Orange", "Intel", "Meta Platforms", "Shar
 ALLOW = re.compile(r"Google (AdSense|Funding Choices|Analytics|Tag Manager|Search|Fonts|Consent Mode|Ads)", re.I)
 AD_DISCLOSURE = {"privacypolicy.md", "cookiepolicy.md", "termsandconditions.md"}
 SKIP_DIRS = {"tools", ".agents", ".kiro", ".git", "node_modules", "__pycache__"}
-SKIP_FILES = {"ad_supported_website_policies.md", "prompts.txt", "backlog.xlsx", "ads.txt", "netlify.toml"}
+SKIP_FILES = {"ad_supported_website_policies.md", "prompts.txt", "backlog.xlsx", "ads.txt", "netlify.toml",
+              "robots.txt"}  # robots.txt must name vendor crawler tokens (Google-Extended etc.)
 EXTS = (".html", ".md", ".svg", ".json", ".xml", ".js", ".css", ".txt", ".toml", ".webmanifest")
 RASTER_OK = re.compile(r"(logo|og-|og_|favicon|apple-touch|icon)", re.I)
 

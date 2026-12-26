@@ -18,6 +18,13 @@ SITE = {
     "base": "https://telcodex.io",
     "adsense_client": "ca-pub-1740697015974190",
     "email": "contact@telcodex.io",
+    # SEO / structured data
+    "og_image": "/images/og-image.png",
+    "og_image_alt": "telcodex.io - The 6G Standards & Architecture Codex",
+    "logo": "/images/telcodex-logo-512.png",
+    "same_as": ["https://github.com/Mujale/telcodex"],
+    "home_title": "6G Standards in 3GPP: Timeline & Architecture",
+    "home_desc": "Plain-language guide to 6G in 3GPP: Release 20 study, Release 21 timeline, architecture, RAN, core, AI and management, with a glossary and spec lookup.",
 }
 
 # id, nav name, path position, hub slug, blurb
@@ -102,4 +109,4 @@ def load_pages():
     for mod in ("batch1", "batch2", "batch3", "refpages"):
         m = importlib.import_module("manifest." + mod)
         pages.extend(m.PAGES)
-    return pages
+    return importlib.import_module("manifest.seo").apply(pages)

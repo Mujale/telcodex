@@ -32,6 +32,26 @@ TOPICS = [
 TOPIC_BY_KEY = {t[0]: t for t in TOPICS}
 
 
+FIG_COUNT = [0]
+_DIMS = {}
+
+
+def svg_dims(src):
+    """' width="W" height="H"' from a local SVG's viewBox (prevents layout shift), else ''."""
+    if src in _DIMS:
+        return _DIMS[src]
+    out = ""
+    p = os.path.join(ROOT, src)
+    if src.endswith(".svg") and os.path.exists(p):
+        with open(p, "r", encoding="utf-8") as f:
+            head = f.read(2000)
+        m = re.search(r'viewBox="\s*[-\d.]+[\s,]+[-\d.]+[\s,]+([\d.]+)[\s,]+([\d.]+)', head)
+        if m:
+            out = f' width="{int(float(m.group(1)))}" height="{int(float(m.group(2)))}"'
+    _DIMS[src] = out
+    return out
+
+
 # ---------------- Markdown renderer (mirrors assets/page.js) ----------------
 def esc(s):
     return s.replace("&", "&amp;").replace("<", "&lt;").replace(">", "&gt;")
@@ -154,8 +174,10 @@ def md_to_html(md):
         fg = FIG_RE.match(line)
         if fg:
             cap = f"<figcaption>{esc(fg.group(3))}</figcaption>" if fg.group(3) else ""
-            out.append(f'<figure class="fig"><img alt="{attr_esc(fg.group(1))}" src="{esc(fg.group(2))}" '
-                       f'loading="lazy" decoding="async" />{cap}</figure>')
+            FIG_COUNT[0] += 1
+            load = "eager" if FIG_COUNT[0] == 1 else "lazy"
+            out.append(f'<figure class="fig"><img alt="{attr_esc(fg.group(1))}" src="{esc(fg.group(2))}"'
+                       f'{svg_dims(fg.group(2))} loading="{load}" decoding="async" />{cap}</figure>')
             i += 1
             continue
         buf = [line]
@@ -234,6 +256,7 @@ def process(path):
         md = f.read()
 
     USED_GLOSS_IDS.clear()
+    FIG_COUNT[0] = 0
     doc_html = md_to_html(md)
     doc_html, toc_html = build_toc(doc_html)
     if key and key in TOPIC_BY_KEY:

@@ -1,5 +1,7 @@
 # Network architecture
 
+**Short answer:** No normative 6G system architecture exists yet in the 3GPP material behind this site. The normative baseline is the 5G system architecture and procedures (TS 23.501 and TS 23.502), and the 6G studies (TR 22.870 and TR 38.914) list architecture requirements such as simplification, interworking with 5G and 4G, and AI and data services. Those requirements are under study, not a design.
+
 The supplied 3GPP material contains no 6G network architecture specification. What it does contain is the complete 5G system architecture that 6G starts from, the procedures that run on it, the 4G system it interworks with, and a list of architecture-related requirements from two 6G studies. This section walks through those four layers of evidence so you can tell what is defined from what is wished for.
 
 > **Status:** Mixed. The 5G architecture and procedures (TS 23.501, TS 23.502) are normative baseline Release 20 texts. The 6G architecture content is limited to study requirements. Where a page says "the study lists" a feature, it is a requirement, not a design.
@@ -21,7 +23,7 @@ A helpful mental model has five layers. At the top, applications and third parti
 - [EPC and 4G baseline](epc-4g-baseline.html) explains the legacy system 5G and 6G must work with.
 - [Restoration and resilience](restoration-and-resilience.html) covers failure detection and recovery.
 
-## Why start with 5G
+## Why does 6G architecture start from 5G?
 
 The service study assumes 6G keeps existing 5G services and wants mobility between the 6G and 5G cores, so reading the 5G baseline is part of reading 6G. It also makes it easier to see which 6G requirements are really new, for instance a network federation concept, an AI agent that receives intents, or a hosting environment for computing services. These ideas continue on the [core](core.html), [AI](ai-and-analytics.html) and [management](management.html) pages.
 

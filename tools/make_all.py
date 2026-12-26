@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run the whole generation chain in the right order.
 
-    python tools/make_all.py            diagrams -> site -> build -> check_links -> check_originality
+    python tools/make_all.py            diagrams -> site -> build -> check_links -> check_originality -> seo_check
     python tools/make_all.py --quick    diagrams -> site -> build (-> check_links if present)
 
 Steps whose script does not exist yet (check_links.py, check_originality.py) are skipped with a note.
@@ -29,7 +29,8 @@ def main():
     steps = [("diagrams.py", []), ("site.py", []), ("build.py", []),
              ("check_links.py", [] if quick else ["--strict"])]
     if not quick:
-        steps += [("link_check.py", []), ("originality_check.py", []), ("company_check.py", [])]
+        steps += [("link_check.py", []), ("originality_check.py", []), ("company_check.py", []),
+                  ("seo_check.py", [])]
     for script, args in steps:
         if not run(script, *args):
             print(f"\nFAILED at {script}")

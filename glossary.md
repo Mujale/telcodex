@@ -1,12 +1,15 @@
 # 6G & 3GPP Glossary
 
+**Short answer:** This glossary defines the 6G and 3GPP terms used on telcodex.io in one or two plain sentences each, from releases and study items to core network functions such as the AMF and NWDAF. Each term has its own link anchor, so you can point straight at a definition.
+
 A plain-language reference to the terms and abbreviations used across this site. Where a term
 maps to a 3GPP specification or concept, it is noted. Terms are grouped for easier scanning.
 
 ## Releases and bodies
 
+- **6G** — The mobile generation after 5G that 3GPP is studying in Release 20, with first normative specifications planned for Release 21; 3GPP aligns it with ITU-R IMT-2030.
 - **3GPP** — The partnership of regional standards bodies that develops mobile specifications. It produces Technical Reports and Technical Specifications, not legally binding standards on their own.
-- **Release (Rel-NN)** — A numbered bundle of features frozen together. Release 20 is the 6G study phase; Release 21 is planned to carry the first 6G specifications.
+- **Release (Rel-NN)** — A numbered set of 3GPP specifications that is frozen together. Release 20 holds the 6G study phase; Release 21 is planned to carry the first normative 6G specifications.
 - **Study Item / Work Item** — A study item explores feasibility and produces a Technical Report (TR); a work item produces normative Technical Specifications (TS).
 - **TR / TS** — Technical Report (study output) / Technical Specification (normative output).
 - **Stage 1 / 2 / 3** — Service requirements (Stage 1), system architecture (Stage 2), and detailed protocols (Stage 3).
@@ -26,7 +29,7 @@ maps to a 3GPP specification or concept, it is noted. Terms are grouped for easi
 ## Access network (RAN)
 
 - **RAN** — Radio Access Network: the base stations and radio link to devices.
-- **gNB** — The 5G/6G base station.
+- **gNB** — The 5G NR base station, which connects devices over the radio interface and links to the core over NG.
 - **CU / DU** — Central Unit and Distributed Unit: the functional split of the gNB. The CU hosts higher layers; the DU hosts lower layers.
 - **CU-CP / CU-UP** — The control-plane and user-plane parts of the Central Unit.
 - **F1 / E1** — Interfaces between the DU and CU (F1) and between the CU control and user planes (E1).
@@ -35,7 +38,7 @@ maps to a 3GPP specification or concept, it is noted. Terms are grouped for easi
 
 ## Core network
 
-- **5GC / Core** — The 5G Core network; the 6G core is its planned successor.
+- **5GC / Core** — The 5G Core network, the service-based core specified in TS 23.501; a 6G core is under study as its successor, with no design specified yet.
 - **SBA** — Service-Based Architecture: the design where network functions expose services over common interfaces.
 - **NF** — Network Function: a modular piece of core functionality.
 - **AMF** — Access and Mobility Management Function: handles registration, authentication anchoring, and mobility.
@@ -44,14 +47,14 @@ maps to a 3GPP specification or concept, it is noted. Terms are grouped for easi
 - **PCF** — Policy Control Function: sets session, access, and device policies.
 - **NEF** — Network Exposure Function: the secure gateway to outside applications.
 - **UDM / UDR** — Unified Data Management / Repository: subscriber data and the store behind it.
-- **NWDAF** — Network Data Analytics Function: the core's AI/ML analytics engine.
+- **NWDAF** — Network Data Analytics Function: the 5G core function that collects network data and provides analytics, including ML-based analytics, to other functions.
 - **NRF** — Network Repository Function: how functions discover each other.
 
 ## 6G concepts and features
 
 - **AI-native** — Designing AI/ML into the network from the start, not adding it afterward.
-- **ISAC** — Integrated Sensing and Communication: using the network to sense the environment as well as carry traffic.
-- **SenF** — Sensing Function: the new core function introduced for ISAC (control part SenF-C, processing part SenF-P).
+- **ISAC** — Integrated Sensing and Communication: using the mobile network's radio signals to sense objects and the environment as well as to carry traffic.
+- **SenF** — Sensing Function: the 5G core network function for sensing defined in TS 23.137 (Release 20, normative), which may be split into a control part (SenF-C) and a processing part (SenF-P).
 - **Ambient IoT** — Battery-free devices powered by harvested energy.
 - **Network Digital Twin (NDT)** — A live software replica of the network used to simulate changes safely.
 - **NTN** — Non-Terrestrial Network: satellite and high-altitude access integrated with the ground network.
@@ -61,8 +64,8 @@ maps to a 3GPP specification or concept, it is noted. Terms are grouped for easi
 ## Performance terms
 
 - **KPI** — Key Performance Indicator: a measurable target such as latency or accuracy.
-- **Latency** — The delay between sending and receiving; 6G targets sub-millisecond for some services.
-- **Tbps** — Terabits per second; a 6G peak-rate ambition.
+- **Latency** — The delay between sending and receiving data; the 6G studies list latency targets per scenario (see KPIs and targets).
+- **Tbps** — Terabits per second; a unit used when 6G peak-rate ambitions are discussed, not a confirmed 3GPP requirement.
 - **Positioning accuracy** — How precisely the network can locate a device or object.
 - **Energy efficiency** — Performance delivered per unit of energy; a first-class 6G design goal.
 

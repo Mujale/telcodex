@@ -1,10 +1,12 @@
 # Standardization work
 
+**Short answer:** 6G standardization in 3GPP runs as studies first and specifications second. The Release 20 studies (normative status: none, they are technical reports) collect use cases, requirements and radio scenarios; the normative 6G specifications are planned for Release 21. The work is split across the 3GPP Technical Specification Groups: SA for services and system architecture, RAN for radio, and CT for core network protocols and terminals.
+
 6G standardization is not one project. It is a set of studies and work items spread across several 3GPP groups, each looking at one layer of the system. This page explains who studies what, how a study becomes a specification, and where the supplied documents show the split between Release 20 and Release 21 work.
 
 > **Status:** Explainer drawn from the working-methods report and the 6G study documents. Group responsibilities are inferred from the document headers and the specification series; the sources do not include a full organisation chart.
 
-## Who studies what
+## Which 3GPP groups work on 6G?
 
 The radio group ([TSG](glossary.html#g-tsg) RAN) wrote the study on 6G radio scenarios and requirements, TR 38.914, and maintains the NR and LTE radio specifications that 6G builds on. The services group (TSG SA) is split into working groups. SA1 writes service requirements, including TR 22.870 on 6G use cases and the Release 21 stage 1 texts. SA2 owns system architecture and procedures such as TS 23.501 and TS 23.502. SA3 handles security and privacy studies, SA5 handles management, charging and energy-efficiency work, and TSG CT holds the core network protocols.
 
@@ -12,13 +14,13 @@ The radio group ([TSG](glossary.html#g-tsg) RAN) wrote the study on 6G radio sce
 
 This split is why the site has separate sections: [architecture](architecture.html) for SA2 material, [radio access](ran.html) for RAN, [management](management.html) and [security](security.html) for SA5 and SA3.
 
-## From study to specification
+## How does a 3GPP study become a specification?
 
 A study item explores feasibility and ends in a technical report ([TR](glossary.html#g-tr-ts)). If the outcome is promising, a work item defines the normative job. Change requests then edit the specification while it is under control. Over time the document becomes frozen, where only essential corrections are accepted, and finally closed. The [glossary](glossary.html#g-study-item-work-item) has short definitions, and [3GPP releases and specifications](3gpp-releases-and-specs.html) covers the version rules in detail.
 
 ![A chain of five steps from study item to closed specification. This is an original telcodex.io diagram titled From study to specification.](images/standardization-study-to-spec.svg "How a study becomes a specification")
 
-## Release 20 studies and Release 21 text
+## What is the difference between Release 20 and Release 21 for 6G?
 
 In the supplied set, Release 20 hosts the study phase. The radio study lists requirements and evaluation scenarios, and the service study consolidates roughly 470 potential requirements into a smaller set of consolidated ones. Release 21 shows up as stage 1 specifications that were stamped later and already mention 6G RAN as one of the access types they cover. The ISAC stage 1 specification, TS 22.137, is one of those Release 21 texts and is treated on the [sensing pages](isac.html).
 

@@ -168,6 +168,7 @@ class Site:
         self.chain_idx = {s: i for i, s in enumerate(self.chain)}
         self.words = {}
         self.headings = {}
+        self.h2 = {}
         for s, r in self.pages.items():
             self._scan_md(s, r)
         self._resolve_links()
@@ -188,6 +189,7 @@ class Site:
         if md_ok(r):
             text = read(os.path.join(ROOT, r["md"]))
             words = len(re.findall(r"[A-Za-z0-9][\w'.-]*", re.sub(r"[#>*`|\[\]()!_-]+", " ", text)))
+            self.h2[s] = [re.sub(r"[*`]", "", m.group(1)).strip() for m in re.finditer(r"^##\s+(.*)$", text, re.M)]
             for m in re.finditer(r"^(#{2,3})\s+(.*)$", text, re.M):
                 heads.append(re.sub(r"[*`]", "", m.group(2)).strip())
         self.words[s] = words
@@ -348,8 +350,8 @@ def topnav_html(site, cur_group, cur_slug, pre=""):
                 h = site.hub_of(g)
                 links.append(f'<li><a href="{href(h, pre)}" data-group="{g}"{cur(h)}>{esc(GROUP_BY_ID[g]["name"])}</a></li>')
         if links:
-            mobile.append(f'<div class="nm-stage"><h2>{letter}. {esc(name)}</h2><ul>{"".join(links)}</ul></div>')
-    mobile.append(f'<div class="nm-stage"><h2>Tools</h2><ul>{ref_items}</ul></div>')
+            mobile.append(f'<div class="nm-stage"><p class="nm-h">{letter}. {esc(name)}</p><ul>{"".join(links)}</ul></div>')
+    mobile.append(f'<div class="nm-stage"><p class="nm-h">Tools</p><ul>{ref_items}</ul></div>')
 
     return (
         f'<div class="topbar"><div class="inner"><nav aria-label="Utility"><a href="/">Home</a>'
@@ -381,15 +383,21 @@ def footer_html(pre=""):
 
 
 def head_html(*, title, desc, keywords="", slug="", canonical=None, og_type="article", noindex=False,
-              jsonld=None, pre=""):
+              jsonld=None, pre="", published=None, modified=None, full_title=None):
     canon = canonical or f"{BASE}/{slug}.html"
-    full_title = f"{title} | {SITE['name']}"
-    robots = "noindex, follow" if noindex else "index, follow"
+    full_title = full_title or f"{title} | {SITE['name']}"
+    robots = "noindex, follow" if noindex else "index, follow, max-image-preview:large"
     ld = ""
     if jsonld:
         ld = ('<script type="application/ld+json">\n' +
               json.dumps(jsonld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + "\n</script>\n")
     kw = f'<meta name="keywords" content="{esc(keywords)}" />\n' if keywords else ""
+    og_img = BASE + SITE["og_image"]
+    art = ""
+    if og_type == "article" and published:
+        art += f'<meta property="article:published_time" content="{published}" />\n'
+    if og_type == "article" and modified:
+        art += f'<meta property="article:modified_time" content="{modified}" />\n'
     return (
         '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8" />\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1.0" />\n'
@@ -397,17 +405,22 @@ def head_html(*, title, desc, keywords="", slug="", canonical=None, og_type="art
         f'<meta name="description" content="{esc(desc)}" />\n{kw}'
         f'<meta name="robots" content="{robots}" />\n'
         f'<link rel="canonical" href="{canon}" />\n'
+        f'<link rel="icon" href="{pre}favicon.ico" sizes="48x48" />\n'
         f'<link rel="icon" href="{pre}favicon.svg" type="image/svg+xml" />\n'
-        f'<link rel="apple-touch-icon" href="{pre}favicon.svg" />\n'
+        f'<link rel="apple-touch-icon" href="{pre}images/apple-touch-icon.png" />\n'
+        f'<link rel="alternate" type="text/plain" title="llms.txt" href="{BASE}/llms.txt" />\n'
         f'<meta property="og:type" content="{og_type}" />\n<meta property="og:site_name" content="{SITE["name"]}" />\n'
+        '<meta property="og:locale" content="en_US" />\n'
         f'<meta property="og:title" content="{esc(title)}" />\n<meta property="og:description" content="{esc(desc)}" />\n'
         f'<meta property="og:url" content="{canon}" />\n'
-        f'<meta property="og:image" content="{BASE}/images/og-image.svg" />\n'
-        '<meta property="og:image:type" content="image/svg+xml" />\n<meta property="og:image:width" content="1200" />\n'
+        f'<meta property="og:image" content="{og_img}" />\n'
+        '<meta property="og:image:type" content="image/png" />\n<meta property="og:image:width" content="1200" />\n'
         '<meta property="og:image:height" content="630" />\n'
+        f'<meta property="og:image:alt" content="{esc(SITE["og_image_alt"])}" />\n{art}'
         '<meta name="twitter:card" content="summary_large_image" />\n'
         f'<meta name="twitter:title" content="{esc(title)}" />\n<meta name="twitter:description" content="{esc(desc)}" />\n'
-        f'<meta name="twitter:image" content="{BASE}/images/og-image.svg" />\n'
+        f'<meta name="twitter:image" content="{og_img}" />\n'
+        f'<meta name="twitter:image:alt" content="{esc(SITE["og_image_alt"])}" />\n'
         f"{ld}"
         f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={CLIENT}" crossorigin="anonymous"></script>\n'
         "<!-- STEP 2: Google Funding Choices (CMP) snippet -- paste here -->\n"
@@ -490,7 +503,9 @@ def meta_bar(site, s):
     words = site.words.get(s, 0)
     if words:
         bits.append(f'<span class="mb-item">{max(2, math.ceil(words / 200))} min read</span>')
-    bits.append(f'<span class="mb-item">Updated {esc(fmt_month(r["updated"]))}</span>')
+    bits.append(f'<span class="mb-item">Updated <time datetime="{esc(r["updated"])}">{esc(fmt_day(r["updated"]))}</time></span>')
+    if r.get("added") and r["added"] != r["updated"]:
+        bits.append(f'<span class="mb-item">Published <time datetime="{esc(r["added"])}">{esc(fmt_day(r["added"]))}</time></span>')
     if s in site.chain_idx:
         bits.append(f'<span class="mb-item"><a href="{href("start-here")}">Step {site.chain_idx[s] + 1} of {len(site.chain)} in the learning path</a></span>')
     return f'<div class="meta-bar">{"".join(b for b in bits if b)}</div>'
@@ -548,7 +563,7 @@ def side_list_html(site, s):
     for x in site.group_pages(g["id"]):
         cur = ' aria-current="page" class="cur"' if x == s else ""
         items.append(f'<a href="{href(x)}"{cur}>{esc(site.title(x))}</a>')
-    return f'<div class="side-sec"><h4>In this section</h4><nav class="sidelist" aria-label="Section pages">{"".join(items)}</nav></div>'
+    return f'<div class="side-sec"><p class="side-h">In this section</p><nav class="sidelist" aria-label="Section pages">{"".join(items)}</nav></div>'
 
 
 AD_INLINE = '<div class="ad ad-inline" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>'
@@ -562,20 +577,103 @@ def wants_ads(site, s):
     return r["kind"] in ("hub", "explainer", "guide", "ref") and site.words.get(s, 0) >= 450
 
 
+ORG_ID = f"{BASE}/#org"
+SITE_ID = f"{BASE}/#website"
+
+
+def org_ref():
+    """Reference to the single Organization node, with name/logo inline as a fallback for parsers without @id."""
+    return {"@type": "Organization", "@id": ORG_ID, "name": SITE["name"], "url": BASE + "/",
+            "logo": {"@type": "ImageObject", "url": BASE + SITE["logo"], "width": 512, "height": 512}}
+
+
+def org_node():
+    n = org_ref()
+    n.update({"email": SITE["email"], "description": SITE["tagline"] +
+              ". An independent informational site explaining 6G standardization in 3GPP from public material.",
+              "sameAs": list(SITE.get("same_as", []))})
+    return n
+
+
+def website_node():
+    return {"@type": "WebSite", "@id": SITE_ID, "name": SITE["name"], "alternateName": f"{SITE['name']} - {SITE['tagline']}",
+            "url": BASE + "/", "description": SITE["home_desc"], "inLanguage": "en", "publisher": {"@id": ORG_ID},
+            "potentialAction": {"@type": "SearchAction",
+                                "target": {"@type": "EntryPoint", "urlTemplate": f"{BASE}/search.html?q={{search_term_string}}"},
+                                "query-input": "required name=search_term_string"}}
+
+
+GLOSS_RE = re.compile(r"^\s*[-*]\s+\*\*([^*]+)\*\*\s*[-:\u2013\u2014]+\s*(.+)$")
+
+
+def strip_md(t):
+    t = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", t)
+    t = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", t)
+    return re.sub(r"[*`_]", "", t).strip()
+
+
+def glossary_terms(path):
+    """[(term, definition, id)] from '- **TERM** - definition' lines; first use of an id only (mirrors build.py)."""
+    out, seen = [], set()
+    if not os.path.exists(path):
+        return out
+    for line in read(path).splitlines():
+        m = GLOSS_RE.match(line)
+        if not m:
+            continue
+        gid = "g-" + re.sub(r"[^a-z0-9]+", "-", m.group(1).lower()).strip("-")
+        if gid == "g-" or gid in seen:
+            continue
+        seen.add(gid)
+        out.append((m.group(1).strip(), strip_md(m.group(2)), gid))
+    return out
+
+
 def page_ld(site, s, crumbs):
     r = site.pages[s]
     url = f"{BASE}/{s}.html"
-    org = {"@type": "Organization", "name": SITE["name"], "url": BASE + "/"}
     g = []
     if r["kind"] in ("hub", "explainer", "guide", "ref"):
-        g.append({"@type": "Article", "headline": r["title"], "description": r["desc"], "inLanguage": "en",
-                  "datePublished": r["added"], "dateModified": r["updated"], "author": org, "publisher": org,
-                  "mainEntityOfPage": url})
+        art = {"@type": "TechArticle" if r["kind"] in ("hub", "explainer", "guide") else "Article",
+               "@id": url + "#article", "headline": r["title"], "description": r["desc"], "inLanguage": "en",
+               "url": url, "datePublished": r["added"], "dateModified": r["updated"],
+               "author": org_ref(), "publisher": org_ref(), "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+               "image": {"@type": "ImageObject", "url": BASE + SITE["og_image"], "width": 1200, "height": 630},
+               "isPartOf": {"@type": "WebSite", "@id": SITE_ID, "name": SITE["name"], "url": BASE + "/"},
+               "articleSection": GROUP_BY_ID[r["group"]]["name"]}
+        if r["terms"]:
+            art["about"] = [{"@type": "Thing", "name": t} for t in r["terms"][:8]]
+        if r["sources"]:
+            art["citation"] = [f"3GPP {x}" for x in r["sources"][:12]]
+        if site.words.get(s):
+            art["wordCount"] = site.words[s]
+        g.append(art)
     else:
-        g.append({"@type": "WebPage", "name": r["title"], "description": r["desc"], "url": url, "inLanguage": "en",
-                  "isPartOf": {"@type": "WebSite", "name": SITE["name"], "url": BASE + "/"}})
+        g.append({"@type": "WebPage", "@id": url, "name": r["title"], "description": r["desc"], "url": url, "inLanguage": "en",
+                  "isPartOf": {"@type": "WebSite", "@id": SITE_ID, "name": SITE["name"], "url": BASE + "/"},
+                  "publisher": org_ref()})
+    if s == "about":
+        g.append(org_node())
+    if s == "glossary" and md_ok(r):
+        terms = glossary_terms(os.path.join(ROOT, r["md"]))
+        if terms:
+            g.append({"@type": "DefinedTermSet", "@id": url + "#terms", "name": f"{SITE['name']} 6G and 3GPP glossary",
+                      "url": url, "hasDefinedTerm": [
+                          {"@type": "DefinedTerm", "name": t, "description": d, "url": f"{url}#{gid}",
+                           "inDefinedTermSet": url + "#terms"} for t, d, gid in terms]})
+    if r.get("faq"):
+        g.append({"@type": "FAQPage", "@id": url + "#faq", "mainEntity": [
+            {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in r["faq"]]})
     g.append(breadcrumb_ld(crumbs, s))
     return {"@context": "https://schema.org", "@graph": g}
+
+
+def faq_html(r):
+    """Visible FAQ block built from the same manifest list as the FAQPage JSON-LD."""
+    if not r.get("faq"):
+        return ""
+    items = "".join(f'<h3>{esc(q["q"])}</h3><p>{esc(q["a"])}</p>' for q in r["faq"])
+    return f'<section class="faq" id="faq" aria-label="Frequently asked questions"><h2>Frequently asked questions</h2>{items}</section>'
 
 
 def assemble(site, s, doc_inner, *, md=None, toc_html="", extra_after="", pre=""):
@@ -585,14 +683,15 @@ def assemble(site, s, doc_inner, *, md=None, toc_html="", extra_after="", pre=""
     ads = wants_ads(site, s)
     head = head_html(title=r["seo_title"], desc=r["desc"], keywords=r["keywords"] or ", ".join(r["terms"]),
                      slug=s, noindex=r["noindex"], jsonld=page_ld(site, s, crumbs),
-                     og_type="article" if r["kind"] in ("hub", "explainer", "guide", "ref") else "website", pre=pre)
+                     og_type="article" if r["kind"] in ("hub", "explainer", "guide", "ref") else "website", pre=pre,
+                     published=r["added"], modified=r["updated"])
     has_toc = bool(md) or bool(toc_html)
     toc_nav = f'<nav class="toc" id="toc">{toc_html}</nav>'
     toc_m = (f'<details class="toc-m"><summary>On this page</summary><nav class="toc" id="toc-m">{toc_html}</nav></details>'
              if has_toc else "")
     aside_parts = []
     if has_toc:
-        aside_parts.append(f'<div class="side-sec toc-sec"><h4>On this page</h4>{toc_nav}</div>')
+        aside_parts.append(f'<div class="side-sec toc-sec"><p class="side-h">On this page</p>{toc_nav}</div>')
     aside_parts.append(side_list_html(site, s))
     if ads:
         aside_parts.append(AD_RAIL)
@@ -608,7 +707,7 @@ def assemble(site, s, doc_inner, *, md=None, toc_html="", extra_after="", pre=""
         f'<div class="{layout_cls}">\n  <main id="main">\n    {crumbs_html(crumbs)}\n    {meta_bar(site, s)}\n'
         f'    {pathbox_html(site, s)}\n    {toc_m}\n'
         f'    <article class="doc" id="doc">{doc_inner}</article>\n'
-        f'    {extra_after}\n    {hub_list_html(site, s)}\n    {nextsteps_html(site, s)}\n    {pathnav_html(site, s)}\n'
+        f'    {extra_after}\n    {faq_html(r)}\n    {hub_list_html(site, s)}\n    {nextsteps_html(site, s)}\n    {pathnav_html(site, s)}\n'
         f'    {related_html(site, s)}\n    {AD_INLINE if ads else ""}\n  </main>\n  {aside}\n</div>\n\n'
         f'{footer_html(pre)}\n\n{CC_BLOCK}\n\n'
         f'<script>window.PAGE={json.dumps(page_cfg, separators=(",", ":"))};</script>\n'
@@ -984,17 +1083,82 @@ def write_sitemap(site):
         kind = r["kind"]
         pr = "0.9" if kind == "hub" else "0.8" if kind in ("explainer", "guide", "ref") else "0.5" if kind == "tool" else "0.4"
         rows.append((f"{BASE}/{s}.html", r["updated"], "weekly" if kind in ("hub", "tool") else "monthly", pr))
-    pol = max((os.path.getmtime(os.path.join(ROOT, f)) for f in ("privacypolicy.md", "cookiepolicy.md", "termsandconditions.md")
-               if os.path.exists(os.path.join(ROOT, f))), default=0)
-    pol_d = datetime.date.fromtimestamp(pol).isoformat() if pol else "2026-12-17"
-    for d in ("privacy", "cookie", "terms"):
-        rows.append((f"{BASE}/policy.html?doc={d}", pol_d, "yearly", "0.3"))
+    # policy.html is noindex (its ?doc= views render client-side), so it is not listed here.
     xml = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for loc, lm, cf, pr in rows:
         xml.append(f"  <url><loc>{esc(loc)}</loc><lastmod>{lm}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority></url>")
     xml.append("</urlset>")
     write("sitemap.xml", "\n".join(xml) + "\n")
     return len(rows)
+
+
+def first_sentence(t):
+    t = re.sub(r"\s+", " ", (t or "").strip())
+    m = re.match(r"^(.+?[.!?])(\s|$)", t)
+    return m.group(1) if m else t
+
+
+LLMS_INTRO = ("telcodex.io is an independent informational website that explains 6G standardization in 3GPP in plain "
+              "language. It covers the 6G timeline (Release 20 studies and the Release 21 normative work), use cases and "
+              "requirements, system architecture, the radio access network, the core network and exposure, AI/ML, "
+              "management and automation, energy, security, charging, satellite/NTN, sensing (ISAC), ambient IoT, IMS, "
+              "verticals and media.")
+LLMS_RULES = ("Content is written from public 3GPP material only (plus ITU-R where 3GPP references it) and is paraphrased; "
+              "it does not reproduce specification text. Every page labels its status: normative (in a published "
+              "specification), study (technical report, not binding), Stage 1 requirements, or planned/unconfirmed. "
+              "telcodex.io is not affiliated with or endorsed by 3GPP. When citing, link the page URL and check the "
+              "3GPP specification numbers listed on the page for the authoritative text.")
+
+
+def write_llms(site):
+    """llms.txt (curated index, llmstxt.org format) and llms-full.txt (per-page summaries). Deterministic output."""
+    ref_slugs = ("glossary", "spec-lookup", "a-z-index", "topics", "whats-new", "site-map", "articles")
+    sup_slugs = ("about", "editorial-policy", "contact")
+    idx = set(site.indexable())
+
+    def line(s):
+        return f"- [{site.title(s)}]({BASE}/{s}.html): {first_sentence(site.pages[s]['desc'])}"
+
+    groups = []
+    for g in GROUPS:
+        if g["id"] == "reference" or not site.group_live(g["id"]):
+            continue
+        members = [s for s in ([g["hub"]] + [x for x in site.group_pages(g["id"]) if x != g["hub"]])
+                   if s in idx and s in site.pages]
+        if members:
+            groups.append((g, members))
+
+    short = [f"# {SITE['name']}", "", f"> {SITE['tagline']}. {LLMS_INTRO}", "", LLMS_RULES, "",
+             f"Home: {BASE}/  ", f"Contact: {SITE['email']}", ""]
+    for g, members in groups:
+        short += [f"## {g['name']}", ""] + [line(s) for s in members] + [""]
+    short += ["## Reference", ""] + [line(s) for s in ref_slugs if s in idx] + [""]
+    short += ["## Optional", ""] + [line(s) for s in sup_slugs if s in idx]
+    short += [f"- [Sitemap]({BASE}/sitemap.xml): XML sitemap of every indexable page with last-modified dates.",
+              f"- [Full page summaries]({BASE}/llms-full.txt): every page with its status, update date and section headings.", ""]
+    write("llms.txt", "\n".join(short))
+
+    full = [f"# {SITE['name']} - full page index", "", f"> {SITE['tagline']}. {LLMS_INTRO}", "", LLMS_RULES, "",
+            "Each entry gives the page title, URL, section, status labels, last update and its main section headings. "
+            "Read the page itself for the explanation.", ""]
+    for g, members in groups + [({"name": "Reference"}, [s for s in ref_slugs if s in idx]),
+                                ({"name": "About the site"}, [s for s in sup_slugs if s in idx])]:
+        full += [f"## {g['name']}", ""]
+        for s in members:
+            r = site.pages[s]
+            chips = ", ".join(STATUS_CHIPS[c] for c in r["status"] if c in STATUS_CHIPS) or "not labelled"
+            heads = [h for h in site.h2.get(s, []) if h.lower() not in ("in short", "where to look in the specifications")]
+            full += [f"### {site.title(s)}", "", f"- URL: {BASE}/{s}.html", f"- Section: {GROUP_BY_ID[r['group']]['name']}",
+                     f"- Status: {chips}", f"- Updated: {r['updated']}", f"- Summary: {r['desc']}"]
+            if r["sources"]:
+                full.append(f"- 3GPP specifications covered: {', '.join(r['sources'][:15])}")
+            if heads:
+                full.append(f"- Main sections: {'; '.join(heads[:3])}")
+            if r.get("faq"):
+                full.append("- Questions answered: " + " ".join(q["q"] for q in r["faq"]))
+            full.append("")
+    write("llms-full.txt", "\n".join(full))
+    return len(short), len(full)
 
 
 def stamp(text, name, content):
@@ -1040,6 +1204,35 @@ def home_grid(site):
     return "\n".join(parts)
 
 
+def home_ld(site):
+    hubs = [g["hub"] for g in GROUPS if g["id"] not in ("reference",) and site.group_live(g["id"])]
+    page = {"@type": "WebPage", "@id": f"{BASE}/#webpage", "url": BASE + "/", "name": SITE["home_title"],
+            "description": SITE["home_desc"], "inLanguage": "en", "isPartOf": {"@id": SITE_ID},
+            "about": {"@type": "Thing", "name": "6G standardization in 3GPP"},
+            "primaryImageOfPage": {"@type": "ImageObject", "url": BASE + SITE["og_image"], "width": 1200, "height": 630},
+            "publisher": {"@id": ORG_ID}, "mainEntity": {"@id": f"{BASE}/#sections"}}
+    items = {"@type": "ItemList", "@id": f"{BASE}/#sections", "name": "6G learning path sections",
+             "itemListOrder": "https://schema.org/ItemListOrderAscending",
+             "itemListElement": [{"@type": "ListItem", "position": i, "name": site.title(h), "url": f"{BASE}/{h}.html"}
+                                 for i, h in enumerate(hubs, 1)]}
+    return {"@context": "https://schema.org", "@graph": [website_node(), org_node(), page, items]}
+
+
+HOME_HEAD_RE = re.compile(r'^<!DOCTYPE html>.*?(?=<link rel="stylesheet" href="assets/page.css" />)', re.S)
+
+
+def stamp_home_head(site, text):
+    """Regenerate the <head> meta/JSON-LD of the handwritten index.html (everything before the stylesheet link)."""
+    if not HOME_HEAD_RE.search(text):
+        return text, False
+    h = head_html(title=SITE["home_title"], desc=SITE["home_desc"],
+                  keywords="6G, 6G standards, 3GPP, Release 20, Release 21, IMT-2030, 6G architecture, 6G RAN, 6G core, ISAC, NTN",
+                  canonical=BASE + "/", og_type="website", jsonld=home_ld(site), full_title=SITE["home_title"] + " | " + SITE["name"])
+    h = h.split('<link rel="stylesheet" href="assets/page.css" />')[0]
+    h = h.replace('<meta name="robots"', f'<meta name="author" content="{SITE["name"]}" />\n<meta name="robots"', 1)
+    return HOME_HEAD_RE.sub(lambda m: h, text, count=1), True
+
+
 def stamp_handwritten(site):
     for fname, grp, slug in (("index.html", "", "home"),):
         p = os.path.join(ROOT, fname)
@@ -1047,6 +1240,8 @@ def stamp_handwritten(site):
             continue
         text = read(p)
         done = []
+        if fname == "index.html":
+            text, ok = stamp_home_head(site, text); done.append(ok)
         text, ok = stamp(text, "TOPNAV", topnav_html(site, grp, slug)); done.append(ok)
         text, ok = stamp(text, "FOOTER", footer_html()); done.append(ok)
         text, ok = stamp(text, "CC", CC_BLOCK); done.append(ok)
@@ -1074,6 +1269,8 @@ def main():
     stamp_handwritten(site)
     _p, cnt = search_index(site)
     urls = write_sitemap(site)
+    llms = write_llms(site)
+    print(f"  llms.txt      : {llms[0]} lines, llms-full.txt: {llms[1]} lines")
     print(f"\n  pages written : {n} (+404.html)")
     print(f"  chain length  : {len(site.chain)}")
     print(f"  search index  : {cnt} entries")

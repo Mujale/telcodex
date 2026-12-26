@@ -1,0 +1,51 @@
+# Netlify response headers (hand-maintained; moved here from netlify.toml).
+# No Content-Security-Policy: AdSense needs wide script and frame sources.
+
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()
+  X-Frame-Options: SAMEORIGIN
+  Strict-Transport-Security: max-age=31536000
+
+# Always revalidate pages and data so updates show immediately.
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/*.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/images/*
+  Cache-Control: public, max-age=604800
+
+# Markdown sources and the search index are fetched by page.js but must not be
+# indexed as duplicates of the HTML pages (noindex needs crawl access, so no Disallow).
+/*.md
+  X-Robots-Tag: noindex
+
+/content/*
+  X-Robots-Tag: noindex
+
+/articles/*
+  X-Robots-Tag: noindex
+
+/assets/search-index.json
+  X-Robots-Tag: noindex
+
+/search.html
+  X-Robots-Tag: noindex
+
+/policy.html
+  X-Robots-Tag: noindex
+
+/sub-thz-6g.html
+  X-Robots-Tag: noindex
+
+/llms.txt
+  Content-Type: text/plain; charset=utf-8
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8

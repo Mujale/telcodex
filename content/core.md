@@ -1,18 +1,20 @@
 # Core network and exposure
 
+**Short answer:** No 6G core design has been specified in the 3GPP material behind this site. The normative baseline is the 5G core (Release 20 texts), a service-based set of network functions such as the AMF, SMF, UPF, PCF, NEF and NWDAF. The 6G use case study lists requirements for a future core, including simplification, federation, AI and computing services and interworking with 5G and 4G, and those are study-level only.
+
 The core network is the part of the system that knows who a subscriber is, decides what that subscriber may do and carries data between the radio side and the outside world. This section covers the 5G core as it is specified today, because the 6G studies describe what they want to change in it rather than a new design. You will find the service catalogue, policy, slicing, edge, exposure and multicast pages here.
 
 > **Status:** Baseline normative content (5G core, Release 20 texts) plus study-level requirements. The supplied specification set contains no 6G core design. Where this section mentions 6G, it means requirements that the use case study lists, and each such statement is labelled as a study item.
 
 ![A strip showing the learning path stage that contains the core section. This is an original telcodex.io diagram.](images/path-core.svg "Where the core section sits in the learning path")
 
-## What "core" means in 3GPP
+## What does "core network" mean in 3GPP?
 
 In the 5G system the core is built as a set of cooperating network functions, each offering services to the others over a common request and response model. This is the [service-based architecture](glossary.html#g-sba). The overall design is in TS 23.501 and the flows between functions are in TS 23.502, both summarised in [5G system architecture](5g-system-architecture.html) and [5G procedures](5g-procedures.html). Functions such as the [AMF](glossary.html#g-amf), [SMF](glossary.html#g-smf) and [UPF](glossary.html#g-upf) handle access, sessions and user data, while the [NRF](glossary.html#g-nrf) lets functions find each other.
 
 ![A simplified picture of core functions sharing one service bus with exposure and policy on the sides. This is an original telcodex.io diagram.](images/core-sba-concept.svg "Core functions share a common service bus")
 
-## What the 6G studies say about the core
+## What do the 6G studies ask of the core network?
 
 The use case study (TR 22.870) lists network aspects that a future system should handle. Examples are simpler network operation, flexible routing of traffic, awareness of the service being carried, data collection, a network digital twin and access to services offered by a partner network. These are potential requirements, not a design. For a comparison with today's design, read [5G core versus 6G core](5g-core-vs-6g-core.html) and [6G architecture requirements](6g-architecture-requirements.html).
 

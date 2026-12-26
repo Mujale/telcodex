@@ -1,16 +1,18 @@
 # Radio access network
 
+**Short answer:** The 6G radio access network is under study in 3GPP. The Release 20 radio study TR 38.914 sets out scenarios, targets and requirements for the 6G radio (called 6GR), while waveform, numerology and channel coding are still open study items. The normative radio baseline today is the Release 20 NR and LTE specifications, which this section explains alongside the study.
+
 The radio access network is where 6G meets the air. This section combines two kinds of material: what the 6G radio study says the radio should achieve, and the Release 20 NR and LTE radio specifications that exist today and form the base. Seeing both makes it easy to tell what is a target and what is already specified.
 
 > **Status:** Mixed. TR 38.914 is a study and lists targets and requirements for the 6G radio (6GR). The NR and LTE specifications in this section are normative Release 20 baseline. The radio study lists decisions on waveform, numerology and channel coding as items to settle, so these are not stated here.
 
 ![Where the radio access section sits in the learning path. This is an original telcodex.io diagram titled Where this section fits in the learning path.](images/path-ran.svg "You are in stage B: the system")
 
-## What the radio study sets out
+## What does the 6G radio study set out?
 
 The radio study asks for a standalone radio with channel bandwidth of at least 200 MHz above 2 GHz and around 7 GHz, and a maximum aggregated bandwidth of at least 400 MHz. It wants the existing mid-band site grid reused at around 7 GHz with comparable coverage. It expects one common design that treats mobile broadband as the top priority, a harmonised terrestrial and non-terrestrial design, energy efficiency for both the network and the device, and support for AI for the network and the network for AI. The details are on [KPIs and targets](6g-kpis-and-targets.html) and [deployment scenarios](6g-deployment-scenarios.html).
 
-## What exists today
+## Which radio specifications are normative today?
 
 The supplied set also holds a large body of NR and LTE radio specifications: UE and base station radio requirements, radio resource management, mobility, integrated access and backhaul, repeaters and conformance testing. Those are 5G and 5G-Advanced texts, but they are the working baseline that any 6G radio refers to when it talks about migration, coexistence or testing.
 

@@ -2,25 +2,23 @@
 [build]
   publish = "."
 
-[[headers]]
-  for = "/*"
-  [headers.values]
-    X-Content-Type-Options = "nosniff"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "geolocation=(), microphone=(), camera=()"
+# Response headers live in the _headers file.
+# HTTPS is enforced by Netlify by default; no http -> https rule is needed here.
 
-# Always revalidate pages and data so updates show immediately.
-[[headers]]
-  for = "/*.html"
-  [headers.values]
-    Cache-Control = "public, max-age=0, must-revalidate"
+# www -> apex (only takes effect once www.telcodex.io is a domain alias in Netlify).
+[[redirects]]
+  from = "https://www.telcodex.io/*"
+  to = "https://telcodex.io/:splat"
+  status = 301
+  force = true
 
-[[headers]]
-  for = "/assets/*"
-  [headers.values]
-    Cache-Control = "public, max-age=0, must-revalidate"
+# "/index.html" -> "/" is deliberately not added here: a forced rule on the file that
+# serves "/" risks a redirect loop. The home canonical is "/" and Netlify Pretty URLs
+# normalises /index.html.
 
-[[headers]]
-  for = "/images/*"
-  [headers.values]
-    Cache-Control = "public, max-age=86400"
+# Retired page (the generated sub-thz-6g.html stub stays as a fallback).
+[[redirects]]
+  from = "/sub-thz-6g.html"
+  to = "/spectrum-bands-and-coexistence.html"
+  status = 301
+  force = true

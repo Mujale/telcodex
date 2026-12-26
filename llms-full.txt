@@ -1,0 +1,1099 @@
+# telcodex.io - full page index
+
+> The 6G Standards & Architecture Codex. telcodex.io is an independent informational website that explains 6G standardization in 3GPP in plain language. It covers the 6G timeline (Release 20 studies and the Release 21 normative work), use cases and requirements, system architecture, the radio access network, the core network and exposure, AI/ML, management and automation, energy, security, charging, satellite/NTN, sensing (ISAC), ambient IoT, IMS, verticals and media.
+
+Content is written from public 3GPP material only (plus ITU-R where 3GPP references it) and is paraphrased; it does not reproduce specification text. Every page labels its status: normative (in a published specification), study (technical report, not binding), Stage 1 requirements, or planned/unconfirmed. telcodex.io is not affiliated with or endorsed by 3GPP. When citing, link the page URL and check the 3GPP specification numbers listed on the page for the authoritative text.
+
+Each entry gives the page title, URL, section, status labels, last update and its main section headings. Read the page itself for the explanation.
+
+## Start here
+
+### Start here
+
+- URL: https://telcodex.io/start-here.html
+- Section: Start here
+- Status: Study report, 5G baseline
+- Updated: 2026-12-17
+- Summary: How telcodex.io is organised: a five-stage learning path through 6G in 3GPP, what the status labels mean and three routes for different amounts of time.
+- Main sections: How the path is built; Reading the status labels; Choose a route
+
+## 6G Foundations
+
+### 6G foundations
+
+- URL: https://telcodex.io/foundations.html
+- Section: 6G Foundations
+- Status: Study report, 6G study
+- Updated: 2026-12-17
+- Summary: Start of the 6G learning path: two anchor 3GPP studies, the usage scenarios, the targets, the timeline and the baseline service requirements.
+- 3GPP specifications covered: 38.914, 22.870
+- Main sections: Two studies carry the story; How to read the evidence; What this section does not claim
+
+### What is 6G?
+
+- URL: https://telcodex.io/what-is-6g.html
+- Section: 6G Foundations
+- Status: Study report, 6G study
+- Updated: 2026-12-26
+- Summary: A plain overview of 6G in 3GPP: the six usage scenarios, four design principles and the 6G radio naming, with honest limits on what the sources confirm.
+- Main sections: What are the 6G usage scenarios?; What are the 6G design principles?; Names you will see
+- Questions answered: What is 6G in 3GPP? What are the six 6G usage scenarios? Has the 6G radio design been decided?
+
+### 6G vs 5G
+
+- URL: https://telcodex.io/6g-vs-5g.html
+- Section: 6G Foundations
+- Status: Study report, 6G study, 5G baseline
+- Updated: 2026-12-26
+- Summary: How 6G compares with 5G in 3GPP: normative 5G versus the Release 20 6G studies, covering service framing, radio, core, AI and satellite, with status labelled.
+- 3GPP specifications covered: 22.261
+- Main sections: How is 6G different from 5G at a glance?; What did 5G set out to do?; What do the 6G studies add?
+- Questions answered: What is the main difference between 6G and 5G? Does 6G use a new waveform? Will 6G support 5G services?
+
+### 3GPP releases and specifications
+
+- URL: https://telcodex.io/3gpp-releases-and-specs.html
+- Section: 6G Foundations
+- Status: 5G baseline
+- Updated: 2026-12-17
+- Summary: How to read a 3GPP document: groups, reports versus specifications, the three-stage method, series numbers, versions, releases and freezing.
+- 3GPP specifications covered: 21.900
+- Main sections: Who produces the documents; Reports and specifications; The three-stage method
+
+### 6G timeline
+
+- URL: https://telcodex.io/6g-timeline.html
+- Section: 6G Foundations
+- Status: Study report, Partly unconfirmed
+- Updated: 2026-12-26
+- Summary: The 6G timeline as the supplied 3GPP documents show it: study milestones, version stamps and what freeze and closure mean, plus what is not confirmed.
+- 3GPP specifications covered: 21.900
+- Main sections: When did the 3GPP 6G studies start, and what is approved?; What do Release 20 and Release 21 mean for 6G?; What does a release freeze mean?
+- Questions answered: When will 3GPP finish the 6G standard? What is the difference between Release 20 and Release 21 for 6G? What does it mean when a 3GPP release is frozen?
+
+### Standardization work
+
+- URL: https://telcodex.io/standardization.html
+- Section: 6G Foundations
+- Status: Study report, 5G baseline
+- Updated: 2026-12-26
+- Summary: Who studies what for 6G in 3GPP: the radio and service groups, how a study becomes a specification and how Release 20 studies relate to Release 21 texts.
+- 3GPP specifications covered: 21.900
+- Main sections: Which 3GPP groups work on 6G?; How does a 3GPP study become a specification?; What is the difference between Release 20 and Release 21 for 6G?
+
+### 6G usage scenarios and use cases
+
+- URL: https://telcodex.io/6g-usage-scenarios.html
+- Section: 6G Foundations
+- Status: Study report, 6G study, Stage 1 requirements
+- Updated: 2026-12-17
+- Summary: The six 6G usage scenarios, use case counts per cluster, the new defined terms and how the service study consolidates roughly 470 requirements.
+- 3GPP specifications covered: 22.870
+- Main sections: Six scenarios, many use cases; New vocabulary; From use cases to consolidated requirements
+
+### 6G KPIs and targets
+
+- URL: https://telcodex.io/6g-kpis-and-targets.html
+- Section: 6G Foundations
+- Status: Study report, 6G study
+- Updated: 2026-12-17
+- Summary: Each 6G radio KPI in plain words with its study target: peak and user rates, latency, reliability, density, mobility, bandwidth, positioning and coverage.
+- 3GPP specifications covered: 38.914
+- Main sections: Speed and capacity; Delay and reliability; Density, mobility and bandwidth
+
+### 6G deployment scenarios
+
+- URL: https://telcodex.io/6g-deployment-scenarios.html
+- Section: 6G Foundations
+- Status: Study report, 6G study
+- Updated: 2026-12-17
+- Summary: The fourteen 6G evaluation scenarios in the radio study, from indoor hotspot to non-terrestrial, with frequency proxies and user speeds explained.
+- 3GPP specifications covered: 38.914
+- Main sections: The fourteen scenarios; What the scenarios describe; Frequency proxies
+
+### 6G features under study
+
+- URL: https://telcodex.io/features.html
+- Section: 6G Foundations
+- Status: Study report
+- Updated: 2026-12-17
+- Summary: A map of the feature areas in the 6G studies, with the page that explains each and a matrix showing what the supplied 3GPP sources contain for them.
+- 3GPP specifications covered: 22.870, 38.914
+- Main sections: Eight feature areas; How firm is each area?; What is not here
+
+### 6G migration and interworking
+
+- URL: https://telcodex.io/6g-migration-and-interworking.html
+- Section: 6G Foundations
+- Status: Study report, 6G study
+- Updated: 2026-12-17
+- Summary: How the 6G studies treat migration: standalone radio, mobility with NR and LTE, no 2G or 3G interworking and which legacy services carry over.
+- 3GPP specifications covered: 38.914, 22.870
+- Main sections: Radio-side starting points; Mobility between systems; Services that carry over
+
+### Service requirements baseline
+
+- URL: https://telcodex.io/service-requirements-baseline.html
+- Section: 6G Foundations
+- Status: Stage 1 requirements, Release 21 stamp, 5G baseline, Limited detail
+- Updated: 2026-12-17
+- Summary: The stage 1 texts 6G builds on: 5G service requirements, service principles, PLMN selection and roaming, and public warning, with release stamps.
+- 3GPP specifications covered: 22.261, 22.101, 22.011, 22.268
+- Main sections: 5G service requirements (TS 22.261); Service principles (TS 22.101); Accessibility and roaming (TS 22.011)
+
+## System Architecture
+
+### Network architecture
+
+- URL: https://telcodex.io/architecture.html
+- Section: System Architecture
+- Status: 5G baseline, Study report
+- Updated: 2026-12-26
+- Summary: How network architecture relates to 6G in 3GPP: the 5G system as baseline, its procedures, the 4G system, and the requirements the 6G studies add.
+- 3GPP specifications covered: 23.501
+- Main sections: A layered reading; What the pages cover; Why does 6G architecture start from 5G?
+
+### 5G system architecture
+
+- URL: https://telcodex.io/5g-system-architecture.html
+- Section: System Architecture
+- Status: Normative, 5G baseline
+- Updated: 2026-12-17
+- Summary: The 5G system architecture that 6G starts from: principles, network function roles, access types, slicing, edge and the many features built on it.
+- 3GPP specifications covered: 23.501
+- Main sections: Principles in one paragraph; Roles to know; Many accesses, one core
+
+### 5G procedures
+
+- URL: https://telcodex.io/5g-procedures.html
+- Section: System Architecture
+- Status: Normative, 5G baseline
+- Updated: 2026-12-17
+- Summary: The families of 5G end-to-end procedures in TS 23.502: registration, sessions, interworking, exposure, policy, service framework, IoT, timing and energy.
+- 3GPP specifications covered: 23.502
+- Main sections: The big picture; Registration, connection and mobility; Session management
+
+### 5G core vs 6G core
+
+- URL: https://telcodex.io/5g-core-vs-6g-core.html
+- Section: System Architecture
+- Status: Study report, 5G baseline, Partly unconfirmed
+- Updated: 2026-12-26
+- Summary: Compares the service-based 5G core with the requirements stated for a future 6G core, and what the supplied 3GPP material does and does not confirm.
+- 3GPP specifications covered: 23.501
+- Main sections: What is the 5G core?; What do the 6G studies ask of a 6G core?; How much of the 6G core builds on 5G?
+- Questions answered: How is the 6G core different from the 5G core? Is there a 6G core architecture specification?
+
+### 6G architecture requirements
+
+- URL: https://telcodex.io/6g-architecture-requirements.html
+- Section: System Architecture
+- Status: Study report, 6G study
+- Updated: 2026-12-17
+- Summary: The architecture-related requirements the 6G studies list: simplification, flexible routing, service awareness, open interfaces and data collection.
+- 3GPP specifications covered: 22.870
+- Main sections: Network-side requirement clusters; Radio-side requirement clusters; Data collection and privacy
+
+### EPC and the 4G baseline
+
+- URL: https://telcodex.io/epc-4g-baseline.html
+- Section: System Architecture
+- Status: Legacy, Normative
+- Updated: 2026-12-17
+- Summary: The legacy 4G core that 5G and 6G must interwork with: EPS architecture, CS fallback, subscription interworking, PDN interworking and DNS selection.
+- 3GPP specifications covered: 23.401, 23.272, 23.632, 29.061, 29.303, 29.336
+- Main sections: The EPS architecture model; Voice fallback; Direct interworking of subscription data
+
+### Restoration and resilience
+
+- URL: https://telcodex.io/restoration-and-resilience.html
+- Section: System Architecture
+- Status: Normative, Study report, 5G baseline
+- Updated: 2026-12-17
+- Summary: How the 5G system detects and recovers from failures, and the ten resilience requirements the 6G use case study adds for outages and disasters.
+- 3GPP specifications covered: 23.527
+- Main sections: Restoration in the 5G system; How failures are noticed; What the 6G study asks for
+
+## Radio Access Network
+
+### Radio access network
+
+- URL: https://telcodex.io/ran.html
+- Section: Radio Access Network
+- Status: Study report, 5G baseline
+- Updated: 2026-12-26
+- Summary: The radio side of 6G in 3GPP: what the radio study asks for, how it relates to the Release 20 NR and LTE radio specifications and where each topic is explained.
+- 3GPP specifications covered: 38.914
+- Main sections: What does the 6G radio study set out?; Which radio specifications are normative today?; Pages in this section
+- Questions answered: Is the 6G air interface specified yet? What is 6GR?
+
+### Spectrum bands and coexistence
+
+- URL: https://telcodex.io/spectrum-bands-and-coexistence.html
+- Section: Radio Access Network
+- Status: Study report, Partly unconfirmed, Limited detail
+- Updated: 2026-12-17
+- Summary: Spectrum in the supplied 3GPP radio documents: bandwidth targets, frequency proxies, coexistence studies and what is not confirmed, such as any terahertz range.
+- 3GPP specifications covered: 38.733, 38.766, 38.765
+- Main sections: Bandwidth and frequency in the radio study; Protecting passive satellite sensing; High-power UE coexistence
+
+### NR UE radio requirements
+
+- URL: https://telcodex.io/nr-ue-rf.html
+- Section: Radio Access Network
+- Status: Normative, 5G baseline, Limited detail
+- Updated: 2026-12-17
+- Summary: How NR UE radio requirements are organised: FR1, FR2 and interworking specifications, bands, transmitter and receiver groups and release-independent bands.
+- 3GPP specifications covered: 38.101-1, 38.101-2, 38.101-3, 38.307, 38.106
+- Main sections: Which document for which case; Operating bands and channels; Transmitter requirements
+
+### NR base station radio requirements
+
+- URL: https://telcodex.io/nr-base-station-rf.html
+- Section: Radio Access Network
+- Status: Normative, 5G baseline, Limited detail
+- Updated: 2026-12-17
+- Summary: Base station radio requirements in TS 38.104: the four requirement sets, conducted versus radiated testing, base station classes and test tolerances.
+- 3GPP specifications covered: 38.104, 38.141-1, 38.141-2
+- Main sections: Four requirement sets; Conducted versus radiated; Classes and regions
+
+### NR radio resource management
+
+- URL: https://telcodex.io/nr-rrm.html
+- Section: Radio Access Network
+- Status: Normative, 5G baseline
+- Updated: 2026-12-17
+- Summary: TS 38.133 explained by connection state: idle, inactive and connected mobility, timing, link monitoring, measurement gaps and device-specific variants.
+- 3GPP specifications covered: 38.133
+- Main sections: Organised by state; Timing, signalling and measurement; Variants
+
+### LTM and mobility enhancements
+
+- URL: https://telcodex.io/ltm-and-mobility.html
+- Section: Radio Access Network
+- Status: Study report, 5G baseline, Limited detail
+- Updated: 2026-12-17
+- Summary: Mobility tools in NR radio resource management, including lower-layer triggered mobility, and a Release 20 study on AI/ML for multi-hop trajectory and LTM.
+- 3GPP specifications covered: 38.745
+- Main sections: Mobility tools in the RRM tests; How LTM works in outline; AI and machine learning for mobility
+
+### NR radio feature families
+
+- URL: https://telcodex.io/nr-radio-feature-families.html
+- Section: Radio Access Network
+- Status: 5G baseline, Normative
+- Updated: 2026-12-17
+- Summary: A cross-reference of NR radio feature families such as carrier aggregation, dual connectivity, sidelink, RedCap and NTN across UE, RRM and base station texts.
+- 3GPP specifications covered: 38.101-1
+- Main sections: The families; How to use the matrix; Release independence
+
+### IAB and repeaters
+
+- URL: https://telcodex.io/iab-and-repeaters.html
+- Section: Radio Access Network
+- Status: Normative, 5G baseline, Limited detail
+- Updated: 2026-12-17
+- Summary: How integrated access and backhaul and repeaters work in NR: the IAB-MT and IAB-DU node model, requirement sets and radiated conformance tests.
+- 3GPP specifications covered: 38.174, 38.176-2, 38.115-2
+- Main sections: The IAB node model; Requirement sets and classes; Conformance of IAB
+
+### LTE radio baseline
+
+- URL: https://telcodex.io/lte-radio-baseline.html
+- Section: Radio Access Network
+- Status: Legacy, Normative, Limited detail
+- Updated: 2026-12-17
+- Summary: Why LTE radio specifications still matter in Release 20: the E-UTRA UE RF text, release-independent bands and links to 6G interworking and satellite IoT.
+- 3GPP specifications covered: 36.101, 36.307
+- Main sections: The UE RF specification; Release-independent bands in LTE; Why LTE still matters for 6G
+
+### UE conformance testing
+
+- URL: https://telcodex.io/ue-conformance-testing.html
+- Section: Radio Access Network
+- Status: Normative, 5G baseline, Limited detail
+- Updated: 2026-12-17
+- Summary: How NR UE conformance works: the common test environment, RF test specifications, applicability, test-point derivation and the tolerance principle.
+- 3GPP specifications covered: 38.508-1, 38.508-2, 38.521-1, 38.521-3, 38.522, 38.905
+- Main sections: The common test environment; RF test cases; Which tests apply
+
+## Core Network & Exposure
+
+### Core network and exposure
+
+- URL: https://telcodex.io/core.html
+- Section: Core Network & Exposure
+- Status: 5G baseline, Study report
+- Updated: 2026-12-26
+- Summary: The 5G service-based core that 6G studies start from: service catalogue, policy, slicing, edge, exposure and multicast, with study requirements flagged.
+- 3GPP specifications covered: 23.501, 23.502
+- Main sections: What does "core network" mean in 3GPP?; What do the 6G studies ask of the core network?; The pages in this section
+
+### NF service APIs
+
+- URL: https://telcodex.io/nf-service-apis.html
+- Section: Core Network & Exposure
+- Status: Normative, 5G baseline
+- Updated: 2026-12-17
+- Summary: A catalogue of stage 3 core services grouped by purpose: equipment identity, radio capability, roaming steering, data storage, spending limits and energy.
+- 3GPP specifications covered: 29.511, 29.673, 29.535, 29.309, 29.550, 29.544, 29.578, 29.541, 29.542, 29.551, 29.566, 29.598, 29.594, 29.524
+- Main sections: The common service model; Identity and equipment; Roaming and numbers
+
+### Policy control and URSP
+
+- URL: https://telcodex.io/policy-control-and-ursp.html
+- Section: Core Network & Exposure
+- Status: Normative, 5G baseline
+- Updated: 2026-12-17
+- Summary: How the 5G policy function steers access, sessions and devices, how URSP route selection rules work and how 4G policy and charging control maps to 5G roles.
+- 3GPP specifications covered: 23.503, 23.203, 24.526, 24.368
+- Main sections: The policy function and who it talks to; Decisions that use outside information; Rules for sessions
+
+### Network slicing
+
+- URL: https://telcodex.io/network-slicing.html
+- Section: Core Network & Exposure
+- Status: Normative, Study report, 5G baseline
+- Updated: 2026-12-17
+- Summary: Network slicing in the supplied specifications: slices as a requirement, selection through policy, exposure to applications and slice replacement for media.
+- 3GPP specifications covered: 23.435, 26.941
+- Main sections: The idea in one paragraph; Slices and policy; Exposing slice capabilities to applications
+
+### Edge computing
+
+- URL: https://telcodex.io/edge-computing.html
+- Section: Core Network & Exposure
+- Status: Normative, 5G baseline
+- Updated: 2026-12-17
+- Summary: How 3GPP supports edge computing: discovering a nearby application server through the 5G system and the enabler layer that serves edge applications.
+- 3GPP specifications covered: 23.548, 23.558
+- Main sections: Why the network has to help; Finding the edge server; The edge enabler layer
+
+### CAPIF and exposure
+
+- URL: https://telcodex.io/capif-and-exposure.html
+- Section: Core Network & Exposure
+- Status: Normative, Study report, Limited detail
+- Updated: 2026-12-17
+- Summary: The common API framework for exposing network capabilities: roles, the API lifecycle, the phase 4 study, security work and exposure of management services.
+- 3GPP specifications covered: 23.222, 23.700-43, 23.947, 33.531, 33.700-23, 28.888
+- Main sections: The problem CAPIF solves; Roles in the framework; The interface lifecycle
+
+### Multicast and broadcast services
+
+- URL: https://telcodex.io/multicast-broadcast-services.html
+- Section: Core Network & Exposure
+- Status: Normative, Study report
+- Updated: 2026-12-17
+- Summary: How 5G sends the same content to many devices: delivery modes, the multicast session model, identifiers, architecture features and an application-layer study.
+- 3GPP specifications covered: 23.247, 23.700-52
+- Main sections: Two ways to deliver; Session model; Architecture and features
+
+## AI & Analytics
+
+### AI and analytics
+
+- URL: https://telcodex.io/ai-and-analytics.html
+- Section: AI & Analytics
+- Status: Study report, 5G baseline, 6G study
+- Updated: 2026-12-17
+- Summary: Where AI appears in 3GPP: radio studies, core analytics, application enablement, management lifecycle and the 6G study ideas for AI services and agents.
+- 3GPP specifications covered: 22.870, 38.914
+- Main sections: Where AI appears; What "AI-native" adds; A shared vocabulary
+
+### AI-native 6G
+
+- URL: https://telcodex.io/ai-native-6g.html
+- Section: AI & Analytics
+- Status: Study report, 6G study, 5G baseline
+- Updated: 2026-12-17
+- Summary: What AI-native means in 3GPP studies, how it differs from AI already in 5G and what remains open, with unsupported architectural claims removed.
+- 3GPP specifications covered: 22.870, 38.914, 38.745
+- Main sections: AI in 5G today; What the 6G studies ask for; AI for the network and the network for AI
+
+### NWDAF and network analytics
+
+- URL: https://telcodex.io/nwdaf-network-analytics.html
+- Section: AI & Analytics
+- Status: Normative, Study report, Limited detail
+- Updated: 2026-12-17
+- Summary: How the 5G core produces analytics: the NWDAF architecture, accuracy and feedback, model lifecycle and a study on device data collection over the user plane.
+- 3GPP specifications covered: 23.288, 23.700-04
+- Main sections: The analytics architecture; Accuracy, feedback and models; Exposure and consumers
+
+### AI/ML enablement layer
+
+- URL: https://telcodex.io/aiml-enablement-layer.html
+- Section: AI & Analytics
+- Status: Normative, Study report, Limited detail
+- Updated: 2026-12-17
+- Summary: The application-layer AIMLE and analytics enablement services: model handling, federated learning, split inference and a phase 2 study with key issues.
+- 3GPP specifications covered: 23.482, 23.700-83, 23.436
+- Main sections: The enablement idea; What AIMLE offers; Application analytics
+
+### AI/ML management
+
+- URL: https://telcodex.io/ai-ml-management.html
+- Section: AI & Analytics
+- Status: Normative, Study report
+- Updated: 2026-12-17
+- Summary: How the 5G management system controls the AI/ML model lifecycle: training, testing, emulation and deployment, plus the phase 3 study topics.
+- 3GPP specifications covered: 28.105, 28.882
+- Main sections: What the specification covers; The managed capabilities; Where training happens
+
+### 6G AI agents and services
+
+- URL: https://telcodex.io/6g-ai-agents-and-services.html
+- Section: AI & Analytics
+- Status: Study report, 6G study, Stage 1 requirements
+- Updated: 2026-12-17
+- Summary: The AI clause of the 6G use case study: AI and computing services, network and third-party AI agents, AI traffic and IMS AI features, as potential requirements.
+- 3GPP specifications covered: 22.870
+- Main sections: Defined terms; Network AI agents; Third-party AI agents and AI traffic
+
+## Management & Automation
+
+### Management and automation
+
+- URL: https://telcodex.io/management.html
+- Section: Management & Automation
+- Status: 5G baseline, Study report
+- Updated: 2026-12-17
+- Summary: Network management in 3GPP: management services, intent, closed loops, digital twins, models, provisioning and measurements, with unsupported claims removed.
+- 3GPP specifications covered: 28.533, 28.312, 28.567
+- Main sections: The management building block; What the section covers; How it connects to the rest of the site
+
+### Intent-driven management
+
+- URL: https://telcodex.io/intent-management.html
+- Section: Management & Automation
+- Status: Normative, Study report
+- Updated: 2026-12-17
+- Summary: How intents are expressed and handled in 3GPP management: the content model, translation, negotiation, lifecycle states and a phase 4 study of enhancements.
+- 3GPP specifications covered: 28.312, 28.881
+- Main sections: The concept; What an intent contains; Handling an intent
+
+### Autonomous networks
+
+- URL: https://telcodex.io/autonomous-networks.html
+- Section: Management & Automation
+- Status: 5G baseline, Study report
+- Updated: 2026-12-17
+- Summary: The automation building blocks in 3GPP: closed control loops, SON, analytics, intent and digital twins, and what the 6G use case study asks for in autonomy.
+- 3GPP specifications covered: 28.567, 28.104, 28.313
+- Main sections: The building blocks; How they combine; What the 6G study says
+
+### Closed loops, SON and analytics
+
+- URL: https://telcodex.io/closed-loops-sons-and-analytics.html
+- Section: Management & Automation
+- Status: Normative, Study report
+- Updated: 2026-12-17
+- Summary: Closed control loops, self-organising network functions and management data analytics: how they work, how they combine and which studies extend them.
+- 3GPP specifications covered: 28.567, 28.313, 28.104, 28.886, 28.896
+- Main sections: Closed control loops; Self-organising networks; Management data analytics
+
+### Network digital twin
+
+- URL: https://telcodex.io/network-digital-twin.html
+- Section: Management & Automation
+- Status: Normative, Study report, 6G study
+- Updated: 2026-12-17
+- Summary: How a network digital twin is managed in 3GPP: concept, jobs and states, what twins support and the phase 2 study, plus 6G twin requirements.
+- 3GPP specifications covered: 28.561, 28.883
+- Main sections: The concept; Jobs and states; What twins are for
+
+### SBMA management architecture
+
+- URL: https://telcodex.io/sbma-management-architecture.html
+- Section: Management & Automation
+- Status: Normative, Study report
+- Updated: 2026-12-17
+- Summary: The service-based management architecture: management services, producers and consumers, discovery, data and file handling, and related studies.
+- 3GPP specifications covered: 28.533, 28.537, 28.884, 28.887, 28.869
+- Main sections: Management services as building blocks; Management capabilities; Studies
+
+### Network resource models
+
+- URL: https://telcodex.io/network-resource-models.html
+- Section: Management & Automation
+- Status: Normative, 5G baseline, Limited detail
+- Updated: 2026-12-17
+- Summary: A reference map of network resource models: information service versus solution sets, the generic, 5G and 4G radio models and modelling rules.
+- 3GPP specifications covered: 28.541, 28.622, 28.623, 28.658, 28.659, 28.657, 28.540, 32.156, 32.158, 32.160
+- Main sections: What a model contains; The generic model; The 5G models
+
+### Provisioning, slices and onboarding
+
+- URL: https://telcodex.io/provisioning-slices-onboarding.html
+- Section: Management & Automation
+- Status: Normative
+- Updated: 2026-12-17
+- Summary: Generic provisioning, the slice instance lifecycle, plug and connect for new network elements and role-based access control for management services.
+- 3GPP specifications covered: 28.531, 28.532, 28.314, 28.315, 28.319
+- Main sections: Generic provisioning; Slice lifecycle; Plug and connect
+
+### Performance, fault and trace
+
+- URL: https://telcodex.io/performance-fault-and-trace.html
+- Section: Management & Automation
+- Status: Normative
+- Updated: 2026-12-17
+- Summary: Performance assurance, 5G measurements and KPIs, fault management, alarms and subscriber trace as defined in the 3GPP management specifications, explained.
+- 3GPP specifications covered: 28.550, 28.552, 28.554, 28.558, 28.111, 32.422, 32.423
+- Main sections: Performance assurance; Measurements and KPIs; Fault management
+
+## Energy & Sustainability
+
+### Energy and sustainability
+
+- URL: https://telcodex.io/energy-and-sustainability.html
+- Section: Energy & Sustainability
+- Status: Study report, 6G study
+- Updated: 2026-12-17
+- Summary: Energy as a 6G service criterion in 3GPP: the service-criteria study, 6G energy requirements and the relative radio energy KPI, with pointers to saving tools.
+- 3GPP specifications covered: 22.883
+- Main sections: Energy as a service criterion; 6G requirements on energy; The radio side
+
+### Energy saving architecture
+
+- URL: https://telcodex.io/energy-saving-architecture.html
+- Section: Energy & Sustainability
+- Status: Normative, Study report, 5G baseline
+- Updated: 2026-12-17
+- Summary: The energy-saving architecture in 3GPP: the service enabler, application energy reporting, energy-aware core policy, management KPIs and a media energy study.
+- 3GPP specifications covered: 23.366, 23.367, 23.700-67, 28.310, 28.885, 26.942
+- Main sections: A service for energy saving enablement; Application energy information; Energy-aware policy in the core
+
+## Security & Privacy
+
+### Security and privacy
+
+- URL: https://telcodex.io/security.html
+- Section: Security & Privacy
+- Status: 5G baseline, Study report, 6G study
+- Updated: 2026-12-17
+- Summary: A map of the security material in the set: 5G security architecture, assurance testing, 256-bit algorithms, post-quantum study and new-service security.
+- 3GPP specifications covered: 33.501
+- Main sections: How the security specifications are organised; The pages in this section; Security in other sections
+
+### 5G security architecture
+
+- URL: https://telcodex.io/5g-security-architecture.html
+- Section: Security & Privacy
+- Status: Normative, Study report, 5G baseline
+- Updated: 2026-12-17
+- Summary: The 5G security architecture: entities, authentication, key hierarchy, service-based core protection, network domain security and two study reports.
+- 3GPP specifications covered: 33.501, 33.502, 33.210, 33.755, 33.758
+- Main sections: Security domains and requirements; Authentication and keys; Protecting the service-based core
+
+### Security assurance and SCAS
+
+- URL: https://telcodex.io/security-assurance-scas.html
+- Section: Security & Privacy
+- Status: Normative, Limited detail
+- Updated: 2026-12-17
+- Summary: How network products are tested against security requirements: the SECAM scheme, SCAS structure, the general catalogue and a map of product classes.
+- 3GPP specifications covered: 33.116, 33.117, 33.216, 33.511, 33.512, 33.513, 33.514, 33.515, 33.517, 33.518, 33.519, 33.521, 33.523, 33.226, 33.546
+- Main sections: The scheme; Structure of a SCAS; The general catalogue
+
+### 256-bit algorithms
+
+- URL: https://telcodex.io/crypto-256bit-algorithms.html
+- Section: Security & Privacy
+- Status: Normative, Study report, 6G study
+- Updated: 2026-12-17
+- Summary: The three 256-bit algorithm sets (Snow 5G, AES, ZUC based), their three-document structure and a study of authenticated encryption for a future system.
+- 3GPP specifications covered: 35.240, 35.241, 35.242, 35.243, 35.244, 35.245, 35.246, 35.247, 35.248, 33.771
+- Main sections: Three sets, three cores; Three documents per set; What the algorithm documents contain
+
+### Post-quantum and 6G security
+
+- URL: https://telcodex.io/pqc-and-6g-security.html
+- Section: Security & Privacy
+- Status: Study report, 6G study
+- Updated: 2026-12-17
+- Summary: The 3GPP post-quantum transition study and the security requirements of the 6G use case study: identifier privacy, agility and quantum protection.
+- 3GPP specifications covered: 33.703
+- Main sections: The transition study; Hybrid, standalone and agility; Two 3GPP-defined protocols at risk
+
+### Security for new services
+
+- URL: https://telcodex.io/security-for-new-services.html
+- Section: Security & Privacy
+- Status: Study report, Normative
+- Updated: 2026-12-17
+- Summary: Security study reports for AI/ML data collection, AI/ML enablement, multipath transport, wireless backhaul nodes and NR femto, with key issues summarised.
+- 3GPP specifications covered: 33.785, 33.786, 33.778, 33.724, 33.545, 33.746
+- Main sections: AI/ML data collection and enablement; Multipath transport; Wireless access backhaul nodes
+
+## Charging
+
+### Charging architecture
+
+- URL: https://telcodex.io/charging-architecture.html
+- Section: Charging
+- Status: Normative, 5G baseline, Limited detail
+- Updated: 2026-12-17
+- Summary: The common charging architecture: offline, online and converged modes, the charging function in the service-based core and the charging data record framework.
+- 3GPP specifications covered: 32.240, 32.298, 32.290
+- Main sections: Three charging modes; Charging in the service-based core; Data records
+
+### 5G converged charging
+
+- URL: https://telcodex.io/5g-converged-charging.html
+- Section: Charging
+- Status: Normative
+- Updated: 2026-12-17
+- Summary: Converged charging in the 5G system: the data connectivity and connection and mobility domains, slice charging and the Nchf charging service.
+- 3GPP specifications covered: 32.255, 32.256, 32.291
+- Main sections: Two charging domains; Data connectivity domain; Connection and mobility domain
+
+### IMS and API charging
+
+- URL: https://telcodex.io/ims-and-api-charging.html
+- Section: Charging
+- Status: Normative, Study report
+- Updated: 2026-12-17
+- Summary: Charging for IMS sessions and for exposure function northbound APIs, plus a short study on charging for the common API framework, explained for orientation.
+- 3GPP specifications covered: 32.260, 32.254, 28.891
+- Main sections: IMS charging; Northbound API charging; The CAPIF phase 3 study
+
+### Charging for new services
+
+- URL: https://telcodex.io/charging-for-new-services.html
+- Section: Charging
+- Status: Study report
+- Updated: 2026-12-17
+- Summary: Three Release 20 charging studies: integrated sensing and communication, satellite access phase 4 and roaming charging reliability, with their findings.
+- 3GPP specifications covered: 28.893, 28.894, 32.872
+- Main sections: Charging for integrated sensing and communication; Charging for satellite access phase 4; Roaming charging reliability
+
+## Satellite & NTN
+
+### Non-terrestrial networks (NTN)
+
+- URL: https://telcodex.io/ntn-3gpp.html
+- Section: Satellite & NTN
+- Status: 5G baseline, Study report, 6G study
+- Updated: 2026-12-17
+- Summary: Satellite access in the supplied 3GPP set: payload styles, radio rules, service scenarios, GNSS-free operation and voice studies, with study status flagged.
+- 3GPP specifications covered: 22.887, 38.108, 23.700-19
+- Main sections: The idea in one picture; What this section covers; How NTN differs from ground access
+
+### TN-NTN integration
+
+- URL: https://telcodex.io/tn-ntn-integration.html
+- Section: Satellite & NTN
+- Status: 5G baseline, Study report
+- Updated: 2026-12-17
+- Summary: How ground and satellite access can act as one system: reselection, handover and multi-orbit continuity as covered by tests and studies, and what 6G asks.
+- 3GPP specifications covered: 23.700-19, 38.133
+- Main sections: What integration means; Mobility in the radio resource tests; Multi-orbit continuity as a service need
+
+### NTN radio requirements
+
+- URL: https://telcodex.io/ntn-radio-requirements.html
+- Section: Satellite & NTN
+- Status: Normative, Study report, 5G baseline
+- Updated: 2026-12-17
+- Summary: A map of the NR and LTE satellite radio specifications: bands, device and satellite access node requirements, LTE IoT bands and coexistence studies.
+- 3GPP specifications covered: 38.101-5, 38.108, 36.102, 36.108, 36.764, 38.863
+- Main sections: The family at a glance; NR devices: TS 38.101-5; Satellite access nodes: TS 38.108 and TS 36.108
+
+### GNSS-resilient NTN operation
+
+- URL: https://telcodex.io/gnss-resilient-ntn.html
+- Section: Satellite & NTN
+- Status: Study report, 6G study
+- Updated: 2026-12-17
+- Summary: What happens to satellite access when a device cannot use navigation positioning: the Release 20 study, its impact analysis and solution families.
+- 3GPP specifications covered: 38.742
+- Main sections: Why position matters; Scope of the study; Initial access: does random access still work?
+
+### Satellite service scenarios
+
+- URL: https://telcodex.io/satellite-service-scenarios.html
+- Section: Satellite & NTN
+- Status: Stage 1 requirements, Study report
+- Updated: 2026-12-17
+- Summary: The phase 4 satellite study explained by theme: voice over geostationary access, resilient notification, public safety, multi-orbit access and relays.
+- 3GPP specifications covered: 22.887
+- Main sections: How to read the study; Voice and notification; Public safety and emergencies
+
+### Voice, security and charging over satellite
+
+- URL: https://telcodex.io/satellite-voice-security-charging.html
+- Section: Satellite & NTN
+- Status: Study report, 6G study
+- Updated: 2026-12-17
+- Summary: Studies for narrowband satellite devices: IMS voice over geostationary access, an ultra-low bit rate codec and NAS security with store-and-forward satellites.
+- 3GPP specifications covered: 23.700-19, 26.940, 33.700-30
+- Main sections: Voice over narrowband satellite access; An ultra-low bit rate codec; Security with store-and-forward satellites
+
+## Sensing & Positioning
+
+### Integrated sensing and communication (ISAC)
+
+- URL: https://telcodex.io/isac.html
+- Section: Sensing & Positioning
+- Status: Normative, Stage 1 requirements, Release 21 stamp, 6G study
+- Updated: 2026-12-17
+- Summary: Integrated sensing and communication in the supplied 3GPP set: stage 1 requirements, the sensing function, studies and security, with status labelled.
+- 3GPP specifications covered: 22.137, 23.137, 23.700-14
+- Main sections: What sensing means here; One topic, three levels of documents; What is in scope for the first architecture
+
+### ISAC explained
+
+- URL: https://telcodex.io/isac-explained.html
+- Section: Sensing & Positioning
+- Status: Normative, Stage 1 requirements, Release 21 stamp
+- Updated: 2026-12-17
+- Summary: A short, plain-language guide to sensing with mobile radio: monostatic, bistatic and multistatic modes, the sensing function and what Release 20 covers.
+- 3GPP specifications covered: 22.137, 23.137
+- Main sections: The idea; Three arrangements; What the network does
+
+### ISAC service requirements
+
+- URL: https://telcodex.io/isac-service-requirements.html
+- Section: Sensing & Positioning
+- Status: Stage 1 requirements, Release 21 stamp, 6G study
+- Updated: 2026-12-17
+- Summary: The stage 1 sensing requirements: terms, exposure, security, charging, KPIs, seven service categories and the 6G additions in the Release 21 text.
+- 3GPP specifications covered: 22.137
+- Main sections: Terms to know first; Operation modes and general capabilities; Configuration and authorisation
+
+### ISAC architecture
+
+- URL: https://telcodex.io/isac-architecture.html
+- Section: Sensing & Positioning
+- Status: Normative, Study report
+- Updated: 2026-12-17
+- Summary: The stage 2 sensing architecture: sensing function, gNB sensing entities, authorisation, exposure and procedures, plus studies on verticals.
+- 3GPP specifications covered: 23.137, 23.700-14, 23.700-15
+- Main sections: Scope of the first release; The cast of functions; Authorisation and selection
+
+### Security, privacy and charging for sensing
+
+- URL: https://telcodex.io/isac-security-privacy-charging.html
+- Section: Sensing & Positioning
+- Status: Study report
+- Updated: 2026-12-17
+- Summary: The Release 20 security and charging studies for sensing: five key issues, authorisation solutions, privacy measures and five charging use cases explained.
+- 3GPP specifications covered: 33.777
+- Main sections: The security study; The charging study; Privacy in the requirements
+
+### Positioning and location
+
+- URL: https://telcodex.io/positioning-and-location.html
+- Section: Sensing & Positioning
+- Status: Normative, 5G baseline, Limited detail
+- Updated: 2026-12-17
+- Summary: User plane location protocols, sidelink positioning key management and the mission-critical location protocol, with the 6G positioning study targets noted.
+- 3GPP specifications covered: 24.572, 24.283, 29.586
+- Main sections: Where positioning sits; User plane location: TS 24.572; Sidelink positioning keys: TS 29.586
+
+## IoT & Ambient IoT
+
+### Ambient IoT
+
+- URL: https://telcodex.io/ambient-iot.html
+- Section: IoT & Ambient IoT
+- Status: Normative, Study report, 5G baseline
+- Updated: 2026-12-17
+- Summary: Ambient IoT in the supplied set: devices without a regular battery, readers, inventory and command services, and the architecture, radio and security work.
+- 3GPP specifications covered: 23.369, 23.370, 38.769, 29.506
+- Main sections: The idea in one picture; What the pages cover; Two deployment styles
+
+### AIoT architecture
+
+- URL: https://telcodex.io/aiot-architecture.html
+- Section: IoT & Ambient IoT
+- Status: Normative, Study report
+- Updated: 2026-12-17
+- Summary: How the 5G system supports ambient IoT: the AIoT function, readers, inventory and command, the enablement layer and phase 2 architecture studies.
+- 3GPP specifications covered: 23.369, 23.370, 23.700-26, 23.700-30
+- Main sections: The building blocks; Reference points and interfaces; Services
+
+### AIoT radio study
+
+- URL: https://telcodex.io/aiot-radio-study.html
+- Section: IoT & Ambient IoT
+- Status: Study report
+- Updated: 2026-12-17
+- Summary: The RAN study for ambient IoT: device classes, reader-to-device and return links, availability, protocols, coexistence, RF and outdoor operation.
+- 3GPP specifications covered: 38.769
+- Main sections: Two rounds of work; Device types; The two link directions
+
+### AIoT security and data
+
+- URL: https://telcodex.io/aiot-security-and-data.html
+- Section: IoT & Ambient IoT
+- Status: Study report, Normative, Limited detail
+- Updated: 2026-12-17
+- Summary: Security for ambient IoT phase 2: five key issues and 24 solutions, plus how device profiles and authorisation data are stored in the data repository.
+- 3GPP specifications covered: 33.714, 29.506
+- Main sections: What the security study adds; Storing AIoT data in the repository; Why it matters
+
+### Small data and personal IoT
+
+- URL: https://telcodex.io/small-data-and-personal-iot.html
+- Section: IoT & Ambient IoT
+- Status: Normative, 5G baseline
+- Updated: 2026-12-17
+- Summary: Messaging for massive IoT, non-IP data delivery and personal IoT networks: the servers, gateways, elements and procedures in the supplied set.
+- 3GPP specifications covered: 29.538, 23.542
+- Main sections: MSGin5G: messages for massive IoT; Data without IP; Personal IoT networks
+
+## IMS, Voice & Messaging
+
+### IMS, voice and messaging
+
+- URL: https://telcodex.io/ims-voice-messaging.html
+- Section: IMS, Voice & Messaging
+- Status: Stage 1 requirements, Release 21 stamp, 5G baseline
+- Updated: 2026-12-17
+- Summary: IMS in plain words: how voice, video and messages ride on 4G and 5G, what the Release 21 requirements add and where the detail pages are in this section.
+- 3GPP specifications covered: 22.228, 22.173
+- Main sections: IMS in plain words; What Release 21 adds to the requirements; What is in this section
+
+### IMS architecture and security
+
+- URL: https://telcodex.io/ims-architecture-and-security.html
+- Section: IMS, Voice & Messaging
+- Status: Normative, 5G baseline
+- Updated: 2026-12-17
+- Summary: IMS functions and roles, naming, registration, emergency sessions, subscriber database interfaces, interconnection and signalling and media security.
+- 3GPP specifications covered: 23.228, 23.167, 29.228, 29.328, 29.165, 33.203, 33.328
+- Main sections: The cast of functions; Registration and sessions; Emergency sessions
+
+### IMS restoration
+
+- URL: https://telcodex.io/ims-restoration.html
+- Section: IMS, Voice & Messaging
+- Status: Normative, Study report
+- Updated: 2026-12-17
+- Summary: How IMS recovers from failures of serving functions, proxies, application servers and policy functions, and a study on stopping registration storms.
+- 3GPP specifications covered: 23.380, 29.867
+- Main sections: Why restoration exists; Serving function restoration; Proxy failure recovery
+
+### MMTel and media handling
+
+- URL: https://telcodex.io/mmtel-and-media-handling.html
+- Section: IMS, Voice & Messaging
+- Status: Stage 1 requirements, Release 21 stamp, Normative, Study report
+- Updated: 2026-12-17
+- Summary: The IMS telephony service and its supplementary services, client media handling, the data channel enabler and two real-time communication studies.
+- 3GPP specifications covered: 22.173, 26.114, 23.392, 23.700-57, 23.700-56, 26.132
+- Main sections: The service; Media handling: TS 26.114; The data channel and the MMTel enabler
+
+### SMS and messaging
+
+- URL: https://telcodex.io/sms-and-messaging.html
+- Section: IMS, Voice & Messaging
+- Status: Normative, Legacy, Study report
+- Updated: 2026-12-17
+- Summary: Short messages over the service-based core, character coding, IMS messaging and USSD over IMS, plus a study on messages to emergency centres.
+- 3GPP specifications covered: 23.540, 29.577, 29.579, 23.038, 24.247, 24.390, 23.700-65
+- Main sections: SMS over the service-based core; Character sets and packing; Messaging with IMS
+
+## Verticals & Public Safety
+
+### Verticals and public safety
+
+- URL: https://telcodex.io/verticals.html
+- Section: Verticals & Public Safety
+- Status: 5G baseline, Study report
+- Updated: 2026-12-17
+- Summary: How vertical services stack on the 3GPP system: common enablers, mission-critical services, vehicles, proximity, drones and what the 6G study keeps.
+- 3GPP specifications covered: 23.434
+- Main sections: A layered picture; The topics in this section; What the 6G study says about verticals
+
+### Mission-critical services
+
+- URL: https://telcodex.io/mission-critical-services.html
+- Section: Verticals & Public Safety
+- Status: Stage 1 requirements, Release 21 stamp, Normative, Study report
+- Updated: 2026-12-17
+- Summary: Mission-critical push-to-talk, video and data: requirements, the common architecture, radio-system interworking, 5G use, security and a recording study.
+- 3GPP specifications covered: 22.179, 22.280, 23.280, 23.379, 23.281, 23.282, 23.283, 23.289, 24.483, 23.700-39, 33.180
+- Main sections: The service family; Stage 1: what users need; Stage 2: the common architecture
+
+### V2X services
+
+- URL: https://telcodex.io/v2x-services.html
+- Section: Verticals & Public Safety
+- Status: Normative, 5G baseline
+- Updated: 2026-12-17
+- Summary: Vehicle communication over direct and network paths: the 5G architecture for V2X, quality handling and the V2X application enabler layer, explained.
+- 3GPP specifications covered: 23.286, 23.287
+- Main sections: Two communication paths; The 5G architecture for V2X: TS 23.287; The application enabler: TS 23.286
+
+### Proximity services and relays
+
+- URL: https://telcodex.io/prose-and-relays.html
+- Section: Verticals & Public Safety
+- Status: Normative, 5G baseline
+- Updated: 2026-12-17
+- Summary: 5G proximity services: direct discovery, direct communication, relays towards the network or between devices, device policy, core services and security.
+- 3GPP specifications covered: 23.304, 24.555, 29.553, 29.555, 29.559, 33.503
+- Main sections: The five enablers; Discovery models; Policy in the device
+
+### UAS and drones
+
+- URL: https://telcodex.io/uas-and-drones.html
+- Section: Verticals & Public Safety
+- Status: Normative, 5G baseline
+- Updated: 2026-12-17
+- Summary: How 3GPP supports drones: the UAS application enabler, control link handling, monitoring and safety support and the supplier authorisation service.
+- 3GPP specifications covered: 23.255, 29.255
+- Main sections: The pieces; What the enabler does; Supplier services: TS 29.255
+
+### SEAL and application enablement
+
+- URL: https://telcodex.io/seal-and-application-enablement.html
+- Section: Verticals & Public Safety
+- Status: Normative, Study report
+- Updated: 2026-12-17
+- Summary: The common enabler layer for vertical applications: SEAL services, data delivery, spatial anchors and maps, and the usage guidance studies explained.
+- 3GPP specifications covered: 23.434, 23.433, 23.437, 23.700-35, 23.949
+- Main sections: What SEAL provides; Data delivery: SEALDD; Spatial anchors and maps: TS 23.437
+
+## Media, XR & Codecs
+
+### Media, XR and codecs
+
+- URL: https://telcodex.io/media-and-xr.html
+- Section: Media, XR & Codecs
+- Status: 5G baseline, Study report, 6G study
+- Updated: 2026-12-17
+- Summary: The media landscape in the supplied set: streaming, real-time communication, XR enablers, video coding, avatars and the 6G immersive requirement.
+- 3GPP specifications covered: 26.501
+- Main sections: The landscape; The pages in this section; Immersive communication in the 6G study
+
+### 5G media streaming
+
+- URL: https://telcodex.io/5g-media-streaming.html
+- Section: Media, XR & Codecs
+- Status: Normative, Study report
+- Updated: 2026-12-17
+- Summary: The 5GMS architecture, its provisioning, reporting and network cooperation features, the Release 20 extension study and multicast adaptive streaming.
+- 3GPP specifications covered: 26.501, 26.804, 26.802
+- Main sections: What the architecture offers; The Release 20 key topic study; Multicast adaptive streaming
+
+### Real-time communication
+
+- URL: https://telcodex.io/real-time-communication.html
+- Section: Media, XR & Codecs
+- Status: Normative
+- Updated: 2026-12-17
+- Summary: The 5G real-time media architecture explained: endpoints, functions, generalised media delivery with streaming, reporting, policies and the edge extension.
+- 3GPP specifications covered: 26.506
+- Main sections: What it is; Generalised media delivery; Functions and reference points
+
+### XR and immersive media
+
+- URL: https://telcodex.io/xr-and-immersive-media.html
+- Section: Media, XR & Codecs
+- Status: Study report, 6G study
+- Updated: 2026-12-17
+- Summary: XR traffic, the XR application enabler study, video coding tool scenarios and the immersive communication requirement in the 6G studies, with status.
+- 3GPP specifications covered: 23.700-51, 26.966
+- Main sections: The XR traffic problem; The enabler study; Video coding tools
+
+### Avatars and codecs
+
+- URL: https://telcodex.io/avatars-and-codecs.html
+- Section: Media, XR & Codecs
+- Status: Study report, Limited detail
+- Updated: 2026-12-17
+- Summary: The avatar representation study and the study of common programming interfaces for speech and audio codecs, with pointers to other codec topics.
+- 3GPP specifications covered: 26.813, 26.858
+- Main sections: Why avatars; Representation and animation; Architecture and transport
+
+## Reference
+
+### Glossary
+
+- URL: https://telcodex.io/glossary.html
+- Section: Reference
+- Status: not labelled
+- Updated: 2026-12-26
+- Summary: Plain-language definitions of 6G and 3GPP terms and abbreviations used across telcodex.io, such as IMT-2030, ISAC, NTN, AMF and NWDAF.
+- Main sections: Releases and bodies; Spectrum and radio; Access network (RAN)
+
+### Spec number lookup
+
+- URL: https://telcodex.io/spec-lookup.html
+- Section: Reference
+- Status: not labelled
+- Updated: 2026-12-17
+- Summary: Look up a 3GPP specification number and find the telcodex.io page that explains it, with release and specification type shown where known.
+
+### A-Z index
+
+- URL: https://telcodex.io/a-z-index.html
+- Section: Reference
+- Status: not labelled
+- Updated: 2026-12-17
+- Summary: Alphabetical index of 6G terms, topics and 3GPP specification numbers, each pointing to the telcodex.io page that explains it in plain language.
+
+### Browse by topic
+
+- URL: https://telcodex.io/topics.html
+- Section: Reference
+- Status: not labelled
+- Updated: 2026-12-17
+- Summary: Every page on telcodex.io grouped by topic in learning-path order, with a one-line summary of each page, from 6G foundations to specialised features.
+
+### What's new
+
+- URL: https://telcodex.io/whats-new.html
+- Section: Reference
+- Status: not labelled
+- Updated: 2026-12-17
+- Summary: Recently added and recently updated pages on telcodex.io about 6G standardization in 3GPP, listed newest first so you can follow new coverage.
+
+### Site map
+
+- URL: https://telcodex.io/site-map.html
+- Section: Reference
+- Status: not labelled
+- Updated: 2026-12-17
+- Summary: A plain list of every page on telcodex.io about 6G standardization in 3GPP, in learning-path order, from foundations to specialised features.
+
+### Explainers
+
+- URL: https://telcodex.io/articles.html
+- Section: Reference
+- Status: not labelled
+- Updated: 2026-12-17
+- Summary: Plain-language explainers on 6G topics, built from public 3GPP material and listed in learning-path order, each with its status labelled honestly.
+
+## About the site
+
+### About telcodex.io
+
+- URL: https://telcodex.io/about.html
+- Section: Reference
+- Status: not labelled
+- Updated: 2026-12-17
+- Summary: What telcodex.io is, who it is for, how its content is sourced from public 3GPP material, how status is flagged, and how to get in touch with us.
+- Main sections: What this site is; Who it is for; How content is sourced
+
+### Editorial policy and disclaimer
+
+- URL: https://telcodex.io/editorial-policy.html
+- Section: Reference
+- Status: not labelled
+- Updated: 2026-12-17
+- Summary: How telcodex.io chooses, paraphrases and checks 3GPP-based content, how status is flagged, and the trademark and independence notice.
+- Main sections: Sources; Paraphrasing and originality; Status labels
+
+### Contact
+
+- URL: https://telcodex.io/contact.html
+- Section: Reference
+- Status: not labelled
+- Updated: 2026-12-17
+- Summary: Contact telcodex.io with questions, corrections or feedback about 6G standardization content, by email at contact@telcodex.io or through the contact form.
