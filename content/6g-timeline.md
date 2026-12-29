@@ -43,6 +43,20 @@ Keep one caution in mind: a release number describes a document set, not a produ
 - The use case study is stamped March 2026; several stage 1 specs carry Release 21 stamps.
 - No launch dates or freeze dates appear in the supplied sources.
 
+## Frequently asked questions {#faq}
+
+### When will 3GPP finish the 6G standard?
+
+The 3GPP documents published so far give no freeze date and no launch date for 6G. Release 20 holds the 6G studies, and Release 21 is where the first normative 6G specifications are planned.
+
+### What is the difference between Release 20 and Release 21 for 6G?
+
+Release 20 holds the 6G study phase, including the radio study TR 38.914 and the use case study TR 22.870. Release 21 is where normative 6G specifications are planned, and several Release 21 stage 1 specifications already carry the version stamp 21.0.0.
+
+### What does it mean when a 3GPP release is frozen?
+
+A frozen specification accepts only essential corrections, and a closed specification accepts no changes at all. TR 21.900 defines both terms, and they describe the state of a document in every release, not only in 6G.
+
 ## Where to look in the specifications
 
 - TR 38.914 Annex A - change history of the radio study.

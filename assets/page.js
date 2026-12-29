@@ -48,7 +48,9 @@ function mdToHtml(md){
     if(/^\s*$/.test(line)){i++;continue;}
     if(/^\s*---\s*$/.test(line)){out.push("<hr/>");i++;continue;}
     const h=line.match(/^(#{1,6})\s+(.*)$/);
-    if(h){out.push(`<h${h[1].length}>${inline(h[2])}</h${h[1].length}>`);i++;continue;}
+    if(h){let ht=h[2],hid="";const ha=ht.match(/\s*\{#([A-Za-z0-9_-]+)\}\s*$/);
+      if(ha){ht=ht.slice(0,ha.index);hid=' id="'+attrEsc(ha[1])+'"';}
+      out.push(`<h${h[1].length}${hid}>${inline(ht)}</h${h[1].length}>`);i++;continue;}
     if(/^\s*>\s?/.test(line)){
       let buf=[];
       while(i<lines.length&&/^\s*>\s?/.test(lines[i])){buf.push(lines[i].replace(/^\s*>\s?/,""));i++;}
@@ -96,7 +98,7 @@ function buildTOC(docEl,tocEl){
   tocs.forEach(t=>{t.innerHTML="";});
   const heads=docEl.querySelectorAll("h2");
   if(!heads.length){tocs.forEach(t=>{t.innerHTML='<span style="font-size:13px;color:var(--ink-faint)">—</span>';});return;}
-  heads.forEach((hh,idx)=>{const id="sec-"+idx;hh.id=id;tocs.forEach(t=>{const a=document.createElement("a");a.href="#"+id;a.textContent=hh.textContent;t.appendChild(a);});});
+  heads.forEach((hh,idx)=>{const id=hh.id||("sec-"+idx);hh.id=id;tocs.forEach(t=>{const a=document.createElement("a");a.href="#"+id;a.textContent=hh.textContent;t.appendChild(a);});});
 }
 
 function injectRelated(key){
@@ -108,8 +110,7 @@ function injectRelated(key){
     picks.map(t=>`<a href="${t.url}"><strong>${t.title}</strong><span>${t.blurb}</span></a>`).join("")+
     '</div>';
   const main=document.querySelector("main");
-  const bottomAd=main.querySelector(".ad-inline");
-  if(bottomAd) main.insertBefore(wrap,bottomAd); else main.appendChild(wrap);
+  if(main) main.appendChild(wrap);
 }
 
 async function renderDoc(){
@@ -136,7 +137,7 @@ const ENABLE_AUTO_ADS = true;      // use AdSense Auto Ads (one tag) instead of 
 const CONSENT_KEY = "cc_consent_v2";
 const CONSENT_VERSION = 2;
 const ADS_CLIENT = "ca-pub-1740697015974190";   // AdSense Publisher ID
-const ANALYTICS_ID = "";           // e.g. "G-XXXXXXXXXX"
+const ANALYTICS_ID = "";           // GA4 placeholder: owner pastes e.g. "G-XXXXXXXXXX"; loads only after analytics consent
 
 const $ = id => document.getElementById(id);
 function readConsent(){try{const c=JSON.parse(localStorage.getItem(CONSENT_KEY));if(!c||c.version!==CONSENT_VERSION)return null;return c;}catch{return null;}}
@@ -144,20 +145,13 @@ function saveConsent(a,ads){const r={version:CONSENT_VERSION,necessary:true,anal
 
 let adsLoaded=false,analyticsLoaded=false;
 function loadAds(){
+  if(!(window.PAGE&&window.PAGE.ads===true))return;   // Auto ads only on pages marked eligible by the generator
   if(adsLoaded||!ADS_CLIENT)return;adsLoaded=true;
   const s=document.createElement("script");s.async=true;
   s.src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client="+ADS_CLIENT;
   s.crossOrigin="anonymous";document.head.appendChild(s);
   if(ENABLE_AUTO_ADS){
     try{(window.adsbygoogle=window.adsbygoogle||[]).push({google_ad_client:ADS_CLIENT,enable_page_level_ads:true});}catch(e){}
-  }else{
-    document.querySelectorAll(".ad").forEach(slot=>{
-      const l=slot.querySelector(".ad-label");if(l)l.remove();
-      const ins=document.createElement("ins");ins.className="adsbygoogle";ins.style.display="block";
-      ins.setAttribute("data-ad-client",ADS_CLIENT);ins.setAttribute("data-ad-format","auto");
-      ins.setAttribute("data-full-width-responsive","true");slot.appendChild(ins);
-      try{(window.adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}
-    });
   }
 }
 function loadAnalytics(){

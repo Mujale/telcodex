@@ -4,6 +4,10 @@
 
 Content is written from public 3GPP material only (plus ITU-R where 3GPP references it) and is paraphrased; it does not reproduce specification text. Every page labels its status: normative (in a published specification), study (technical report, not binding), Stage 1 requirements, or planned/unconfirmed. telcodex.io is not affiliated with or endorsed by 3GPP. When citing, link the page URL and check the 3GPP specification numbers listed on the page for the authoritative text.
 
+Every page shows an Updated date, and pages are re-checked when new 3GPP specification versions are published.
+
+Author: Cian F. (https://telcodex.io/about.html#author)
+
 Each entry gives the page title, URL, section, status labels, last update and its main section headings. Read the page itself for the explanation.
 
 ## Start here
@@ -34,7 +38,7 @@ Each entry gives the page title, URL, section, status labels, last update and it
 - URL: https://telcodex.io/what-is-6g.html
 - Section: 6G Foundations
 - Status: Study report, 6G study
-- Updated: 2026-12-26
+- Updated: 2026-12-27
 - Summary: A plain overview of 6G in 3GPP: the six usage scenarios, four design principles and the 6G radio naming, with honest limits on what the sources confirm.
 - Main sections: What are the 6G usage scenarios?; What are the 6G design principles?; Names you will see
 - Questions answered: What is 6G in 3GPP? What are the six 6G usage scenarios? Has the 6G radio design been decided?
@@ -44,7 +48,7 @@ Each entry gives the page title, URL, section, status labels, last update and it
 - URL: https://telcodex.io/6g-vs-5g.html
 - Section: 6G Foundations
 - Status: Study report, 6G study, 5G baseline
-- Updated: 2026-12-26
+- Updated: 2026-12-27
 - Summary: How 6G compares with 5G in 3GPP: normative 5G versus the Release 20 6G studies, covering service framing, radio, core, AI and satellite, with status labelled.
 - 3GPP specifications covered: 22.261
 - Main sections: How is 6G different from 5G at a glance?; What did 5G set out to do?; What do the 6G studies add?
@@ -65,7 +69,7 @@ Each entry gives the page title, URL, section, status labels, last update and it
 - URL: https://telcodex.io/6g-timeline.html
 - Section: 6G Foundations
 - Status: Study report, Partly unconfirmed
-- Updated: 2026-12-26
+- Updated: 2026-12-27
 - Summary: The 6G timeline as the supplied 3GPP documents show it: study milestones, version stamps and what freeze and closure mean, plus what is not confirmed.
 - 3GPP specifications covered: 21.900
 - Main sections: When did the 3GPP 6G studies start, and what is approved?; What do Release 20 and Release 21 mean for 6G?; What does a release freeze mean?
@@ -178,7 +182,7 @@ Each entry gives the page title, URL, section, status labels, last update and it
 - URL: https://telcodex.io/5g-core-vs-6g-core.html
 - Section: System Architecture
 - Status: Study report, 5G baseline, Partly unconfirmed
-- Updated: 2026-12-26
+- Updated: 2026-12-27
 - Summary: Compares the service-based 5G core with the requirements stated for a future 6G core, and what the supplied 3GPP material does and does not confirm.
 - 3GPP specifications covered: 23.501
 - Main sections: What is the 5G core?; What do the 6G studies ask of a 6G core?; How much of the 6G core builds on 5G?
@@ -221,7 +225,7 @@ Each entry gives the page title, URL, section, status labels, last update and it
 - URL: https://telcodex.io/ran.html
 - Section: Radio Access Network
 - Status: Study report, 5G baseline
-- Updated: 2026-12-26
+- Updated: 2026-12-27
 - Summary: The radio side of 6G in 3GPP: what the radio study asks for, how it relates to the Release 20 NR and LTE radio specifications and where each topic is explained.
 - 3GPP specifications covered: 38.914
 - Main sections: What does the 6G radio study set out?; Which radio specifications are normative today?; Pages in this section
@@ -1030,46 +1034,6 @@ Each entry gives the page title, URL, section, status labels, last update and it
 - Updated: 2026-12-17
 - Summary: Look up a 3GPP specification number and find the telcodex.io page that explains it, with release and specification type shown where known.
 
-### A-Z index
-
-- URL: https://telcodex.io/a-z-index.html
-- Section: Reference
-- Status: not labelled
-- Updated: 2026-12-17
-- Summary: Alphabetical index of 6G terms, topics and 3GPP specification numbers, each pointing to the telcodex.io page that explains it in plain language.
-
-### Browse by topic
-
-- URL: https://telcodex.io/topics.html
-- Section: Reference
-- Status: not labelled
-- Updated: 2026-12-17
-- Summary: Every page on telcodex.io grouped by topic in learning-path order, with a one-line summary of each page, from 6G foundations to specialised features.
-
-### What's new
-
-- URL: https://telcodex.io/whats-new.html
-- Section: Reference
-- Status: not labelled
-- Updated: 2026-12-17
-- Summary: Recently added and recently updated pages on telcodex.io about 6G standardization in 3GPP, listed newest first so you can follow new coverage.
-
-### Site map
-
-- URL: https://telcodex.io/site-map.html
-- Section: Reference
-- Status: not labelled
-- Updated: 2026-12-17
-- Summary: A plain list of every page on telcodex.io about 6G standardization in 3GPP, in learning-path order, from foundations to specialised features.
-
-### Explainers
-
-- URL: https://telcodex.io/articles.html
-- Section: Reference
-- Status: not labelled
-- Updated: 2026-12-17
-- Summary: Plain-language explainers on 6G topics, built from public 3GPP material and listed in learning-path order, each with its status labelled honestly.
-
 ## About the site
 
 ### About telcodex.io
@@ -1077,9 +1041,9 @@ Each entry gives the page title, URL, section, status labels, last update and it
 - URL: https://telcodex.io/about.html
 - Section: Reference
 - Status: not labelled
-- Updated: 2026-12-17
+- Updated: 2026-12-27
 - Summary: What telcodex.io is, who it is for, how its content is sourced from public 3GPP material, how status is flagged, and how to get in touch with us.
-- Main sections: What this site is; Who it is for; How content is sourced
+- Main sections: What this site is; Who it is for; About the author
 
 ### Editorial policy and disclaimer
 

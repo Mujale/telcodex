@@ -68,6 +68,7 @@ def inline(s):
     return s
 
 
+HEAD_ID_RE = re.compile(r"\s*\{#([A-Za-z0-9_-]+)\}\s*$")  # '## Heading {#some-id}' sets the anchor id
 FIG_RE = re.compile(r'^\s*!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?\)\s*$')
 USED_GLOSS_IDS = set()
 
@@ -127,7 +128,11 @@ def md_to_html(md):
         h = re.match(r"^(#{1,6})\s+(.*)$", line)
         if h:
             lv = len(h.group(1))
-            out.append(f"<h{lv}>{inline(h.group(2))}</h{lv}>")
+            text, hid = h.group(2), ""
+            a = HEAD_ID_RE.search(text)
+            if a:
+                text, hid = text[:a.start()], f' id="{attr_esc(a.group(1))}"'
+            out.append(f"<h{lv}{hid}>{inline(text)}</h{lv}>")
             i += 1
             continue
         if re.match(r"^\s*>\s?", line):
@@ -201,13 +206,13 @@ def build_toc(doc_html):
     toc = []
 
     def repl(m):
-        sid = f"sec-{idx[0]}"
-        text = re.sub(r"<[^>]+>", "", m.group(1))
+        sid = m.group(1) or f"sec-{idx[0]}"
+        text = re.sub(r"<[^>]+>", "", m.group(2))
         toc.append(f'<a href="#{sid}">{text}</a>')
         idx[0] += 1
-        return f'<h2 id="{sid}">{m.group(1)}</h2>'
+        return f'<h2 id="{sid}">{m.group(2)}</h2>'
 
-    doc_html = re.sub(r"<h2>(.*?)</h2>", repl, doc_html, flags=re.S)
+    doc_html = re.sub(r'<h2(?: id="([^"]+)")?>(.*?)</h2>', repl, doc_html, flags=re.S)
     toc_html = "".join(toc) if toc else '<span style="font-size:13px;color:var(--ink-faint)">—</span>'
     return doc_html, toc_html
 

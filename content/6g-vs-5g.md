@@ -47,6 +47,20 @@ Several topics often presented as 6G already have normative 5G specifications. S
 - The 6G radio and core designs are not decided; waveform, numerology and channel coding are open.
 - Satellite access, sensing and analytics already have normative 5G specifications that the 6G work builds on.
 
+## Frequently asked questions {#faq}
+
+### What is the main difference between 6G and 5G?
+
+5G is a normative 3GPP system, while 6G is still under study in Release 20, with the first normative 6G specifications planned for Release 21. A comparison today sets a specified system against study targets.
+
+### Does 6G use a new waveform?
+
+Not decided. 5G NR uses a cyclic-prefix OFDM waveform with LDPC and polar coding, while the 6G radio study TR 38.914 leaves waveform, numerology and channel coding open.
+
+### Will 6G support 5G services?
+
+That is the working assumption. The 6G use case study assumes that 6G supports existing 5G services unless a requirement says otherwise, and that interworking and service continuity with 5G stay as simple as possible.
+
 ## Where to look in the specifications
 
 - TS 22.261 - 5G service requirements.

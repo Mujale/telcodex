@@ -45,6 +45,16 @@ Say "the study lists" instead of "the 6G core will". Name a requirement together
 - The studies ask for simplification, flexible routing, federation, AI and computing services and more.
 - Many 6G requirements extend existing 5G features; a few are new in emphasis.
 
+## Frequently asked questions {#faq}
+
+### How is the 6G core different from the 5G core?
+
+No 6G core design has been specified yet. The 6G studies ask a future core for simplification, flexible routing, service awareness, network federation, data, AI and computing services, local area networks, interworking with 5G and 4G, and autonomous management. Many of these extend features the 5G core already has.
+
+### Is there a 6G core architecture specification?
+
+No normative 6G core architecture specification exists yet. The 5G core is normative in TS 23.501 and TS 23.502, while the 6G core requirements on this page are study-level, from TR 22.870 and TR 38.914.
+
 ## Where to look in the specifications
 
 - TS 23.501 - the 5G core architecture.

@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://telcodex.io/</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://telcodex.io/</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
   <url><loc>https://telcodex.io/start-here.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://telcodex.io/foundations.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://telcodex.io/what-is-6g.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://telcodex.io/6g-vs-5g.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://telcodex.io/what-is-6g.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://telcodex.io/6g-vs-5g.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/3gpp-releases-and-specs.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://telcodex.io/6g-timeline.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://telcodex.io/6g-timeline.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/standardization.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/6g-usage-scenarios.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/6g-kpis-and-targets.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -17,11 +17,11 @@
   <url><loc>https://telcodex.io/architecture.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://telcodex.io/5g-system-architecture.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/5g-procedures.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://telcodex.io/5g-core-vs-6g-core.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://telcodex.io/5g-core-vs-6g-core.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/6g-architecture-requirements.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/epc-4g-baseline.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/restoration-and-resilience.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://telcodex.io/ran.html</loc><lastmod>2026-12-26</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
+  <url><loc>https://telcodex.io/ran.html</loc><lastmod>2026-12-27</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
   <url><loc>https://telcodex.io/spectrum-bands-and-coexistence.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/nr-ue-rf.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/nr-base-station-rf.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
@@ -98,14 +98,9 @@
   <url><loc>https://telcodex.io/real-time-communication.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/xr-and-immersive-media.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
   <url><loc>https://telcodex.io/avatars-and-codecs.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://telcodex.io/topics.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://telcodex.io/a-z-index.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://telcodex.io/spec-lookup.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://telcodex.io/glossary.html</loc><lastmod>2026-12-26</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://telcodex.io/whats-new.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://telcodex.io/site-map.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
-  <url><loc>https://telcodex.io/articles.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
   <url><loc>https://telcodex.io/editorial-policy.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
-  <url><loc>https://telcodex.io/about.html</loc><lastmod>2026-12-17</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
+  <url><loc>https://telcodex.io/about.html</loc><lastmod>2026-12-27</lastmod><changefreq>monthly</changefreq><priority>0.4</priority></url>
   <url><loc>https://telcodex.io/contact.html</loc><lastmod>2026-12-17</lastmod><changefreq>weekly</changefreq><priority>0.5</priority></url>
 </urlset>

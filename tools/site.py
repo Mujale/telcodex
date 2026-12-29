@@ -13,6 +13,15 @@ Run order:  python tools/diagrams.py  ->  python tools/site.py  ->  python tools
 (or simply:  python tools/make_all.py)
 
 Options:  --strict   unknown slugs in related/prereqs/next become errors (exit 1)
+
+Markdown conventions read here:
+  - '## Heading {#some-id}' sets a fixed anchor id (build.py emits it; the TOC links to it).
+  - FAQ: a '## Frequently asked questions' section (or '## FAQ') with '### question' lines, each
+    followed by its answer. Authoring rule: an answer is ONE plain paragraph (no lists or tables),
+    so the FAQPage JSON-LD text equals the visible text. FAQPage JSON-LD comes only from this section.
+
+Ads: no manual ad slots. window.PAGE.ads (ad_eligible) tells page.js whether Auto ads may load on
+the page after advertising consent; the <head> carries only the google-adsense-account meta.
 """
 import datetime
 import html as _html
@@ -34,6 +43,8 @@ WARNINGS = []
 ERRORS = []
 BASE = SITE["base"]
 CLIENT = SITE["adsense_client"]
+AUTHOR = SITE["author"]
+ARTICLE_KINDS = ("hub", "explainer", "guide", "ref")
 NAV_SHORT = {"foundations": "Foundations", "architecture": "Architecture", "ran": "RAN",
              "core": "Core", "ai": "AI &amp; Analytics", "management": "Management",
              "security": "Security"}
@@ -123,6 +134,46 @@ def md_ok(r):
     return bool(r.get("md")) and os.path.exists(os.path.join(ROOT, r["md"]))
 
 
+HEAD_ID_RE = re.compile(r"\s*\{#[^}]+\}\s*$")
+FAQ_H2_RE = re.compile(r"^##\s+(Frequently asked questions|FAQ)\b", re.I)
+
+
+def head_text(t):
+    """Heading text without a trailing {#id} anchor and without inline markdown markers."""
+    return re.sub(r"[*`]", "", HEAD_ID_RE.sub("", t)).strip()
+
+
+def parse_faq(text):
+    """[{'q','a'}] from a '## Frequently asked questions' (or '## FAQ') section, up to the next '## '.
+
+    Each '### question' is followed by its answer paragraph line(s) until the next ### or ##.
+    Authoring rule: an answer is one plain paragraph (no lists or tables), so the FAQPage
+    JSON-LD text equals the visible text."""
+    out, inside, q, ans = [], False, None, []
+
+    def flush():
+        if q is not None:
+            a = strip_md(" ".join(x.strip() for x in ans if x.strip()))
+            if a:
+                out.append({"q": strip_md(head_text(q)), "a": a})
+
+    for line in text.splitlines():
+        if line.startswith("## "):
+            if inside:
+                break
+            inside = bool(FAQ_H2_RE.match(HEAD_ID_RE.sub("", line)))
+            continue
+        if not inside:
+            continue
+        if line.startswith("### "):
+            flush()
+            q, ans = line[4:], []
+        elif q is not None:
+            ans.append(line)
+    flush()
+    return out
+
+
 def classify(recs):
     """Return the set of live slugs; warn about skipped records."""
     live = set()
@@ -169,6 +220,7 @@ class Site:
         self.words = {}
         self.headings = {}
         self.h2 = {}
+        self.faq = {}
         for s, r in self.pages.items():
             self._scan_md(s, r)
         self._resolve_links()
@@ -189,9 +241,12 @@ class Site:
         if md_ok(r):
             text = read(os.path.join(ROOT, r["md"]))
             words = len(re.findall(r"[A-Za-z0-9][\w'.-]*", re.sub(r"[#>*`|\[\]()!_-]+", " ", text)))
-            self.h2[s] = [re.sub(r"[*`]", "", m.group(1)).strip() for m in re.finditer(r"^##\s+(.*)$", text, re.M)]
+            self.h2[s] = [head_text(m.group(1)) for m in re.finditer(r"^##\s+(.*)$", text, re.M)]
             for m in re.finditer(r"^(#{2,3})\s+(.*)$", text, re.M):
-                heads.append(re.sub(r"[*`]", "", m.group(2)).strip())
+                heads.append(head_text(m.group(2)))
+            faq = parse_faq(text)
+            if faq:
+                self.faq[s] = faq
         self.words[s] = words
         self.headings[s] = heads
 
@@ -383,8 +438,9 @@ def footer_html(pre=""):
 
 
 def head_html(*, title, desc, keywords="", slug="", canonical=None, og_type="article", noindex=False,
-              jsonld=None, pre="", published=None, modified=None, full_title=None):
+              jsonld=None, pre="", published=None, modified=None, full_title=None, author=None):
     canon = canonical or f"{BASE}/{slug}.html"
+    auth = f'<meta name="author" content="{esc(author)}" />\n' if author else ""
     full_title = full_title or f"{title} | {SITE['name']}"
     robots = "noindex, follow" if noindex else "index, follow, max-image-preview:large"
     ld = ""
@@ -402,7 +458,7 @@ def head_html(*, title, desc, keywords="", slug="", canonical=None, og_type="art
         '<!DOCTYPE html>\n<html lang="en">\n<head>\n<meta charset="UTF-8" />\n'
         '<meta name="viewport" content="width=device-width, initial-scale=1.0" />\n'
         f"<title>{esc(full_title)}</title>\n"
-        f'<meta name="description" content="{esc(desc)}" />\n{kw}'
+        f'<meta name="description" content="{esc(desc)}" />\n{kw}{auth}'
         f'<meta name="robots" content="{robots}" />\n'
         f'<link rel="canonical" href="{canon}" />\n'
         f'<link rel="icon" href="{pre}favicon.ico" sizes="48x48" />\n'
@@ -422,7 +478,7 @@ def head_html(*, title, desc, keywords="", slug="", canonical=None, og_type="art
         f'<meta name="twitter:image" content="{og_img}" />\n'
         f'<meta name="twitter:image:alt" content="{esc(SITE["og_image_alt"])}" />\n'
         f"{ld}"
-        f'<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={CLIENT}" crossorigin="anonymous"></script>\n'
+        f'<meta name="google-adsense-account" content="{CLIENT}" />\n'
         "<!-- STEP 2: Google Funding Choices (CMP) snippet -- paste here -->\n"
         f'<link rel="stylesheet" href="{pre}assets/page.css" />\n</head>\n'
     )
@@ -503,6 +559,8 @@ def meta_bar(site, s):
     words = site.words.get(s, 0)
     if words:
         bits.append(f'<span class="mb-item">{max(2, math.ceil(words / 200))} min read</span>')
+    if r["kind"] in ARTICLE_KINDS:
+        bits.append(f'<span class="mb-item byline">By <a href="about.html#author" rel="author">{esc(AUTHOR["name"])}</a></span>')
     bits.append(f'<span class="mb-item">Updated <time datetime="{esc(r["updated"])}">{esc(fmt_day(r["updated"]))}</time></span>')
     if r.get("added") and r["added"] != r["updated"]:
         bits.append(f'<span class="mb-item">Published <time datetime="{esc(r["added"])}">{esc(fmt_day(r["added"]))}</time></span>')
@@ -511,19 +569,17 @@ def meta_bar(site, s):
     return f'<div class="meta-bar">{"".join(b for b in bits if b)}</div>'
 
 
-def pathbox_html(site, s):
+def readpath_html(site, s):
+    """One compact reading-path block: 'Read first' (prerequisites) and 'Read next' links."""
     r = site.pages[s]
-    if not r["_prereqs"]:
+    lines = []
+    for label, slugs in (("Read first:", r["_prereqs"]), ("Read next:", r["_next"])):
+        if slugs:
+            links = " &middot; ".join(f'<a href="{href(x)}">{esc(site.title(x))}</a>' for x in slugs)
+            lines.append(f'<p><strong>{label}</strong> {links}</p>')
+    if not lines:
         return ""
-    links = "".join(f'<a href="{href(x)}">{esc(site.title(x))}</a>' for x in r["_prereqs"])
-    return f'<aside class="pathbox" aria-label="Before you read"><strong>Before you read</strong><span class="pb-links">{links}</span></aside>'
-
-
-def nextsteps_html(site, s):
-    r = site.pages[s]
-    if not r["_next"]:
-        return ""
-    return f'<section class="nextsteps" aria-label="Where to go next"><h2 class="blk">Where to go next</h2>{card_links(site, r["_next"])}</section>'
+    return f'<nav class="readpath" aria-label="Reading path">{"".join(lines)}</nav>'
 
 
 def pathnav_html(site, s):
@@ -541,7 +597,7 @@ def related_html(site, s):
     r = site.pages[s]
     if not r["_related"]:
         return ""
-    return f'<section class="related" aria-label="Related pages"><h2 class="blk">Related pages</h2>{card_links(site, r["_related"][:6])}</section>'
+    return f'<section class="related" aria-label="Related pages"><h2 class="blk">Related pages</h2>{card_links(site, r["_related"][:3])}</section>'
 
 
 def hub_list_html(site, s):
@@ -566,19 +622,26 @@ def side_list_html(site, s):
     return f'<div class="side-sec"><p class="side-h">In this section</p><nav class="sidelist" aria-label="Section pages">{"".join(items)}</nav></div>'
 
 
-AD_INLINE = '<div class="ad ad-inline" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>'
-AD_RAIL = '<div class="ad rail" role="complementary" aria-label="Advertisement"><span class="ad-label">Advertisement</span></div>'
-
-
-def wants_ads(site, s):
+def ad_eligible(site, s):
+    """True when page.js may load Auto ads here (after advertising consent). No manual ad slots exist."""
     r = site.pages[s]
-    if r["ads"] is not None:
-        return bool(r["ads"]) and r["kind"] not in TOOL_KINDS
-    return r["kind"] in ("hub", "explainer", "guide", "ref") and site.words.get(s, 0) >= 450
+    return bool(r["ads"]) if r["ads"] is not None else r["kind"] in ARTICLE_KINDS
 
 
 ORG_ID = f"{BASE}/#org"
 SITE_ID = f"{BASE}/#website"
+PERSON_ID = f"{BASE}/about.html#author"
+
+
+def person_ref():
+    """Reference to the single Person node (the author), defined in full on about.html."""
+    return {"@type": "Person", "@id": PERSON_ID, "name": AUTHOR["name"], "url": PERSON_ID}
+
+
+def person_node():
+    n = person_ref()
+    n.update({"description": AUTHOR["bio_short"], "knowsAbout": ["3GPP", "6G", "mobile networks"]})
+    return n
 
 
 def org_ref():
@@ -637,7 +700,7 @@ def page_ld(site, s, crumbs):
         art = {"@type": "TechArticle" if r["kind"] in ("hub", "explainer", "guide") else "Article",
                "@id": url + "#article", "headline": r["title"], "description": r["desc"], "inLanguage": "en",
                "url": url, "datePublished": r["added"], "dateModified": r["updated"],
-               "author": org_ref(), "publisher": org_ref(), "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+               "author": person_ref(), "publisher": org_ref(), "mainEntityOfPage": {"@type": "WebPage", "@id": url},
                "image": {"@type": "ImageObject", "url": BASE + SITE["og_image"], "width": 1200, "height": 630},
                "isPartOf": {"@type": "WebSite", "@id": SITE_ID, "name": SITE["name"], "url": BASE + "/"},
                "articleSection": GROUP_BY_ID[r["group"]]["name"]}
@@ -654,6 +717,7 @@ def page_ld(site, s, crumbs):
                   "publisher": org_ref()})
     if s == "about":
         g.append(org_node())
+        g.append(person_node())
     if s == "glossary" and md_ok(r):
         terms = glossary_terms(os.path.join(ROOT, r["md"]))
         if terms:
@@ -661,30 +725,23 @@ def page_ld(site, s, crumbs):
                       "url": url, "hasDefinedTerm": [
                           {"@type": "DefinedTerm", "name": t, "description": d, "url": f"{url}#{gid}",
                            "inDefinedTermSet": url + "#terms"} for t, d, gid in terms]})
-    if r.get("faq"):
+    faq = site.faq.get(s)
+    if faq:
         g.append({"@type": "FAQPage", "@id": url + "#faq", "mainEntity": [
-            {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in r["faq"]]})
+            {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["a"]}} for q in faq]})
     g.append(breadcrumb_ld(crumbs, s))
     return {"@context": "https://schema.org", "@graph": g}
-
-
-def faq_html(r):
-    """Visible FAQ block built from the same manifest list as the FAQPage JSON-LD."""
-    if not r.get("faq"):
-        return ""
-    items = "".join(f'<h3>{esc(q["q"])}</h3><p>{esc(q["a"])}</p>' for q in r["faq"])
-    return f'<section class="faq" id="faq" aria-label="Frequently asked questions"><h2>Frequently asked questions</h2>{items}</section>'
 
 
 def assemble(site, s, doc_inner, *, md=None, toc_html="", extra_after="", pre=""):
     """Build a full page. doc_inner is the initial #doc content (build.py replaces it when md is set)."""
     r = site.pages[s]
     crumbs = crumbs_list(site, s)
-    ads = wants_ads(site, s)
+    is_article = r["kind"] in ARTICLE_KINDS
     head = head_html(title=r["seo_title"], desc=r["desc"], keywords=r["keywords"] or ", ".join(r["terms"]),
                      slug=s, noindex=r["noindex"], jsonld=page_ld(site, s, crumbs),
-                     og_type="article" if r["kind"] in ("hub", "explainer", "guide", "ref") else "website", pre=pre,
-                     published=r["added"], modified=r["updated"])
+                     og_type="article" if is_article else "website", pre=pre,
+                     published=r["added"], modified=r["updated"], author=AUTHOR["name"] if is_article else None)
     has_toc = bool(md) or bool(toc_html)
     toc_nav = f'<nav class="toc" id="toc">{toc_html}</nav>'
     toc_m = (f'<details class="toc-m"><summary>On this page</summary><nav class="toc" id="toc-m">{toc_html}</nav></details>'
@@ -693,22 +750,20 @@ def assemble(site, s, doc_inner, *, md=None, toc_html="", extra_after="", pre=""
     if has_toc:
         aside_parts.append(f'<div class="side-sec toc-sec"><p class="side-h">On this page</p>{toc_nav}</div>')
     aside_parts.append(side_list_html(site, s))
-    if ads:
-        aside_parts.append(AD_RAIL)
     aside_inner = "".join(p for p in aside_parts if p)
     aside = f'<aside aria-label="Page sidebar"><div class="side-card">{aside_inner}</div></aside>' if aside_inner.strip() else ""
     layout_cls = "layout" if aside else "layout one"
-    page_cfg = {"slug": s, "group": r["group"], "kind": r["kind"]}
+    page_cfg = {"slug": s, "group": r["group"], "kind": r["kind"], "ads": ad_eligible(site, s)}
     if md:
         page_cfg = {"md": md, **page_cfg}
     body = (
         f'<body data-group="{r["group"]}">\n<a class="skip-link" href="#doc">Skip to content</a>\n'
         f'{topnav_html(site, r["group"], s, pre)}\n'
         f'<div class="{layout_cls}">\n  <main id="main">\n    {crumbs_html(crumbs)}\n    {meta_bar(site, s)}\n'
-        f'    {pathbox_html(site, s)}\n    {toc_m}\n'
+        f'    {toc_m}\n'
         f'    <article class="doc" id="doc">{doc_inner}</article>\n'
-        f'    {extra_after}\n    {faq_html(r)}\n    {hub_list_html(site, s)}\n    {nextsteps_html(site, s)}\n    {pathnav_html(site, s)}\n'
-        f'    {related_html(site, s)}\n    {AD_INLINE if ads else ""}\n  </main>\n  {aside}\n</div>\n\n'
+        f'    {extra_after}\n    {hub_list_html(site, s)}\n    {readpath_html(site, s)}\n    {pathnav_html(site, s)}\n'
+        f'    {related_html(site, s)}\n  </main>\n  {aside}\n</div>\n\n'
         f'{footer_html(pre)}\n\n{CC_BLOCK}\n\n'
         f'<script>window.PAGE={json.dumps(page_cfg, separators=(",", ":"))};</script>\n'
         f'<script src="{pre}assets/page.js"></script>\n</body>\n</html>\n'
@@ -1054,7 +1109,7 @@ def write_404(site):
             f'<p>That address does not match a page on {SITE["name"]}. It may have moved. Try the search box above, or start from one of the sections below.</p>'
             f'<p><a class="btn btn-primary" href="{pre}start-here.html">Start here</a> <a class="btn btn-outline" href="{pre}topics.html">Browse by topic</a></p>'
             f'<h2>Sections</h2><ul class="plain">{hubs}</ul></article></main></div>\n{footer_html(pre)}\n\n{CC_BLOCK}\n\n'
-            f'<script>window.PAGE={{slug:"404",group:"",kind:"utility"}};</script>\n<script src="{pre}assets/page.js"></script>\n</body>\n</html>\n')
+            f'<script>window.PAGE={{slug:"404",group:"",kind:"utility",ads:false}};</script>\n<script src="{pre}assets/page.js"></script>\n</body>\n</html>\n')
     write("404.html", head + body)
 
 
@@ -1108,11 +1163,13 @@ LLMS_RULES = ("Content is written from public 3GPP material only (plus ITU-R whe
               "specification), study (technical report, not binding), Stage 1 requirements, or planned/unconfirmed. "
               "telcodex.io is not affiliated with or endorsed by 3GPP. When citing, link the page URL and check the "
               "3GPP specification numbers listed on the page for the authoritative text.")
+LLMS_UPKEEP = ("Every page shows an Updated date, and pages are re-checked when new 3GPP specification versions "
+               "are published.")
 
 
 def write_llms(site):
     """llms.txt (curated index, llmstxt.org format) and llms-full.txt (per-page summaries). Deterministic output."""
-    ref_slugs = ("glossary", "spec-lookup", "a-z-index", "topics", "whats-new", "site-map", "articles")
+    ref_slugs = ("glossary", "spec-lookup")
     sup_slugs = ("about", "editorial-policy", "contact")
     idx = set(site.indexable())
 
@@ -1128,8 +1185,8 @@ def write_llms(site):
         if members:
             groups.append((g, members))
 
-    short = [f"# {SITE['name']}", "", f"> {SITE['tagline']}. {LLMS_INTRO}", "", LLMS_RULES, "",
-             f"Home: {BASE}/  ", f"Contact: {SITE['email']}", ""]
+    short = [f"# {SITE['name']}", "", f"> {SITE['tagline']}. {LLMS_INTRO}", "", LLMS_RULES, "", LLMS_UPKEEP, "",
+             f"Home: {BASE}/  ", f"Author: {AUTHOR['name']} ({AUTHOR['url']})  ", f"Contact: {SITE['email']}", ""]
     for g, members in groups:
         short += [f"## {g['name']}", ""] + [line(s) for s in members] + [""]
     short += ["## Reference", ""] + [line(s) for s in ref_slugs if s in idx] + [""]
@@ -1139,6 +1196,7 @@ def write_llms(site):
     write("llms.txt", "\n".join(short))
 
     full = [f"# {SITE['name']} - full page index", "", f"> {SITE['tagline']}. {LLMS_INTRO}", "", LLMS_RULES, "",
+            LLMS_UPKEEP, "", f"Author: {AUTHOR['name']} ({AUTHOR['url']})", "",
             "Each entry gives the page title, URL, section, status labels, last update and its main section headings. "
             "Read the page itself for the explanation.", ""]
     for g, members in groups + [({"name": "Reference"}, [s for s in ref_slugs if s in idx]),
@@ -1154,8 +1212,8 @@ def write_llms(site):
                 full.append(f"- 3GPP specifications covered: {', '.join(r['sources'][:15])}")
             if heads:
                 full.append(f"- Main sections: {'; '.join(heads[:3])}")
-            if r.get("faq"):
-                full.append("- Questions answered: " + " ".join(q["q"] for q in r["faq"]))
+            if site.faq.get(s):
+                full.append("- Questions answered: " + " ".join(q["q"] for q in site.faq[s]))
             full.append("")
     write("llms-full.txt", "\n".join(full))
     return len(short), len(full)

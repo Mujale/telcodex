@@ -3,31 +3,33 @@
 # All public pages may be crawled by search engines and by AI search, retrieval and
 # training agents. Allowing a crawler does not guarantee indexing, ranking or citation.
 # To opt a crawler out, move its User-agent line into a separate group with "Disallow: /".
+# Every token below is documented by its operator.
 #
 # Search engines
 User-agent: Googlebot
 User-agent: Bingbot
+User-agent: DuckDuckBot
 # OpenAI: search index, user-initiated fetches, training
 User-agent: OAI-SearchBot
 User-agent: ChatGPT-User
 User-agent: GPTBot
-# Anthropic: search, user-initiated fetches, training
+# Anthropic: search, user-initiated fetches, training (anthropic-ai is the older token)
 User-agent: Claude-SearchBot
 User-agent: Claude-User
 User-agent: ClaudeBot
 User-agent: anthropic-ai
 # Google AI (Gemini) training/grounding control token
 User-agent: Google-Extended
+# Apple Intelligence training control token (Applebot itself falls under "*")
+User-agent: Applebot-Extended
 # Perplexity
 User-agent: PerplexityBot
 User-agent: Perplexity-User
+# Amazon
+User-agent: Amazonbot
 # Common Crawl (used by many model builders)
 User-agent: CCBot
-# xAI (Grok): xAI does not publish an official crawler token. The names below are
-# reported by third-party crawler directories and are listed only so they are allowed explicitly.
-User-agent: GrokBot
-User-agent: xAI-Bot
-User-agent: xAI-SearchBot
+# xAI publishes no crawler token, so Grok fetchers fall under 'User-agent: *'.
 Disallow: /tools/
 Disallow: /.agents/
 Disallow: /.kiro/

@@ -38,6 +38,20 @@ The radio study lists decisions on fundamental radio design, including waveform,
 - Three scenarios extend 5G; three are new in emphasis: ubiquitous coverage, AI and sensing.
 - The material is at the study and requirements stage, with open choices on the radio design.
 
+## Frequently asked questions {#faq}
+
+### What is 6G in 3GPP?
+
+6G is the mobile generation that 3GPP is studying after 5G, aligned with the ITU-R IMT-2030 framework. In Release 20 it is at the study and requirements stage, so no finished 6G design exists yet.
+
+### What are the six 6G usage scenarios?
+
+Immersive communication, hyper reliable and low-latency communication, massive communication, ubiquitous connectivity, AI and communication, and integrated sensing and communication.
+
+### Has the 6G radio design been decided?
+
+No. The radio study TR 38.914 leaves waveform, numerology and channel coding open as items for later work, so no 6G radio design has been chosen yet.
+
 ## Where to look in the specifications
 
 - TR 22.870 clause 4 - the usage scenarios and design principles.

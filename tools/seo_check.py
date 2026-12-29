@@ -7,11 +7,17 @@ Checks every *.html in the project root (except the Google verification file):
   - every <script type="application/ld+json"> parses with json.loads, and page.js injects none
   - exactly one <h1> (redirect stub: 0 allowed if noindex), exactly one rel="canonical"
   - unique <title> and meta description across indexable pages
-  - AdSense script with the publisher id in every <head>; ADS_CLIENT and USE_GOOGLE_CMP = false in page.js
+  - every <head> has the google-adsense-account meta; no HTML contains adsbygoogle.js (page.js loads
+    Auto ads only after consent) and none has a manual ad slot (class="ad ...)
+  - window.PAGE.ads is true only on the home page, hub/explainer/guide/ref pages and spec-lookup;
+    false or absent on utility, listing, policy, contact, 404 and redirect-stub pages
+  - ADS_CLIENT and USE_GOOGLE_CMP = false in page.js
+  - every TechArticle has a Person author 'Cian F.' and the body links to about.html#author
   - every sitemap.xml <loc> maps to an existing, indexable file
   - every telcodex.io URL in llms.txt / llms-full.txt maps to an existing file
   - og-image.png is 1200x630; robots.txt names the required agents and the sitemap; _headers is sane
-  - FAQPage only where each question is visible; DefinedTermSet on the glossary
+  - FAQPage present if and only if the body has an <h2> 'Frequently asked questions', and every
+    question/answer is visible; DefinedTermSet on the glossary
   - WebSite SearchAction only on the home page, and page.js reads ?q=
 Prints a summary and exits 1 on any failure.
 """
@@ -26,9 +32,19 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = "https://telcodex.io"
 CLIENT = "ca-pub-1740697015974190"
 SKIP = {"google04eda253032fa913.html"}
-AGENTS = ["Googlebot", "Bingbot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot",
-          "Claude-User", "anthropic-ai", "PerplexityBot", "Google-Extended", "GrokBot", "xAI-Bot"]
+AGENTS = ["Googlebot", "Bingbot", "DuckDuckBot", "GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot",
+          "Claude-SearchBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Perplexity-User", "Google-Extended",
+          "Applebot-Extended", "Amazonbot", "CCBot"]
+UNDOCUMENTED_AGENTS = ["GrokBot", "xAI-Bot", "xAI-SearchBot"]
 LD_RE = re.compile(r'<script type="application/ld\+json">(.*?)</script>', re.S)
+ADS_META = f'<meta name="google-adsense-account" content="{CLIENT}" />'
+PAGE_ADS_RE = re.compile(r'window\.PAGE\s*=\s*\{[^}]*?"?\bads"?\s*:\s*(true|false)')
+PAGE_KIND_RE = re.compile(r'window\.PAGE\s*=\s*\{[^}]*?"?\bkind"?\s*:\s*"([^"]+)"')
+ADS_KINDS = ("hub", "explainer", "guide", "ref")
+ADS_ALWAYS_OK = {"index.html", "spec-lookup.html"}
+ADS_NEVER = {"404.html", "search.html", "policy.html", "contact.html", "site-map.html", "a-z-index.html",
+             "topics.html", "articles.html", "whats-new.html", "about.html", "editorial-policy.html"}
+FAQ_H2_RE = re.compile(r"<h2[^>]*>\s*Frequently asked questions\s*</h2>")
 
 fails, notes = [], []
 
@@ -105,8 +121,18 @@ def main():
         canon = re.findall(r'<link rel="canonical" href="([^"]+)"', head)
         if len(canon) != 1:
             fail(f"{p}: {len(canon)} canonical links")
-        if f"adsbygoogle.js?client={CLIENT}" not in head:
-            fail(f"{p}: AdSense script tag missing from <head>")
+        if ADS_META not in head:
+            fail(f"{p}: google-adsense-account meta missing from <head>")
+        if "adsbygoogle.js" in html:
+            fail(f"{p}: contains adsbygoogle.js (ads must load from page.js after consent)")
+        if 'class="ad ' in html or 'class="ad"' in html:
+            fail(f"{p}: manual ad slot markup")
+        m_ads = PAGE_ADS_RE.search(body)
+        ads_on = bool(m_ads and m_ads.group(1) == "true")
+        m_kind = PAGE_KIND_RE.search(body)
+        kind = m_kind.group(1) if m_kind else ""
+        if ads_on and (stub or p in ADS_NEVER or (p not in ADS_ALWAYS_OK and kind not in ADS_KINDS)):
+            fail(f"{p}: window.PAGE.ads is true on a page that must not carry ads (kind {kind or '-'})")
         t = re.search(r"<title>(.*?)</title>", head, re.S)
         d = re.search(r'<meta name="description" content="([^"]*)"', head)
         if not t or not d:
@@ -124,6 +150,19 @@ def main():
         tnames = [x[0] if isinstance(x[0], str) else ",".join(x[0]) for x in types]
         # FAQPage: every question must be visible in the body
         vis = text_of(body)
+        has_faq_ld = "FAQPage" in tnames
+        has_faq_h2 = bool(FAQ_H2_RE.search(body))
+        if has_faq_ld != has_faq_h2:
+            fail(f"{p}: FAQPage JSON-LD {'present' if has_faq_ld else 'absent'} but visible FAQ heading "
+                 f"{'present' if has_faq_h2 else 'absent'}")
+        if "TechArticle" in tnames:
+            arts = [n for ty, n in types if ty == "TechArticle"]
+            for a in arts:
+                au = a.get("author") or {}
+                if not (isinstance(au, dict) and au.get("@type") == "Person" and au.get("name") == "Cian F."):
+                    fail(f"{p}: TechArticle author is not the Person 'Cian F.'")
+            if 'href="about.html#author"' not in body:
+                fail(f"{p}: no visible byline link to about.html#author")
         for ty, node in types:
             if ty == "FAQPage":
                 for q in node.get("mainEntity", []):
@@ -198,6 +237,12 @@ def main():
     for a in AGENTS:
         if not re.search(r"^User-agent:\s*" + re.escape(a) + r"\s*$", rb, re.M | re.I):
             fail(f"robots.txt: no User-agent line for {a}")
+    for a in UNDOCUMENTED_AGENTS:
+        if re.search(r"^User-agent:\s*" + re.escape(a) + r"\s*$", rb, re.M | re.I):
+            fail(f"robots.txt: undocumented User-agent token {a}")
+    for d in ("/tools/", "/.agents/", "/.kiro/"):
+        if f"Disallow: {d}" not in rb:
+            fail(f"robots.txt: Disallow {d} missing")
     if "Sitemap: https://telcodex.io/sitemap.xml" not in rb:
         fail("robots.txt: Sitemap line missing")
     import urllib.robotparser as rp

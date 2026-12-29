@@ -47,6 +47,16 @@ Begin with [spectrum bands and coexistence](spectrum-bands-and-coexistence.html)
 - Waveform, numerology and channel coding are open items in the study.
 - Nine detail pages cover spectrum, RF, RRM, mobility, features, relays, LTE and testing.
 
+## Frequently asked questions {#faq}
+
+### Is the 6G air interface specified yet?
+
+No. The Release 20 radio study TR 38.914 lists targets and requirements for the 6G radio (6GR) and leaves waveform, numerology and channel coding open. The normative radio baseline is the Release 20 NR and LTE specification set.
+
+### What is 6GR?
+
+6GR is the name TR 38.914 uses for the 6G radio, the new air interface that 3GPP is studying for 6G.
+
 ## Where to look in the specifications
 
 - TR 38.914 - 6G radio scenarios and requirements.

@@ -4,7 +4,10 @@
 
 Content is written from public 3GPP material only (plus ITU-R where 3GPP references it) and is paraphrased; it does not reproduce specification text. Every page labels its status: normative (in a published specification), study (technical report, not binding), Stage 1 requirements, or planned/unconfirmed. telcodex.io is not affiliated with or endorsed by 3GPP. When citing, link the page URL and check the 3GPP specification numbers listed on the page for the authoritative text.
 
+Every page shows an Updated date, and pages are re-checked when new 3GPP specification versions are published.
+
 Home: https://telcodex.io/  
+Author: Cian F. (https://telcodex.io/about.html#author)  
 Contact: contact@telcodex.io
 
 ## Start here
@@ -156,11 +159,6 @@ Contact: contact@telcodex.io
 
 - [Glossary](https://telcodex.io/glossary.html): Plain-language definitions of 6G and 3GPP terms and abbreviations used across telcodex.io, such as IMT-2030, ISAC, NTN, AMF and NWDAF.
 - [Spec number lookup](https://telcodex.io/spec-lookup.html): Look up a 3GPP specification number and find the telcodex.io page that explains it, with release and specification type shown where known.
-- [A-Z index](https://telcodex.io/a-z-index.html): Alphabetical index of 6G terms, topics and 3GPP specification numbers, each pointing to the telcodex.io page that explains it in plain language.
-- [Browse by topic](https://telcodex.io/topics.html): Every page on telcodex.io grouped by topic in learning-path order, with a one-line summary of each page, from 6G foundations to specialised features.
-- [What's new](https://telcodex.io/whats-new.html): Recently added and recently updated pages on telcodex.io about 6G standardization in 3GPP, listed newest first so you can follow new coverage.
-- [Site map](https://telcodex.io/site-map.html): A plain list of every page on telcodex.io about 6G standardization in 3GPP, in learning-path order, from foundations to specialised features.
-- [Explainers](https://telcodex.io/articles.html): Plain-language explainers on 6G topics, built from public 3GPP material and listed in learning-path order, each with its status labelled honestly.
 
 ## Optional
 

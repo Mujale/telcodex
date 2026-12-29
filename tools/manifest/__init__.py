@@ -22,7 +22,10 @@ SITE = {
     "og_image": "/images/og-image.png",
     "og_image_alt": "telcodex.io - The 6G Standards & Architecture Codex",
     "logo": "/images/telcodex-logo-512.png",
-    "same_as": ["https://github.com/Mujale/telcodex"],
+    "same_as": [],
+    "author": {"name": "Cian F.", "url": "https://telcodex.io/about.html#author",
+               "bio_short": "Writer with more than twenty-five years in telecommunications research and development, "
+                            "from 2G to 6G; writes telcodex.io independently, in a personal capacity, from public 3GPP material."},
     "home_title": "6G Standards in 3GPP: Timeline & Architecture",
     "home_desc": "Plain-language guide to 6G in 3GPP: Release 20 study, Release 21 timeline, architecture, RAN, core, AI and management, with a glossary and spec lookup.",
 }
