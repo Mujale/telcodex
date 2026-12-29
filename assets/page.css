@@ -308,7 +308,6 @@ details.dd li a[aria-current="page"]{color:var(--brand);background:var(--accent-
 .chip-baseline,.chip-legacy,.chip-rel21{background:var(--surface);color:var(--ink-soft);}
 .chip-summary-only,.chip-unconfirmed{background:var(--warn-bg);color:var(--warn);border-color:var(--warn);}
 
-.mb-item.byline a{font-weight:600;}
 
 /* learning-path blocks */
 .readpath{margin:28px 0 0;padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:0 10px 10px 0;font-size:13.5px;line-height:1.55;overflow-wrap:anywhere;}

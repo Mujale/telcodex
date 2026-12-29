@@ -12,7 +12,7 @@ Checks every *.html in the project root (except the Google verification file):
   - window.PAGE.ads is true only on the home page, hub/explainer/guide/ref pages and spec-lookup;
     false or absent on utility, listing, policy, contact, 404 and redirect-stub pages
   - ADS_CLIENT and USE_GOOGLE_CMP = false in page.js
-  - every TechArticle has a Person author 'Cian F.' and the body links to about.html#author
+  - every TechArticle has the Organization 'telcodex.io' as author and no personal byline
   - every sitemap.xml <loc> maps to an existing, indexable file
   - every telcodex.io URL in llms.txt / llms-full.txt maps to an existing file
   - og-image.png is 1200x630; robots.txt names the required agents and the sitemap; _headers is sane
@@ -159,10 +159,10 @@ def main():
             arts = [n for ty, n in types if ty == "TechArticle"]
             for a in arts:
                 au = a.get("author") or {}
-                if not (isinstance(au, dict) and au.get("@type") == "Person" and au.get("name") == "Cian F."):
-                    fail(f"{p}: TechArticle author is not the Person 'Cian F.'")
-            if 'href="about.html#author"' not in body:
-                fail(f"{p}: no visible byline link to about.html#author")
+                if not (isinstance(au, dict) and au.get("@type") == "Organization" and au.get("name") == "telcodex.io"):
+                    fail(f"{p}: TechArticle author is not the Organization 'telcodex.io'")
+            if 'class="mb-item byline"' in body:
+                fail(f"{p}: visible personal byline present (removed by design)")
         for ty, node in types:
             if ty == "FAQPage":
                 for q in node.get("mainEntity", []):

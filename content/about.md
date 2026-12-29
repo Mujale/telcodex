@@ -10,9 +10,9 @@ telcodex.io, The 6G Standards & Architecture Codex, is an independent reference 
 
 Engineers, product and strategy teams, analysts, researchers and students who want to follow 6G without reading every specification. It is meant as a reference you return to, which is why it has search, an A-Z index, a spec-number lookup and a glossary.
 
-## About the author {#author}
+## About the writer
 
-telcodex.io is written by Cian F., a writer with more than twenty-five years of experience in telecommunications research and development. Over that time Cian has contributed extensively to the evolution of mobile networks from 2G through to 6G, holds several patents, and has published and presented work at numerous international conferences. Writing is how Cian explores the meeting point of technology, human connection and the future. Cian writes this site independently and in a personal capacity, from public 3GPP material only, and the explanations here do not speak for any employer or organisation.
+telcodex.io is written by an independent writer with more than twenty-five years of experience in telecommunications research and development. Over that time the writer has contributed extensively to the evolution of mobile networks from 2G through to 6G, holds several patents, and has published and presented work at numerous international conferences. Writing is how the writer explores the meeting point of technology, human connection and the future. The site is written independently and in a personal capacity, from public 3GPP material only, and the explanations here do not speak for any employer or organisation.
 
 ## How content is sourced
 

@@ -7,7 +7,6 @@ Content is written from public 3GPP material only (plus ITU-R where 3GPP referen
 Every page shows an Updated date, and pages are re-checked when new 3GPP specification versions are published.
 
 Home: https://telcodex.io/  
-Author: Cian F. (https://telcodex.io/about.html#author)  
 Contact: contact@telcodex.io
 
 ## Start here

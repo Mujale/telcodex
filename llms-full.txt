@@ -6,8 +6,6 @@ Content is written from public 3GPP material only (plus ITU-R where 3GPP referen
 
 Every page shows an Updated date, and pages are re-checked when new 3GPP specification versions are published.
 
-Author: Cian F. (https://telcodex.io/about.html#author)
-
 Each entry gives the page title, URL, section, status labels, last update and its main section headings. Read the page itself for the explanation.
 
 ## Start here
@@ -1043,7 +1041,7 @@ Each entry gives the page title, URL, section, status labels, last update and it
 - Status: not labelled
 - Updated: 2026-12-27
 - Summary: What telcodex.io is, who it is for, how its content is sourced from public 3GPP material, how status is flagged, and how to get in touch with us.
-- Main sections: What this site is; Who it is for; About the author
+- Main sections: What this site is; Who it is for; About the writer
 
 ### Editorial policy and disclaimer
 

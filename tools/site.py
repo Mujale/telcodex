@@ -43,7 +43,6 @@ WARNINGS = []
 ERRORS = []
 BASE = SITE["base"]
 CLIENT = SITE["adsense_client"]
-AUTHOR = SITE["author"]
 ARTICLE_KINDS = ("hub", "explainer", "guide", "ref")
 NAV_SHORT = {"foundations": "Foundations", "architecture": "Architecture", "ran": "RAN",
              "core": "Core", "ai": "AI &amp; Analytics", "management": "Management",
@@ -559,8 +558,6 @@ def meta_bar(site, s):
     words = site.words.get(s, 0)
     if words:
         bits.append(f'<span class="mb-item">{max(2, math.ceil(words / 200))} min read</span>')
-    if r["kind"] in ARTICLE_KINDS:
-        bits.append(f'<span class="mb-item byline">By <a href="about.html#author" rel="author">{esc(AUTHOR["name"])}</a></span>')
     bits.append(f'<span class="mb-item">Updated <time datetime="{esc(r["updated"])}">{esc(fmt_day(r["updated"]))}</time></span>')
     if r.get("added") and r["added"] != r["updated"]:
         bits.append(f'<span class="mb-item">Published <time datetime="{esc(r["added"])}">{esc(fmt_day(r["added"]))}</time></span>')
@@ -630,18 +627,6 @@ def ad_eligible(site, s):
 
 ORG_ID = f"{BASE}/#org"
 SITE_ID = f"{BASE}/#website"
-PERSON_ID = f"{BASE}/about.html#author"
-
-
-def person_ref():
-    """Reference to the single Person node (the author), defined in full on about.html."""
-    return {"@type": "Person", "@id": PERSON_ID, "name": AUTHOR["name"], "url": PERSON_ID}
-
-
-def person_node():
-    n = person_ref()
-    n.update({"description": AUTHOR["bio_short"], "knowsAbout": ["3GPP", "6G", "mobile networks"]})
-    return n
 
 
 def org_ref():
@@ -700,7 +685,7 @@ def page_ld(site, s, crumbs):
         art = {"@type": "TechArticle" if r["kind"] in ("hub", "explainer", "guide") else "Article",
                "@id": url + "#article", "headline": r["title"], "description": r["desc"], "inLanguage": "en",
                "url": url, "datePublished": r["added"], "dateModified": r["updated"],
-               "author": person_ref(), "publisher": org_ref(), "mainEntityOfPage": {"@type": "WebPage", "@id": url},
+               "author": org_ref(), "publisher": org_ref(), "mainEntityOfPage": {"@type": "WebPage", "@id": url},
                "image": {"@type": "ImageObject", "url": BASE + SITE["og_image"], "width": 1200, "height": 630},
                "isPartOf": {"@type": "WebSite", "@id": SITE_ID, "name": SITE["name"], "url": BASE + "/"},
                "articleSection": GROUP_BY_ID[r["group"]]["name"]}
@@ -717,7 +702,6 @@ def page_ld(site, s, crumbs):
                   "publisher": org_ref()})
     if s == "about":
         g.append(org_node())
-        g.append(person_node())
     if s == "glossary" and md_ok(r):
         terms = glossary_terms(os.path.join(ROOT, r["md"]))
         if terms:
@@ -741,7 +725,7 @@ def assemble(site, s, doc_inner, *, md=None, toc_html="", extra_after="", pre=""
     head = head_html(title=r["seo_title"], desc=r["desc"], keywords=r["keywords"] or ", ".join(r["terms"]),
                      slug=s, noindex=r["noindex"], jsonld=page_ld(site, s, crumbs),
                      og_type="article" if is_article else "website", pre=pre,
-                     published=r["added"], modified=r["updated"], author=AUTHOR["name"] if is_article else None)
+                     published=r["added"], modified=r["updated"], author=SITE["name"] if is_article else None)
     has_toc = bool(md) or bool(toc_html)
     toc_nav = f'<nav class="toc" id="toc">{toc_html}</nav>'
     toc_m = (f'<details class="toc-m"><summary>On this page</summary><nav class="toc" id="toc-m">{toc_html}</nav></details>'
@@ -1186,7 +1170,7 @@ def write_llms(site):
             groups.append((g, members))
 
     short = [f"# {SITE['name']}", "", f"> {SITE['tagline']}. {LLMS_INTRO}", "", LLMS_RULES, "", LLMS_UPKEEP, "",
-             f"Home: {BASE}/  ", f"Author: {AUTHOR['name']} ({AUTHOR['url']})  ", f"Contact: {SITE['email']}", ""]
+             f"Home: {BASE}/  ", f"Contact: {SITE['email']}", ""]
     for g, members in groups:
         short += [f"## {g['name']}", ""] + [line(s) for s in members] + [""]
     short += ["## Reference", ""] + [line(s) for s in ref_slugs if s in idx] + [""]
@@ -1196,7 +1180,7 @@ def write_llms(site):
     write("llms.txt", "\n".join(short))
 
     full = [f"# {SITE['name']} - full page index", "", f"> {SITE['tagline']}. {LLMS_INTRO}", "", LLMS_RULES, "",
-            LLMS_UPKEEP, "", f"Author: {AUTHOR['name']} ({AUTHOR['url']})", "",
+            LLMS_UPKEEP, "",
             "Each entry gives the page title, URL, section, status labels, last update and its main section headings. "
             "Read the page itself for the explanation.", ""]
     for g, members in groups + [({"name": "Reference"}, [s for s in ref_slugs if s in idx]),
